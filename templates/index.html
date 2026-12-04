@@ -229,6 +229,46 @@ header{margin-bottom:26px; position:relative}
 .bulle-trame[hidden]{display:none}
 .bulle-trame p{margin:0;font-family:var(--serif);font-size:16px;line-height:1.5;color:#f1e6c6}
 .bulle-trame em{font-style:italic;color:#e9d494}
+/* ═══ Tableau de bord bêta (refonte 2026-12-04) ═══ */
+.tb section{margin-top:26px}
+.tb h3{margin:0 0 10px;font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--encre3)}
+.tb h3 span{letter-spacing:0;text-transform:none;font-weight:400;margin-left:6px;opacity:.8}
+.tb ul{list-style:none;margin:0;padding:0}
+.tb-chiffres{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tb-chiffre{background:var(--papier2);border:1px solid var(--bord);border-radius:12px;padding:12px 14px}
+.tb-chiffre b{display:block;font-family:var(--serif);font-size:30px;font-weight:400;line-height:1.1;color:var(--encre)}
+.tb-chiffre span{font-size:12px;color:var(--encre3)}
+.tb-chiffre.accent{border-color:var(--accent-doux)}
+.tb-chiffre.accent b{color:var(--accent)}
+.tb-com{background:var(--papier2);border:1px solid var(--bord);border-radius:12px;padding:12px 14px;margin-bottom:8px}
+.tb-com header{display:grid;grid-template-columns:1fr auto;align-items:start;column-gap:8px}
+.tb-com header b{font-weight:500;color:var(--encre)}
+.tb-com header span{grid-row:2;font-size:12px;color:var(--encre3)}
+.tb-com header .tb-suppr{grid-column:2;grid-row:1/3}
+.tb-com p{margin:6px 0 0;white-space:pre-wrap;line-height:1.5}
+.tb-suppr{background:none;border:0;color:var(--encre3);font-size:20px;line-height:1;cursor:pointer;
+  width:28px;height:28px;border-radius:50%;flex:none}
+.tb-suppr:hover,.tb-suppr:focus-visible{color:#e6a08f;background:rgba(255,255,255,.06)}
+.tb-ligne{display:flex;justify-content:space-between;align-items:center;gap:12px;
+  padding:10px 0;border-bottom:1px solid var(--bord)}
+.tb-ligne:last-child{border-bottom:0}
+.tb-nom{display:flex;align-items:center;flex-wrap:wrap;gap:2px 8px;color:var(--encre);min-width:0}
+.tb-nom em{flex-basis:100%;padding-left:15px;font-style:normal;font-size:11px;color:#9fcf9a}
+.tb-meta{white-space:nowrap}
+.tb-point{width:7px;height:7px;border-radius:50%;background:#7fc47a;flex:none}
+.tb-meta{text-align:right;font-size:12px;line-height:1.45;color:var(--encre3)}
+.tb-barre{display:grid;grid-template-columns:1fr auto;gap:4px 10px;margin-bottom:10px;font-size:13px}
+.tb-barre b{font-weight:500;color:var(--encre2,var(--encre))}
+.tb-barre i{grid-column:1/-1;height:6px;border-radius:3px;background:var(--papier2);position:relative;overflow:hidden}
+.tb-barre i::after{content:'';position:absolute;inset:0 auto 0 0;width:var(--p);background:var(--accent-doux);border-radius:3px}
+.tb-vide{color:var(--encre3);font-size:13px;margin:0}
+/* Accès au tableau de bord, en tête de « Tes profils » (compte de Martin). */
+.acces-admin{display:flex;align-items:center;justify-content:space-between;width:100%;
+  margin-bottom:14px;padding:13px 18px;background:var(--papier2);border:1px solid var(--accent-doux);
+  border-radius:var(--r);color:var(--encre);font:inherit;font-size:14px;cursor:pointer;text-align:left}
+.acces-admin small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--encre3);margin-bottom:2px}
+.acces-admin:hover,.acces-admin:focus-visible{border-color:var(--accent)}
+.acces-admin .chev{color:var(--accent);font-size:18px}
 @keyframes bt-in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.bulle-trame{animation:none}}
 .marque-t{
@@ -1628,30 +1668,42 @@ async function ouvrirTableauBord() {
   } catch {
     $('#angle-plein-corps').innerHTML = '<p class="quoi">Impossible de charger (réseau).</p>'; return;
   }
-  const testeurs = (d.testeurs || []).map(t =>
-    `<div class="pont" style="display:flex;align-items:center;gap:8px;justify-content:space-between">
-      <span>${t.en_ligne ? '🟢 ' : ''}<b>${T(t.nom)}</b><br><span class="quoi">${T(t.derniere)} · ${t.nb_sessions} session${t.nb_sessions > 1 ? 's' : ''}</span></span>
-      <span class="cible">${T(t.total)}</span>
-    </div>`).join('') || '<p class="quoi">Aucune activité enregistrée.</p>';
-  const sections = (d.sections || []).map(s =>
-    `<div style="margin:6px 0"><div style="display:flex;justify-content:space-between;font-size:13px">
-      <span>${T(s.nom)}</span><span class="cible">${s.n}</span></div>
-      <div style="background:var(--papier);border-radius:5px;height:8px;overflow:hidden">
-        <span style="display:block;height:100%;width:${s.pct}%;background:var(--accent-doux)"></span></div></div>`).join('')
-    || '<p class="quoi">Aucune navigation enregistrée.</p>';
-  const coms = (d.commentaires || []).map(c =>
-    `<div class="pont" style="display:block">
-      <div class="quoi" style="display:flex;justify-content:space-between;align-items:center;gap:10px">
-        <span>${T(c.nom_affiche || c.profil || 'anonyme')} · ${T(c.vue || '?')} · ${formaterDateJournal(c.cree_le)}</span>
-        <button class="bouton discret" data-suppr-commentaire="${T(c.id)}"
-          style="width:auto;margin:0;padding:4px 10px;font-size:12px">Supprimer</button>
-      </div>
-      <div style="white-space:pre-wrap">${T(c.texte)}</div></div>`).join('')
-    || '<p class="quoi">Aucun commentaire.</p>';
+  // Refonte 2026-12-04 (guide UX, fiches 1-2) : d'abord les chiffres clés,
+  // puis ce qui demande une action (les commentaires), puis le détail.
+  // Un seul accent par zone, pas d'emoji, la couleur toujours doublée d'un mot.
+  const tst = d.testeurs || [], secs = d.sections || [], cms = d.commentaires || [];
+  const enLigne = tst.filter(t => t.en_ligne).length;
+  const chiffre = (n, lib, accent) =>
+    `<div class="tb-chiffre${accent ? ' accent' : ''}"><b>${n}</b><span>${lib}</span></div>`;
+  const coms = cms.map(c =>
+    `<article class="tb-com">
+      <header><b>${T(c.nom_affiche || c.profil || 'anonyme')}</b>
+        <span>${T(c.vue || '?')} · ${formaterDateJournal(c.cree_le)}</span>
+        <button class="tb-suppr" data-suppr-commentaire="${T(c.id)}" aria-label="Supprimer ce commentaire"
+          title="Supprimer">×</button></header>
+      <p>${T(c.texte)}</p></article>`).join('')
+    || '<p class="tb-vide">Aucun commentaire en attente.</p>';
+  const testeurs = tst.map(t =>
+    `<li class="tb-ligne">
+      <span class="tb-nom">${t.en_ligne ? '<i class="tb-point" aria-hidden="true"></i>' : ''}${T(t.nom)}
+        ${t.en_ligne ? '<em>en ligne</em>' : ''}</span>
+      <span class="tb-meta">${T(t.derniere)}<br>${t.nb_sessions} session${t.nb_sessions > 1 ? 's' : ''}&nbsp;·&nbsp;${T(t.total)}</span>
+    </li>`).join('') || '<p class="tb-vide">Aucune activité enregistrée.</p>';
+  const sections = secs.map(s =>
+    `<li class="tb-barre"><span>${T(s.nom)}</span><b>${s.n}</b>
+      <i style="--p:${s.pct}%" aria-hidden="true"></i></li>`).join('')
+    || '<p class="tb-vide">Aucune navigation enregistrée.</p>';
   $('#angle-plein-corps').innerHTML =
-    `<div class="chapo">Testeurs (${(d.testeurs || []).length})</div>${testeurs}
-     <div class="chapo" style="margin-top:20px">Sections les plus visitées</div>${sections}
-     <div class="chapo" style="margin-top:20px">Commentaires (${(d.commentaires || []).length})</div>${coms}`;
+    `<div class="tb">
+      <div class="tb-chiffres">
+        ${chiffre(cms.length, cms.length > 1 ? 'commentaires' : 'commentaire', cms.length > 0)}
+        ${chiffre(tst.length, tst.length > 1 ? 'testeurs' : 'testeur')}
+        ${chiffre(enLigne, 'en ligne')}
+      </div>
+      <section><h3>Commentaires à traiter</h3>${coms}</section>
+      <section><h3>Testeurs <span>du plus récent au plus ancien</span></h3><ul>${testeurs}</ul></section>
+      <section><h3>Sections les plus visitées</h3><ul>${sections}</ul></section>
+    </div>`;
   // Suppression : le problème signalé est réglé, plus besoin de le garder —
   // confirmation d'abord (friction volontaire sur une action destructive).
   document.querySelectorAll('[data-suppr-commentaire]').forEach(b => b.onclick = async () => {
@@ -1664,7 +1716,15 @@ async function ouvrirTableauBord() {
 }
 
 function vueProfils() {
-  let html = `<div class="carte">
+  // Accès admin EN TÊTE (Martin, 2026-12-04) : juste sous le menu, avant les
+  // profils. Visible UNIQUEMENT pour son compte ; le serveur re-vérifie
+  // l'accès (_session_est_admin). Affiché DANS l'app (fetch + plein écran) :
+  // les navigations de page perdent la session en PWA iOS (2026-08-28).
+  let html = profilId === 'martin-boucher'
+    ? `<button class="acces-admin" id="p-tableau-bord">
+        <span><small>Administration</small>Tableau de bord bêta</span><span class="chev" aria-hidden="true">›</span>
+      </button>` : '';
+  html += `<div class="carte">
     <div class="chapo">Tes profils</div>`;
   for (const p of profils) {
     const actif = p.id === profilId;
@@ -1692,20 +1752,6 @@ function vueProfils() {
       Si tu as un doute sur l'heure, tu peux la corriger ici — le thème se recalcule aussitôt.
     </p>
   </div>`;
-  // Lien admin : visible UNIQUEMENT pour le compte de Martin (le serveur
-  // re-vérifie l'accès de toute façon — voir _est_admin). ⚠️ MÊME fenêtre, PAS
-  // target="_blank" : en PWA iOS installée (standalone), un nouvel onglet
-  // s'ouvre dans un Safari SÉPARÉ, avec une session distincte — /admin ne
-  // reconnaissait alors plus le compte connecté et réclamait le mot de passe
-  // (Martin, 2026-08-28). En restant dans la même fenêtre, la session est
-  // conservée : pas de mot de passe à saisir. /admin est dans le scope "/" de
-  // la PWA, donc on ne quitte pas l'app ; un lien « retour » y ramène.
-  if (profilId === 'martin-boucher') {
-    html += `<div class="carte">
-      <div class="chapo">Administration</div>
-      <button class="bouton discret" id="p-tableau-bord">📊 Tableau de bord bêta</button>
-    </div>`;
-  }
   $('#vue-profils').innerHTML = html;
 
   // Tableau de bord admin : affiché DANS l'app (fetch + plein écran), pas une
