@@ -198,10 +198,45 @@ body{
    photo, son texte ne doit jamais s'inverser sous peine de devenir
    illisible, même si un thème clair devait revenir un jour. */
 header{margin-bottom:26px; position:relative}
-.rangee-haut{display:flex;align-items:center;justify-content:space-between;gap:14px}
-.marque{display:flex;align-items:center;gap:9px;font-family:var(--serif);font-size:24px;letter-spacing:.16em;font-weight:400;color:#ece0bd}
-.marque-ico{flex:none;color:#e9d494}
-.marque-texte::after{content:'';display:block;width:24px;height:1px;background:#e9d494;margin-top:6px}
+/* Une seule ligne (titre à gauche, outils à droite), puis l'image respire
+   dessous avant la barre d'onglets. */
+.rangee-haut{display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding-bottom:clamp(64px,14vw,96px)}
+/* Le mot-symbole (2026-12-04) : « TA » + le logo-navette en guise de T +
+   « RAME ». Le logo s'aligne sur la hauteur des capitales (barre = ligne de
+   cap) et sa navette descend sous la ligne de base, comme un jambage : le
+   fil qui tombe. Plus de filet décoratif sous le titre. */
+.marque{
+  display:flex;align-items:baseline;gap:.42em;margin:0;
+  font-family:var(--serif);font-size:25px;font-weight:400;line-height:1;
+  letter-spacing:.2em;text-transform:uppercase;color:#f1e6c6;
+  text-shadow:0 1px 14px rgba(0,0,0,.55);
+}
+.marque-mot{display:inline-flex;align-items:baseline}
+.marque{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.marque:focus-visible{outline:1px solid #e9d494;outline-offset:6px;border-radius:4px}
+/* La bulle « Ta Trame en bref » (2026-12-04) — s'ouvre au clic sur le titre. */
+.bulle-trame{
+  position:absolute;top:68px;left:0;z-index:30;   /* sous le titre, dans header */
+  width:min(300px,calc(100vw - 40px));padding:16px 16px 14px;
+  background:rgba(24,20,18,.96);border:1px solid rgba(233,212,148,.35);
+  border-radius:14px;box-shadow:0 12px 36px rgba(0,0,0,.55);
+  color:#e8dcc0;font-size:13.5px;line-height:1.4;
+  animation:bt-in .22s cubic-bezier(.2,0,0,1);
+}
+.bulle-trame::before{content:'';position:absolute;top:-6px;left:28px;width:10px;height:10px;
+  background:inherit;border-left:inherit;border-top:inherit;transform:rotate(45deg)}
+.bulle-trame[hidden]{display:none}
+.bulle-trame p{margin:0;font-family:var(--serif);font-size:16px;line-height:1.5;color:#f1e6c6}
+.bulle-trame em{font-style:italic;color:#e9d494}
+@keyframes bt-in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.bulle-trame{animation:none}}
+.marque-t{
+  flex:none;width:1.93em;height:2.1em;color:#e9d494;
+  margin:0 -.02em 0 -.16em;
+  transform:translateY(.62em);              /* barre AU-DESSUS des capitales, navette sous la base */
+  filter:drop-shadow(0 1px 6px rgba(0,0,0,.5));
+}
 /* La barre d'onglets — BANDE OPAQUE plein écran (Martin, 2026-08-26).
    L'image du bandeau (hauteur FIXE, 230/260px) et le fond de page en tuile
    (voile semi-transparent partout, jamais 100% opaque) ne couvrent, à eux
@@ -377,6 +412,15 @@ nav button.actif{color:#f4ecd8;background:rgba(255,255,255,.12)}
 .outil:hover .etiquette-survol, .outil:focus-visible .etiquette-survol{
   opacity:1; transform:translateY(0);
 }
+/* Outils-icônes sans pastille : des glyphes nus, l'avatar est le seul rond. */
+.outil.ico-seule{background:none;border-color:transparent}
+.outil.ico-seule:hover,.outil.ico-seule:focus-visible{background:rgba(255,255,255,.08);border-color:transparent}
+/* Le profil = un avatar à initiales (2026-12-04) : lisible d'un coup d'œil,
+   le nom complet au survol et dans aria-label. */
+#puce-profil{width:34px;padding:0;justify-content:center;border-radius:50%;
+  background:rgba(20,17,16,.55);border-color:rgba(233,212,148,.55);
+  color:#e9d494;font-family:var(--serif);font-size:13px;letter-spacing:.06em}
+#puce-profil:hover,#puce-profil:focus-visible{border-color:#e9d494;background:rgba(20,17,16,.75)}
 
 /* blocs */
 .carte{
@@ -1175,8 +1219,8 @@ details.tiroir[open]>summary .tiroir-chev{transform:rotate(180deg)}
   /* Titre sur sa ligne, barre d'outils juste dessous ALIGNÉE À DROITE (refonte
      en-tête 2026-08-27) — plus les deux icônes orphelines calées à gauche : le
      groupe d'outils est posé à droite, en un seul bloc net. */
-  .rangee-haut{flex-direction:column;align-items:stretch;gap:14px}
-  .outils-haut{justify-content:flex-end}
+  .marque{font-size:21px;letter-spacing:.17em}
+  .outils-haut{gap:6px}
   /* `width:100%` retiré : la nav est désormais en pleine largeur d'écran
      par elle-même (voir la règle de base, marges négatives) — imposer
      100% ici annulerait ce débordement volontaire. */
@@ -1243,16 +1287,22 @@ details.tiroir[open]>summary .tiroir-chev{transform:rotate(180deg)}
 <div class="enveloppe">
   <header>
     <div class="rangee-haut">
-      <div class="marque">
-        <svg class="marque-ico" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor"
-          stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <h1 class="marque" aria-label="Ta Trame — c'est quoi ?" role="button" tabindex="0"
+          aria-expanded="false" aria-controls="bulle-trame" id="marque-btn">
+        <span aria-hidden="true">Ta</span><span class="marque-mot" aria-hidden="true"><svg class="marque-t" viewBox="3.6 3.3 16.8 18.3" fill="none" stroke="currentColor"
+          stroke-width="0.64" stroke-linecap="round" stroke-linejoin="round">
           <path d="M4 4.5h16"/>
-          <path d="M5 11h3M16 11h3" opacity="0.55"/>
+          <path d="M5 11h3M16 11h3" opacity="0.5"/>
           <path d="M12 5.6V14"/>
           <path d="M12 14l2.1 2.6L12 21l-2.1-4.4Z"/>
           <circle cx="12" cy="4.5" r="1.1" fill="currentColor" stroke="none"/>
-        </svg>
-        <span class="marque-texte">TA TRAME</span>
+        </svg>rame</span>
+      </h1>
+      <div id="bulle-trame" class="bulle-trame" role="dialog" aria-label="Ta Trame en bref" hidden>
+        <p>Chaque matin, Ta Trame croise <em>ton</em> thème natal, calculé à la minute
+          et au lieu exacts de ta naissance, avec le ciel du jour : transits des planètes,
+          phase de la Lune, numérologie, signe chinois. De ces milliers de combinaisons
+          naissent tes conseils du jour, tissés pour toi seul·e.</p>
       </div>
       <div class="outils-haut">
         <button id="bouton-regles" class="outil ico-seule cacher" data-vue="regles" aria-label="Les Règles">
@@ -1532,6 +1582,19 @@ async function chargerProfils() {
   return profils;
 }
 
+/* La bulle « Ta Trame en bref » : clic/Entrée sur le titre, fermeture au
+   clic ailleurs ou Échap. */
+(() => {
+  const btn = document.getElementById('marque-btn'), bulle = document.getElementById('bulle-trame');
+  const basculer = ouvrir => { bulle.hidden = !ouvrir; btn.setAttribute('aria-expanded', ouvrir); };
+  btn.addEventListener('click', e => { e.stopPropagation(); basculer(bulle.hidden); });
+  btn.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); basculer(bulle.hidden); }
+  });
+  document.addEventListener('click', e => { if (!bulle.hidden && !bulle.contains(e.target)) basculer(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !bulle.hidden) { basculer(false); btn.focus(); } });
+})();
+
 function dessinerPuce() {
   const p = profils.find(x => x.id === profilId);
   const puce = $('#puce-profil');
@@ -1540,10 +1603,15 @@ function dessinerPuce() {
   // Icône « personne » + nom : le profil rejoint la famille visuelle des deux
   // autres outils (Règles, Commentaire) — même pastille, plus la grosse pilule
   // dorée qui écrasait le titre (refonte en-tête, 2026-08-27).
-  puce.innerHTML = `<svg class="ico" viewBox="0 0 24 24" width="17" height="17" fill="none"
-      stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <circle cx="12" cy="8" r="3.4"/><path d="M5.5 19.5a6.5 6.5 0 0 1 13 0"/></svg>
-    <span>${T(p.nom_affiche)}</span><span class="fleche">▼</span>`;
+  // Avatar à initiales (2026-12-04) : remplace l'icône + nom + flèche.
+  const initiales = (p.nom_affiche || '?').trim().split(/\s+/).slice(0, 2)
+    .map(m => m[0]).join('').toUpperCase();
+  puce.setAttribute('role', 'button');
+  puce.setAttribute('tabindex', '0');
+  puce.setAttribute('aria-label', `Profil : ${p.nom_affiche} — changer de profil`);
+  puce.innerHTML = `<span aria-hidden="true">${T(initiales)}</span>
+    <span class="etiquette-survol">${T(p.nom_affiche)} · changer</span>`;
+  puce.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); montrer('profils'); } };
   puce.onclick = () => montrer('profils');
 }
 
