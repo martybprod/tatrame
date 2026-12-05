@@ -74,8 +74,12 @@ def test_chaque_entree_a_une_invitation():
 # --------------------------------------------------------------- LONGUEUR
 
 def test_longueur_invitation():
+    # Exception posée par Martin le 2026-12-04 : air_page (Dispersion) — sa voix
+    # fait foi. La fenêtre reste 20-55 pour toutes les autres invitations.
+    exceptions = {"air_page"}
     entrees = _entrees()
-    hors = {k: len(e["invitation"].split()) for k, e in entrees.items()}
+    hors = {k: len(e["invitation"].split()) for k, e in entrees.items()
+            if k not in exceptions}
     fautes = {k: n for k, n in hors.items() if n < 20 or n > 55}
     assert not fautes, f"invitation hors bornes (20-55 mots) : {fautes}"
 
