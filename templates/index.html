@@ -272,9 +272,9 @@ header{margin-bottom:26px; position:relative}
 @keyframes bt-in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.bulle-trame{animation:none}}
 .marque-t{
-  flex:none;width:1.93em;height:2.1em;color:#e9d494;
-  margin:0 -.02em 0 -.16em;
-  transform:translateY(.62em);              /* barre AU-DESSUS des capitales, navette sous la base */
+  flex:none;width:2.3em;height:2.5em;color:#e9d494;
+  margin:0 -.52em;                 /* les lettres glissent sous la barre, contre la tige */
+  transform:translateY(1.04em);             /* ligne de base des lettres = haut du losange */              /* barre AU-DESSUS des capitales, navette sous la base */
   filter:drop-shadow(0 1px 6px rgba(0,0,0,.5));
 }
 /* La barre d'onglets — BANDE OPAQUE plein écran (Martin, 2026-08-26).
@@ -1330,9 +1330,8 @@ details.tiroir[open]>summary .tiroir-chev{transform:rotate(180deg)}
       <h1 class="marque" aria-label="Ta Trame — c'est quoi ?" role="button" tabindex="0"
           aria-expanded="false" aria-controls="bulle-trame" id="marque-btn">
         <span aria-hidden="true">Ta</span><span class="marque-mot" aria-hidden="true"><svg class="marque-t" viewBox="3.6 3.3 16.8 18.3" fill="none" stroke="currentColor"
-          stroke-width="0.64" stroke-linecap="round" stroke-linejoin="round">
+          stroke-width="0.54" stroke-linecap="round" stroke-linejoin="round">
           <path d="M4 4.5h16"/>
-          <path d="M5 11h3M16 11h3" opacity="0.5"/>
           <path d="M12 5.6V14"/>
           <path d="M12 14l2.1 2.6L12 21l-2.1-4.4Z"/>
           <circle cx="12" cy="4.5" r="1.1" fill="currentColor" stroke="none"/>
