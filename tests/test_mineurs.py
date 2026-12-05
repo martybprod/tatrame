@@ -98,13 +98,23 @@ def test_couleur_independante_de_l_ascendant():
         assert len(elements) == 1, f"lune={lune} : la couleur varie avec soleil/ascendant"
 
 
-def test_rang_independant_de_la_lune():
-    """Le rang ne doit dépendre QUE de (Soleil - Ascendant) — pas de la
-    Lune (sinon les deux axes redeviendraient dépendants, voir le piège)."""
-    for soleil, asc in ((10.0, 0.0), (200.0, 340.0), (5.0, 47.3)):
-        rangs = {M.carte_mineure(lune, soleil, asc)["rang"]
-                 for lune in (0.0, 95.0, 185.0, 275.0, 359.0)}
-        assert len(rangs) == 1, f"soleil={soleil} asc={asc} : le rang varie avec la Lune"
+def test_rang_ne_depend_que_de_la_phase_decalee():
+    """Le rang ne dépend QUE de (Lune - Soleil + Ascendant) : déplacer Lune
+    et Soleil ensemble (même phase) ne le change pas."""
+    for phase, asc in ((10.0, 0.0), (200.0, 340.0), (5.0, 47.3)):
+        rangs = {M.carte_mineure((soleil + phase) % 360, soleil, asc)["rang"]
+                 for soleil in (0.0, 95.0, 185.0, 275.0, 359.0)}
+        assert len(rangs) == 1, f"phase={phase} asc={asc} : le rang varie"
+
+
+def test_variete_sur_un_mois():
+    """Régression du PIÈGE n° 2 : sur 30 jours, une personne doit voir au
+    moins 15 cartes différentes (l'ancien calcul Soleil - Ascendant n'en
+    donnait que 3 à 7)."""
+    for asc in (0.0, 47.3, 123.9, 271.5):
+        vues = {M.carte_mineure((10.0 + j * V_LUNE) % 360, (5.0 + j * V_SOLEIL) % 360, asc)["cle"]
+                for j in range(30)}
+        assert len(vues) >= 15, f"asc={asc} : seulement {len(vues)} cartes en 30 jours"
 
 
 def test_pas_de_trou_ni_recouvrement_du_rang():
@@ -112,14 +122,15 @@ def test_pas_de_trou_ni_recouvrement_du_rang():
     # donné : juste après chaque frontière, on doit retrouver le rang suivant
     # dans l'ordre, une seule fois chacun, sur un tour complet.
     asc = 30.0
-    c0 = M.carte_mineure(0.0, asc + 0.01, asc)
-    rangs_en_ordre = [M.carte_mineure(0.0, asc + i * M.LARGEUR_RANG + 0.01, asc)["rang"]
+    # arc = Lune - Soleil + Asc ; Lune fixe (couleur fixe), on règle le Soleil.
+    c0 = M.carte_mineure(0.0, (asc - 0.01) % 360, asc)
+    rangs_en_ordre = [M.carte_mineure(0.0, (asc - i * M.LARGEUR_RANG - 0.01) % 360, asc)["rang"]
                       for i in range(len(M.RANGS))]
     assert rangs_en_ordre == _rangs_de(c0["suit"])
 
 
 def test_figures_et_as_bien_marques():
-    as_cle = M.carte_mineure(5.0, 5.0, 5.0)  # écart Soleil/Ascendant = 0 -> l'As
+    as_cle = M.carte_mineure(5.0, 5.0, 5.0)  # arc = 5 - 5 + 5 = 5° -> l'As
     assert as_cle["rang"] == "as"
     assert as_cle["figure"] is False
     for r in ("valet", "cavalier", "reine", "roi"):

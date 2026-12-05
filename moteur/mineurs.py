@@ -19,10 +19,16 @@ combinés, chacun porté par un astre DIFFÉRENT :
   - COULEUR (le suit) = l'ÉLÉMENT du signe où se trouve la LUNE TRANSIT du
     jour — partagé par tout le monde ce jour-là, change tous les ~2,5
     jours (Feu -> Bâtons, Terre -> Deniers, Air -> Épées, Eau -> Coupes).
-  - RANG = la position du SOLEIL TRANSIT du jour, mesurée depuis
-    l'ASCENDANT NATAL (donc personnelle), le cercle divisé en 14 parts
-    égales dans l'ordre traditionnel (As, 2..10, Valet, Cavalier, Reine,
-    Roi) — avance doucement, sur l'année.
+  - RANG = la PHASE DE LA LUNE du jour (écart Lune - Soleil transit),
+    décalée par l'ASCENDANT NATAL (donc personnelle), le cercle divisé en
+    14 parts égales dans l'ordre traditionnel (As, 2..10, Valet, Cavalier,
+    Reine, Roi) — change tous les ~2 jours.
+
+  ⚠️ PIÈGE n° 2 (corrigé le 2026-12-05) : la version précédente prenait le
+  rang sur le Soleil seul (Soleil - Ascendant). Le Soleil avance de ~1°/j,
+  donc le rang restait figé ~26 jours : pendant un mois, la personne ne
+  voyait qu'un rang × 4 couleurs = 3-4 cartes. Avec la phase lunaire
+  (~12°/j), on voit ~22 cartes différentes en 30 jours (contre 7).
 
   ⚠️ PIÈGE ÉVITÉ (vérifié par calcul, pas supposé) : une première version
   dérivait aussi le rang de la LUNE (son arc depuis l'Ascendant natal).
@@ -30,8 +36,8 @@ combinés, chacun porté par un astre DIFFÉRENT :
   variable (la Lune) ne peuvent produire qu'au plus (12 bornes de suit +
   14 bornes de rang) ≈ 26 cellules distinctes, JAMAIS 56 : une même
   personne n'aurait jamais vu qu'un quart du jeu, à vie. En prenant le
-  RANG sur le SOLEIL (un astre qui dérive de la Lune à un rythme non
-  proportionnel), les deux axes redeviennent réellement indépendants —
+  RANG sur la phase Lune - Soleil (le Soleil dérive de la Lune à un
+  rythme non proportionnel), les deux axes redeviennent réellement indépendants —
   vérifié : les 56 clés s'affichent en moins de 3 ans, pour n'importe quel
   Ascendant. Ce choix évite aussi un doublon avec « maison de la Lune »
   (Fil du jour), qui utilise déjà Lune × Ascendant/maisons natales.
@@ -172,8 +178,8 @@ def carte_mineure(lune_lon, soleil_lon, asc_lon):
     `lune_lon` : longitude écliptique de la Lune TRANSIT du jour (donne la
     couleur, le même ciel pour tout le monde, change vite). `soleil_lon` :
     longitude du Soleil TRANSIT du jour. `asc_lon` : longitude de
-    l'Ascendant NATAL. Le rang vient de l'écart Soleil transit -> Ascendant
-    natal (ce qui rend le résultat personnel ET couvre bien les 56 clés à
+    l'Ascendant NATAL. Le rang vient de la phase lunaire (Lune - Soleil)
+    décalée par l'Ascendant natal (ce qui rend le résultat personnel ET couvre bien les 56 clés à
     l'usage — voir le piège évité en tête de module). Pur calcul,
     déterministe, aucun accès disque — voir `data/corpus/mineurs.json`
     pour le texte.
@@ -182,7 +188,9 @@ def carte_mineure(lune_lon, soleil_lon, asc_lon):
     elt = ELEMENT_PAR_SIGNE[signe_lune]
     suit_corr = SUIT_PAR_ELEMENT[elt]       # la couleur, côté correspondance Golden Dawn
 
-    arc = (soleil_lon - asc_lon) % 360.0
+    # Phase lunaire (Lune - Soleil, ~12°/j) décalée par l'Ascendant natal :
+    # le rang change tous les ~2 jours et reste personnel (voir PIÈGE n° 2).
+    arc = (lune_lon - soleil_lon + asc_lon) % 360.0
     rang = RANGS[min(int(arc // LARGEUR_RANG), len(RANGS) - 1)]
 
     # La famille ALIGN quand elle est produite (images + texte dans

@@ -2520,8 +2520,8 @@ def _jour_pour_calcule(profil, date):
         "arcanes", "arcanes", str(carte_jr["numero"]),
         "lecture")
     # La carte mineure PERSONNELLE : couleur = élément de la Lune transit
-    # (partagé, change vite) ; rang = écart Soleil transit -> Ascendant natal
-    # (personnel, avance sur l'année). Toujours un calcul, jamais un tirage —
+    # (partagé, change vite) ; rang = phase lunaire (Lune - Soleil) décalée par l'Ascendant natal
+    # (personnel, change tous les ~2 jours). Toujours un calcul, jamais un tirage —
     # voir moteur/mineurs.py pour la convention et le piège mathématique évité.
     carte_min = MIN.carte_mineure(
         positions["lune"], positions["soleil"], theme["angles"]["asc"]["lon"])
