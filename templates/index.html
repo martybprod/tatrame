@@ -154,8 +154,8 @@ body{
   opacity:0; transition:opacity 1.6s ease;
   /* Invisible tout en haut (place à l'image d'en-tête), pleinement là sous
      les onglets : la seconde moitié du fondu enchaîné. */
-  -webkit-mask-image:linear-gradient(to bottom,transparent 130px,#000 300px);
-          mask-image:linear-gradient(to bottom,transparent 130px,#000 300px);
+  -webkit-mask-image:linear-gradient(to bottom,transparent 60px,#000 200px);
+          mask-image:linear-gradient(to bottom,transparent 60px,#000 200px);
 }
 #fond-app.chargee{opacity:1}
 @media (prefers-reduced-motion:reduce){ #fond-app{transition-duration:.2s} }
@@ -188,8 +188,8 @@ body{
   /* FONDU ENCHAÎNÉ (2026-12-04) : l'image s'efface vers le bas pendant que
      le rideau d'étoiles (#fond-app) apparaît — les deux se croisent sous
      les onglets, sans ligne de coupure. */
-  -webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent 100%);
-          mask-image:linear-gradient(to bottom,#000 55%,transparent 100%);
+  -webkit-mask-image:linear-gradient(to bottom,#000 45%,transparent 74%);
+          mask-image:linear-gradient(to bottom,#000 45%,transparent 74%);
   background-position:center 44%; background-size:cover; background-repeat:no-repeat;
   /* Émerge du noir en fondu à l'apparition (comme #fond-app) — le texte de
      l'en-tête, lui, est dans `header` au-dessus (z-index) et reste visible. */
