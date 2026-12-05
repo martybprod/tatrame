@@ -152,6 +152,10 @@ body{
   background-size:auto, 380px 840px;
   background-repeat:no-repeat, repeat;
   opacity:0; transition:opacity 1.6s ease;
+  /* Invisible tout en haut (place à l'image d'en-tête), pleinement là sous
+     les onglets : la seconde moitié du fondu enchaîné. */
+  -webkit-mask-image:linear-gradient(to bottom,transparent 170px,#000 380px);
+          mask-image:linear-gradient(to bottom,transparent 170px,#000 380px);
 }
 #fond-app.chargee{opacity:1}
 @media (prefers-reduced-motion:reduce){ #fond-app{transition-duration:.2s} }
@@ -165,7 +169,7 @@ body{
    x=564 y=488 sur 1024×1024). */
 .bandeau-marque{
   position:absolute; top:0; left:0; right:0;
-  height:200px; z-index:-1;
+  height:380px; z-index:-1;
   background-color:#141110;
   /* Le dégradé fait DEUX choses à des rythmes différents : un voile sombre
      (rgba(20,17,16,…)) s'épaissit tôt pour garder le texte de l'en-tête
@@ -176,9 +180,14 @@ body{
      papier == #141110 : la jonction est alors invisible. */
   background-image:
     linear-gradient(to bottom,
-      rgba(20,17,16,0) 0%, rgba(20,17,16,.55) 45%,
-      #141110 55%, var(--papier) 100%),
+      rgba(20,17,16,0) 0%, rgba(20,17,16,.35) 40%,
+      rgba(20,17,16,.55) 70%, rgba(20,17,16,0) 100%),
     url('/static/img/trame-bandeau.jpg?v={{ vstat }}');
+  /* FONDU ENCHAÎNÉ (2026-12-04) : l'image s'efface vers le bas pendant que
+     le rideau d'étoiles (#fond-app) apparaît — les deux se croisent sous
+     les onglets, sans ligne de coupure. */
+  -webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent 100%);
+          mask-image:linear-gradient(to bottom,#000 55%,transparent 100%);
   background-position:center 44%; background-size:cover; background-repeat:no-repeat;
   /* Émerge du noir en fondu à l'apparition (comme #fond-app) — le texte de
      l'en-tête, lui, est dans `header` au-dessus (z-index) et reste visible. */
@@ -201,14 +210,14 @@ header{margin-bottom:26px; position:relative}
 /* Une seule ligne (titre à gauche, outils à droite), puis l'image respire
    dessous avant la barre d'onglets. */
 .rangee-haut{display:flex;align-items:center;justify-content:space-between;gap:14px;
-  padding-bottom:clamp(64px,14vw,96px)}
+  padding:18px 0 104px}
 /* Le mot-symbole (2026-12-04) : « TA » + le logo-navette en guise de T +
    « RAME ». Le logo s'aligne sur la hauteur des capitales (barre = ligne de
    cap) et sa navette descend sous la ligne de base, comme un jambage : le
    fil qui tombe. Plus de filet décoratif sous le titre. */
 .marque{
   display:flex;align-items:baseline;gap:.42em;margin:0;
-  font-family:var(--serif);font-size:25px;font-weight:400;line-height:1;
+  font-family:var(--serif);font-size:31px;font-weight:400;line-height:1;
   letter-spacing:.2em;text-transform:uppercase;color:#f1e6c6;
   text-shadow:0 1px 14px rgba(0,0,0,.55);
 }
@@ -298,11 +307,23 @@ header{margin-bottom:26px; position:relative}
    padding-top interne remplace l'ancien margin-top externe, pour que le
    fond opaque commence collé au contenu du dessus, sans zone transparente
    intermédiaire. */
+/* Refonte 2026-12-04 : une seule ligne qui défile (bord droit estompé),
+   sur un voile semi-transparent sans flou — l'image se devine derrière. */
 nav{
-  display:flex; gap:2px; flex-wrap:wrap;
-  background:var(--papier);
+  display:flex; gap:22px; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none;
+  background:linear-gradient(to bottom,rgba(20,17,16,.15),rgba(20,17,16,.55));
+  border-bottom:1px solid rgba(233,212,148,.12);
   width:auto; margin-left:calc(50% - 50vw); margin-right:calc(50% - 50vw);
-  padding:14px 20px 10px;
+  padding:16px 22px 0;
+  -webkit-mask-image:linear-gradient(to right,#000 88%,transparent);
+          mask-image:linear-gradient(to right,#000 88%,transparent);
+}
+nav::-webkit-scrollbar{display:none}
+/* Bureau : le voile reste bord à bord, mais les onglets s'alignent sur la
+   colonne de contenu (660px) ; tout tient, pas besoin d'estomper le bord. */
+@media (min-width:701px){
+  nav{padding-left:max(22px,calc(50vw - 330px));padding-right:max(22px,calc(50vw - 330px));
+    -webkit-mask-image:none;mask-image:none}
 }
 /* Le MÊME bug que celui déjà documenté plus bas pour .accueil-jour (Martin,
    2026-08-26 : « app zoomée au démarrage, à recadrer à la main ») : `vw`
@@ -319,14 +340,18 @@ nav{
 @media (max-width:700px){
   nav{ margin-left:-20px; margin-right:-20px; width:calc(100% + 40px); }
 }
+/* Onglets : plus gros, plus contrastés ; l'actif est souligné d'or. */
 nav button{
-  background:none;border:0;font:inherit;font-size:13px;color:#b3a68a;
-  padding:7px 11px;border-radius:8px;cursor:pointer;transition:.15s;
-  display:flex;align-items:center;gap:6px;
+  flex:none;background:none;border:0;font:inherit;font-size:15.5px;font-weight:500;
+  letter-spacing:.01em;color:rgba(244,236,216,.72);
+  padding:6px 0 13px;cursor:pointer;transition:color .15s;
+  display:flex;align-items:center;gap:7px;
 }
-nav button .ico{flex:none;opacity:.85}
-nav button:hover{color:#e9d494;background:rgba(255,255,255,.08)}
-nav button.actif{color:#f4ecd8;background:rgba(255,255,255,.12)}
+nav button .ico{flex:none;width:16px;height:16px;opacity:.75}
+nav button:hover{color:#f4ecd8}
+nav button.actif{color:#fbf4e2}
+nav button.actif::after{content:'';position:absolute;left:0;right:0;bottom:0;height:2px;
+  border-radius:2px;background:#e9d494}
 
 /* ═══ Le fil de lecture (2026-11-17) — savoir ce qu'on a déjà lu dans
    Tout, Le Portrait et Le Ciel, et où reprendre (maquette :
@@ -348,7 +373,10 @@ nav button.actif{color:#f4ecd8;background:rgba(255,255,255,.12)}
    textes (VSTAT) : le corpus évolue, les fils se remettent en attente.
    Rien n'est bloqué ni récompensé bruyamment : le repère oriente. */
 #nav button{position:relative}
-#nav button .fil{position:absolute;left:11px;right:11px;bottom:2px;height:2px;
+/* Même emplacement que le soulignement d'or ; masqué sur l'onglet actif
+   (sa ligne de reprise dit déjà où on en est). */
+#nav button.actif .fil{display:none}
+#nav button .fil{position:absolute;left:0;right:0;bottom:0;height:2px;
   border-radius:1px;background:rgba(217,185,92,.14);overflow:hidden}
 #nav button .fil i{display:block;height:100%;width:0%;background:var(--accent);
   opacity:.72;border-radius:1px;transition:width .45s ease}
@@ -1259,18 +1287,17 @@ details.tiroir[open]>summary .tiroir-chev{transform:rotate(180deg)}
   /* Titre sur sa ligne, barre d'outils juste dessous ALIGNÉE À DROITE (refonte
      en-tête 2026-08-27) — plus les deux icônes orphelines calées à gauche : le
      groupe d'outils est posé à droite, en un seul bloc net. */
-  .marque{font-size:21px;letter-spacing:.17em}
-  .outils-haut{gap:6px}
+  .marque{font-size:27px;letter-spacing:.16em}
+  .outils-haut{gap:6px;flex:none}
+  .outil.ico-seule{width:30px}
   /* `width:100%` retiré : la nav est désormais en pleine largeur d'écran
      par elle-même (voir la règle de base, marges négatives) — imposer
      100% ici annulerait ce débordement volontaire. */
   /* Compacté pour que les 4 boutons tiennent sur une seule ligne même sur
      les petits téléphones. */
-  nav button{padding:6px 5px;gap:3px;font-size:11.5px}
-  nav button .ico{width:14px;height:14px}
+
   /* Bandeau resserré (260 → 210) : titre + outils tiennent dans le tiers haut,
      l'image respire dessous au lieu d'un grand vide au milieu. */
-  .bandeau-marque{height:210px}
   .enveloppe{padding:22px 0 70px}
   .carte{padding:20px}
   .miroir{font-size:19px}
