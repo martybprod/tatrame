@@ -78,7 +78,7 @@ self.addEventListener("activate", (event) => {
 // Ces trois noms sont LUS par app.py (noms_caches) et injectés dans la page :
 // une seule source — precharger_cache() a écrit des mois dans des caches
 // que ce worker ne lisait plus.
-const CACHE_PAGES = "tatrame-pages-v12";     // la page elle-même (SWR)
+const CACHE_PAGES = "tatrame-pages-v13";     // la page elle-même (SWR)
 const CACHE_STATIQUE = "tatrame-statique-v4"; // ?v= — immuable, cache-d'abord
 const CACHE_JOUR = "tatrame-jour-v5";       // le bundle du jour (repli hors-ligne)
 
