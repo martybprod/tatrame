@@ -1231,6 +1231,12 @@ body { overscroll-behavior-x: none; }
 body.embed .entete,
 body.embed .pied { display: none; }
 
+/* Fond transparent (2026-12-04) : le rideau d'étoiles de Ta Trame (#fond-app)
+   se voit à travers l'iframe. `color-scheme: dark` comme le parent — sinon le
+   navigateur peint un fond opaque sous l'iframe (schémas différents). */
+html:has(body.embed) { color-scheme: dark; background: transparent; }
+body.embed { background: transparent; }
+
 body.embed .scene { padding-top: 6px; }
 
 

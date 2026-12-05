@@ -1324,6 +1324,8 @@ details.tiroir[open]>summary .tiroir-chev{transform:rotate(180deg)}
   #vue-tarot{ margin-left:-20px; margin-right:-20px; width:calc(100% + 40px); }
 }
 #vue-tarot > .carte{
+  /* Transparent (2026-12-04) : le rideau d'étoiles passe derrière le Tarot. */
+  background:transparent;
   border-radius:0; border-left:0; border-right:0; margin-bottom:0;
   padding:20px clamp(10px,2.6vw,36px) 28px;
 }
@@ -1332,13 +1334,13 @@ details.tiroir[open]>summary .tiroir-chev{transform:rotate(180deg)}
 .tarot-cadre{ max-width:1500px; margin-left:auto; margin-right:auto; }
 
 .tarot-cadre{position:relative;border:1px solid var(--bord);border-radius:10px;
-  overflow:hidden;background:#0d0a12;margin-top:6px}
+  overflow:hidden;background:transparent;margin-top:6px}
 /* PLEINE HAUTEUR (2026-11-16) : le Tarot est une table de jeu fixe — son
    cadre fait exactement un écran de haut, et la page le cale en haut quand
    un tirage s'ouvre (message « tarot: table »). Plus de cadre plus petit
    que l'écran qui défile à l'intérieur d'une page qui défile. */
 .tarot-cadre iframe{display:block;width:100%;height:100vh;height:100dvh;min-height:480px;
-  border:0;background:#0d0a12}
+  border:0;background:transparent;color-scheme:dark}
 .tarot-panne{padding:46px 20px;text-align:center}
 /* Téléphone : le jeu bord à bord, sans cadre ni marge — c'est un écran à
    part entière, pas une vignette dans la page */
