@@ -240,6 +240,12 @@ header{margin-bottom:26px; position:relative}
 .bulle-trame[hidden]{display:none}
 .bulle-trame p{margin:0;font-family:var(--serif);font-size:16px;line-height:1.5;color:#f1e6c6}
 .bulle-trame em{font-style:italic;color:#e9d494}
+/* Bulle d'une place du trio du Jour (2026-12-04) : même bulle que le logo,
+   posée sous la pilule cliquée ; la flèche pointe la pilule (--fleche). */
+.bulle-place{position:absolute;top:auto;left:auto}
+.bulle-place::before{left:var(--fleche,28px);margin-left:-5px}
+.bulle-place h3{margin:0 0 6px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  font-weight:600;color:#e9d494}
 /* ═══ Tableau de bord bêta (refonte 2026-12-04) ═══ */
 .tb section{margin-top:26px}
 .tb h3{margin:0 0 10px;font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--encre3)}
@@ -1388,12 +1394,13 @@ details.tiroir[open]>summary .tiroir-chev{transform:rotate(180deg)}
       </div>
     </div>
     <nav id="nav" class="cacher">
+      <!-- Tarot en premier (Martin, 2026-12-04) ; Le Jour reste l'onglet ouvert par défaut. -->
+      <button data-vue="tarot"><span>Tarot</span></button>
       <button data-vue="jour" class="actif"><span>Le Jour</span></button>
       <button data-vue="apercu"><span>Tout</span><span class="fil" aria-hidden="true"><i></i></span></button>
       <button data-vue="portrait"><span>Le Portrait</span><span class="fil" aria-hidden="true"><i></i></span></button>
       <button data-vue="ciel"><span>Le Ciel</span><span class="fil" aria-hidden="true"><i></i></span></button>
       <button data-vue="relations"><span>Relations</span></button>
-      <button data-vue="tarot"><span>Tarot</span></button>
     </nav>
   </header>
 
@@ -2529,11 +2536,39 @@ const PLACES_CARTES_JOUR = {
   },
 };
 
-function ouvrirPlaceCarteJour(idZone) {
+/* Bulle (2026-12-04, Martin) : le sens de la place s'ouvre dans la même bulle
+   que « Ta Trame en bref » (logo), sous la pilule — plus en plein écran.
+   Re-clic sur la même pilule, clic ailleurs ou Échap : elle se ferme. */
+let bullePlace = null;
+function fermerBullePlace() {
+  if (!bullePlace) return;
+  bullePlace.remove(); bullePlace = null;
+}
+function ouvrirPlaceCarteJour(idZone, pilule) {
   const place = PLACES_CARTES_JOUR[idZone];
   if (!place) return;
-  ouvrirAnglePlein(place.titre, `<div class="miroir" style="font-size:16px">${T(place.texte)}</div>`);
+  const meme = bullePlace && bullePlace.dataset.zone === idZone;
+  fermerBullePlace();
+  if (meme || !pilule) return;
+  const b = document.createElement('div');
+  b.className = 'bulle-trame bulle-place';
+  b.dataset.zone = idZone;
+  b.setAttribute('role', 'dialog');
+  b.setAttribute('aria-label', place.titre);
+  b.innerHTML = `<h3>${T(place.titre)}</h3><p>${T(place.texte)}</p>`;
+  document.body.appendChild(b);
+  const r = pilule.getBoundingClientRect(), l = b.offsetWidth;
+  const centre = r.left + r.width / 2;
+  const gauche = Math.max(12, Math.min(centre - l / 2, document.documentElement.clientWidth - l - 12));
+  b.style.left = (gauche + scrollX) + 'px';
+  b.style.top = (r.bottom + scrollY + 10) + 'px';
+  b.style.setProperty('--fleche', (centre - gauche) + 'px');
+  bullePlace = b;
 }
+document.addEventListener('click', e => {
+  if (bullePlace && !bullePlace.contains(e.target) && !e.target.closest('.carte-jour-place')) fermerBullePlace();
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') fermerBullePlace(); });
 
 async function ouvrirCartePlein(zone) {
   const donnees = () => ({
@@ -3707,10 +3742,10 @@ async function chargerJour(donnees) {
        elle-même reste ouvrable au clic sur son image. */
     const pilule = zone.querySelector('.carte-jour-place');
     if (!pilule) return;
-    pilule.onclick = e => { e.stopPropagation(); ouvrirPlaceCarteJour(zone.id); };
+    pilule.onclick = e => { e.stopPropagation(); ouvrirPlaceCarteJour(zone.id, pilule); };
     pilule.onkeydown = e => {
       if (e.key !== 'Enter' && e.key !== ' ') return;
-      e.preventDefault(); e.stopPropagation(); ouvrirPlaceCarteJour(zone.id);
+      e.preventDefault(); e.stopPropagation(); ouvrirPlaceCarteJour(zone.id, pilule);
     };
   });
   /* Une carte déjà retournée plus tôt dans la journée (même app redémarrée)
@@ -5234,6 +5269,7 @@ function vueTarot() {
 }
 
 function montrer(vue) {
+  fermerBullePlace();
   ['accueil','jour','apercu','portrait','ciel','relations','tarot','regles','profils','connexion'].forEach(v =>
     $('#vue-' + v).classList.toggle('cacher', v !== vue));
   // Fondu d'entrée premium (voir .vue-entre) : on retire puis réajoute la
