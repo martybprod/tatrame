@@ -71,8 +71,13 @@ def _cueillir(noeud, table, sortie, parent=None):
         idee = noeud.get("source_idee", "")
         for k, v in noeud.items():
             if k == "gestes_variantes" and isinstance(v, list):   # couches lentes
-                sortie.extend({"table": table, "champ": "geste", "texte": g,
-                               "source": src, "idee": idee} for g in v if isinstance(g, str))
+                # chaque variante porte sa propre source (`sources_variantes`, parallèle)
+                srcs = noeud.get("sources_variantes") or []
+                for i, g in enumerate(v):
+                    if isinstance(g, str):
+                        s = srcs[i] if i < len(srcs) else src
+                        sortie.append({"table": table, "champ": "geste", "texte": g,
+                                       "source": s, "idee": " ".join(re.findall(r"§\d+\.\d+", s)) or idee})
             elif isinstance(v, str) and k in CHAMPS_CONSEIL and parent != "image":
                 sortie.append({"table": table, "champ": k, "texte": v,
                                "source": src, "idee": idee})

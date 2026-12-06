@@ -1,7 +1,6 @@
 {
   "_charte": "data/corpus/CHARTE.md",
   "_note": "Textes ORIGINAUX. Aucun extrait d'ouvrage. Voir CHARTE.md § Interdits.",
-
   "cap": {
     "1": {
       "anime": "Quelque chose en toi part avant que le groupe ait fini de délibérer. Ce n'est pas de l'impatience. Tu comprends les choses en les commençant, c'est ta manière de penser. Le Cap 1 pousse à ouvrir des routes plutôt qu'à les emprunter.",
@@ -64,7 +63,6 @@
       "contrarie": "Non alimenté, ça devient un sacrifice que personne n'a réclamé, puis une amertume que personne ne comprend. On t'a très tôt confié plus que ton âge. Tu as trouvé ça normal. Ce 33 n'est pas un rang au-dessus du 6. C'est le même mouvement, sans les murs qui le rendaient tenable."
     }
   },
-
   "foyer": {
     "1": {
       "anime": "Au-dedans, ça tend vers un point. Être d'accord avec toi. Le Foyer 1 ne cherche pas l'approbation, il cherche la coïncidence, que ce que tu fais et ce que tu penses tiennent dans la même personne.",
@@ -122,43 +120,168 @@
       "contrarie": "Non alimenté, la mesure disparaît. Tout ce que tu fais est insuffisant, donc tu ne le fais pas, donc c'est insuffisant. La boucle est logique et fausse. Ça ne te met pas au-dessus du 4. Ça te rend plus difficile à contenter, ce qui est un travail de plus, pas un privilège."
     }
   },
-
   "annee_perso": {
     "1": {
       "miroir": "Un cycle de neuf ans vient de repartir, et le premier tour se fait toujours sans témoin. Ce qui commence cette année n'a pas encore de nom que les autres puissent prononcer.",
-      "geste": "Écris en une phrase ce que tu veux avoir commencé dans neuf mois. Une phrase, pas une liste. Garde-la là où tu la reverras sans la chercher."
+      "geste": "Écris pour toi ce que tu veux avoir commencé dans neuf mois. Garde cette phrase à un endroit où tu la verras chaque jour. Un début discret prend de la force quand tu lui donnes une place sous tes yeux.",
+      "gestes_variantes": [
+        "Cette semaine, offre-toi une sortie en solo, juste pour le plaisir. Visite une librairie, un musée ou un quartier inconnu. Ce qui commence en toi se nourrit de découvertes et d'images nouvelles.",
+        "Cette semaine, réserve une heure précise pour avancer sur ce qui commence. Installe-toi et commence comme ça vient. L'inspiration arrive souvent une fois le travail commencé. Elle suit le mouvement que tu lui donnes.",
+        "Décide en quelques mots qui tu veux devenir cette année. Cette semaine, pose un petit geste dans cette direction. Chaque geste devient une preuve, et ces preuves construisent peu à peu la personne que tu deviens.",
+        "Cette semaine, commence quelque chose qui existe déjà, mais à ta manière. Presque tout a déjà été fait, et ta version reste à inventer. Ce qui porte ta touche personnelle a toujours quelque chose de neuf.",
+        "Ce qui démarre se protège comme une jeune flamme. Cette semaine, garde ton intention près de toi et partage-la avec les personnes qui t'encouragent. Leur enthousiasme lui donne de la force et l'aide à grandir."
+      ],
+      "sources_variantes": [
+        "Cameron",
+        "Pressfield §8.19",
+        "Clear §1.10",
+        "Gilbert §2.18",
+        "Cameron"
+      ]
     },
     "2": {
       "miroir": "Rien ne semble avancer, et l'attente ressemble tellement à l'échec que forcer paraît raisonnable. Ce qui a été semé l'an dernier travaille sous terre, hors de vue. L'année se joue à deux, jamais seul.",
-      "geste": "Choisis une chose que tu allais relancer cette semaine, et ne la relance pas. Laisse-la sept jours. Note ce qui bouge sans toi."
+      "geste": "Cette semaine, laisse reposer pendant sept jours la chose que tu voulais relancer. Observe ce qui bouge pendant ce temps. Ce qui pousse sous terre continue de grandir, même quand les progrès restent invisibles.",
+      "gestes_variantes": [
+        "Quand quelqu'un t'annonce une bonne nouvelle cette semaine, prends le temps de l'écouter. Pose une question et réjouis-toi avec cette personne. Les liens se renforcent souvent dans ces moments de bonheur partagé.",
+        "L'attente devient plus légère quand tu regardes ce qui est déjà là. Cette semaine, nomme trois choses que tu as reçues depuis le début de l'année. Pense aussi aux personnes qui ont contribué à chacune d'elles.",
+        "Ce qui semble immobile continue parfois de se réparer en profondeur. Cette semaine, poursuis ta vie à ton rythme. Dors, marche et vois du monde. Laisse le temps faire son travail. Le calme revient progressivement.",
+        "Cette semaine, rends un service à quelqu'un avant même qu'il ait besoin de le demander. Fais-le de bon cœur et discrètement si possible. Un coup de main offert d'avance allège la journée des deux côtés.",
+        "Cette année se vit à deux. Installe cette semaine un petit rituel avec une personne proche, comme un mot le matin ou un appel le vendredi. Tiens ce rendez-vous. Sa régularité finit par dire « tu comptes pour moi »."
+      ],
+      "sources_variantes": [
+        "Lyubomirsky §26.34",
+        "Lyubomirsky §26.19",
+        "Weekes §16.15",
+        "Chapman §18.29",
+        "Chapman §18.35"
+      ]
     },
     "3": {
       "miroir": "On te remarque cette année, on te propose, on te veut. Et être voulu est assez agréable pour qu'on dise oui à tout sans jamais choisir. La visibilité ne trie pas. Elle amplifie.",
-      "geste": "Regarde ce qui te sollicite en ce moment et refuse-en une. La plus flatteuse, si possible. Tu sauras après lesquelles tu voulais vraiment."
+      "geste": "Regarde ce qui te sollicite en ce moment et refuse-en une. La plus flatteuse, si possible. Tu sauras après lesquelles tu voulais vraiment.",
+      "gestes_variantes": [
+        "Quand tout te sollicite, la gratitude te ramène au sol. Cette semaine, prends un moment chaque soir pour remercier quelqu'un ou ta journée. Plus tu pratiques ce geste, plus la gratitude trouve naturellement sa place.",
+        "Cette semaine, parle-toi comme à quelqu'un qui apprend. Accueille tes limites avec patience et reviens doucement à tes propres envies. Accorde-toi la même compréhension que tu offrirais à une personne qui fait ses premiers pas.",
+        "Cette semaine, trace deux colonnes. D'un côté, note les personnes qui se réjouissent de te voir grandir. De l'autre, celles qui te découragent. Ce portrait t'aidera à savoir à qui confier tes projets.",
+        "Cette année, offre ce qu'on te demande à ta façon. Ton regard personnel compte davantage qu'une performance parfaite. C'est cette touche qui te distingue et que les gens reconnaissent et retiennent.",
+        "Garde cette semaine un moment de jeu, pour le simple plaisir. Bricole, gribouille, chante ou invente. Le jeu recharge ton énergie et nourrit le reste de ta semaine. Accorde-lui une vraie place dans ton horaire."
+      ],
+      "sources_variantes": [
+        "Brown (*Gifts*) §20.26",
+        "Faber & Mazlish §17.43",
+        "Cameron",
+        "Rubin §6.31",
+        "Brown (*Gifts*) §20.34"
+      ]
     },
     "4": {
       "miroir": "Payer, c'est le mot de l'année. Les idées de l'an dernier présentent leur facture, et elle se règle en heures. Rien de spectaculaire là-dedans, et c'est pourtant ce qui portera le reste du cycle.",
-      "geste": "Prends le chantier le plus ingrat de ta liste et donne-lui une heure aujourd'hui. Une seule. Le 4 ne demande pas de l'héroïsme, il demande des retours."
+      "geste": "Cette semaine, avance sur le projet le plus ingrat de ta liste, par courtes séances régulières. Le 4 récompense la constance. Trois séances tranquilles peuvent te mener plus loin qu'une longue soirée d'effort.",
+      "gestes_variantes": [
+        "Cette semaine, décide d'avance du geste qui ouvrira ta séance de travail, comme ouvrir le dossier ou allumer la lampe. Fais-en un petit rituel. Il devient un signal de départ et facilite chaque retour au travail.",
+        "Si les efforts de cette année te rendent irritable, regarde d'abord ton sommeil. Un cerveau reposé voit les choses à leur juste taille. Cette semaine, couche-toi plus tôt quelques soirs et observe les effets sur ton humeur.",
+        "Cette semaine, prépare ton coin de travail pour qu'il t'invite à commencer. Garde les outils à portée de main, dégage la table et place la première tâche bien en vue. Ce qui est prêt sous tes yeux se fait plus facilement.",
+        "Cette semaine, termine tes journées à heure fixe. Un vrai arrêt en soirée te permet de retrouver tes forces pour la séance du lendemain. Le 4 avance mieux quand le corps et la tête sont reposés.",
+        "Le projet ingrat cache souvent une compétence à développer. Cette semaine, consacre une séance à la partie que tu maîtrises le moins. C'est en travaillant sur ce point que tu peux faire les plus grands progrès."
+      ],
+      "sources_variantes": [
+        "Tharp §7.4",
+        "Walker §23.17",
+        "Clear §1.19",
+        "Newport §13.36",
+        "Tharp §7.29"
+      ]
     },
     "5": {
       "miroir": "Le cadre que tu as bâti toi-même s'est mis à serrer, et l'envie de tout claquer arrive déguisée en lucidité. Le mouvement est réel cette année. Sa destination, non.",
-      "geste": "Change une seule variable cette semaine : un trajet, un horaire, une pièce. Vois si l'étouffement descend. S'il descend, tu n'avais pas besoin de partir."
+      "geste": "Cette semaine, change un élément de ton quotidien. Modifie un trajet, un horaire ou l'aménagement d'une pièce. Observe les effets. Si tu respires mieux, tu auras découvert ce qui pesait et ce que tu peux transformer.",
+      "gestes_variantes": [
+        "L'envie de tout changer peut commencer par de petites nouveautés. Cette semaine, prends un chemin différent, mange ailleurs ou déplace une habitude. Ton quotidien s'aère et ton énergie retrouve de l'espace.",
+        "Cette semaine, bouge plus énergiquement que d'habitude, jusqu'à avoir chaud. Marche vite, danse ou monte les escaliers. En dépensant ton énergie, ton corps relâche la tension et transforme l'envie de fuir en élan.",
+        "Cette semaine, donne-toi une règle du jeu que tu choisis librement. Un format court, une couleur ou un temps limité. Une contrainte choisie devient un tremplin et donne une nouvelle direction à ta créativité.",
+        "L'envie de tout lâcher a déjà eu ses raisons. Cette semaine, prends le temps d'écouter avec douceur la fatigue qu'elle exprime. Accueille ce message avant d'agir. Les vrais changements de l'année se construisent à leur rythme.",
+        "Cette semaine, accorde-toi le droit de tenir debout et de prendre soin de toi. Chaque secousse de l'année trouvera son sens plus tard, à son heure. Pour l'instant, avancer à ton rythme est déjà une belle réussite."
+      ],
+      "sources_variantes": [
+        "Lyubomirsky §26.62",
+        "Sapolsky §24.6",
+        "Rubin §6.22",
+        "Dweck §19.26",
+        "Lyubomirsky §26.46"
+      ]
     },
     "6": {
       "miroir": "Les liens rattrapent. Quelqu'un a besoin de toi, un engagement se resserre, une porte se referme doucement. L'année ne demande pas de tout porter. Elle pose une question précise. Lesquels sont à toi ?",
-      "geste": "Nomme, pour toi seul, une responsabilité que tu portes sans l'avoir choisie. Ne la lâche pas aujourd'hui. Écris juste son nom. C'est déjà beaucoup."
+      "geste": "Nomme, pour toi seul, une responsabilité que tu portes sans l'avoir choisie. Ne la lâche pas aujourd'hui. Écris juste son nom. C'est déjà beaucoup.",
+      "gestes_variantes": [
+        "Cette semaine, offre-toi un vrai moment de soin, même court. Ce temps pour toi te donne l'énergie nécessaire pour prendre soin des autres sur la durée. Un réservoir bien rempli t'accompagne tout au long de l'année.",
+        "Cette semaine, propose une marche à une personne qui compte sur toi. Bouger ensemble fait du bien à l'humeur. On se parle aussi autrement quand on avance côte à côte, au fil du chemin.",
+        "Cette semaine, remercie une personne que tu aides pour ce qu'elle t'apporte aussi. Le soin circule dans les deux sens. Mettre cette réciprocité en mots rend la relation plus légère et plus vivante.",
+        "Cette semaine, transforme tes demandes en questions. « Est-ce que tu pourrais… ? » laisse à l'autre la liberté de répondre. Un oui donné librement rend l'aide plus sincère et la relation plus agréable.",
+        "Cette semaine, transmets un peu de ce que tu as reçu. Partage un savoir, donne un objet ou relaie un coup de main. Ce qui circule entre les gens nourrit la confiance et renforce les liens."
+      ],
+      "sources_variantes": [
+        "Neff §25.52",
+        "Siegel & Bryson §22.20",
+        "Emmons §30.47",
+        "Chapman §18.22",
+        "Emmons §30.53"
+      ]
     },
     "7": {
       "miroir": "Tu es en train de ralentir sans l'avoir décidé, et ce que tu prends pour une panne est le seul moment du cycle où l'on peut regarder ce qu'on fabrique depuis six ans.",
-      "geste": "Bloque deux heures seul cette semaine, sans écran, sans objectif. Pas pour réfléchir. Pour laisser venir ce que tu évites de penser."
+      "geste": "Bloque deux heures seul cette semaine, sans écran, sans objectif. Pas pour réfléchir. Pour laisser venir ce que tu évites de penser.",
+      "gestes_variantes": [
+        "Cette année, le bonheur se glisse entre les tracas. Un repas au chaud, un fou rire ou une belle lumière peuvent illuminer la journée. Cette semaine, remarque ces petits moments et savoure-les quelques secondes de plus.",
+        "Cette semaine, va voir quelque chose de beau, juste pour le plaisir. Un arbre, une vitrine ou un lieu paisible. La beauté nourrit le sens de ta vie et offre une richesse accessible à tout moment.",
+        "Si le ralentissement de l'année te pèse, traite-toi avec indulgence. Ce rythme plus lent fait partie du cycle. Cette semaine, regarde ce qu'il peut t'apporter et trouve une façon d'en tirer quelque chose de bon.",
+        "Cette semaine, cherche le sens du moment présent. Demande-toi « qu'est-ce que cette journée attend de moi ? ». Prends le temps d'accueillir la réponse. Les petites questions ouvrent souvent la voie à des gestes concrets.",
+        "Cette semaine, fais le bilan des six dernières années. Regarde ce qui tient encore, ce qui t'a servi et ce que tu as appris. Tout ce que tu as vécu reste en toi et nourrit le cycle qui commence."
+      ],
+      "sources_variantes": [
+        "André §27.56",
+        "Frankl §5.14",
+        "Tolle §3.14",
+        "Frankl §5.2",
+        "Frankl §5.26"
+      ]
     },
     "8": {
       "miroir": "Les résultats arrivent. L'argent, la position, la reconnaissance. Et avec eux la note. C'est l'année où l'on découvre au prix de quoi on les voulait, et si le prix était le sien.",
-      "geste": "Regarde un chiffre que tu évites de regarder. Un solde, un délai, un nombre d'heures. Compte-le exactement, une fois, sans rien décider ensuite."
+      "geste": "Regarde un chiffre que tu évites de regarder. Un solde, un délai, un nombre d'heures. Compte-le exactement, une fois, sans rien décider ensuite.",
+      "gestes_variantes": [
+        "Cette semaine, accueille ce que l'année t'apporte comme un cadeau. Un gain, une reconnaissance ou une place prennent une autre valeur quand tu les reçois avec gratitude. Remercie les personnes qui ont contribué à ces belles avancées.",
+        "La vraie richesse, c'est une journée où tu fais ce que tu veux. Cette semaine, repère un moment de ce genre et savoure-le. Demande-toi comment lui donner davantage de place dans ton quotidien.",
+        "Cette semaine, nomme à voix haute la contribution des personnes qui ont participé à tes réussites. Les proches, les alliés et les aides discrètes ont tous leur part. Chaque victoire se construit aussi grâce aux autres.",
+        "Cette semaine, distingue ce que tu accomplis de ce que tu vaux. Un chiffre, un titre ou une réussite témoignent de ton parcours. Ta valeur reste entière et t'accompagne dans toutes les circonstances.",
+        "Les résultats attirent facilement toute l'attention. Cette semaine, réserve du temps à ce qui compte en profondeur, comme une relation, ta santé ou tes économies. Ces bases solides préparent la suite de ton parcours."
+      ],
+      "sources_variantes": [
+        "Emmons §30.14",
+        "Housel §21.23",
+        "Brown (*Daring*) §12.5",
+        "Brown (*Daring*) §12.22",
+        "Covey §4.19"
+      ]
     },
     "9": {
       "miroir": "Ça se termine, et ça se sent partout. Les choses se défont sans drame, des gens s'éloignent sans dispute. L'envie de démarrer quelque chose de neuf est surtout une manière de ne pas regarder la fin.",
-      "geste": "Trouve une chose que tu gardes par habitude. Un objet, un abonnement, une conversation en boucle. Termine-la proprement cette semaine. Ne la remplace pas."
+      "geste": "Trouve une chose que tu gardes par habitude. Un objet, un abonnement, une conversation en boucle. Termine-la proprement cette semaine. Ne la remplace pas.",
+      "gestes_variantes": [
+        "Cette semaine, raconte ton année en deux temps. Commence par ce qui s'est terminé, puis regarde ce qui est apparu depuis. La fin garde sa place dans ton histoire, et tout ce qui a grandi devient visible.",
+        "Termine ton année en transmettant ce que tu as reçu. Offre un service, un mot ou une aide à quelqu'un d'autre. La bonté continue de circuler et de faire du bien bien après la fin du cycle.",
+        "Cette semaine, remarque les dernières fois. Le dernier trajet d'une habitude ou la fin d'une saison méritent ton attention. Nommer ce qui s'en va lui donne de la valeur et aide la tristesse à s'adoucir.",
+        "Cette semaine, vis cette fin à ta manière. Ce moment est unique, et tu sais comment l'honorer. Pose un geste juste, choisi par toi, pour refermer le cycle avec attention et beauté.",
+        "Cette semaine, laisse un espace ouvert entre ce qui finit et ce qui vient. Accueille la réponse « Je ne sais pas encore ». Elle est valable. Le neuf trouve mieux sa place quand tu lui offres de l'espace."
+      ],
+      "sources_variantes": [
+        "Emmons §30.35",
+        "Lyubomirsky §26.30",
+        "Chödrön §9.19",
+        "Frankl §5.3",
+        "Chödrön §9.5"
+      ]
     }
   }
 }

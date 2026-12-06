@@ -85,6 +85,26 @@ parmi les candidats pour sa famille (la moins vue récemment). Les autres rester
 miroirs ou des lectures. Ce serait plus clair pour la lectrice, et chaque conseil compterait
 davantage.
 
+## Après les couches lentes (2026-12-06, même mesure)
+
+142 pas intégrés : année, mois, phases et Lune en maison. Ils ont été rédigés par
+OpenChamber, révisés par Claude Code, puis retouchés par ChatGPT.
+
+| Mesure (7 profils × 60 j.) | Avant | Après |
+|---|---:|---:|
+| Un même conseil revu, au pire | 34 jours | **8 à 10 jours** |
+| Jours avec « une seule chose » | 22 à 59 | **14 à 17** |
+| Part de la focalisation | 12,0 % | **3,2 %** |
+| Savourer | 0,9 % | **5,4 %** |
+| Gratitude | 0,5 % | **2,6 %** |
+| Douceur envers soi | 0,6 % | **2,0 %** |
+| Corps | 5,1 % | **10,2 %** |
+| Livres croisés par profil | — | 18 à 22 |
+
+Les jours avec « une seule chose » qui restent viennent du fil, des transits et du Tarot
+(Lots 2 et 3). Il reste aussi un point : deux conseils de la même famille apparaissent
+encore sur le même écran 46 à 53 jours sur 60.
+
 ## Refaire la mesure
 
 ```bash

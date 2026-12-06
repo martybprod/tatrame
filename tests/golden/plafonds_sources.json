@@ -6,7 +6,7 @@
     "focalisation": 6
   },
   "ciel": {
-    "focalisation": 3
+    "focalisation": 0
   },
   "fil": {
     "focalisation": 49
@@ -18,10 +18,10 @@
     "focalisation": 12
   },
   "mois_detail": {
-    "focalisation": 1
+    "focalisation": 0
   },
   "nombres": {
-    "focalisation": 3
+    "focalisation": 0
   },
   "tarot_cartes": {
     "focalisation": 10

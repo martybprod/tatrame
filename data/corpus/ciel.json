@@ -1,90 +1,264 @@
 {
   "_charte": "data/corpus/CHARTE.md",
   "_note": "Textes ORIGINAUX. Aucun extrait d'ouvrage. Voir CHARTE.md § Interdits.",
-
   "phases": {
     "nouvelle": {
       "miroir": "Rien n'est visible aujourd'hui, et c'est précisément ce qui inquiète. Quelque chose commence sans fournir la moindre preuve, et l'envie d'en montrer une tout de suite est forte.",
-      "geste": "Note en trois mots ce que tu voudrais voir démarrer, sur un papier que tu ne montres à personne. Range-le. Ne l'annonce pas aujourd'hui."
+      "geste": "Note en trois mots ce que tu voudrais voir démarrer, sur un papier que tu ne montres à personne. Range-le. Ne l'annonce pas aujourd'hui.",
+      "gestes_variantes": [
+        "Aujourd'hui, marche un moment en silence, à pas lents. Laisse tes pensées se calmer au fil du chemin. Cet espace intérieur accueille plus facilement les idées et les envies qui cherchent à commencer.",
+        "Aujourd'hui, prête attention aux signes discrets. Une phrase qui revient, une envie qui se répète. Ce qui naît en toi s'annonce souvent tout doucement, par de petites traces qui méritent ton attention.",
+        "Avant de commencer une tâche aujourd'hui, arrête-toi debout et prends trois respirations. Rappelle-toi pourquoi tu t'y mets. Ce petit temps d'arrêt donne une direction à ton geste et change la qualité du travail qui suit."
+      ],
+      "sources_variantes": [
+        "Cameron",
+        "Gilbert §2.8",
+        "André §27.34"
+      ]
     },
     "croissante": {
       "miroir": "Ça pousse. L'Élan est là, un peu brut, un peu trop pressé. Et il cherche partout à la fois plutôt qu'au seul endroit où il servirait vraiment.",
-      "geste": "Reprends la chose que tu as commencée cette semaine et donne-lui dix minutes maintenant. Pas une idée neuve. Celle-là, déjà entamée, déjà à toi."
+      "geste": "Reprends la chose que tu as commencée cette semaine et donne-lui dix minutes maintenant. Pas une idée neuve. Celle-là, déjà entamée, déjà à toi.",
+      "gestes_variantes": [
+        "Donne-toi aujourd'hui un signal de départ. La même chanson, la même lampe ou le même carnet ouvert. Ce repère rend le début presque automatique. L'élan vient ensuite, porté par cette habitude.",
+        "Aujourd'hui, associe une tâche nécessaire à un plaisir. Avance sur ton dossier avec ta boisson préférée ou passe un appel pendant une marche. Le plaisir que tu attends rend l'effort plus agréable et t'aide à aller jusqu'au bout.",
+        "Aujourd'hui, travaille dans un lieu différent de tes habitudes. Installe-toi dans un autre café, sur un banc de parc ou à une nouvelle table. Un décor neuf peut donner un élan nouveau à ce qui grandit."
+      ],
+      "sources_variantes": [
+        "Tharp §7.5",
+        "Clear §1.24",
+        "Clear §1.28"
+      ]
     },
     "premier_quartier": {
       "miroir": "Quelque chose résiste. Un obstacle concret, une objection, une fatigue. La tentation est de lire ça comme le signe qu'il fallait renoncer. C'est simplement l'endroit où le travail commence.",
-      "geste": "Repère le point exact qui bloque et écris-le en une phrase. Pas la solution, le blocage, nommé précisément. Dix minutes suffisent."
+      "geste": "Aujourd'hui, repère le point précis qui bloque et prends le temps de l'écrire. Donne un nom clair à la difficulté avant de chercher une solution. Un problème bien défini est déjà beaucoup plus facile à démêler.",
+      "gestes_variantes": [
+        "Face à l'obstacle d'aujourd'hui, travaille sur le problème tout en gardant confiance. Change de stratégie, ajoute un outil ou demande de l'aide. L'obstacle te montre où diriger tes efforts pour avancer.",
+        "Aujourd'hui, au milieu de la difficulté, parle-toi comme à quelqu'un que tu aimes. Adopte un ton doux et encourageant. Cette bienveillance te redonne de l'énergie et t'aide à retrouver ton mouvement.",
+        "Aujourd'hui, pose le geste précis qui te résiste, au moment prévu d'avance. Passe à l'action, même avec un peu de peur. Là où tu rencontres de la résistance se trouve souvent le travail qui te fera avancer."
+      ],
+      "sources_variantes": [
+        "Dweck §19.8",
+        "Neff §25.2",
+        "Pressfield §8.21"
+      ]
     },
     "gibbeuse": {
       "miroir": "Le doute arrive au moment le plus bête, quand c'est presque fait. L'envie de tout reprendre depuis le début se déguise très bien en exigence de qualité.",
-      "geste": "Choisis un seul détail à corriger, corrige-le, et arrête là. Le reste attendra demain, ou n'avait pas besoin de toi."
+      "geste": "Aujourd'hui, corrige le détail qui t'agace le plus, puis déclare ton travail prêt. Une fin imparfaite t'apprend beaucoup. Surtout, elle rend tes efforts visibles et t'ouvre la suite.",
+      "gestes_variantes": [
+        "Aujourd'hui, arrête ton travail avant d'être à bout et note par écrit ton prochain geste. Demain, tu sauras exactement par où reprendre. Ton élan restera vivant et tu retrouveras plus facilement le fil.",
+        "Aujourd'hui, montre ce qui est presque fini à une personne de confiance. Demande-lui simplement ce qu'elle en pense. Son regard extérieur t'aide à découvrir des aspects de ton travail que tu vois moins bien.",
+        "Cet après-midi, éloigne-toi un moment de ce qui est presque fini. Va marcher, prendre un café ou passer du temps ailleurs. Cette pause te donne du recul et t'aide à voir plus clairement la suite."
+      ],
+      "sources_variantes": [
+        "Tharp §7.34",
+        "Rubin §6.19",
+        "Rubin §6.29"
+      ]
     },
     "pleine": {
       "miroir": "Tout est éclairé d'un coup, y compris ce qu'on préférait laisser dans l'ombre. Les émotions arrivent en grand format et les mots sortent plus vite que d'habitude.",
-      "geste": "Avant d'envoyer quoi que ce soit d'important aujourd'hui, écris-le, puis attends une heure. Relis. Envoie seulement si ça tient encore debout."
+      "geste": "Avant d'envoyer quoi que ce soit d'important aujourd'hui, écris-le, puis attends une heure. Relis. Envoie seulement si ça tient encore debout.",
+      "gestes_variantes": [
+        "Aujourd'hui, arrête-toi sur un bon moment de ta journée et revis-le en détail. Retrouve les couleurs, les voix et les sensations. En prenant le temps de le savourer, tu prolonges le plaisir bien au-delà de l'instant.",
+        "Aujourd'hui, prends une bonne chose de ta vie et regarde-la de près. Pense aux personnes qui l'ont rendue possible et à tout ce qui a permis son arrivée. Ces détails donnent à ta gratitude toute sa profondeur.",
+        "Si une émotion forte monte aujourd'hui, laisse ton corps lui donner de l'espace. Marche, respire ou bouge. Le mouvement aide à traverser ce que les mots ont parfois du mal à exprimer."
+      ],
+      "sources_variantes": [
+        "Lyubomirsky §26.25",
+        "Emmons §30.39",
+        "André §27.24"
+      ]
     },
     "diffusante": {
       "miroir": "Il y a du trop-plein à évacuer, et ça cherche une oreille. Raconter ce qui vient de se passer n'est pas du bavardage aujourd'hui. C'est la manière dont ça se range.",
-      "geste": "Appelle quelqu'un et raconte-lui une chose que tu as comprise récemment. Dix minutes. Sans conseil demandé, sans conclusion à tirer."
+      "geste": "Appelle quelqu'un et raconte-lui une chose que tu as comprise récemment. Dix minutes. Sans conseil demandé, sans conclusion à tirer.",
+      "gestes_variantes": [
+        "Aujourd'hui, rends un petit service à quelqu'un, simplement pour le plaisir de donner. Offre ton aide de bon cœur. La bonté circule entre les gens et ton geste ira peut-être beaucoup plus loin que tu l'imagines.",
+        "Aujourd'hui, trouve le mot juste pour décrire ce qui déborde en toi. Déception, fierté, lassitude ou soulagement. Nommer ton émotion la rend plus légère à porter et plus facile à partager avec les autres.",
+        "Ce soir, note trois petits moments de ta journée. Un mot, une lumière ou un sourire reçu. En les mettant par écrit, tu prolonges leur présence et tu gardes une trace de ce qui t'a fait du bien."
+      ],
+      "sources_variantes": [
+        "Lyubomirsky §26.30",
+        "Faber & Mazlish §17.6",
+        "Emmons §30.38"
+      ]
     },
     "dernier_quartier": {
       "miroir": "Quelque chose demande à être coupé, et tu le sais déjà. La difficulté n'est pas de le savoir. Elle est de le faire sans se raconter que ce n'est pas encore le moment.",
-      "geste": "Prends une chose finie que tu traînes encore : un dossier, une conversation, un onglet. Termine-la aujourd'hui. La plus petite des trois."
+      "geste": "Prends une chose finie que tu traînes encore : un dossier, une conversation, un onglet. Termine-la aujourd'hui. La plus petite des trois.",
+      "gestes_variantes": [
+        "Ce que tu laisses aller aujourd'hui mérite d'être accueilli comme une petite fin. Expirer fait partie de la respiration. Ce qui s'en va libère tes mains et ton énergie pour accueillir la suite.",
+        "Devant ce que tu termines aujourd'hui, distingue deux peines. Celle de la perte elle-même, qui demande du temps, et celle de la résistance, qui s'allège quand tu l'accueilles avec douceur.",
+        "Aujourd'hui, regarde l'ensemble de ta saison. Avec du recul, le bilan paraît souvent meilleur que ce qu'une journée difficile laisse croire. Évalue ton parcours dans son ensemble et reconnais tout le chemin accompli."
+      ],
+      "sources_variantes": [
+        "Chödrön §9.20",
+        "Neff §25.40",
+        "Housel §21.22"
+      ]
     },
     "balsamique": {
       "miroir": "L'énergie est basse et ça n'a rien à voir avec ta volonté. La journée demande peu, et ce qu'on force ici se paie la semaine suivante, avec les intérêts.",
-      "geste": "Retire une chose de ta journée. Une seule, la plus optionnelle des trois qui te viennent. Ne la remplace par rien."
+      "geste": "Aujourd'hui, retire de ton horaire la tâche la plus facultative et garde ce temps libre. Accorde-toi une pause réparatrice. Ce temps de récupération te fera du bien et préparera la semaine qui vient.",
+      "gestes_variantes": [
+        "Accueille le creux de l'après-midi. Ferme les yeux pour une vingtaine de minutes, assez tôt dans la journée. Une courte sieste allège le reste de ta journée et aide à préserver ton sommeil de la nuit.",
+        "Si la tension revient après un moment de détente, recommence doucement. Accorde-toi une minute de relâchement, puis une autre. Le calme s'installe par petites reprises et retrouve progressivement sa place.",
+        "Aujourd'hui, remarque chaque petit bien-être. Une boisson chaude, une couverture douce ou le silence du soir. Prends quelques secondes pour savourer ces sensations. Ton attention transforme ces instants ordinaires en vrai bonheur."
+      ],
+      "sources_variantes": [
+        "Walker §23.27",
+        "Weekes §16.12",
+        "André §27.55"
+      ]
     }
   },
-
   "lune_maison": {
     "1": {
       "miroir": "Le corps parle plus fort que le calendrier aujourd'hui. Humeur, faim, fatigue, tout se lit sur toi. Les autres le voient souvent avant que tu l'aies remarqué.",
-      "geste": "Devant une glace, trois secondes, demande-toi de quoi tu as envie. Pas ce que tu dois faire. Réponds une chose. Fais-la si elle tient en dix minutes."
+      "geste": "Devant une glace, trois secondes, demande-toi de quoi tu as envie. Pas ce que tu dois faire. Réponds une chose. Fais-la si elle tient en dix minutes.",
+      "gestes_variantes": [
+        "Aujourd'hui, cherche où ton ressenti se manifeste dans ton corps. Une chaleur, un nœud ou une sensation de légèreté. Ton corps donne des nouvelles de ton humeur, parfois avant même que tes pensées les reconnaissent.",
+        "Aujourd'hui, nomme à mi-voix les messages de ton corps, avec des mots simples. Tension, fatigue ou faim. Mettre un mot sur ton état t'aide à retrouver tes repères, même quand ton esprit est encore embrumé."
+      ],
+      "sources_variantes": [
+        "Neff §25.35",
+        "Brown (*Daring*) §12.24"
+      ]
     },
     "2": {
       "miroir": "Aujourd'hui, tout se compte. Ce que tu as, ce que ça coûte, ce que tu laisses filer sans le voir. Ça touche l'argent, mais pas seulement. Le temps aussi se dépense.",
-      "geste": "Regarde un solde ou un abonnement que tu évites. Une fois, exactement, jusqu'au chiffre. Sans rien décider ensuite."
+      "geste": "Regarde un solde ou un abonnement que tu évites. Une fois, exactement, jusqu'au chiffre. Sans rien décider ensuite.",
+      "gestes_variantes": [
+        "Aujourd'hui, transforme un « il me faudrait » en « j'ai déjà ». Regarde ce que tu possèdes avec reconnaissance. Cette façon de voir nourrit ton sentiment de richesse et donne moins de place à la comparaison.",
+        "Aujourd'hui, mets un petit montant de côté pour les imprévus. Cette réserve d'argent t'apporte une tranquillité d'esprit. Elle sera là pour t'aider quand une dépense inattendue se présentera."
+      ],
+      "sources_variantes": [
+        "Emmons §30.28",
+        "Housel §21.32"
+      ]
     },
     "3": {
       "miroir": "Ça circule. Messages, allers-retours, petites conversations qui semblent sans importance. L'attention s'éparpille facilement, et c'est pourtant par là que la journée a quelque chose à dire.",
-      "geste": "Envoie le message que tu repousses depuis mardi. Deux phrases suffisent. Le retard pèse déjà plus lourd que le contenu."
+      "geste": "Envoie aujourd'hui le message que tu repousses depuis quelques jours. Quelques mots bien choisis peuvent porter l'essentiel. Ton esprit s'allège dès que le message est parti. La réponse viendra à son heure.",
+      "gestes_variantes": [
+        "Aujourd'hui, fais savoir à quelqu'un ce que tu as remarqué de bien dans ses gestes. Décris concrètement ce que tu as vu. Une observation précise fait souvent plus plaisir qu'un compliment général.",
+        "Dans une conversation aujourd'hui, écoute jusqu'au bout avant de préparer ta réponse. Laisse l'autre terminer et montre que tu suis ses paroles. Cette attention te permet de découvrir bien plus de choses."
+      ],
+      "sources_variantes": [
+        "Faber & Mazlish §17.33",
+        "Faber & Mazlish §17.5"
+      ]
     },
     "4": {
       "miroir": "Le lieu où tu vis, les gens d'avant, ce qui t'a fabriqué. La journée regarde par là. L'envie de sortir est faible, et ce n'est pas de la paresse.",
-      "geste": "Remets en ordre un seul coin de chez toi, celui qui t'agace depuis des semaines. Une étagère, un tiroir, dix minutes. Arrête après."
+      "geste": "Aujourd'hui, range le coin de chez toi qui t'agace depuis des semaines. Une étagère ou un tiroir, le temps d'une ou deux chansons. Quand tout est en ordre, arrête-toi et savoure le résultat.",
+      "gestes_variantes": [
+        "Aujourd'hui, raconte un souvenir de ta maison d'enfance, par écrit ou à voix haute, du début à la fin. En donnant une forme à ce récit, tu mets de l'ordre dans tes souvenirs et tu apaises ton cœur.",
+        "Aujourd'hui, prends un objet de chez toi et pense aux mains qui l'ont fabriqué, transporté et vendu. Cet objet ordinaire raconte un parcours et te relie à des dizaines de personnes."
+      ],
+      "sources_variantes": [
+        "Siegel & Bryson §22.6",
+        "André §27.42"
+      ]
     },
     "5": {
       "miroir": "Il y a une envie de jouer, de faire quelque chose pour rien, sans utilité démontrable. Et une petite voix qui trouve ça frivole avant même que tu aies essayé.",
-      "geste": "Fais une chose gratuite aujourd'hui. Dessine, cuisine sans recette, joue avec quelqu'un. Dix minutes, et personne n'a besoin de le voir."
+      "geste": "Fais une chose gratuite aujourd'hui. Dessine, cuisine sans recette, joue avec quelqu'un. Dix minutes, et personne n'a besoin de le voir.",
+      "gestes_variantes": [
+        "Le plaisir mérite une permission. Accorde-la-toi aujourd'hui, par écrit si tu veux, puis va jouer. Cette permission t'appartient. C'est toi qui te donnes le droit de profiter librement de ce moment.",
+        "Le doute qui juge ce plaisir futile peut t'accompagner aujourd'hui, sur la banquette arrière. Toi, tu gardes le volant. Joue quand même. Le doute et la créativité voyagent souvent ensemble."
+      ],
+      "sources_variantes": [
+        "Gilbert §2.14",
+        "Gilbert §2.5"
+      ]
     },
     "6": {
       "miroir": "Le détail prend toute la place. Ce qui cloche dans la liste, dans le dossier, dans le corps. C'est utile, et ça se transforme vite en tribunal si on le laisse tourner.",
-      "geste": "Règle une seule chose en attente. La plus petite, pas la plus urgente. Puis ferme la liste et va ailleurs."
+      "geste": "Aujourd'hui, règle la demande la plus légère de ta liste, puis ferme-la et passe à autre chose. Cette petite tâche terminée libère ton esprit et apporte un peu de calme au reste de ta journée.",
+      "gestes_variantes": [
+        "Aujourd'hui, éloigne les objets qui te poussent à compter. L'horloge bien en vue, l'application ouverte ou le compteur qu'on actualise. Ce geste simple interrompt la boucle entre la surveillance et l'anxiété.",
+        "Aujourd'hui, reprends le contrôle d'un petit détail. Décide toi-même de l'ordre de tes tâches, même les plus petites. Ce sentiment de maîtrise apaise ton corps et ramène du calme dans ton esprit."
+      ],
+      "sources_variantes": [
+        "Walker §23.33",
+        "Sapolsky §24.9"
+      ]
     },
     "7": {
       "miroir": "L'autre occupe beaucoup de place aujourd'hui. Ce qu'il pense, ce qu'il n'a pas dit, ce qu'il attend peut-être. La journée se lit à travers quelqu'un, et le Reflet renvoie autant sur toi.",
-      "geste": "Pose à un proche une question dont tu crois connaître la réponse sans l'avoir jamais vérifiée. Simplement. Écoute jusqu'au bout sans corriger."
+      "geste": "Pose à un proche une question dont tu crois connaître la réponse sans l'avoir jamais vérifiée. Simplement. Écoute jusqu'au bout sans corriger.",
+      "gestes_variantes": [
+        "Un contact bref dit parfois plus qu'une phrase. Aujourd'hui, pose une main sur une épaule ou prolonge une poignée de main d'une seconde, avec les personnes qui apprécient ce geste. Le toucher est un langage à part entière.",
+        "Aujourd'hui, nomme précisément à quelqu'un ce que cette personne fait pour toi. Ces mots peuvent rester longtemps dans sa mémoire. Une parole de reconnaissance continue de faire du bien, même après le moment où elle est prononcée."
+      ],
+      "sources_variantes": [
+        "Chapman §18.31",
+        "Chapman §18.19"
+      ]
     },
     "8": {
       "miroir": "Un non-dit pèse plus lourd que tout ce qui se dit. Ça peut toucher l'argent partagé, une dépendance, un sujet contourné depuis des années. Bref, l'endroit où l'on ne va pas de bon cœur.",
-      "geste": "Écris pour toi seul la phrase que tu ne dis pas. Une phrase, exactement. Tu n'as rien à en faire aujourd'hui."
+      "geste": "Écris pour toi seul la phrase que tu ne dis pas. Une phrase, exactement. Tu n'as rien à en faire aujourd'hui.",
+      "gestes_variantes": [
+        "Avant de confier à quelqu'un ce qui reste en toi, répète-le aujourd'hui en privé. Prends le ton d'une amie bienveillante. Parle-toi avec la même douceur et la même attention que tu réserves aux gens que tu aimes.",
+        "Ce que tu tais repose souvent sur une certitude. « Il va mal réagir » ou « elle sait déjà ». Aujourd'hui, prends un moment pour questionner cette pensée et découvrir les possibilités qui s'ouvrent."
+      ],
+      "sources_variantes": [
+        "Brown (*Daring*) §12.17",
+        "Chödrön §9.24"
+      ]
     },
     "9": {
       "miroir": "L'horizon s'élargit et le quotidien paraît soudain trop étroit. Envie de partir, d'apprendre, de comprendre à quoi rime tout ça. C'est agréable, et ça sert aussi très bien à éviter ce qui est devant toi.",
-      "geste": "Lis dix pages d'un livre qui ne sert à rien de ce que tu fais. Pas un article, un livre. Aujourd'hui, pas ce week-end."
+      "geste": "Lis dix pages d'un livre qui ne sert à rien de ce que tu fais. Pas un article, un livre. Aujourd'hui, pas ce week-end.",
+      "gestes_variantes": [
+        "Aujourd'hui, inscris-toi à une activité toute nouvelle pour toi. Un essai, un cours ou une première expérience. En t'engageant dans cet apprentissage, tu élargis ton horizon et ouvres la porte à de nouvelles possibilités.",
+        "Aujourd'hui, pars à la découverte de petites pistes. Un mot inconnu, une vitrine ou une chanson venue d'ailleurs. Note ce qui attire ton attention et prends le temps de suivre cette curiosité un peu plus loin."
+      ],
+      "sources_variantes": [
+        "Dweck §19.19",
+        "Gilbert §2.35"
+      ]
     },
     "10": {
       "miroir": "Ce que les autres voient de toi devient bruyant. Le métier, le rôle, l'image. La journée pousse à soigner la façade, et l'écart avec ce que tu ressens dedans s'entend mieux que d'habitude.",
-      "geste": "Nomme, pour toi seul, une chose que tu fais uniquement parce que ça a l'air bien. Écris-la. Ne change rien aujourd'hui."
+      "geste": "Nomme, pour toi seul, une chose que tu fais uniquement parce que ça a l'air bien. Écris-la. Ne change rien aujourd'hui.",
+      "gestes_variantes": [
+        "Aujourd'hui, consacre du temps à une activité qui t'appartient et qui vaut pour elle-même. Fais-la pour le plaisir du geste. Pendant que tu fais ce que tu aimes, le regard des autres prend moins de place.",
+        "Aujourd'hui, laisse ton attention se recharger. Va marcher, écoute de la musique ou profite d'une conversation détendue. Ton esprit retrouve de l'énergie quand tu lui offres une pause et un peu de liberté."
+      ],
+      "sources_variantes": [
+        "Pressfield §8.27",
+        "Newport §13.35"
+      ]
     },
     "11": {
       "miroir": "Les amitiés et les projets lointains reviennent frapper. Une bande, un groupe, une envie collective. Ça donne de l'air, et ça peut aussi diluer ce qui était à toi jusqu'à ce matin.",
-      "geste": "Écris à quelqu'un que tu aimes bien et que tu n'as pas vu depuis longtemps. Pas pour organiser. Juste pour dire que tu y pensais."
+      "geste": "Écris à quelqu'un que tu aimes bien et que tu n'as pas vu depuis longtemps. Pas pour organiser. Juste pour dire que tu y pensais.",
+      "gestes_variantes": [
+        "Aujourd'hui, remercie quelqu'un pour un geste précis en le nommant clairement. La personne se sent reconnue et appréciée. Ce merci sincère rapproche les gens, même quand la distance s'est installée entre eux.",
+        "Aujourd'hui, dis à une personne proche ce que tu vois grandir en elle. Nomme ses progrès ou une qualité qui prend de l'ampleur. L'image encourageante que tu lui renvoies peut lui donner envie de continuer à avancer."
+      ],
+      "sources_variantes": [
+        "Lyubomirsky §26.18",
+        "Covey §4.42"
+      ]
     },
     "12": {
       "miroir": "Tu as envie de te mettre en retrait, et l'agitation du dehors t'attire moins que d'habitude. C'est le moment du cycle où l'on est mauvais en réunion et bon en silence. Tu ne baisses pas de régime. Tu en changes.",
-      "geste": "Prends dix minutes seul, sans écran, sans objectif, porte fermée. Ne cherche rien. Laisse venir ce qui vient."
+      "geste": "Prends dix minutes seul, sans écran, sans objectif, porte fermée. Ne cherche rien. Laisse venir ce qui vient.",
+      "gestes_variantes": [
+        "Ce soir, passe doucement ton corps en revue, du haut vers le bas. Remarque chaque zone, accorde-lui ton attention et relâche ce qui en a envie. Cette visite intérieure apporte déjà un peu d'apaisement.",
+        "Aujourd'hui, laisse le temps suivre son rythme. Marche, prépare à manger, dors et vis ta journée. Ce qui guérit avance tranquillement, loin des vérifications constantes. Accorde à ton corps et à ton esprit le temps dont ils ont besoin."
+      ],
+      "sources_variantes": [
+        "André §27.37",
+        "Weekes §16.16"
+      ]
     }
   }
 }
