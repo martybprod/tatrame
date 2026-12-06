@@ -3,13 +3,29 @@
   "miroir": "Il y a de la place à l'intérieur aujourd'hui. Les gens se lisent sans effort, les états aussi. Cette disponibilité passe très bien pour une journée ordinaire.",
   "table": "data/corpus/transits.json"
  },
+ "Change une seule variable cette semaine : un trajet, un horaire, une pièce. Vois si l'étouffement descend. S'il descend, tu n'avais pas besoin de partir.": {
+  "miroir": "Le cadre que tu as bâti toi-même s'est mis à serrer, et l'envie de tout claquer arrive déguisée en lucidité. Le mouvement est réel cette année. Sa destination, non.",
+  "table": "data/corpus/nombres.json"
+ },
+ "Change une variable, une seule, pour quatre semaines. Un trajet, un horaire, la pièce où tu travailles. Regarde si l'étouffement descend d'un cran avant de conclure quoi que ce soit.": {
+  "miroir": "Le programme du mois ne tiendra pas, et ce n'est pas grave. Quelque chose bouge, un cadre serre, l'envie de sortir monte. Il te faut de l'air, pas forcément une décision.",
+  "table": "data/corpus/mois_detail.json"
+ },
  "Choisis aujourd'hui, entre deux options d'argent, celle qui te laisse le plus tranquille, pas la plus optimale.": {
   "miroir": "L'argent ne te pèse pas émotionnellement aujourd'hui, pour une fois. La meilleure boussole en argent reste souvent est-ce que ça m'aide à bien dormir la nuit, plus qu'un calcul parfait sur papier.",
   "table": "data/corpus/fil.json"
  },
+ "Choisis un seul détail à corriger, corrige-le, et arrête là. Le reste attendra demain, ou n'avait pas besoin de toi.": {
+  "miroir": "Le doute arrive au moment le plus bête, quand c'est presque fait. L'envie de tout reprendre depuis le début se déguise très bien en exigence de qualité.",
+  "table": "data/corpus/ciel.json"
+ },
  "Choisis un seul plaisir aujourd'hui plutôt que d'essayer de tout garder à la fois. Renonce à voix haute à l'autre option, même si ça pince un peu. Le choix libère plus qu'il ne coûte.": {
   "miroir": "Deux choses que tu aimes tirent aujourd'hui chacune de leur côté. Un plaisir et une économie, un lien et un autre, et tu sens qu'il va falloir laisser filer l'un pour garder l'autre.",
   "table": "data/corpus/transits.json"
+ },
+ "Choisis une chose que tu allais relancer cette semaine, et ne la relance pas. Laisse-la sept jours. Note ce qui bouge sans toi.": {
+  "miroir": "Rien ne semble avancer, et l'attente ressemble tellement à l'échec que forcer paraît raisonnable. Ce qui a été semé l'an dernier travaille sous terre, hors de vue. L'année se joue à deux, jamais seul.",
+  "table": "data/corpus/nombres.json"
  },
  "Choisis une chose que tu veux voir exister dans deux ans et donne-lui son premier quart d'heure aujourd'hui. Ce genre de terrain ne reste pas meuble longtemps.": {
   "miroir": "La durée travaille pour toi ces mois-ci. Ce que tu poses tient, les structures acceptent d'être bâties. Rien n'insiste, et c'est pour ça qu'on passe à côté.",
@@ -19,6 +35,10 @@
   "miroir": "Aujourd'hui, ton goût des choses bien faites se voit. Ta manière de dire les choses nettement peut se faire remarquer, ton besoin de clarté peut guider tes échanges, et tu peux avoir peu de temps pour les demi-mesures. C'est une partie réelle de qui tu es, et les gens peuvent compter dessus. Ce qui rend ce côté-là encore plus fort, c'est quand il vient avec de la douceur.",
   "table": "data/corpus/chinois_detail.json"
  },
+ "Choisis une personne, un cadre, une durée, et dis-le à voix haute. Je fais ça, jusque-là. Le flou est ce qui rend ce genre de mois épuisant, pas la charge elle-même.": {
+  "miroir": "Quelqu'un a besoin de toi ce mois-ci, et ça ne tombe pas au bon moment. La question n'est pas de savoir si tu peux. Elle est de savoir si c'est à toi.",
+  "table": "data/corpus/mois_detail.json"
+ },
  "Commence ta journée par la chose que tu sais le mieux faire, même si elle semble banale. Ce premier pas facile peut te mettre en confiance pour le reste. Les grandes journées commencent souvent par un geste que tu connais déjà par cœur.": {
   "miroir": "Aujourd'hui, ce que tu sais déjà faire te porte. Une habitude que tu suis depuis longtemps peut se révéler très utile, une tâche familière peut avancer sans effort, et les gens autour de toi peuvent compter sur toi sans même le dire. Tu es sur ton terrain, et ça se sent. Le fait de partir de ce que tu maîtrises déjà te donne une base solide pour le reste de la journée.",
   "table": "data/corpus/chinois_detail.json"
@@ -26,6 +46,10 @@
  "Dis à quelqu'un ce que tu apprécies chez lui, précisément, sans l'emballer dans une blague. Aujourd'hui ça passe tout seul. Demain ce sera plus cher.": {
   "miroir": "Le lien coule tout seul aujourd'hui. On te trouve agréable sans que tu aies rien fait pour. C'est si facile qu'on oublie de s'en servir.",
   "table": "data/corpus/transits.json"
+ },
+ "Envoie le message que tu repousses depuis mardi. Deux phrases suffisent. Le retard pèse déjà plus lourd que le contenu.": {
+  "miroir": "Ça circule. Messages, allers-retours, petites conversations qui semblent sans importance. L'attention s'éparpille facilement, et c'est pourtant par là que la journée a quelque chose à dire.",
+  "table": "data/corpus/ciel.json"
  },
  "Fais aujourd'hui ta part le mieux possible, et laisse la question du contrôle de côté pour une fois.": {
   "miroir": "Un rapport de force se joue aujourd'hui autour de ton travail, qui décide, qui a le dernier mot. Tu as droit à ton travail, pas aux fruits de ton travail, et ça suffit pour tenir même quand le contrôle t'échappe.",
@@ -59,6 +83,10 @@
   "miroir": "Aujourd'hui, ta bonne humeur peut se propager. Un mot gai peut dérider une journée, un rire peut faire baisser la pression, et les gens peuvent aimer être avec toi sans raison précise. Tu n'as pas à faire d'efforts pour plaire, il suffit que tu sois toi. Cette chaleur-là est réelle, et elle fait du bien autour de toi.",
   "table": "data/corpus/chinois_detail.json"
  },
+ "Prends le chantier le plus ingrat de ta liste et donne-lui une heure aujourd'hui. Une seule. Le 4 ne demande pas de l'héroïsme, il demande des retours.": {
+  "miroir": "Payer, c'est le mot de l'année. Les idées de l'an dernier présentent leur facture, et elle se règle en heures. Rien de spectaculaire là-dedans, et c'est pourtant ce qui portera le reste du cycle.",
+  "table": "data/corpus/nombres.json"
+ },
  "Propose l'idée un peu ambitieuse que tu gardes pour toi depuis un moment. Le climat s'y prête aujourd'hui, profites en pour la dire à voix haute.": {
   "miroir": "L'humeur du jour et ta confiance marchent dans le même sens sans effort. Voir grand te coûte moins cher que d'habitude, presque naturellement.",
   "table": "data/corpus/transits.json"
@@ -87,9 +115,29 @@
   "miroir": "Aujourd'hui, ce qui te ressemble le plus, c'est ta constance. Ta manière de tenir tes engagements peut se voir, ton besoin de choses réelles peut guider tes choix, et les gens peuvent venir te chercher quand il leur faut quelqu'un de fiable. Tu es comme ça tous les jours, mais aujourd'hui, ça se remarque. Le fait de le voir toi aussi vaut le détour.",
   "table": "data/corpus/chinois_detail.json"
  },
+ "Remets en ordre un seul coin de chez toi, celui qui t'agace depuis des semaines. Une étagère, un tiroir, dix minutes. Arrête après.": {
+  "miroir": "Le lieu où tu vis, les gens d'avant, ce qui t'a fabriqué. La journée regarde par là. L'envie de sortir est faible, et ce n'est pas de la paresse.",
+  "table": "data/corpus/ciel.json"
+ },
+ "Reprends une chose que tu as lancée et corrige un seul détail. Le mot qui manque, l'accord resté flou, l'heure mal choisie. Puis laisse-la tranquille jusqu'au mois prochain.": {
+  "miroir": "Rien ne va vite ce mois-ci, et pousser ne sert à rien. Ce qui avance a besoin d'un ajustement fin, pas d'un coup d'accélérateur. Souvent, ça passe par quelqu'un d'autre.",
+  "table": "data/corpus/mois_detail.json"
+ },
+ "Repère le point exact qui bloque et écris-le en une phrase. Pas la solution, le blocage, nommé précisément. Dix minutes suffisent.": {
+  "miroir": "Quelque chose résiste. Un obstacle concret, une objection, une fatigue. La tentation est de lire ça comme le signe qu'il fallait renoncer. C'est simplement l'endroit où le travail commence.",
+  "table": "data/corpus/ciel.json"
+ },
  "Retire une chose de ta journée. Une seule, la moins nécessaire. Tu ne renonces à rien, tu fais de la place à ton besoin de repos. Il en demande peu, mais il en demande.": {
   "miroir": "Ton dedans et ton agenda ne vont pas dans le même sens. C'est le dedans qui encaisse, en silence, sans rien réclamer.",
   "table": "data/corpus/transits.json"
+ },
+ "Retire une chose de ta journée. Une seule, la plus optionnelle des trois qui te viennent. Ne la remplace par rien.": {
+  "miroir": "L'énergie est basse et ça n'a rien à voir avec ta volonté. La journée demande peu, et ce qu'on force ici se paie la semaine suivante, avec les intérêts.",
+  "table": "data/corpus/ciel.json"
+ },
+ "Règle une seule chose en attente. La plus petite, pas la plus urgente. Puis ferme la liste et va ailleurs.": {
+  "miroir": "Le détail prend toute la place. Ce qui cloche dans la liste, dans le dossier, dans le corps. C'est utile, et ça se transforme vite en tribunal si on le laisse tourner.",
+  "table": "data/corpus/ciel.json"
  },
  "S'il y a une chose claire à dire à quelqu'un, tu peux la dire aujourd'hui, par exemple remercier une personne pour quelque chose de précis. Tu peux nommer exactement ce qui t'a aidé ou fait plaisir. Un mot précis dit aujourd'hui peut compter longtemps.": {
   "miroir": "Aujourd'hui, les mots passent bien. Une conversation peut être claire dès le départ, quelqu'un peut te donner son avis franchement et avec respect, et vous pouvez vous entendre rapidement sur ce qui compte. Tu as l'impression d'être sur la même longueur que les personnes autour de toi, et c'est agréable. Quand les choses se disent clairement comme aujourd'hui, ça renforce ce qui va bien.",
@@ -122,5 +170,9 @@
  "Termine une chose que tu prolonges par habitude. Un abonnement, un dossier, une politesse. Le moment coûte peu. Ce n'est pas toujours le cas.": {
   "miroir": "Le fond bouge sans violence en ce moment. Ce qui doit finir peut finir proprement, ce qui doit changer change sans qu'il faille tout casser. La porte est entrouverte.",
   "table": "data/corpus/transits.json"
+ },
+ "Écris en une phrase ce que tu veux avoir commencé dans neuf mois. Une phrase, pas une liste. Garde-la là où tu la reverras sans la chercher.": {
+  "miroir": "Un cycle de neuf ans vient de repartir, et le premier tour se fait toujours sans témoin. Ce qui commence cette année n'a pas encore de nom que les autres puissent prononcer.",
+  "table": "data/corpus/nombres.json"
  }
 }
