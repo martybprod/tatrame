@@ -3,33 +3,33 @@
     "focalisation": 2
   },
   "chinois_detail": {
-    "focalisation": 5
+    "focalisation": 6
   },
   "ciel": {
-    "focalisation": 2
+    "focalisation": 3
   },
   "fil": {
-    "focalisation": 21
+    "focalisation": 49
   },
   "heritages_detail": {
     "focalisation": 0
   },
   "mineurs": {
-    "focalisation": 5
+    "focalisation": 12
   },
   "mois_detail": {
-    "focalisation": 0
-  },
-  "nombres": {
     "focalisation": 1
   },
-  "tarot_cartes": {
-    "focalisation": 27
-  },
-  "titres_voix": {
+  "nombres": {
     "focalisation": 3
   },
+  "tarot_cartes": {
+    "focalisation": 37
+  },
+  "titres_voix": {
+    "focalisation": 5
+  },
   "transits": {
-    "focalisation": 16
+    "focalisation": 22
   }
 }

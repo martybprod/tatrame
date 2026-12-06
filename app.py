@@ -2443,6 +2443,32 @@ def _texte_cause(carte_perso):
     return (brut.get("texte") or "").format_map(libelles)
 
 
+# Le rythme de rotation des pas, par couche lente : l'année et le mois changent de
+# pas chaque semaine (leurs pas parlent « cette semaine ») ; la phase et la Lune
+# en maison, chaque jour (elles reviennent tous les ~29 jours, ou restent 2-3 jours).
+_RYTHME_VARIANTES = {"annee_perso": 7, "mois_perso": 7, "phase": 1, "lune_maison": 1}
+
+
+def _choisir_geste(entree, date, rythme):
+    """Le pas du jour parmi `geste` + `gestes_variantes` — une fonction de la date seule.
+
+    Sans variantes, l'entrée est rendue telle quelle. Le choix ne dépend que de la
+    date : une note du journal retrouve donc son miroir en recalculant le même jour.
+    """
+    variantes = [g for g in (entree.get("gestes_variantes") or []) if isinstance(g, str) and g.strip()]
+    if not variantes:
+        return entree
+    pas = [entree.get("geste")] + variantes if entree.get("geste") else variantes
+    choisi = pas[(date.toordinal() // rythme) % len(pas)]
+    sortie = {k: v for k, v in entree.items() if k != "gestes_variantes"}
+    sortie["geste"] = choisi
+    if isinstance(sortie.get("detail"), dict):
+        sortie["detail"] = {k: v for k, v in sortie["detail"].items() if k != "gestes_variantes"}
+        if "geste" in sortie["detail"]:
+            sortie["detail"]["geste"] = choisi
+    return sortie
+
+
 def _jour_pour(profil, date):
     """Tout le calcul du Jour pour un profil, à une date — factorisé hors de
     la route pour que le scheduler des rappels push (voir `_envoyer_rappels`)
@@ -2619,6 +2645,14 @@ def _jour_pour_calcule(profil, date):
                 textes[genre] = corpus.lire("fil", fcle)
                 if textes[genre]:
                     break
+
+    # Les couches LENTES (année, mois, phase, Lune en maison) restent à l'écran des
+    # jours ou des semaines : un seul pas y devient un refrain (simulation du
+    # 2026-12-06, SIMULATION_CONSEILS.md). Une entrée peut donc porter des
+    # `gestes_variantes` : le pas affiché tourne avec la date — déterministe.
+    for genre, rythme in _RYTHME_VARIANTES.items():
+        if isinstance(textes.get(genre), dict):
+            textes[genre] = _choisir_geste(textes[genre], date, rythme)
 
     # Deux gestes qui s'ouvrent pareil le même matin s'annulent l'un l'autre.
     # Les tables sont écrites séparément mais lues ensemble : c'est ici, et

@@ -44,6 +44,8 @@ FOCALISATION = re.compile(
     r"\b(une|un) seule?s? (chose|t[âa]che|priorit[ée]|action|pas|objectif|affaire|"
     r"décision|intention|projet|sujet|dossier|étape|question|geste|préoccupation|"
     r"croyance|renoncement|plaisir|camp)\b"
+    r"|\bune? seule? (?!fois\b)(?!et\b)\w+"          # « un seul cran », « une seule limite »…
+    r"|\bpas (deux|trois|dix|une liste)\b"           # « …, pas dix »
     r"|\bune chose,? (une seule|à la fois)"
     r"|\bconcentre[- ]toi\b|\bà la fois\b|\bpriorit"
     r"|\bchoisis (une|un) (chose|t[âa]che|action|seule|seul|petite? \w+)",
@@ -68,7 +70,10 @@ def _cueillir(noeud, table, sortie, parent=None):
         src = noeud.get("source_livre", "")
         idee = noeud.get("source_idee", "")
         for k, v in noeud.items():
-            if isinstance(v, str) and k in CHAMPS_CONSEIL and parent != "image":
+            if k == "gestes_variantes" and isinstance(v, list):   # couches lentes
+                sortie.extend({"table": table, "champ": "geste", "texte": g,
+                               "source": src, "idee": idee} for g in v if isinstance(g, str))
+            elif isinstance(v, str) and k in CHAMPS_CONSEIL and parent != "image":
                 sortie.append({"table": table, "champ": k, "texte": v,
                                "source": src, "idee": idee})
             elif isinstance(v, (dict, list)):
