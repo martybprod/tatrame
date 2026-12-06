@@ -1,9 +1,9 @@
 {
   "arcanes": {
-    "focalisation": 2
+    "focalisation": 0
   },
   "chinois_detail": {
-    "focalisation": 6
+    "focalisation": 0
   },
   "ciel": {
     "focalisation": 0
@@ -15,7 +15,7 @@
     "focalisation": 0
   },
   "mineurs": {
-    "focalisation": 12
+    "focalisation": 0
   },
   "mois_detail": {
     "focalisation": 0
@@ -30,6 +30,6 @@
     "focalisation": 5
   },
   "transits": {
-    "focalisation": 22
+    "focalisation": 0
   }
 }

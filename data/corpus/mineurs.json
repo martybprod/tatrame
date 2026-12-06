@@ -5,7 +5,9 @@
     "invitation": "Une étincelle peut s'éveiller en toi aujourd'hui, avant même que tu aies un projet précis. Tu as envie de tout planifier d'abord. Laisse cette énergie exister un moment, juste pour sentir qu'elle est là."
   },
   "batons_2": {
-    "invitation": "Aujourd'hui, une envie de te lancer dans quelque chose de nouveau se précise, juste avant de passer à l'action. Tu voudrais d'abord être sûr de tout, par prudence plus que par doute. Fais un seul petit pas qui t'engage, sans attendre d'être certain à cent pour cent."
+    "invitation": "Aujourd'hui, une envie de commencer quelque chose de nouveau se précise. Tu aimerais peut-être tout prévoir avant de passer à l'action, par prudence. Fais plutôt un petit essai concret. Le moment parfait n'arrive jamais. Même un essai qui ne fonctionne pas t'apprend quelque chose que l'attente ne peut pas t'apprendre.",
+    "source_livre": "d'après Twyla Tharp",
+    "source_idee": "§7.25"
   },
   "batons_3": {
     "invitation": "Un premier effort commence à donner des résultats aujourd'hui. C'est petit, mais c'est vrai. Tu as envie de dire que ce n'est rien. C'est un ancien réflexe d'attendre la fin pour être fier de toi. Prends un instant pour voir le chemin déjà fait."
@@ -20,10 +22,14 @@
     "invitation": "Une reconnaissance méritée peut arriver aujourd'hui, le signe que ton effort a été vu. Tu as le réflexe de la minimiser, ou de la refiler trop vite aux autres, par gêne plus que par modestie. Laisse-toi porter un instant par ce qu'on te renvoie."
   },
   "batons_7": {
-    "invitation": "Aujourd'hui, tu as une position à défendre, face à une pression réelle ou juste ressentie. Tu as envie de céder tout de suite pour avoir la paix. C'est un vieux réflexe pour éviter le conflit à tout prix. Tiens bon sur un seul point aujourd'hui, sans chercher à tout gagner."
+    "invitation": "Aujourd'hui, une position est à défendre, face à une pression réelle ou ressentie. L'envie de céder pour avoir la paix vient d'un vieux réflexe. Tiens bon sur le point qui compte, même dans l'inconfort. En restant dans ce moment difficile, tu découvres une force que tu n'aurais pas trouvée en cédant.",
+    "source_livre": "d'après Claire Weekes",
+    "source_idee": "§16.47"
   },
   "batons_8": {
-    "invitation": "Aujourd'hui, plusieurs choses s'accélèrent en même temps, à un rythme qui surprend un peu. Tu as envie de tout contrôler pour ne rien perdre. C'est une vieille peur de rater quelque chose d'important. Choisis une seule chose à suivre de près, et laisse le reste avancer seul."
+    "invitation": "Aujourd'hui, plusieurs choses s'accélèrent et l'envie de tout contrôler monte, par peur de rater l'essentiel. Élargis ton attention : regarde autour de toi, écoute les sons, sens ton corps. L'inquiétude grossit les détails. En regardant la situation dans son ensemble, tu retrouves de l'espace et du calme.",
+    "source_livre": "d'après Christophe André",
+    "source_idee": "§27.33"
   },
   "batons_9": {
     "invitation": "Aujourd'hui, une fatigue se fait sentir après une longue série d'efforts, même si tu tiens encore debout. Tu as envie de prouver que tout va bien. C'est un vieux réflexe qui oublie les limites du corps. Accorde-toi un geste de repos aujourd'hui, même petit."
@@ -35,7 +41,9 @@
     "invitation": "Aujourd'hui, une idée encore jeune se montre, une curiosité que tu n'as pas encore mise à l'épreuve. Tu as envie de la juger tout de suite, trop sérieuse ou trop naïve. C'est ton vieux besoin d'être sûr tout de suite. Laisse cette idée exister un moment, sans lui demander de preuve."
   },
   "batons_cavalier": {
-    "invitation": "Aujourd'hui, une envie de foncer te prend, avant même d'avoir vérifié les détails. Remarque cette impatience sans te juger. C'est une énergie qui pousse à agir vite plutôt qu'à réfléchir. Ralentis d'un cran sur un seul point, juste avant de t'élancer."
+    "invitation": "Aujourd'hui, une envie de foncer peut te prendre avant même que tu aies vérifié les détails. Remarque cette impatience sans te juger. C'est une énergie qui te pousse à agir rapidement plutôt qu'à réfléchir. Le simple fait de la reconnaître t'aide déjà à retrouver ton calme. Avec la pratique, tu apprends à ralentir avant d'agir.",
+    "source_livre": "d'après Christophe André",
+    "source_idee": "§27.17"
   },
   "batons_reine": {
     "invitation": "Aujourd'hui, une confiance chaleureuse t'habite, une énergie qui donne aux autres envie d'avancer eux aussi. Tu as envie de la mettre au service de tout le monde, sauf de toi. C'est l'habitude de te rendre utile avant de te sentir à ta place. Garde un peu de cette chaleur pour toi."
@@ -89,7 +97,9 @@
     "invitation": "Aujourd'hui, une idée peut te traverser, si claire qu'elle semble s'imposer avant même que tu y penses. Tu pourrais avoir envie de la justifier tout de suite par une raison logique. C'est une vieille habitude, celle de ne faire confiance qu'à ce qui s'explique. Laisse cette clarté exister quelques instants, sans la prouver."
   },
   "epees_2": {
-    "invitation": "Aujourd'hui, un choix peut rester en suspens, entre deux options qui te semblent aussi bonnes l'une que l'autre. Tu as envie de ne pas trancher. C'est une peur toute normale : celle de perdre ce que l'autre option t'aurait apporté. Choisis une petite chose aujourd'hui, sans attendre d'être totalement sûr."
+    "invitation": "Aujourd'hui, un choix reste en suspens entre deux options aussi bonnes l'une que l'autre. Reporter protège de la peur de perdre ce que l'autre aurait apporté. Tranche une petite question, avec indulgence pour toi. Aucun choix n'est parfait, et c'est en avançant malgré l'incertitude que tu apprends.",
+    "source_livre": "d'après Kristin Neff",
+    "source_idee": "§25.50"
   },
   "epees_3": {
     "invitation": "Aujourd'hui, une déception peut se montrer, une vérité qui fait mal, que tu la dises ou que tu l'entendes. Ne repousse pas cette peine trop vite. Ce n'est pas un échec, c'est juste la preuve que cette chose comptait pour toi. Accorde-lui un moment, même bref, avant de passer à autre chose."
@@ -107,7 +117,9 @@
     "invitation": "Aujourd'hui, tu peux avoir envie de contourner un problème plutôt que de l'affronter directement. Ne te juge pas pour ça. C'est une stratégie que tu as apprise dans un temps où parler franchement n'était pas sans danger. Si tu peux, essaie d'en dire un peu plus que d'habitude aujourd'hui."
   },
   "epees_8": {
-    "invitation": "Aujourd'hui, tu peux te sentir coincé, avec des pensées qui tournent en boucle sans mener nulle part. Ces pensées ne sont pas toute la réalité. C'est une vieille façon de te protéger, en essayant de tout prévoir à l'avance. Note une seule sortie possible, même minuscule, juste pour voir qu'elle existe."
+    "invitation": "Ce jour-là ressemble à une boucle : les mêmes pensées reviennent sans t'aider à avancer. C'est une vieille façon de te protéger en voulant tout prévoir. Interromps la boucle avec une activité qui retient vraiment ton attention, cuisiner, marcher, appeler quelqu'un. L'action t'aide à sortir des pensées qui épuisent.",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.50"
   },
   "epees_9": {
     "invitation": "Aujourd'hui, une inquiétude peut prendre trop de place dans ta tête, surtout si elle revient la nuit. N'y pense pas encore plus. C'est un vieux réflexe qui te garde sur tes gardes, plus qu'un vrai danger présent en ce moment. Écris-la quelque part, pour voir sa vraie taille, à la lumière du jour."
@@ -131,7 +143,9 @@
     "invitation": "Aujourd'hui, une petite occasion concrète peut se présenter à toi, sans mode d'emploi pour l'instant. Tu pourrais avoir envie de tout comprendre avant de commencer, par prudence plus que par peur. Pose un premier geste simple, même sans connaître la suite."
   },
   "deniers_2": {
-    "invitation": "Aujourd'hui, plusieurs choses concrètes peuvent te tirer dans des sens différents. Tu as le réflexe de vouloir tout gérer parfaitement en même temps. Choisis une seule chose à ajuster maintenant, le reste peut attendre son tour."
+    "invitation": "Aujourd'hui, plusieurs tâches concrètes peuvent te tirer dans des directions différentes. Tu as peut-être le réflexe de vouloir tout gérer parfaitement en même temps. Ramène ton attention à ce qui se passe ici et maintenant, dans la tâche devant toi. En te concentrant sur ce moment, tu retrouves de la stabilité.",
+    "source_livre": "d'après Christophe André",
+    "source_idee": "§27.2"
   },
   "deniers_3": {
     "invitation": "Aujourd'hui, un travail que tu soignes peut prendre forme grâce à d'autres personnes autour de toi. Tu pourrais avoir envie de tout faire seul pour prouver ta valeur. Accepte que travailler avec d'autres compte aussi, et laisse une part du mérite leur revenir."
@@ -149,7 +163,9 @@
     "invitation": "Aujourd'hui, un bilan t'appelle, celui d'un effort que tu as déjà investi. Tu pourrais être impatient de voir des résultats tout de suite, à cause d'un vieux doute plus que de la situation elle-même. Prends un instant pour regarder ce qui a vraiment progressé, avant de décider la suite."
   },
   "deniers_8": {
-    "invitation": "Aujourd'hui, un geste répété peut occuper ta journée, presque comme une habitude machinale. C'est un entraînement patient, pas une corvée sans but. Reste sur une seule chose un peu plus longtemps, sans chercher de raccourci pour aller plus vite."
+    "invitation": "Un geste répété peut occuper ta journée, presque machinal. Vois-le comme un entraînement patient qui te fait progresser. Garde ton attention sur ce geste, sans chercher de raccourci. Avec la pratique, ce qui demande un effort au début devient de plus en plus naturel.",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.64"
   },
   "deniers_9": {
     "invitation": "Aujourd'hui, tu peux remarquer un confort que tu as gagné par tes propres moyens, petit ou installé depuis longtemps. Tu pourrais avoir envie de minimiser ce que tu as bâti seul. Prends un moment pour en profiter, sans avoir à le partager ni à te justifier."
@@ -186,8 +202,10 @@
   },
   "feu_chevalier": {
     "nom": "Intensité",
-    "invitation": "Aujourd'hui, une seule chose à la fois, et tout dedans. Le feu se met à briller quand il est réuni en un point. Choisis le tien, donne-lui tout ce que tu as aujourd'hui.",
-    "comprendre": "La lande est sombre, les étoiles sont sorties, et sur un bloc de pierre, une lumière blanche brûle. Un homme se penche dessus, en lunettes de soudeur et gants épais, la tige à la main qui relie la flamme à une petite machine de cuivre, à côté, avec son manomètre. La lumière dessine des rais jusqu'au ciel.\n\nTout son feu est réuni en un seul point, et c'est de là que vient cette intensité. Rien n'est dispersé, rien n'est à moitié. La nuit autour n'est pas une ennemie, elle rend la flamme plus visible encore.\n\nSi ton énergie est grande aujourd'hui, donne-lui une cible précise au lieu de la laisser chauffer partout. Équipe-toi comme il faut, va-y à fond, et garde les yeux protégés pendant que ça brille."
+    "invitation": "Aujourd'hui, crée une bulle autour de ton travail : porte fermée, téléphone éloigné, toute ton énergie sur ce que tu fais. Le feu brille quand il est rassemblé ; dispersé, il chauffe à peine. Cette bulle garde ton attention au même endroit, loin des distractions.",
+    "comprendre": "La lande est sombre, les étoiles sont sorties, et sur un bloc de pierre, une lumière blanche brûle. Un homme se penche dessus, en lunettes de soudeur et gants épais, la tige à la main qui relie la flamme à une petite machine de cuivre, à côté, avec son manomètre. La lumière dessine des rais jusqu'au ciel.\n\nTout son feu est réuni en un seul point, et c'est de là que vient cette intensité. Rien n'est dispersé, rien n'est à moitié. La nuit autour n'est pas une ennemie, elle rend la flamme plus visible encore.\n\nSi ton énergie est grande aujourd'hui, donne-lui une cible précise au lieu de la laisser chauffer partout. Équipe-toi comme il faut, va-y à fond, et garde les yeux protégés pendant que ça brille.",
+    "source_livre": "d'après Twyla Tharp",
+    "source_idee": "§7.40"
   },
   "feu_reine": {
     "nom": "Partage",
@@ -201,8 +219,10 @@
   },
   "feu_2": {
     "nom": "Possibilités",
-    "invitation": "Aujourd'hui, tu n'es pas obligé de choisir une seule bonne direction. Ce que tu laisses partir peut pousser ailleurs, et ça compte autant que ce que tu gardes. Sème large, la terre suit.",
-    "comprendre": "Le pré est couvert de pissenlits, et le vent arrache les graines en une longue traînée dorée qui s'élève au-dessus des collines. Le ciel entier semble rempli de départs possibles. Une seule plante en a lancé des centaines, et nul ne sait où chacune retombera.\n\nChoisir vite et bien, une seule bonne direction et toutes les autres en erreur, c'est une règle que tu portes depuis longtemps. La carte montre autre chose. La vie s'y prend à tous les vents à la fois, et ce qui part n'est pas perdu, il pousse ailleurs.\n\nAujourd'hui, tu peux regarder le champ au lieu d'une seule tige. Plusieurs portes s'ouvrent en même temps, et tu n'es pas obligé d'en fermer avant de passer."
+    "invitation": "Aujourd'hui, sème large : note toutes les pistes qui te viennent, même farfelues, sans trier. Les premières sont souvent les plus ordinaires. Les plus intéressantes arrivent plus loin dans ta liste, quand ta voix critique s'est calmée. Sème largement et laisse-les pousser.",
+    "comprendre": "Le pré est couvert de pissenlits, et le vent arrache les graines en une longue traînée dorée qui s'élève au-dessus des collines. Le ciel entier semble rempli de départs possibles. Une seule plante en a lancé des centaines, et nul ne sait où chacune retombera.\n\nChoisir vite et bien, une seule bonne direction et toutes les autres en erreur, c'est une règle que tu portes depuis longtemps. La carte montre autre chose. La vie s'y prend à tous les vents à la fois, et ce qui part n'est pas perdu, il pousse ailleurs.\n\nAujourd'hui, tu peux regarder le champ au lieu d'une seule tige. Plusieurs portes s'ouvrent en même temps, et tu n'es pas obligé d'en fermer avant de passer.",
+    "source_livre": "d'après Twyla Tharp",
+    "source_idee": "§7.32"
   },
   "feu_3": {
     "nom": "Expérience",
@@ -216,8 +236,10 @@
   },
   "feu_5": {
     "nom": "Totalité",
-    "invitation": "Une montgolfière ne peut pas être retenue par une seule personne. Aujourd'hui, ce que tu as à accomplir demande la participation de plusieurs personnes, et tu en fais partie. Fais ta part avec les autres, sans chercher à tout faire à leur place.",
-    "comprendre": "À la fin du jour, dans un champ sec où le vent couche l'herbe dans le même sens, une montgolfière tire sur ses cordes. Le brûleur est allumé sous l'enveloppe, et sa flamme en éclaire le bas. Au sol, cinq personnes s'agrippent et tirent de toutes leurs forces, le corps penché en arrière, les talons enfoncés dans l'herbe. L'une est à genoux, une autre pliée en deux, les autres tirent debout de tout leur poids. Personne ne se tient droit.\n\nCette carte s'appelle Totalité. Tout dépend du nombre et du moment. Le feu du brûleur fait monter le ballon, les cordes le retiennent. Si une seule personne lâche, la montgolfière s'envole ; si quelqu'un tire trop tôt, il déséquilibre les autres. Chacun participe et coordonne son geste avec celui du groupe. Alors la charge devient plus légère.\n\nAujourd'hui, regarde ce que tu as à porter. Essaies-tu de tout faire seul, alors que d'autres pourraient participer ? Prends ta place parmi eux, saisis ta part de la corde et unis tes efforts aux leurs."
+    "invitation": "Une montgolfière ne s'élève pas toute seule : plusieurs mains sont nécessaires. Aujourd'hui, ce que tu as à accomplir demande la participation de plusieurs personnes, et tu en fais partie. Fais ta part. Avant d'aider quelqu'un, demande-lui si ton aide lui serait utile. Même avec une bonne intention, une aide offerte sans demander peut blesser.",
+    "comprendre": "À la fin du jour, dans un champ sec où le vent couche l'herbe dans le même sens, une montgolfière tire sur ses cordes. Le brûleur est allumé sous l'enveloppe, et sa flamme en éclaire le bas. Au sol, cinq personnes s'agrippent et tirent de toutes leurs forces, le corps penché en arrière, les talons enfoncés dans l'herbe. L'une est à genoux, une autre pliée en deux, les autres tirent debout de tout leur poids. Personne ne se tient droit.\n\nCette carte s'appelle Totalité. Tout dépend du nombre et du moment. Le feu du brûleur fait monter le ballon, les cordes le retiennent. Si une seule personne lâche, la montgolfière s'envole ; si quelqu'un tire trop tôt, il déséquilibre les autres. Chacun participe et coordonne son geste avec celui du groupe. Alors la charge devient plus légère.\n\nAujourd'hui, regarde ce que tu as à porter. Essaies-tu de tout faire seul, alors que d'autres pourraient participer ? Prends ta place parmi eux, saisis ta part de la corde et unis tes efforts aux leurs.",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.32"
   },
   "feu_6": {
     "nom": "Succès",
@@ -386,8 +408,10 @@
   },
   "terre_2": {
     "nom": "Présence",
-    "invitation": "Ton esprit est peut-être plein de choses en même temps. Un message auquel répondre, une nouvelle à comprendre, un problème qui revient sans cesse. Aujourd'hui, une seule a besoin d'être vécue, et tu sais laquelle. Le reste peut attendre. Un pas suffit.",
-    "comprendre": "Un étroit mur de pierre sèche suit la crête d'un plateau. Un homme marche dessus, vu de dos, pieds nus, un pied devant l'autre. D'un côté, la prairie : l'herbe sèche, des fleurs blanches, un olivier, deux cyprès. De l'autre côté, le terrain s'arrête et tombe. Très loin en bas, une vallée dans la brume. La lumière est douce, basse et chaude.\n\nCette carte représente la Présence. Le mur est étroit, et l'homme ne peut avancer qu'un pas à la fois. Le Deux dit ce qu'on essaie de tenir en même temps. Lui ne transporte rien. Ni sac, ni bâton, les mains vides. Le vide à côté n'est pas là pour menacer. Il rend le pas réel. Tant que l'homme regarde où il pose le pied, il tient. S'il lève les yeux vers la vallée, il vacille. La présence tient dans le poids du corps sur la pierre, dans la plante du pied qui sent le sol.\n\nAujourd'hui, une seule demande ta présence, et tu la connais déjà. Mets ton téléphone de côté, ferme les fenêtres inutiles de ton ordinateur, et ne fais que ça. Le reste attend, il ne bougera pas. Ensuite, regarde. Tu es resté, tu as avancé, et tu peux passer à la suite."
+    "invitation": "Ton esprit est peut-être rempli : un message à répondre, une nouvelle à comprendre, un problème qui revient. Aujourd'hui, prends un moment pour écouter ce qui se passe en toi et autour de toi, sans commenter. En observant d'abord, tu vois les choses plus clairement.",
+    "comprendre": "Un étroit mur de pierre sèche suit la crête d'un plateau. Un homme marche dessus, vu de dos, pieds nus, un pied devant l'autre. D'un côté, la prairie : l'herbe sèche, des fleurs blanches, un olivier, deux cyprès. De l'autre côté, le terrain s'arrête et tombe. Très loin en bas, une vallée dans la brume. La lumière est douce, basse et chaude.\n\nCette carte représente la Présence. Le mur est étroit, et l'homme ne peut avancer qu'un pas à la fois. Le Deux dit ce qu'on essaie de tenir en même temps. Lui ne transporte rien. Ni sac, ni bâton, les mains vides. Le vide à côté n'est pas là pour menacer. Il rend le pas réel. Tant que l'homme regarde où il pose le pied, il tient. S'il lève les yeux vers la vallée, il vacille. La présence tient dans le poids du corps sur la pierre, dans la plante du pied qui sent le sol.\n\nAujourd'hui, une seule demande ta présence, et tu la connais déjà. Mets ton téléphone de côté, ferme les fenêtres inutiles de ton ordinateur, et ne fais que ça. Le reste attend, il ne bougera pas. Ensuite, regarde. Tu es resté, tu as avancé, et tu peux passer à la suite.",
+    "source_livre": "d'après Christophe André",
+    "source_idee": "§27.20"
   },
   "terre_3": {
     "nom": "Guidance",

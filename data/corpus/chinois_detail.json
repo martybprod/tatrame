@@ -36,7 +36,9 @@
       "amorce": "Reviens aux gestes simples que tu connais bien, et laisse le nouveau se montrer à son rythme. Tu peux t'appuyer sur ce qui te rassure avant de décider de la suite.",
       "en_bref": "Une journée qui déplace tes repères, pas ta direction.",
       "miroir": "Aujourd'hui, tes repères habituels bougent. Un plan ne se déroule plus comme prévu, une réponse attendue prend une autre direction, une ancienne certitude vacille. Tu cherches un nouvel équilibre, et ce déplacement peut faire émerger ce que tu n'avais pas encore remarqué.",
-      "geste": "Quand le sol bouge, reviens aux gestes que tu connais bien. Trois respirations lentes, les pieds bien au plancher, une petite chose à finir. L'équilibre revient, un pas à la fois."
+      "geste": "Quand le sol bouge sous tes pieds, reviens à ton souffle, qui change sans arrêt et reste toujours là. Prends trois respirations lentes, les pieds bien posés au sol, puis fais un petit pas. Tu retrouves ainsi ton équilibre.",
+      "source_livre": "d'après Christophe André",
+      "source_idee": "§27.6"
     },
     "choc_metal": {
       "amorce": "Dis clairement ce que tu veux exprimer, en quelques mots simples. Une phrase directe et respectueuse suffit souvent pour faire comprendre l'essentiel.",
@@ -48,7 +50,9 @@
       "amorce": "Choisis une seule chose à faire et concentre-toi dessus avant de passer à la suivante. Tu peux avancer sans tout mener de front.",
       "en_bref": "Une journée où tu veux en faire beaucoup, peut-être trop à la fois.",
       "miroir": "Aujourd'hui, tu peux vouloir avancer sur plusieurs choses en même temps, et le jour pousse dans un autre sens, et chaque chose peut sembler plus lente que prévu. Cette friction peut être frustrante, mais elle aide à choisir. Tu ne peux pas tout faire aujourd'hui, et bien choisir suffit.",
-      "geste": "Si tu veux tout faire, choisis une seule chose. Note-la sur papier, et donne-lui toute ta place aujourd'hui. Les autres peuvent attendre leur tour, sans que tu aies l'impression de les abandonner."
+      "geste": "Si tu as envie de tout faire, note d'abord ce qui est déjà en place et ce que tu as accompli. Voir ce qui existe calme l'impression de manquer, et l'essentiel du jour devient plus clair.",
+      "source_livre": "d'après Robert Emmons",
+      "source_idee": "§30.16"
     },
     "choc_eau": {
       "amorce": "Laisse-toi du temps pour t'adapter au lieu de tout remettre en place immédiatement. Tu as le droit de revoir tes priorités.",
@@ -102,7 +106,9 @@
       "amorce": "Remets un peu d'ordre dans ce qui s'accumule autour de toi, même si tu n'y consacres que quelques minutes. Un petit rangement suffit parfois à retrouver tes repères.",
       "en_bref": "Une journée où tout devient plus clair et plus facile à organiser.",
       "miroir": "Aujourd'hui, tu peux voir clair dans ce qui s'accumule : une liste qui se trie vite, une décision qui devient simple, de l'ordre remis là où c'était embrouillé. Ranger une chose à la fois allège la tête autant que les étagères.",
-      "geste": "Choisis une petite chose à remettre en ordre, un tiroir, une liste, un courriel resté en attente. Quelques minutes suffisent aujourd'hui. Tu peux constater tout de suite la différence que ça fait, dans ta tête autant que dans la pièce."
+      "geste": "Retire aujourd'hui une distraction de ton espace, comme le téléphone posé sur la table ou une application qui envoie des notifications. Remarque l'espace que ce changement libère. Supprimer une distraction demande moins d'effort que de lui résister toute la journée.",
+      "source_livre": "d'après Twyla Tharp",
+      "source_idee": "§7.9"
     },
     "trine_bois": {
       "amorce": "Remets en route une idée que tu avais laissée en attente, même en y consacrant quelques minutes. Tu peux commencer simplement, sans tout préparer d'avance.",
@@ -138,7 +144,9 @@
       "amorce": "Regarde ce que tu as déjà prévu avant d'accepter une nouvelle demande. Tu peux reporter certaines choses sans avoir à te sentir coupable.",
       "en_bref": "Trop de choses en même temps peuvent se cogner aujourd'hui.",
       "miroir": "Aujourd'hui, tes envies peuvent se marcher dessus : deux rendez-vous trop proches, plusieurs personnes qui demandent la même chose, l'impression de courir dans tous les sens. C'est la dispersion qui fatigue, plus que le travail lui-même. Choisir une direction à la fois rend la journée beaucoup plus simple.",
-      "geste": "Avant d'accepter une nouvelle demande, regarde ce que ta journée contient déjà. Tu peux reporter une chose sans te sentir coupable, elle t'attendra. Une chose à la fois, et la journée redevient respirable."
+      "geste": "Avant d'accepter une nouvelle demande, demande-toi ce qui motive ton oui, l'envie ou la peur de décevoir. Un oui donné par culpabilité pèse. Un oui donné avec envie nourrit la relation.",
+      "source_livre": "d'après Gary Chapman",
+      "source_idee": "§18.30"
     },
     "nuisance_eau": {
       "amorce": "Garde un rendez-vous ou une habitude comme point fixe dans ta journée, même si le reste change. Un peu de stabilité peut t'aider à mieux t'adapter.",
@@ -162,13 +170,17 @@
       "amorce": "Choisis une chose que tu aimerais faire soigneusement, à ta façon, du début à la fin. Tu peux viser la qualité sans exiger la perfection.",
       "en_bref": "Ton côté droit et précis ressort plus fort aujourd'hui.",
       "miroir": "Aujourd'hui, ton goût des choses bien faites se voit. Des mots dits nettement, un besoin de clarté qui guide tes échanges, peu de place pour les demi-mesures. C'est une partie réelle de toi, et les gens peuvent compter dessus. Ce côté-là est encore plus fort quand il vient avec de la douceur.",
-      "geste": "Choisis une chose à faire aujourd'hui à ta manière, c'est-à-dire bien, du début à la fin. Fais-la à ton rythme, sans te comparer. C'est comme ça que tu te reconnais."
+      "geste": "Fais aujourd'hui une chose à ta manière, du début à la fin, pour apprendre plutôt que pour te juger. Demande un vrai effort à la tâche, et traite-toi avec bienveillance en avançant.",
+      "source_livre": "d'après Carol Dweck",
+      "source_idee": "§19.23"
     },
     "identique_bois": {
       "amorce": "Note les premières idées qui te viennent, puis choisis celle que tu veux explorer en premier. Tu peux garder les autres pour plus tard sans perdre leur intérêt.",
       "en_bref": "Ton côté partant et plein d'idées ressort plus fort aujourd'hui.",
       "miroir": "Aujourd'hui, ton énergie de départ est plus forte que d'habitude. Ton envie de commencer peut se faire sentir dès le matin, tes idées peuvent arriver en grand nombre, et les gens peuvent suivre ton élan sans savoir pourquoi. Choisir où mettre cette énergie fait toute la différence.",
-      "geste": "Note tes trois premières idées du jour, même celles qui te semblent farfelues. Tu peux en choisir une seule à faire avancer aujourd'hui. Ton énergie fonctionne mieux quand elle a une direction."
+      "geste": "Note aujourd'hui toutes les petites idées qui te viennent, même les plus farfelues. Les grandes idées naissent rarement d'un coup, elles se développent souvent à partir de petites pistes. Puis fais avancer celle qui t'attire le plus.",
+      "source_livre": "d'après Twyla Tharp",
+      "source_idee": "§7.18"
     },
     "identique_eau": {
       "amorce": "Si tes émotions prennent beaucoup de place, accorde-toi un moment au calme ou rapproche-toi d'une personne qui te fait du bien. Tu as le droit de prendre soin de ta sensibilité.",

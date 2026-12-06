@@ -113,8 +113,10 @@
   "saturne_conjonction": {
    "amorce": "Prends le temps de revoir tes engagements et demande-toi lesquels comptent encore vraiment pour toi. Tu peux choisir de laisser tomber ceux qui ne te correspondent plus.",
    "miroir": "C'est une saison où tout demande sa preuve. Ce qui tenait par habitude est prié de justifier sa place, et plusieurs choses ne survivront pas à l'examen.",
-   "geste": "Choisis un engagement que tu tiens sans savoir pourquoi et pose-toi une seule question. Est-ce que je le reprendrais aujourd'hui, en connaissance de cause ? Pas besoin de trancher. La question travaille toute seule.",
-   "pensee_soir": "Qu'as-tu tenu aujourd'hui par habitude plutôt que par choix ? La question ne demande pas de réponse ce soir, juste d'être posée."
+   "geste": "Prends un engagement que tu tiens sans trop savoir pourquoi, puis demande-toi ce qui te pousse à le respecter. Un engagement porté par l'envie peut durer longtemps. Celui qui repose sur la honte ou la culpabilité finit par t'épuiser. Garde ton énergie pour les engagements que tu as vraiment envie de tenir.",
+   "pensee_soir": "Qu'as-tu tenu aujourd'hui par habitude plutôt que par choix ? La question ne demande pas de réponse ce soir, juste d'être posée.",
+   "source_livre": "d'après Sonja Lyubomirsky",
+   "source_idee": "§26.13"
   },
   "saturne_carre-opposition": {
    "amorce": "En ce moment, avance à ton rythme, sans te presser : ce qui se construit lentement est souvent ce qui tient le plus longtemps.",
@@ -125,8 +127,10 @@
   "saturne_sextile-trigone": {
    "amorce": "Prends un instant pour reconnaître tout ce que tu as construit avec le temps et les efforts. Même si les résultats ne sont pas spectaculaires, ce que tu as accompli est bien réel.",
    "miroir": "Ces temps-ci, le temps joue en ta faveur. Ce que tu construis est durable, et tu peux avancer sur des bases solides sans fournir trop d'efforts. Mais cela ne se voit pas forcément, et c'est justement pour ça que tu pourrais ne pas le remarquer.",
-   "geste": "Choisis une chose que tu veux voir exister dans deux ans, et donne-lui son premier quart d'heure aujourd'hui.",
-   "pensee_soir": "Ce petit quart d'heure donné aujourd'hui à quelque chose de durable ne paraît rien ce soir. C'est justement le signe qu'il compte."
+   "geste": "Pense à ce que tu aimerais avoir réalisé dans deux ans. Écris quelques lignes comme si c'était fait, puis donne quinze minutes à ce projet aujourd'hui. L'image te donne une direction, et ce premier effort la rend réelle.",
+   "pensee_soir": "Ce petit quart d'heure donné aujourd'hui à quelque chose de durable ne paraît rien ce soir. C'est justement le signe qu'il compte.",
+   "source_livre": "d'après Sonja Lyubomirsky",
+   "source_idee": "§26.20"
   },
   "uranus_conjonction": {
    "amorce": "Jour après jour, garde une petite place pour l'imprévu. Tu n'as pas besoin que tout se passe comme prévu pour qu'une journée te fasse du bien.",
@@ -302,7 +306,9 @@
    },
    "coeur": {
     "miroir": "Aujourd'hui, tu sens clairement que tu en fais un peu plus que ce qui te vient naturellement. Tu forces un peu ton tempo. Ce n'est pas un manque d'énergie : c'est simplement un décalage de rythme.",
-    "geste": "Fais une seule chose à ton vrai rythme aujourd'hui, même si l'urgence pousse à accélérer. Ce décalage se supporte ; il ne se corrige pas en forçant."
+    "geste": "Quand l'urgence te pousse à accélérer, arrête-toi deux minutes. Respire lentement et sens l'air entrer et sortir de tes poumons. Ton souffle calme d'abord ton corps, puis tes pensées. Tu retrouves ainsi ton propre rythme.",
+    "source_livre": "d'après Christophe André",
+    "source_idee": "§27.9"
    },
    "retrait": {
     "miroir": "La tension commence à se relâcher, et elle t'a appris quelque chose. En ce moment, tu te crispes parce que le rythme des choses ne correspond pas au tien.",
@@ -477,8 +483,10 @@
   "lune_conjonction_venus": {
    "amorce": "Choisis un petit plaisir avant midi, comme une boisson que tu aimes ou une musique qui te plaît. Tu as le droit d'en profiter simplement, sans te justifier.",
    "miroir": "Ce matin, ce qui te plaît prend toute la place. Un café, une couleur, une odeur te touchent plus fort que d'habitude. Tu confonds ça avec un signe, alors que c'est ton humeur qui grossit le plaisir.",
-   "geste": "Choisis un petit plaisir tout simple avant midi, sans le justifier. Un fruit, une chanson, un vêtement doux. Laisse l'humeur choisir à ta place, juste pour voir ce qu'elle retient.",
-   "pensee_soir": "Ce qui t'a plu aujourd'hui a peut-être semblé plus fort que d'habitude. Repense à ce qui venait vraiment de la chose, et ce qui venait de ton humeur."
+   "geste": "Offre-toi un petit plaisir avant midi : un fruit, une chanson ou un vêtement doux. Prends le temps de le savourer et profite de ce moment. Un plaisir vécu sans inquiétude laisse un souvenir agréable qui dure.",
+   "pensee_soir": "Ce qui t'a plu aujourd'hui a peut-être semblé plus fort que d'habitude. Repense à ce qui venait vraiment de la chose, et ce qui venait de ton humeur.",
+   "source_livre": "d'après Christophe André",
+   "source_idee": "§27.38"
   },
   "lune_carre-opposition_venus": {
    "amorce": "Évite de jeter ou de changer quelque chose que tu aimais jusqu'ici simplement parce que cela te plaît moins aujourd'hui. Tu peux attendre un peu avant de te décider.",
@@ -539,8 +547,10 @@
   "venus_carre-opposition_venus": {
    "amorce": "Décide quel plaisir compte le plus pour toi aujourd'hui et laisse les autres de côté, même à voix haute. Renoncer à quelque chose ne t'empêche pas d'en profiter pleinement.",
    "miroir": "Deux choses que tu aimes tirent aujourd'hui chacune de leur côté. Un plaisir et une économie, un lien et un autre, et tu sens qu'il va falloir laisser filer l'un pour garder l'autre.",
-   "geste": "Aujourd'hui, choisis un seul plaisir plutôt que d'essayer de tout faire en même temps. Renonce au reste à voix haute. Même si ça pince un peu. Ce choix te libère plus qu'il te prive.",
-   "pensee_soir": "Deux choses que tu aimes ont tiré chacune de son côté aujourd'hui. Laquelle as-tu fini par laisser filer, et est-ce que cela t'a vraiment manqué ?"
+   "geste": "Pense aux plaisirs qui occupent tes journées et regarde-les comme si tu les découvrais. Certains te font encore vraiment du bien : accorde-leur du temps aujourd'hui. D'autres font désormais partie de ta routine sans t'apporter grand-chose. Tu peux les laisser partir sans regret.",
+   "pensee_soir": "Deux choses que tu aimes ont tiré chacune de son côté aujourd'hui. Laquelle as-tu fini par laisser filer, et est-ce que cela t'a vraiment manqué ?",
+   "source_livre": "d'après Robert Emmons",
+   "source_idee": "§30.15"
   },
   "venus_sextile-trigone_venus": {
    "amorce": "Prévois un moment avec une personne que tu apprécies vraiment, sans organiser d'activité particulière ni attendre quelque chose en retour. La compagnie suffit parfois à rendre une journée agréable.",
@@ -639,8 +649,10 @@
   "venus_carre-opposition_mars": {
    "amorce": "Pour la prochaine heure, décide si tu veux avancer sur ce qui compte pour toi ou privilégier quelqu'un d'autre. Tu peux faire un choix et sortir de l'entre-deux.",
    "miroir": "Vouloir plaire et vouloir foncer tirent chacun de leur côté aujourd'hui. Tu hésites entre y aller franchement et ménager quelqu'un que tu aimes bien voir content.",
-   "geste": "Choisis un seul camp pour une heure. Soit tu avances pour toi sans t'excuser, soit tu mets l'autre en premier. Arrête juste de trancher entre les deux à chaque minute.",
-   "pensee_soir": "Tu as hésité aujourd'hui entre foncer franchement et ménager quelqu'un. Lequel des deux a fini par gagner, et est-ce que tu le regrettes ?"
+   "geste": "Pendant une heure, décide ce qui passe en premier : faire quelque chose pour toi ou faire plaisir à l'autre. Puis vis cette heure pleinement. Donner jusqu'à l'épuisement ne nourrit ni l'autre ni toi. Hésiter sans cesse entre les deux finit aussi par te fatiguer.",
+   "pensee_soir": "Tu as hésité aujourd'hui entre foncer franchement et ménager quelqu'un. Lequel des deux a fini par gagner, et est-ce que tu le regrettes ?",
+   "source_livre": "d'après Sonja Lyubomirsky",
+   "source_idee": "§26.31"
   },
   "venus_sextile-trigone_mars": {
    "amorce": "Donne ta touche personnelle à une initiative qui te tient à cœur et passe à l'action à ta manière. Tu peux avancer sans reprendre le style de quelqu'un d'autre.",
@@ -651,8 +663,10 @@
   "soleil_conjonction_mars": {
    "amorce": "Prends la parole là où tu te fondais dans le décor, et dis ce que tu veux sans minimiser ton avis. Une fois suffit : occupe l'espace en entier.",
    "miroir": "Ce que tu affirmes aujourd'hui se voit, et se voit fort. Ton envie d'exister par l'action prend toute la place, difficile de passer inaperçu dans ce que tu entreprends.",
-   "geste": "Prends la parole ou la place que tu évites d'habitude. Une seule fois, dans une seule situation, mais fais-le en pleine lumière plutôt qu'à moitié caché.",
-   "pensee_soir": "Ton envie d'exister par l'action a pris toute la place aujourd'hui, difficile à ignorer. Repense à ce qu'elle a vraiment affirmé de toi."
+   "geste": "Aujourd'hui, prends la parole ou occupe une place que tu laisses habituellement aux autres. Fais-le ouvertement, sans te cacher. La peur du jugement est normale quand on ose se montrer. Elle commence à diminuer quand tu la reconnais et que tu la nommes.",
+   "pensee_soir": "Ton envie d'exister par l'action a pris toute la place aujourd'hui, difficile à ignorer. Repense à ce qu'elle a vraiment affirmé de toi.",
+   "source_livre": "d'après Twyla Tharp",
+   "source_idee": "§7.7"
   },
   "soleil_carre-opposition_mars": {
    "amorce": "Fais le premier geste pour toi, même si personne ne le remarque ou ne t'encourage. Tu peux avancer sans attendre que les autres approuvent ton choix.",
@@ -675,8 +689,10 @@
   "mars_carre-opposition_mars": {
    "amorce": "Arrête-toi une minute et regarde dans quelle direction tu veux vraiment avancer avant de repartir. Tu peux laisser retomber la précipitation sans renoncer à ton élan.",
    "miroir": "Deux envies de foncer se télescopent aujourd'hui : celle de maintenant, et une autre plus ancienne. Comme si tu voulais aller dans deux sens à la fois.",
-   "geste": "Arrête-toi une minute avant de trancher entre les deux envies qui se disputent en toi. Choisis une seule direction pour la journée, et laisse l'autre attendre demain sans culpabiliser.",
-   "pensee_soir": "Deux envies de foncer se sont télescopées aujourd'hui, l'une nouvelle, l'une plus ancienne. Laquelle des deux avait vraiment raison de pousser ?"
+   "geste": "Les deux envies qui se disputent en toi sont apparues sans que tu les choisisses. Ce qui dépend de toi, c'est la façon d'y répondre. Aujourd'hui, donne de la place à celle que tu peux vivre pleinement. L'autre pourra revenir demain, sans que tu aies à culpabiliser.",
+   "pensee_soir": "Deux envies de foncer se sont télescopées aujourd'hui, l'une nouvelle, l'une plus ancienne. Laquelle des deux avait vraiment raison de pousser ?",
+   "source_livre": "d'après Kristin Neff",
+   "source_idee": "§25.45"
   },
   "mars_sextile-trigone_mars": {
    "amorce": "Reprends ce projet qui compte pour toi depuis longtemps et consacre-lui un moment concret. Tu peux retrouver ton élan en revenant à ce qui te motive vraiment.",
@@ -721,8 +737,10 @@
   "mercure_carre-opposition_mercure": {
    "amorce": "Choisis l'idée que tu veux exprimer en priorité et garde les autres pour plus tard. Tu peux te faire comprendre sans essayer de tout dire dans la même conversation.",
    "miroir": "Tes pensées partent dans deux sens à la fois aujourd'hui, et choisir laquelle dire en premier demande plus d'effort que d'habitude. Ce n'est pas le sujet qui coince, c'est le tri.",
-   "geste": "Choisis une seule idée à exprimer aujourd'hui et laisse les autres de côté pour l'instant. Répète-la une fois dans ta tête avant de la dire, ça évitera qu'elle se perde en chemin.",
-   "pensee_soir": "Aujourd'hui, tes pensées sont parties dans deux directions, et choisir laquelle exprimer en premier t'a demandé un effort. Repense à ce que ce tri t'a permis de comprendre."
+   "geste": "Avant de parler, résume en une phrase ce que tu veux vraiment transmettre : prévenir, rassurer ou demander quelque chose. Répète cette phrase dans ta tête. Quand tes idées partent dans tous les sens, cette intention te ramène à l'essentiel.",
+   "pensee_soir": "Aujourd'hui, tes pensées sont parties dans deux directions, et choisir laquelle exprimer en premier t'a demandé un effort. Repense à ce que ce tri t'a permis de comprendre.",
+   "source_livre": "d'après Twyla Tharp",
+   "source_idee": "§7.26"
   },
   "mercure_sextile-trigone_mercure": {
    "amorce": "Choisis l'explication ou le texte que tu n'arrives pas à finir, et avance-y jusqu'au bout aujourd'hui. Tu peux te concentrer sur la suite plutôt que de tout recommencer.",
@@ -739,8 +757,10 @@
   "venus_carre-opposition_mercure": {
    "amorce": "Dis ce que tu penses en une phrase simple, sans multiplier les précautions pour ménager tout le monde. Tu peux être attentionné sans rendre ton message difficile à comprendre.",
    "miroir": "Tu enrobes ce que tu dis plus que nécessaire aujourd'hui, et le message finit par se perdre dans les précautions. Vouloir ménager l'autre prend le pas sur vouloir être compris clairement.",
-   "geste": "Formule une fois aujourd'hui la version simple de ce que tu penses, sans l'adoucir avant de la sortir. Une seule phrase, sans les trois précautions qui l'accompagnent d'habitude.",
-   "pensee_soir": "Tu as peut-être enrobé un message aujourd'hui au point qu'il s'est perdu dans les précautions. Repense à ce que tu voulais vraiment dire, sans l'emballage."
+   "geste": "Aujourd'hui, exprime simplement ce que tu penses, sans multiplier les précautions. Dans une relation solide, une différence d'opinion peut devenir une vraie conversation plutôt qu'un affrontement. Parler franchement peut même renforcer la confiance entre vous.",
+   "pensee_soir": "Tu as peut-être enrobé un message aujourd'hui au point qu'il s'est perdu dans les précautions. Repense à ce que tu voulais vraiment dire, sans l'emballage.",
+   "source_livre": "d'après Gary Chapman",
+   "source_idee": "§18.38"
   },
   "venus_sextile-trigone_mercure": {
    "amorce": "Aborde le sujet délicat que tu repousses depuis quelque temps, en choisissant des mots simples et un ton calme. Une conversation honnête peut rester douce sans éviter l'essentiel.",
@@ -793,8 +813,10 @@
   "lune_carre-opposition_saturne": {
    "amorce": "Allège un peu une obligation prévue aujourd'hui, sans tout abandonner ni rompre un engagement important. Tu peux ajuster tes attentes tout en respectant ce qui compte pour toi.",
    "miroir": "Ce que tu ressens ce matin refuse la règle que tu t'imposes d'habitude. L'envie de tout lâcher se cogne contre l'horaire, le rôle, la chose promise, et ça grince un peu plus que d'habitude.",
-   "geste": "Choisis une seule obligation du jour et allège-la d'un cran, sans l'annuler complètement. Un rendez-vous raccourci, une tâche remise à demain matin. La limite tient encore si tu la desserres un peu.",
-   "pensee_soir": "L'envie de tout lâcher s'est cognée aujourd'hui contre un horaire ou une promesse tenue. Repense à ce que ce grincement disait vraiment."
+   "geste": "Allège aujourd'hui une obligation sans l'annuler : raccourcis un rendez-vous ou reporte une tâche à demain matin. Ta valeur ne dépend pas de ta quantité de travail. Te le rappeler t'aide à relâcher la pression sans craindre que tout s'écroule.",
+   "pensee_soir": "L'envie de tout lâcher s'est cognée aujourd'hui contre un horaire ou une promesse tenue. Repense à ce que ce grincement disait vraiment.",
+   "source_livre": "d'après Robert Emmons",
+   "source_idee": "§30.55"
   },
   "lune_sextile-trigone_saturne": {
    "amorce": "Consacre un moment à cette tâche qui demande surtout de la régularité et de la patience. Avancer tranquillement, c'est déjà beaucoup.",
@@ -883,8 +905,10 @@
   "lune_carre-opposition_jupiter": {
    "amorce": "Reviens à ce qui compte vraiment pour toi et concentre ton attention là-dessus, plutôt que sur tout ce que tu espères accomplir. Le doute n'a pas le dernier mot.",
    "miroir": "Aujourd'hui, un doute peut apparaître justement là où tu aimerais voir grand. Tu ressens l'écart entre ce que tu espères et ce que tu ressens, sans que cela soit forcément grave.",
-   "geste": "Choisis une seule chose à laquelle tu tiens vraiment aujourd'hui, et laisse le reste de côté. Ta confiance n'a pas besoin de convaincre l'humeur, juste de tenir un point.",
-   "pensee_soir": "Un doute a traîné aujourd'hui pile là où tu voulais voir grand. Repense à ce que cet écart entre l'espoir et le ressenti a dit de vrai."
+   "geste": "Aujourd'hui, reste fidèle à ce qui compte vraiment pour toi, même si ton humeur te fait douter. La confiance fondée sur tes efforts résiste mieux aux journées difficiles. Celle qui dépend seulement de ton humeur peut disparaître au premier obstacle.",
+   "pensee_soir": "Un doute a traîné aujourd'hui pile là où tu voulais voir grand. Repense à ce que cet écart entre l'espoir et le ressenti a dit de vrai.",
+   "source_livre": "d'après Carol Dweck",
+   "source_idee": "§19.20"
   },
   "lune_sextile-trigone_jupiter": {
    "amorce": "Propose cette idée un peu ambitieuse que tu gardes en tête depuis quelque temps. Même une première discussion suffit pour lui donner une vraie place.",
@@ -901,8 +925,10 @@
   "mercure_carre-opposition_jupiter": {
    "amorce": "Explique ton idée à une personne de confiance, avec des mots simples et sans chercher à tout justifier. Tu peux commencer petit, même si ta vision est grande.",
    "miroir": "Tu cherches les mots pour dire une vision qui te dépasse un peu, et ils résistent. Ce que tu penses grand se cogne contre ce que tu sais dire vraiment.",
-   "geste": "Parle de ton idée à une seule personne, en petit, sans l'habiller. Tu verras vite ce qui tient debout et ce qui n'était que de l'enthousiasme parlé trop vite.",
-   "pensee_soir": "Tu as cherché les mots pour dire une vision qui te dépassait un peu aujourd'hui. Repense à ce qui a résisté — peut-être que ce n'était pas encore le moment de le dire."
+   "geste": "Parle simplement de ton idée à une personne de confiance. Demande-lui de revenir vers toi la semaine prochaine pour savoir où tu en es. Le fait que quelqu'un suive ton projet peut t'aider davantage qu'un plan parfait.",
+   "pensee_soir": "Tu as cherché les mots pour dire une vision qui te dépassait un peu aujourd'hui. Repense à ce qui a résisté — peut-être que ce n'était pas encore le moment de le dire.",
+   "source_livre": "d'après Sonja Lyubomirsky",
+   "source_idee": "§26.63"
   },
   "mercure_sextile-trigone_jupiter": {
    "amorce": "Explique ton projet à quelqu'un qui ne connaît pas le sujet, comme tu le raconterais à un ami. Tu peux trouver les mots justes en parlant simplement.",
@@ -949,8 +975,10 @@
   "mars_conjonction_jupiter": {
    "amorce": "Choisis une première étape concrète pour faire avancer ton grand projet avant de penser à la suite. Un seul pas suffit pour commencer.",
    "miroir": "L'élan du jour fonce droit sur ta plus grande idée. Ça pousse fort, au point que la vitesse peut dépasser ce que la situation permet vraiment.",
-   "geste": "Avance sur ton projet, mais fixe un seul pas avant de foncer sur le reste. L'élan est réel aujourd'hui, il n'a juste pas besoin de tout prendre d'un coup.",
-   "pensee_soir": "L'élan du jour a foncé droit sur ta plus grande idée aujourd'hui, peut-être plus vite que la situation ne le permettait. Repense à ce qui a suivi."
+   "geste": "Écris ton plan en trois lignes, puis lance-toi. Ce plan léger te donne une direction pour commencer, comme un échafaudage soutient une construction avant de disparaître. Une fois ton élan lancé, tu peux avancer et t'adapter plus librement.",
+   "pensee_soir": "L'élan du jour a foncé droit sur ta plus grande idée aujourd'hui, peut-être plus vite que la situation ne le permettait. Repense à ce qui a suivi.",
+   "source_livre": "d'après Twyla Tharp",
+   "source_idee": "§7.23"
   },
   "mars_carre-opposition_jupiter": {
    "amorce": "Réduis ton grand objectif à une action simple que tu peux mener dès maintenant, sans chercher à tout accélérer. Chaque étape a sa valeur, même la plus modeste.",
@@ -1163,8 +1191,10 @@
   "venus_conjonction_mc": {
    "amorce": "Prends le temps de regarder une chose que tu as accomplie sans en réduire aussitôt l'importance. Tu peux reconnaître tes efforts sans avoir à te justifier.",
    "miroir": "Tu prends un plaisir inhabituel à penser à ce que tu montres de toi au monde : ton travail, ta réputation, la trace que tu laisses derrière toi. Ça te fait sourire, sans raison précise.",
-   "geste": "Choisis une chose que tu as accomplie professionnellement et regarde-la vraiment, sans la minimiser tout de suite. Laisse-toi aimer ce que tu construis, même deux minutes, avant de viser autre chose.",
-   "pensee_soir": "Tu as pris un plaisir inhabituel aujourd'hui à penser à ce que tu montres de toi au monde. Repense à ce sourire sans raison précise, il en avait peut-être une."
+   "geste": "Prends deux minutes pour regarder en détail une chose que tu as accomplie dans ton travail. Reconnais ce que tu as fait, sans en réduire la valeur. Avec l'habitude, on finit parfois par ne plus voir tout ce qu'on a construit.",
+   "pensee_soir": "Tu as pris un plaisir inhabituel aujourd'hui à penser à ce que tu montres de toi au monde. Repense à ce sourire sans raison précise, il en avait peut-être une.",
+   "source_livre": "d'après Sonja Lyubomirsky",
+   "source_idee": "§26.8"
   },
   "venus_carre-opposition_mc": {
    "amorce": "Éloigne-toi des réseaux et des conversations où tu compares ton parcours à celui des autres pendant une heure. Tu peux revenir à tes propres projets sans mesurer ta valeur à celle des autres.",
@@ -1192,7 +1222,9 @@
    },
    "coeur": {
     "miroir": "Aujourd'hui, la tension est nette. Ton ambition tire d'un côté, l'image que tu dois incarner de l'autre. Tu te sens exposé sur une scène que tu n'as pas tout à fait choisie.",
-    "geste": "Choisis une seule tâche visible et mène-la à ton rythme, sans te presser pour l'audience. Ta direction reste la tienne même à demi-visible."
+    "geste": "Aujourd'hui, mène une tâche visible à ton propre rythme, sans te presser pour impressionner les autres. La course pour attirer les regards n'a pas de ligne d'arrivée. En respectant ton rythme, tu avances vers quelque chose qui compte vraiment pour toi.",
+    "source_livre": "d'après Kristin Neff",
+    "source_idee": "§25.27"
    },
    "retrait": {
     "miroir": "La pression redescend, mais elle a clarifié une chose. L'une de tes ambitions tenait vraiment à toi, l'autre au rôle qu'on t'a collé dessus.",
@@ -1233,8 +1265,10 @@
   "lune_carre-opposition_uranus": {
    "amorce": "Retire une seule chose de ta liste, celle qui compte le moins aujourd'hui, plutôt que de vouloir tout annuler. Tu peux alléger ta journée sans tout bouleverser.",
    "miroir": "Ton humeur du jour ne colle pas avec ce que ta journée exige de toi. Ça te donne une envie sourde de tout annuler d'un coup, rendez-vous compris.",
-   "geste": "Annule une seule chose, la moins importante de ta liste. Pas toute la journée, juste une case. Ton besoin de liberté a parfois seulement besoin d'une porte de sortie, pas de la sortie complète.",
-   "pensee_soir": "Une envie sourde d'annuler la journée est montée aujourd'hui, portée par un décalage entre l'humeur et ce qu'elle exigeait. Repense à ce que tu as fini par faire de cette envie."
+   "geste": "Quand l'envie de tout annuler monte, arrête-toi et respire calmement. Regarde ce qui te pèse et prends le temps de comprendre ta réaction. Le souffle t'offre un moment de calme pour examiner la situation. Si l'envie reste présente, libère une case de ta journée.",
+   "pensee_soir": "Une envie sourde d'annuler la journée est montée aujourd'hui, portée par un décalage entre l'humeur et ce qu'elle exigeait. Repense à ce que tu as fini par faire de cette envie.",
+   "source_livre": "d'après Christophe André",
+   "source_idee": "§27.52"
   },
   "lune_sextile-trigone_uranus": {
    "amorce": "Laisse une idée imprévue modifier ton programme pendant une heure, sans chercher immédiatement une autre solution. Tu peux accueillir un changement sans tout reprendre en main.",
@@ -1251,8 +1285,10 @@
   "mercure_carre-opposition_uranus": {
    "amorce": "Explique en une phrase ce qui rend ta façon de penser différente, sans chercher à convaincre à tout prix. Tu peux affirmer ton point de vue sans te justifier longuement.",
    "miroir": "Quelqu'un remet en question ta façon de penser autrement, et ça te hérisse plus que d'habitude. L'envie de défendre ton originalité prend toute la place dans la conversation.",
-   "geste": "Dans cette discussion, dis une seule phrase qui explique pourquoi tu penses différemment, sans te justifier davantage. Une fois suffit. Tu n'as pas à convaincre tout le monde aujourd'hui.",
-   "pensee_soir": "Quelqu'un a remis en question ta façon de penser autrement aujourd'hui, et ça t'a hérissé. Repense à ce que tu défendais vraiment, au-delà de l'agacement."
+   "geste": "Dans cette discussion, explique calmement pourquoi tu as un avis différent. Présente ton point de vue sans chercher à te justifier davantage. Une voix différente aide le groupe à penser plus largement. Une décision qui tient compte des désaccords est souvent plus solide.",
+   "pensee_soir": "Quelqu'un a remis en question ta façon de penser autrement aujourd'hui, et ça t'a hérissé. Repense à ce que tu défendais vraiment, au-delà de l'agacement.",
+   "source_livre": "d'après Carol Dweck",
+   "source_idee": "§19.40"
   },
   "mercure_sextile-trigone_uranus": {
    "amorce": "Partage ton idée avec la personne qui sait t'écouter, même si tu ne sais pas encore exactement comment l'expliquer. Tu peux commencer par dire ce qui te vient naturellement.",
@@ -1281,8 +1317,10 @@
   "soleil_conjonction_uranus": {
    "amorce": "Laisse apparaître ce qui te rend unique, dans tes idées, ton style ou tes choix, sans le rendre plus conventionnel. Ta singularité mérite sa place.",
    "miroir": "On te remarque précisément pour ce qui ne ressemble à personne d'autre chez toi. Ton besoin d'être libre attire l'attention plutôt que de te faire passer pour bizarre.",
-   "geste": "Montre, dans une seule situation aujourd'hui, la version la plus originale de toi-même, sans l'adoucir. Un vêtement, une opinion, une façon de faire. Laisse-la être vue telle quelle, une fois.",
-   "pensee_soir": "On t'a remarqué aujourd'hui précisément pour ce qui ne ressemble à personne d'autre chez toi. Repense à ce que ça fait d'être vu pour ta différence, pas malgré elle."
+   "geste": "Aujourd'hui, montre ta façon personnelle de faire ou de voir les choses : par un vêtement, une opinion ou une méthode. Présente-la telle qu'elle est, sans chercher à la rendre plus acceptable. Ce qui te distingue des autres peut devenir une vraie force.",
+   "pensee_soir": "On t'a remarqué aujourd'hui précisément pour ce qui ne ressemble à personne d'autre chez toi. Repense à ce que ça fait d'être vu pour ta différence, pas malgré elle.",
+   "source_livre": "d'après Twyla Tharp",
+   "source_idee": "§7.10"
   },
   "soleil_carre-opposition_uranus": {
    "amorce": "Choisis toi-même un détail de ta journée, sans demander l'avis ni l'autorisation de qui que ce soit. Tu peux préserver ton autonomie dans les petites choses.",
@@ -1389,8 +1427,10 @@
   "mars_conjonction_neptune": {
    "amorce": "Choisis une action précise qui rapproche ta journée de ce qui compte profondément pour toi. Une direction simple vaut mieux que de t'éparpiller dans tous les sens.",
    "miroir": "Tu veux agir aujourd'hui pour quelque chose qui reste flou dans ta tête. L'énergie part un peu dans toutes les directions à la fois. L'élan est réel ; la cible, beaucoup moins.",
-   "geste": "Avant de te lancer, choisis une seule direction concrète qui sert ton idéal, même toute petite. Mieux vaut un pas net vers le flou qu'une agitation qui part partout.",
-   "pensee_soir": "Tu as voulu agir aujourd'hui pour quelque chose de flou dans ta tête. L'énergie est partie un peu dans toutes les directions. Repense à ce vers quoi elle cherchait vraiment à aller."
+   "geste": "Avant d'agir, écris ce qui t'enthousiasme vraiment dans ton projet. Garde cette note sous les yeux pendant que tu avances. Ton enthousiasme te montre ce qui compte pour toi. Fais un pas concret dans cette direction : il t'aidera davantage que de t'agiter dans tous les sens.",
+   "pensee_soir": "Tu as voulu agir aujourd'hui pour quelque chose de flou dans ta tête. L'énergie est partie un peu dans toutes les directions. Repense à ce vers quoi elle cherchait vraiment à aller.",
+   "source_livre": "d'après Twyla Tharp",
+   "source_idee": "§7.16"
   },
   "mars_carre-opposition_neptune": {
    "amorce": "Identifie ce qui te fait hésiter, même si cette peur reste difficile à expliquer, puis avance prudemment. Tu peux agir sans avoir dissipé tous tes doutes.",
@@ -1431,8 +1471,10 @@
   "mercure_carre-opposition_pluton": {
    "amorce": "Partage une phrase sincère sur ce qui compte vraiment pour toi, à l'oral ou par écrit. Tu peux dire l'essentiel sans avoir à tout dévoiler.",
    "miroir": "Tu voudrais dire une chose importante, mais les mots se coincent. C'est comme si les nommer donnait trop de pouvoir à ce qu'ils décrivent. Ce blocage en dit plus long que le silence.",
-   "geste": "Partage une seule phrase honnête avec quelqu'un aujourd'hui, dite ou écrite, même courte. Laisse le reste attendre un jour où les mots viendront mieux. Tout ne doit pas sortir d'un coup.",
-   "pensee_soir": "Les mots pour dire une chose importante se sont coincés aujourd'hui. C'est comme si les nommer donnait trop de pouvoir à ce qu'ils décrivent. Repense à ce que ce silence a dit, malgré tout."
+   "geste": "Reconnais d'abord, pour toi-même, ce qui est difficile à dire. Trouve des mots simples pour le nommer. Puis partage une phrase honnête avec une personne de confiance, à voix haute ou par écrit. Mettre des mots sur ce qui est difficile rend la parole plus vraie et peut t'apaiser.",
+   "pensee_soir": "Les mots pour dire une chose importante se sont coincés aujourd'hui. C'est comme si les nommer donnait trop de pouvoir à ce qu'ils décrivent. Repense à ce que ce silence a dit, malgré tout.",
+   "source_livre": "d'après Christophe André",
+   "source_idee": "§27.28"
   },
   "mercure_sextile-trigone_pluton": {
    "amorce": "Envoie le message ou passe le coup de fil que tu repousses depuis un moment. Quelques mots suffisent pour ouvrir une conversation importante.",
@@ -1485,8 +1527,10 @@
   "mars_carre-opposition_pluton": {
    "amorce": "Concentre tes efforts sur un seul changement que tu peux faire avancer aujourd'hui, plutôt que de vouloir tout régler en même temps. Tu peux choisir tes priorités sans entrer dans un bras de fer.",
    "miroir": "Tu as envie de forcer un changement aujourd'hui, et quelque chose en face résiste juste autant, une personne, une règle, une habitude. Le bras de fer te tente, plus qu'il ne t'aide vraiment.",
-   "geste": "Avant d'insister, choisis ton terrain. Une seule chose à pousser aujourd'hui, pas dix. Le reste peut attendre demain, et ça t'évite une bataille que tu n'as pas besoin de gagner.",
-   "pensee_soir": "Un bras de fer t'a tenté aujourd'hui plus qu'il n'était utile. Repense à ce que la résistance en face essayait vraiment de protéger."
+   "geste": "Avant d'insister, laisse ta colère redescendre naturellement. Donne-lui le temps de s'apaiser sans l'alimenter ni chercher à la repousser. Une émotion monte, atteint un sommet, puis diminue. Attendre ce moment plus calme t'aide à agir avec moins de risques de regretter ta réaction.",
+   "pensee_soir": "Un bras de fer t'a tenté aujourd'hui plus qu'il n'était utile. Repense à ce que la résistance en face essayait vraiment de protéger.",
+   "source_livre": "d'après Kristin Neff",
+   "source_idee": "§25.44"
   },
   "mars_sextile-trigone_pluton": {
    "amorce": "Attaque-toi à cette chose que tu repousses depuis longtemps, qu'il s'agisse d'un tri, d'une décision ou d'une conversation. Un geste concret suffit pour amorcer le changement.",
