@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "retourne",
     "texte": "Tu réfléchis tellement à toutes les possibilités que tu finis par ne plus rien choisir. Tu as peur de faire le mauvais choix et de regretter d'avoir laissé passer une autre occasion.\n\nÀ l'inverse, tu peux aussi prendre une décision trop rapidement, sous la pression, et abandonner toutes les autres possibilités.\n\nDans les deux cas, tu te mets trop de pression. Tu crois qu'il existe une seule bonne direction et que tu dois absolument la trouver.\n\nMais tu n'es pas obligé de décider de tout maintenant.",
-    "issue": "Au lieu de choisir immédiatement un seul projet, essaie plusieurs petites choses.\n\nTu peux commencer trois projets modestes, faire quelques essais ou explorer différentes idées. Tu verras ensuite lesquelles te donnent envie de continuer.\n\nTu n'as pas besoin de tout décider avant de commencer. L'expérience t'aidera à faire ton choix."
+    "issue": "Aujourd'hui, sème large.\n\nSuis deux ou trois petites pistes qui t'intéressent, juste pour voir. Fais un premier essai ici, engage une conversation là, note des idées ailleurs. Le vent du champ de pissenlits emporte des centaines de graines, et chacune garde sa chance.\n\nTu choisiras ton terrain quand l'une de ces pistes t'attirera plus que les autres."
   },
   "questions": [
     "Quelles possibilités s'offrent à toi en ce moment ?",
@@ -52,5 +52,7 @@
     "eloigne": "Tu commences à sortir d'une période où tu envisageais beaucoup de possibilités sans parvenir à choisir. Tu gardais toutes tes options ouvertes, en espérant voir apparaître la meilleure direction. Tu apprends maintenant à accepter de commencer quelque chose sans savoir exactement où cela te mènera.",
     "image_soi": "Tu as l'impression que tu devrais absolument savoir ce que tu veux et être capable de prendre une décision claire. Tu penses qu'une personne sérieuse doit choisir une direction et s'y tenir. Du coup, tu te juges parce que tu hésites, au lieu de reconnaître toutes les possibilités que tu as le courage d'explorer.",
     "entourage": "Ton entourage te connaît pour tes nombreuses idées et tes projets. On te taquine parfois parce que tu commences beaucoup de choses sans toujours les terminer. Les autres apprécient ton enthousiasme, mais ils ne te prennent pas forcément au sérieux lorsqu'il s'agit de concrétiser tes envies. À force d'être considérée comme quelqu'un qui a toujours mille projets, tu peux avoir du mal à montrer que tu es aussi capable de faire un choix et de t'y tenir."
-  }
+  },
+  "source_livre": "Gilbert ; Rubin",
+  "source_idee": "§2.35, §6.15"
 }

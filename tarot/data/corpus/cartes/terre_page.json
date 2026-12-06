@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "differe",
     "texte": "Tu repousses le premier pas en préparant sans cesse ton expédition. Tu cherches la lampe idéale, le moment le plus sûr ou une raison supplémentaire de commencer. Pourtant, le passage est toujours là. Une partie de toi voudrait simplement aller voir, tandis qu'une autre réclame des garanties que l'inconnu ne pourra jamais offrir. Alors, la roche attend et la lumière baisse lentement sur le sentier. À force de rester devant l'entrée, tu finis par t'habituer à ne pas franchir le seuil.",
-    "issue": "Accorde-toi aujourd'hui une minute pour essayer. Regarde à l'intérieur et avance d'un seul pas. Tu pourras ressortir immédiatement si tu le souhaites : rien ne t'oblige à continuer. Ce premier mouvement est souvent moins difficile que toute la liste des préparatifs qui le précède."
+    "issue": "Regarde aujourd'hui ce qui t'intimide avec des yeux neufs, comme si tu le découvrais pour la première fois.\n\nObserve sa matière, ses détails et ce qui t'attire.\n\nLa découverte prend le relais des préparatifs, et le premier pas devient une visite."
   },
   "questions": [
     "Qu'est-ce que tu aimerais aller voir, sans garantie de résultat ?",
@@ -52,5 +52,7 @@
     "eloigne": "Tu commences à abandonner l'habitude de tout préparer avant d'oser découvrir quelque chose de nouveau. Jusqu'ici, tu pouvais passer beaucoup de temps à vérifier le matériel, les conditions et les éventuels problèmes avant de te lancer. Cette préparation te donnait un sentiment de sécurité, mais elle pouvait aussi retarder tes expériences. Tu apprends maintenant à accepter une part d'inconnu et à découvrir les choses directement, en avançant étape par étape.",
     "image_soi": "Tu te vois comme une personne prudente qui préfère vérifier tous les détails avant de prendre un risque. Tu as parfois l'impression que partir sans être parfaitement préparée serait irresponsable. Tu continues donc à chercher des informations et à vérifier les conditions, même lorsque tu pourrais déjà commencer. Cette prudence te rassure, mais elle peut aussi t'empêcher de vivre les expériences que tu souhaites découvrir.",
     "entourage": "Les autres te considèrent comme une personne réfléchie et prudente. Ils apprécient ton attention aux détails et viennent facilement te demander conseil avant de prendre une décision. Ils savent que tu préfères bien préparer les choses plutôt que de te lancer à l'aveugle. Cependant, cette réputation peut parfois t'enfermer dans un rôle de conseillère ou d'organisatrice, alors que tu aimerais peut-être simplement participer à l'aventure sans avoir à tout prévoir."
-  }
+  },
+  "source_livre": "André",
+  "source_idee": "§27.41"
 }

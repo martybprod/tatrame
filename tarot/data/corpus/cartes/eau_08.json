@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "retourne",
     "texte": "Le geste prend le sens inverse. Au lieu de laisser partir, tu t'accroches. Ce que tu devrais rendre reste dans ta main fermée, non plus parce que tu y tiens vraiment, mais parce que tu as pris l'habitude de le garder. Tu regardes l'eau sans croire que quelque chose pourra revenir. Tu es convaincu qu'une fois cette chose partie, rien ne pourra prendre sa place.",
-    "issue": "Commence par un petit geste. Ouvre la main pendant une minute en pensant à une seule chose que tu pourrais laisser partir. Observe ce qui se passe. Même un changement minime peut t'aider à retrouver confiance dans ce mouvement."
+    "issue": "Ton corps sait faire le premier pas.\n\nLaisse tes épaules tomber et ouvre ta main à plat, comme une main tendue au-dessus de l'eau. Souffle lentement en pensant à ce que tu acceptes de laisser partir.\n\nUne main ouverte laisse passer ce qui doit passer."
   },
   "questions": [
     "Qu'est-ce que tu continues de retenir, et qu'est-ce qui te retient en retour ?",
@@ -51,5 +51,7 @@
     "eloigne": "Tu commences à accepter de te séparer de certaines choses que tu conservais depuis longtemps. Tu avais tendance à garder des objets, des souvenirs ou des situations, même lorsqu'ils ne t'apportaient plus rien, parce que tu avais peur de regretter leur perte ou d'en avoir besoin plus tard. Aujourd'hui, tu comprends que tu peux laisser partir certaines choses sans forcément perdre quelque chose d'important. Tu as déjà commencé à faire ce choix et tu découvres que tu peux avancer sans tout conserver.",
     "image_soi": "Tu as tendance à penser que tu dois protéger et conserver tout ce qui compte pour toi. Tu associes le fait de garder les choses à une preuve d'amour, de fidélité ou d'attachement. À l'inverse, laisser partir quelque chose peut te donner l'impression de ne pas y tenir suffisamment. Tu as donc du mal à te séparer des objets, des souvenirs ou même de certaines relations. Tu préfères garder le contrôle et surveiller ce que tu risques de perdre, plutôt que d'accepter que certaines choses puissent simplement suivre leur chemin.",
     "entourage": "Ton entourage te considère comme une personne fiable, à qui l'on peut confier des objets, des responsabilités ou des secrets. Les autres savent que tu prends soin de ce qu'on te confie et que tu n'oublies pas facilement les choses. Cette confiance est précieuse, mais elle peut aussi t'enfermer dans le rôle de celle qui doit tout garder et tout préserver. On compte sur toi pour conserver ce qui appartient aux autres, mais on pense moins souvent à te demander si tu souhaites continuer à porter cette responsabilité."
-  }
+  },
+  "source_livre": "Neff ; Weekes",
+  "source_idee": "§25.41, §16.19"
 }

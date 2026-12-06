@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "subi",
     "texte": "Tu passes peut-être beaucoup de temps à chercher des informations sur quelque chose qui t'intéresse.\n\nTu lis des articles, regardes des vidéos et demandes l'avis des autres. Mais tu repousses toujours le moment de faire l'expérience toi-même.\n\nTu accumules des informations sans vraiment découvrir la chose.\n\nÀ force de vouloir tout comprendre avant de commencer, tu risques de ne jamais passer à la pratique.\n\nCe qui te manque n'est peut-être pas une explication supplémentaire, mais simplement une première expérience.",
-    "issue": "Choisis une chose que tu aimerais mieux connaître et essaie-la concrètement aujourd'hui.\n\nNe cherche pas à tout maîtriser avant de commencer. Fais un premier essai, observe ce qui se passe et apprends directement de ton expérience.\n\nC'est en pratiquant que tu découvriras des choses qu'aucune explication ne pourrait complètement te transmettre."
+    "issue": "Aujourd'hui, transforme ce qui t'intéresse en expérience. Donne-toi le droit de rater.\n\nPose ta main dessus, comme sur le tronc d'un grand arbre, et sens ce que ça donne.\n\nUn essai t'apprend toujours quelque chose : ce qui surprend, ce qui donne envie d'aller plus loin.\n\nC'est une étape, et les étapes se suivent."
   },
   "questions": [
     "Quelles choses connais-tu seulement grâce aux livres, aux vidéos ou aux explications des autres ?",
@@ -33,7 +33,7 @@
     "seuil": "La forêt l'entoure. Pour découvrir cet arbre, elle n'a pas besoin de chercher ailleurs : il lui suffit de poser sa main sur son tronc.",
     "detail": "La sève circule sous l'écorce. Le tronc porte les traces de nombreuses années. De la mousse pousse à sa base."
   },
-  "micro_geste": "Choisis une chose qui t'intéresse et essaie-la aujourd'hui concrètement, au lieu de chercher encore des informations à son sujet.",
+  "micro_geste": "Essaie aujourd'hui la chose qui t'intéresse : lance-toi dans l'expérience et donne-toi le droit de rater.",
   "positions": {
     "jour": "Qu'aimerais-tu mieux connaître en ce moment ?\n\nTu as peut-être déjà lu plusieurs articles, regardé des vidéos ou écouté les conseils de différentes personnes. Mais as-tu vraiment essayé par toi-même ?\n\nCette carte montre une enfant qui pose sa main sur le tronc d'un grand arbre et ferme les yeux pour sentir son contact.\n\nElle ne cherche pas à comprendre l'arbre à travers des explications. Elle prend simplement le temps de le découvrir.\n\nAujourd'hui, tu peux faire la même chose avec ce qui t'intéresse. Passe de la théorie à la pratique. C'est peut-être là que se trouve ce qu'il te reste à apprendre.",
     "amene": "Tu as appris à connaître les choses en lisant, en écoutant et en demandant conseil. Cette façon d'apprendre t'a certainement beaucoup apporté.\n\nMais il existe une autre manière de découvrir le monde : essayer, toucher, manipuler et observer directement.\n\nTu connais probablement déjà cette façon de faire dans certaines activités, comme cuisiner, jardiner ou bricoler.\n\nCette carte te rappelle que tu possèdes déjà cette capacité. Tu n'as pas toujours besoin de chercher des réponses à l'extérieur. Tu peux aussi apprendre par toi-même, grâce à tes propres expériences.",
@@ -52,5 +52,7 @@
     "eloigne": "Tu commences à comprendre que tu n'as pas besoin de tout connaître avant de passer à l'action. Jusqu'ici, tu cherchais beaucoup d'informations, tu regardais des vidéos et tu demandais des avis pour être certaine de ne pas te tromper. Maintenant, tu peux apprendre directement en faisant l'expérience des choses. Certaines connaissances ne s'acquièrent pas dans les livres : elles viennent simplement de ce que tu vis et de ce que tu essaies.",
     "image_soi": "Tu te considères comme quelqu'un qui aime apprendre et comprendre avant d'agir. Tu penses qu'il faut être bien informée et maîtriser un sujet pour être crédible. Cette façon de voir les choses te pousse parfois à attendre trop longtemps avant de te lancer. Tu préfères continuer à apprendre plutôt que de risquer de faire une erreur en essayant.",
     "entourage": "Les autres te voient comme une personne cultivée et bien renseignée. Ils apprécient tes explications et viennent facilement te demander conseil. Tu as acquis une réputation de personne qui connaît bien les sujets dont elle parle. Pourtant, ils ne savent pas toujours que tu n'as pas nécessairement expérimenté toi-même ce que tu expliques. On reconnaît tes connaissances, mais on ne pense pas forcément à te donner l'occasion de découvrir les choses par la pratique."
-  }
+  },
+  "source_livre": "Rubin",
+  "source_idee": "§6.12"
 }

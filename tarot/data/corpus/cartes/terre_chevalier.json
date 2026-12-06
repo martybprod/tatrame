@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "subi",
     "texte": "Tu subis actuellement un rythme qui ne vient pas de toi. Les demandes des autres déterminent ta vitesse, et le poids que tu portes devient plus difficile à supporter. Tu accélères pour suivre, mais l'eau déborde un peu à chaque pas. Ton dos connaît le poids de la charge, mais il ne décide plus du rythme. C'est la précipitation extérieure qui dirige ton chemin, sans pour autant te permettre d'avancer plus efficacement.",
-    "issue": "Reprends aujourd'hui le contrôle du rythme d'une seule tâche, de préférence celle qui te demande le plus d'efforts. Accomplis-la à ta propre vitesse. Le reste pourra attendre son tour. Lorsque tu retrouves ton pas, l'eau cesse de déborder."
+    "issue": "Tiens ton propre rythme pendant une action de ta journée.\n\nSavoure un repas bouchée par bouchée ou fais un trajet à ton pas. Ralentir sur une chose transforme le rythme de la journée, et les seaux restent à la même hauteur."
   },
   "questions": [
     "Qu'est-ce que tu portes en ce moment, et à quelle vitesse ?",
@@ -52,5 +52,7 @@
     "eloigne": "Tu commences à ne plus chercher à suivre le rythme des autres à tout prix. Jusqu'ici, tu pouvais accélérer pour ne pas avoir l'impression d'être en retard ou de ralentir le groupe. Tu avais tendance à adapter ta cadence aux attentes extérieures, même lorsque cela te demandait trop d'efforts. Tu apprends maintenant à avancer à ton propre rythme, en respectant tes capacités et tes besoins.",
     "image_soi": "Tu as parfois peur d'être trop lente ou de ne pas être aussi efficace que les autres. Tu associes souvent la réussite à la rapidité et à la capacité de terminer rapidement ce que tu entreprends. Tu te presses donc pour ne pas donner l'impression de manquer d'efficacité. Cette façon de te voir te pousse à avancer, mais elle peut aussi te faire perdre ton rythme naturel et t'épuiser inutilement.",
     "entourage": "Les autres savent qu'ils peuvent compter sur toi pour faire les choses sérieusement et respecter tes engagements. Ils apprécient ta régularité et ta capacité à avancer sans précipitation inutile. Ils te confient facilement des responsabilités parce qu'ils savent que tu ne laisses pas les choses au hasard. Cependant, cette confiance peut aussi les amener à te donner davantage de travail sans se demander si tu souhaites réellement continuer à tout prendre en charge."
-  }
+  },
+  "source_livre": "Lyubomirsky",
+  "source_idee": "§26.23"
 }

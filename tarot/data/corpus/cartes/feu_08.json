@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "amoindri",
     "texte": "Tu as envie d'avancer, mais tu n'oses le faire qu'à moitié. Tu as quitté ton village, puis tu t'es arrêté en chemin, retenu par quelque chose que tu n'as pas encore réglé avec ceux que tu as laissés derrière toi. Tu restes ainsi dans une situation d'attente, en te disant que tu partiras lorsque le moment sera meilleur. Pendant ce temps, la route continue, mais tu n'avances plus.",
-    "issue": "Choisis une seule étape à franchir aujourd'hui. Pense au prochain tournant, pas à la destination finale. Le chemin se dessine au fur et à mesure qu'on le parcourt. Un premier pas concret vaut mieux que tous les projets qui restent sur le papier."
+    "issue": "Sors aujourd'hui par une porte que tu prends rarement.\n\nChange ton chemin habituel, l'heure de ta marche ou ta rue de toujours. Ouvre grand tes sens en route, comme le voyageur pieds nus, et laisse le chemin se dessiner sous tes pas."
   },
   "questions": [
     "Quel chemin attends-tu d'avoir entièrement planifié avant de commencer à avancer ?",
@@ -51,5 +51,7 @@
     "eloigne": "Tu commences à accepter que tu n'as pas besoin de connaître tout le chemin avant de commencer à avancer. Jusqu'ici, tu voulais avoir un itinéraire précis et savoir exactement où tu allais avant de faire le premier pas. Cette recherche de certitude pouvait t'empêcher de partir. Tu apprends maintenant à faire confiance à ton expérience et à avancer progressivement, même lorsque tu ne connais pas encore la destination finale.",
     "image_soi": "Tu aimes te voir comme une personne indépendante, curieuse et prête à partir à l'aventure. Pourtant, lorsque vient le moment de changer réellement quelque chose, tu peux passer beaucoup de temps à préparer ton départ. Tu attends le bon moment, les bonnes conditions ou une meilleure occasion. Tu présentes cela comme de la préparation, alors qu'il peut parfois s'agir d'une façon de repousser le changement que tu souhaites pourtant vivre.",
     "entourage": "Les autres te voient comme une personne qui aime bouger, découvrir de nouvelles choses et changer de direction. Ils admirent parfois ta capacité à partir et à recommencer ailleurs. Cette image d'indépendance peut cependant cacher ce que tu vis réellement. Ton entourage suppose que tu n'as besoin de personne et ne pense pas toujours à te demander ce que tu ressens, ce que tu as laissé derrière toi ou ce qui t'empêche parfois d'avancer."
-  }
+  },
+  "source_livre": "Lyubomirsky",
+  "source_idee": "§26.62, §26.27"
 }

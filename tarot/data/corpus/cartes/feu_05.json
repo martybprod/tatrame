@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "amoindri",
     "texte": "Tu participes peut-être à un projet tout en gardant une partie de toi en retrait.\n\nTu fais ce qu'il faut, mais sans vraiment t'impliquer. Tu gardes toujours une possibilité de sortie, au cas où les choses ne se passeraient pas comme prévu.\n\nTu veux obtenir un bon résultat, mais tu n'oses pas donner toute ton énergie.\n\nCette façon de faire peut te protéger de certaines déceptions, mais elle peut aussi t'empêcher de profiter pleinement de ce que tu entreprends.\n\nTu dépenses de l'énergie sans avoir la satisfaction d'être vraiment allé au bout de ton engagement.",
-    "issue": "Choisis une seule chose à laquelle tu souhaites vraiment t'investir.\n\nDonne-lui toute ton attention et ton énergie, au lieu de disperser tes efforts dans plusieurs directions.\n\nTu n'as pas besoin de tout faire en même temps. Tu peux laisser les autres projets attendre pendant que tu t'occupes pleinement de celui-ci."
+    "issue": "Engage-toi aujourd'hui à fond dans ce que tu veux mener.\n\nTiens ta corde à deux mains, comme les quatre personnes qui tirent le ballon. Mets toute ton énergie et ton attention dans cet effort.\n\nLe défi juste t'absorbe : il demande tout ce que tu sais faire, à la mesure de tes capacités.\n\nAlors le ballon décolle."
   },
   "questions": [
     "Dans quel domaine fais-tu les choses à moitié alors que tu aimerais obtenir un résultat complet ?",
@@ -33,7 +33,7 @@
     "seuil": "Le ballon commence à quitter le sol. C'est le moment où les efforts des quatre personnes se rejoignent.",
     "detail": "Les quatre personnes restent concentrées sur leur tâche. Aucune ne regarde ailleurs ou ne se contente d'observer."
   },
-  "micro_geste": "Choisis une tâche aujourd'hui et réalise-la avec toute ton attention, sans te disperser dans d'autres activités.",
+  "micro_geste": "Mets ton énergie en mouvement aujourd'hui : marche rapide, escalier monté à fond ou grand ménage en musique.",
   "positions": {
     "jour": "Tu as peut-être besoin de t'investir davantage dans quelque chose qui compte pour toi.\n\nCette carte montre quatre personnes qui tirent ensemble sur les cordes d'un ballon. Chacune fait sa part et participe réellement à l'effort.\n\nLe message est clair : certaines choses avancent seulement lorsque tu décides de t'y engager pleinement.\n\nAujourd'hui, demande-toi dans quel projet, quelle activité ou quelle relation tu pourrais être davantage présent.\n\nTu n'as pas besoin de tout faire. Tu as surtout besoin de choisir où mettre ton énergie.",
     "amene": "Tu as peut-être appris à ne pas trop t'investir pour éviter d'être déçu ou de donner plus que les autres.\n\nCette prudence a peut-être été utile à certains moments de ta vie.\n\nMais elle peut aussi t'empêcher de profiter pleinement de ce que tu fais aujourd'hui.\n\nCette carte t'invite à regarder les endroits où tu restes à moitié engagé alors que tu aimerais vraiment avancer.\n\nTu peux décider de donner davantage à ce qui compte réellement pour toi.",
@@ -52,5 +52,7 @@
     "eloigne": "Tu commences à abandonner cette habitude de garder toujours une possibilité de retrait. Jusqu'ici, tu participais aux projets collectifs tout en conservant une certaine distance, au cas où les choses ne se passeraient pas comme prévu. Tu apprends maintenant à faire confiance au groupe et à prendre pleinement ta place. Tu découvres que tu peux compter sur les autres sans avoir besoin de tout contrôler.",
     "image_soi": "Tu te vois comme une personne raisonnable qui doit garder le contrôle de ses émotions. Tu as parfois peur qu'en t'impliquant complètement, tu perdes ton indépendance ou ta capacité à prendre du recul. Tu préfères donc rester légèrement en retrait, même lorsque tu participes activement. Cette attitude te donne un sentiment de sécurité, mais elle t'empêche aussi de vivre pleinement certaines expériences collectives.",
     "entourage": "Les autres te considèrent comme une personne fiable sur laquelle ils peuvent compter. Ils savent que tu fais ta part et que tu es présente lorsque c'est nécessaire. En revanche, ils te voient souvent comme quelqu'un de calme et de réservé, qui préfère garder une certaine distance. Ils ne remarquent pas toujours que, même lorsque tu participes, tu gardes intérieurement une possibilité de partir ou de te retirer."
-  }
+  },
+  "source_livre": "Lyubomirsky ; Sapolsky",
+  "source_idee": "§26.39, §24.6"
 }

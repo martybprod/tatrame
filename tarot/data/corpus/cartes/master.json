@@ -20,7 +20,7 @@
   "ombre": {
     "mode": "retourne",
     "texte": "Tu cherches ta réponse ailleurs, plutôt que de regarder ce que tu as déjà vécu.\n\nTu essaies une nouvelle méthode, tu écoutes une autre personne ou tu lis encore un livre. Pendant ce temps, tu oublies de regarder le chemin que tu as déjà parcouru.\n\nFaire confiance à quelqu'un d'autre pour trouver la réponse peut te soulager pendant un moment. Mais personne ne peut atteindre ton sommet à ta place.\n\nCe sommet ne se donne pas à quelqu'un d'autre. Il te reste à le reconnaître en toi. Et, en bas, la vallée t'attend avec tout ce que tu as déjà traversé.",
-    "issue": "Nomme une seule chose que tu sais déjà, mais que tu continues à chercher chez les autres.\n\nLe chemin de lumière qui monte de la vallée commence exactement là où tu es."
+    "issue": "Du sommet, regarde le chemin déjà monté.\n\nChaque virage rappelle ce que tu sais faire et ce que tu as appris par toi-même. Reconnais tout ce parcours.\n\nLa lumière de la vallée rejoint l'endroit où tu te tiens."
   },
   "le_regard": [
     "Éveil ne donne pas de réponse à ta question. Elle t'aide plutôt à regarder ta question autrement.",
@@ -50,5 +50,7 @@
     "eloigne": "Ce qui s'en va, c'est la course après une réponse, celle qui te faisait chercher encore là où tu n'avais pas regardé. Elle te laisse les yeux ouverts sur la vallée, et le silence qui va avec. Le chemin reste visible sans que tu aies à le parcourir deux fois.",
     "image_soi": "À tes yeux, tu es celle qui n'a pas encore assez compris pour s'arrêter. Tu te vois vérifier une dernière fois, comme si le sommet exigeait une permission. Cette place t'occupe, et elle retarde le moment de regarder simplement ce qui est là.",
     "entourage": "De l'extérieur, on te voit arriver au sommet et on attend de toi quelques mots pour donner un sens au chemin parcouru. On te prête une compréhension que tu n'as peut-être pas envie d'expliquer. Ton silence peut surprendre, car les autres s'attendent à une révélation. Pourtant, le paysage peut suffire, sans discours ni conclusion."
-  }
+  },
+  "source_livre": "Neff ; Lyubomirsky",
+  "source_idee": "§25.57, §26.11"
 }

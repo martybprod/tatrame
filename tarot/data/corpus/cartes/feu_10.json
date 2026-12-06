@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "subi",
     "texte": "Tu as peut-être l'habitude de ne pas dire ce que tu penses pour éviter de déplaire ou de créer des tensions.\n\nTu préfères garder le silence, même lorsque quelque chose te dérange.\n\nTu ravales tes paroles, minimises tes émotions et fais parfois semblant que tout va bien.\n\nMais ce que tu ne dis pas ne disparaît pas forcément.\n\nÀ force de tout garder pour toi, tu peux accumuler de la frustration et te sentir de plus en plus sous pression.\n\nTu as aussi le droit d'exprimer tes besoins et de faire entendre ton point de vue.",
-    "issue": "Choisis une chose que tu gardes pour toi depuis quelque temps et trouve une manière simple de l'exprimer.\n\nTu peux en parler directement à la personne concernée ou commencer par écrire ce que tu ressens.\n\nTu n'as pas besoin de préparer un long discours ni de trouver les mots parfaits.\n\nCommence simplement par dire ce qui est important pour toi."
+    "issue": "Ce que tu gardes en toi cherche une sortie.\n\nFais-lui franchir une porte joyeuse : chante-le dans la cuisine, danse-le sur une musique ou ris-en avec quelqu'un de confiance. Le corps qui s'amuse desserre ce que la retenue serre.\n\nAlors la lumière de la poitrine monte vers le ciel, en spirale libre."
   },
   "questions": [
     "Quelles émotions ou quelles paroles gardes-tu en toi depuis longtemps ?",
@@ -52,5 +52,7 @@
     "eloigne": "Tu commences à moins retenir ce que tu as envie de dire. Jusqu'ici, tu réfléchissais beaucoup à tes paroles, de peur de blesser quelqu'un, de créer un conflit ou de déranger. Tu préférais souvent garder tes émotions pour toi plutôt que de prendre le risque de les exprimer. Cette retenue commence à s'alléger. Tu peux progressivement retrouver une parole plus libre et reconnaître que tes émotions ont aussi le droit d'être entendues.",
     "image_soi": "Tu te vois comme une personne calme, raisonnable et facile à vivre. Pour toi, garder son calme signifie souvent ne pas montrer sa colère, ne pas contredire les autres et éviter les discussions difficiles. Tu fais beaucoup d'efforts pour rester dans ce rôle, même lorsque quelque chose te dérange profondément. Cette image te donne une réputation agréable, mais elle t'empêche d'exprimer ce que tu ressens réellement.",
     "entourage": "Les autres te trouvent douce, compréhensive et conciliante. Ils ont l'impression que tu ne te mets jamais en colère et que tu acceptes facilement les situations. Cette réputation les amène parfois à compter sur toi pour gérer les moments délicats ou annoncer les mauvaises nouvelles. Comme tu exprimes rarement ton désaccord, ton entourage ne remarque pas toujours lorsque quelque chose te blesse ou te contrarie."
-  }
+  },
+  "source_livre": "Brown",
+  "source_idee": "§20.40"
 }

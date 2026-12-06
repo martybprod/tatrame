@@ -20,7 +20,7 @@
   "ombre": {
     "mode": "differe",
     "texte": "Tu accumules les préparatifs et les bonnes raisons de patienter. Tu veux améliorer ton plan, attendre le bon moment ou réunir davantage de garanties. Chaque report semble raisonnable lorsqu'il est pris isolément. Pourtant, leur succession finit par occuper toute la place. Le projet demeure devant toi, mais tu n'en fais jamais véritablement partie.",
-    "issue": "Choisis une tâche que tu repousses régulièrement et consacre-lui une petite portion de ton temps aujourd'hui. Ne vise pas l'achèvement. Cherche simplement à entrer dans l'action."
+    "issue": "Fixe-toi un rendez-vous précis : après ton premier café ou ton premier verre d'eau, ouvre le document repoussé et consacre-lui deux minutes.\n\nEntrer dans la tâche compte déjà beaucoup."
   },
   "questions": [
     "Quelle porte ouverte continues-tu d'observer sans la franchir ?",
@@ -51,5 +51,7 @@
     "eloigne": "Tu commences à sortir de cette habitude de toujours repousser le moment de commencer. Jusqu'ici, tu trouvais facilement une raison d'attendre : un détail à vérifier, une meilleure période à choisir ou une préparation supplémentaire à terminer. Tu voulais que toutes les conditions soient réunies avant de te lancer. Tu comprends maintenant que tu peux commencer même si tout n'est pas parfaitement prêt. Parfois, le simple fait de faire un premier pas permet déjà de faire avancer les choses.",
     "image_soi": "Tu as souvent l'impression que tu n'es pas encore suffisamment prête pour commencer. Tu te dis qu'il vaut mieux attendre d'avoir vérifié tous les détails afin de ne pas faire d'erreur ou de décevoir les autres. Tu relis, tu ajustes et tu cherches encore ce qui pourrait manquer. Tu considères cette attitude comme du sérieux et de la prudence, mais elle peut aussi être une manière de repousser indéfiniment le moment d'agir.",
     "entourage": "Les autres te voient comme une personne réfléchie qui préfère prendre son temps avant de décider. Ils savent que tu aimes vérifier les choses et préparer tes projets avec attention. Ils peuvent donc accepter tes retards en pensant que tu as besoin de temps pour bien faire. Peu à peu, ils s'habituent à attendre ton signal sans se rendre compte que tu pourrais déjà être prête à avancer depuis longtemps."
-  }
+  },
+  "source_livre": "Clear",
+  "source_idee": "§1.18, §1.31"
 }

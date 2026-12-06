@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "subi",
     "texte": "Tu t'es peut-être installé dans une représentation de la vie qui ne t'appartient pas entièrement. Quelqu'un t'a présenté une promesse, une réussite ou un avenir particulièrement séduisant, et tu as fini par prendre cette image pour une réalité certaine. Tout semble parfait dans ce décor : les couleurs sont harmonieuses, les fruits abondants et la lumière toujours présente. Pourtant, derrière la toile, le monde continue d'exister avec ses nuits, ses incertitudes et ses imperfections. Tu n'as pas encore soulevé le tissu pour vérifier ce qui se trouve réellement de l'autre côté.",
-    "issue": "Choisis une seule croyance ou une promesse qui occupe beaucoup de place dans ton esprit. Vérifie ce qui est établi, ce qui reste possible et ce qui relève de ton imagination. Tu n'as pas besoin de renoncer à ton rêve. Tu as simplement besoin de connaître le sol sur lequel tu poses les pieds."
+    "issue": "Prends une feuille et trace deux colonnes.\n\nDans la première, écris ce que tu tiens pour sûr au sujet de cette promesse qui t'occupe. Dans la seconde, note ce que ton imagination ajoute au tableau.\n\nTu soulèves alors le coin de la toile, et le ciel étoilé apparaît à côté de la peinture."
   },
   "questions": [
     "Quelle représentation idéale de ta vie mériterait d'être confrontée à la réalité ?",
@@ -52,5 +52,7 @@
     "eloigne": "Tu commences à voir une situation telle qu'elle est réellement, et non plus telle que tu l'avais imaginée. Tu avais cru à une promesse ou à une situation qui semblait idéale, parce que tout était présenté de manière très séduisante. Avec le temps, tu découvres que la réalité ne correspond pas à cette belle image. Tu peux être déçue, mais tu conserves ta capacité à rêver, à imaginer et à croire en de nouvelles possibilités. Tu comprends simplement que toutes les belles promesses ne sont pas forcément réelles.",
     "image_soi": "Tu te reproches d'avoir été trop naïve et de ne pas avoir vu les choses comme elles étaient. Tu te dis qu'avec plus de lucidité, tu aurais dû remarquer les incohérences ou comprendre que certaines promesses étaient trompeuses. Depuis cette expérience, tu as tendance à te méfier davantage et à examiner chaque nouvelle proposition avec prudence. Cette méfiance peut t'éviter de nouvelles déceptions, mais elle risque aussi de t'empêcher de faire confiance à des personnes ou à des situations qui le méritent réellement.",
     "entourage": "Certaines personnes de ton entourage continuent à te présenter une situation comme étant idéale, alors que tu commences à en voir les limites. Elles répètent que tout va bien, que tu as de la chance ou que tu devrais être satisfaite. Pourtant, certaines savent peut-être que la réalité est moins belle qu'elles ne le prétendent. Elles préfèrent ne pas remettre les choses en question, par habitude ou pour éviter une discussion difficile. Tu peux ainsi te retrouver entourée de personnes qui entretiennent une illusion au lieu de t'aider à voir clairement la situation."
-  }
+  },
+  "source_livre": "Chödrön",
+  "source_idee": "§9.24"
 }

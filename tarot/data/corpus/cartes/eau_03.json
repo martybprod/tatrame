@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "amoindri",
     "texte": "Tu termines quelque chose et, presque aussitôt, ton attention se déplace vers ce qui reste à accomplir. La satisfaction ne dure que quelques secondes avant que la prochaine obligation reprenne toute la place. Tu minimises ce que tu viens de réaliser, comme si t'arrêter pour en profiter était une perte de temps. Pourtant, personne ne t'interdit de célébrer. C'est toi qui réduis le moment à une simple case cochée. Le travail est terminé, mais tu n'as pas encore goûté au fruit de tes efforts.",
-    "issue": "Choisis une chose que tu as menée à bien récemment et accorde-lui un véritable moment de reconnaissance. Prépare quelque chose à boire, partage la nouvelle ou prends quelques instants pour mesurer le chemin parcouru. La célébration commence lorsque tu décides de ne plus passer immédiatement à la suite."
+    "issue": "Ce soir, repasse ta réussite au ralenti.\n\nRevois la scène en détail : le moment où tu as su que c'était gagné, les gestes qui t'y ont mené et les personnes présentes. Accueille tout ça comme un cadeau et laisse le plaisir durer.\n\nLa fête continue en toi, même sous la pluie."
   },
   "questions": [
     "Quelle réussite récente as-tu déjà laissée derrière toi sans prendre le temps de l'apprécier ?",
@@ -52,5 +52,7 @@
     "eloigne": "Tu apprends à ne plus passer immédiatement à la tâche suivante dès que tu as terminé quelque chose. Avant, tu avais tendance à terminer un travail, à le considérer comme réglé et à te concentrer aussitôt sur le prochain objectif. Aujourd'hui, tu peux prendre le temps de regarder ce que tu as accompli. Même si tout n'est pas parfait et que les circonstances ne sont pas idéales, tes efforts ont produit des résultats. Tu n'as pas besoin d'attendre que tout soit parfait pour reconnaître tes réussites.",
     "image_soi": "Tu as tendance à considérer tes réussites comme quelque chose de normal, qui ne mérite pas vraiment d'être célébré. Tu as l'impression qu'un accomplissement doit être exceptionnel, important ou particulièrement visible pour avoir de la valeur. Alors tu minimises ce que tu as fait et tu passes rapidement à autre chose. Même lorsque tu as de bonnes raisons d'être fière de toi, tu as du mal à t'arrêter pour en profiter. Tu regardes déjà ce qu'il te reste à accomplir au lieu de reconnaître ce que tu as réussi.",
     "entourage": "Ton entourage aimerait prendre le temps de célébrer tes réussites. Certaines personnes organisent une petite fête, apportent un gâteau ou prennent le temps de te féliciter. Elles veulent te montrer qu'elles reconnaissent tes efforts et qu'elles sont heureuses pour toi. Pourtant, elles remarquent parfois que tu minimises leurs compliments ou que tu changes rapidement de sujet. Elles aimeraient que tu acceptes simplement leurs félicitations et que tu prennes ta place dans ce moment de joie, sans chercher immédiatement à passer à autre chose."
-  }
+  },
+  "source_livre": "Lyubomirsky ; Emmons",
+  "source_idee": "§26.25, §30.14"
 }

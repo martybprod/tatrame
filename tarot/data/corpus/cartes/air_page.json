@@ -20,7 +20,7 @@
   "ombre": {
     "mode": "differe",
     "texte": "Ton attention passe sans cesse d'une idée à l'autre. Tu commences plusieurs tâches, réponds à différentes sollicitations et gardes en tête des projets qui ne trouvent jamais leur aboutissement. Chaque nouvelle pensée semble urgente. À la fin de la journée, tu as beaucoup bougé mentalement, mais peu de choses ont réellement trouvé leur place. La dispersion transforme ton imagination en encombrement.",
-    "issue": "Choisis une seule préoccupation parmi toutes celles qui occupent ton esprit. Donne-lui une forme concrète : une réponse, une décision, une note ou une tâche terminée. Laisse les autres sujets attendre leur tour."
+    "issue": "Les pensées qui flottent autour de toi cherchent une place.\n\nPrends un carnet et écris tout en vrac. Puis reviens à l'idée qui te semble prête et transforme-la en réponse, en décision ou en note.\n\nTa tête respire."
   },
   "questions": [
     "Quelles préoccupations occupent actuellement ton espace mental ?",
@@ -51,5 +51,7 @@
     "eloigne": "Tu commences à sortir de cette tendance à vouloir explorer toutes les possibilités en même temps. Jusqu'ici, tu pouvais facilement passer d'une idée à une autre, répondre à toutes les sollicitations et commencer plusieurs projets sans vraiment les terminer. Tu apprends maintenant à choisir ce qui mérite ton attention et à te concentrer davantage sur une seule chose à la fois. Tu conserves ta curiosité, ta vivacité d'esprit et ta capacité à repérer rapidement de nouvelles possibilités.",
     "image_soi": "Tu te vois comme une personne curieuse, réactive et toujours disponible pour découvrir quelque chose de nouveau. Tu aimes répondre rapidement aux demandes et ne pas laisser passer une occasion intéressante. Mais tu peux avoir du mal à reconnaître que cette disponibilité permanente te fatigue. Tu commences beaucoup de choses, puis tu te disperses avant de pouvoir les terminer. Tu appelles cela de la curiosité, mais cela peut aussi t'empêcher de consacrer suffisamment de temps à ce qui compte vraiment pour toi.",
     "entourage": "Les autres te voient comme une personne pleine d'idées et toujours occupée par plusieurs projets. On vient facilement te demander conseil ou solliciter ton aide, car tu sembles toujours avoir une idée à proposer. Cette réputation te permet de rencontrer beaucoup de monde et de recevoir de nombreuses sollicitations. Cependant, ton entourage ne remarque pas forcément que tu aurais parfois besoin de moins de demandes et de davantage de tranquillité pour terminer ce que tu as commencé."
-  }
+  },
+  "source_livre": "Tharp",
+  "source_idee": "§7.15"
 }

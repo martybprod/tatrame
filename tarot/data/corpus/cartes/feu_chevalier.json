@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "retourne",
     "texte": "Tu as peut-être beaucoup de projets, d'idées et de choses à faire en même temps.\n\nTu commences quelque chose, puis tu passes à autre chose avant de l'avoir terminé.\n\nTu reviens sur un projet, modifies ce que tu avais déjà fait et changes encore de direction.\n\nRésultat : tu dépenses beaucoup d'énergie, mais tu as parfois l'impression de ne pas avancer.\n\nLe problème n'est pas forcément un manque de motivation ou de capacité.\n\nTu as peut-être simplement besoin de mieux choisir où concentrer ton énergie.",
-    "issue": "Choisis une seule priorité pour aujourd'hui.\n\nDécide du temps que tu peux lui consacrer et évite de passer constamment d'une tâche à une autre.\n\nLes autres projets peuvent attendre leur tour.\n\nTu avanceras plus facilement en donnant toute ton attention à une chose à la fois."
+    "issue": "Réserve un vrai moment à ce qui compte pour toi. Pendant ce temps, consacre toute ton attention à cette tâche.\n\nL'urgent crie fort et l'important parle bas.\n\nDonne-lui son heure, la tête dedans, les mains dedans, ta flamme entière dirigée vers le même point."
   },
   "questions": [
     "Quelle tâche mérite vraiment toute ton attention aujourd'hui ?",
@@ -34,7 +34,7 @@
     "seuil": "La lande qui l'entoure reste plongée dans l'obscurité. La lumière de la flamme se concentre sur son travail.",
     "detail": "Une petite machine en cuivre équipée d'un manomètre est reliée à la tige. Elle permet de contrôler la puissance de la flamme."
   },
-  "micro_geste": "Choisis une seule tâche aujourd'hui. Réserve-lui un moment précis et consacre-lui toute ton attention avant de passer à autre chose.",
+  "micro_geste": "Réserve un moment précis à ta tâche la plus importante et consacre-lui toute ton attention jusqu'au bout.",
   "positions": {
     "jour": "Tu as peut-être beaucoup d'énergie à dépenser aujourd'hui, mais encore faut-il savoir où la diriger.\n\nCette carte montre un homme qui utilise une flamme blanche pour travailler sur un point précis.\n\nIl ne cherche pas à éclairer toute la lande. Il concentre son énergie exactement là où il en a besoin.\n\nC'est ce que tu peux faire aujourd'hui : choisir une priorité et lui consacrer ton attention.\n\nSi plusieurs choses te semblent urgentes, demande-toi laquelle mérite vraiment de passer en premier.",
     "amene": "Tu possèdes peut-être déjà toute l'énergie et la motivation nécessaires pour avancer.\n\nCe qui te manque n'est pas forcément la force, mais une direction claire.\n\nTu arrives peut-être avec plusieurs projets en tête et l'envie de tout faire avancer en même temps.\n\nCette carte te rappelle que tu peux obtenir de meilleurs résultats en concentrant ton énergie sur une seule chose.\n\nTu n'as pas besoin d'en faire davantage. Tu as surtout besoin de mieux choisir où agir.",
@@ -52,5 +52,7 @@
     "eloigne": "Tu commences à sortir de cette tendance à vouloir mener plusieurs projets en même temps. Jusqu'ici, tu passais facilement d'une idée à l'autre, avec beaucoup d'énergie, mais sans toujours savoir où concentrer tes efforts. Tu apprends maintenant à choisir une direction et à y consacrer pleinement ton attention. Tu conserves ta capacité à agir avec détermination lorsque tu sais ce que tu veux vraiment.",
     "image_soi": "Tu te vois comme une personne pleine d'énergie et de ressources, capable de mener plusieurs choses de front. Tu aimes pouvoir changer de direction et saisir de nouvelles occasions. Pour toi, t'arrêter ou renoncer à un projet pourrait donner l'impression que tu manques de motivation. Tu essaies donc de tout maintenir en mouvement. Cette image dynamique te valorise, mais elle peut aussi disperser ton énergie et t'empêcher d'aller au bout de ce qui compte vraiment.",
     "entourage": "Les autres te trouvent énergique, passionnée et toujours prête à lancer de nouvelles idées. Ils viennent facilement vers toi lorsqu'il faut démarrer un projet ou donner de l'élan à un groupe. En revanche, ils peuvent être surpris lorsque tu changes rapidement de direction ou que ton intérêt se porte ailleurs. Ton entourage apprécie ton enthousiasme, mais ne sait pas toujours ce que tu souhaites réellement construire avec toute cette énergie."
-  }
+  },
+  "source_livre": "André",
+  "source_idee": "§27.44, §27.45"
 }

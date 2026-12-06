@@ -18,7 +18,7 @@
   "ombre": {
     "mode": "retourne",
     "texte": "Tu retournes ta lucidité contre toi-même. Au lieu de reconnaître ta part dans la situation, tu mets en avant tout ce qui ne dépend pas de toi, jusqu'à conclure que les circonstances s'acharnent. Tu reprends l'histoire sous différents angles, et chaque nouvelle version semble confirmer ton point de vue. La plainte devient alors une manière d'occuper l'espace qui devrait être consacré à une décision. Le fil rouge attend toujours ses ciseaux, tandis que tu continues de discuter de la longueur exacte qu'il faudrait couper.",
-    "issue": "Choisis une action qui ne dépend que de toi et accomplis-la sans attendre que les autres changent. Reconnaître ta part ne signifie pas te condamner. C'est une façon de remettre la décision entre tes mains."
+    "issue": "Avant de trancher, écoute la voix avec laquelle tu te parles.\n\nComment une amie chère te dirait-elle la même chose ? Prends son ton, dis-toi la vérité, puis tranche.\n\nLa main qui tient les ciseaux peut être ferme et douce."
   },
   "questions": [
     "Quelle décision attends-tu des autres alors qu'elle t'appartient peut-être ?",
@@ -49,5 +49,7 @@
     "eloigne": "Tu n'as plus besoin de reprendre chaque décision jusqu'à épuiser toutes les possibilités. Tu as longtemps pesé les mots, les responsabilités et les conséquences, parfois bien après avoir compris l'essentiel. Ce qui demeure, c'est ta capacité à reconnaître ta part dans une situation. Tu peux regarder les faits avec lucidité sans transformer chaque erreur en procès personnel.",
     "image_soi": "Tu t'attribues le rôle de celle qui doit être irréprochable. Tu veux prendre la bonne décision, trouver la formulation exacte et éviter tout reproche possible. Cette rigueur te permet de voir les détails, mais elle peut te retenir longtemps devant un choix. Tu continues parfois à vérifier une mesure alors que tu as déjà assez d'éléments pour te prononcer.",
     "entourage": "On vient te consulter lorsque la situation semble délicate, parce qu'on te trouve attentive aux nuances. Certains apprécient ton sens de l'équité; d'autres redoutent tes remarques lorsqu'ils savent qu'ils ont négligé un détail. Cette réputation peut rendre les échanges plus formels. On attend parfois de toi une décision nette, même lorsque tu aurais besoin de discuter davantage."
-  }
+  },
+  "source_livre": "Neff",
+  "source_idee": "§25.33, §25.10"
 }

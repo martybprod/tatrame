@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "differe",
     "texte": "Tu remets la simplicité à plus tard. Tu prévois d'y revenir lorsque tout sera bien organisé, mais tu ajoutes une couche, puis une autre. Au fond, tu crains que le simple, une fois dépouillé de ses ornements, ne suffise pas à te représenter. Alors le jardin se remplit de décorations, tandis que l'essentiel attend sous les couches.",
-    "issue": "Choisis une seule chose à simplifier aujourd'hui. Retire une couche, pas dix, et observe comment l'espace ainsi libéré change la lumière. Le simple attire le simple, et le reste suivra."
+    "issue": "Ménage-toi une heure vide dans ta journée et garde-la libre.\n\nLaisse-toi surprendre pendant ce temps. Une idée, une question, le plaisir de respirer.\n\nLe jardin ancien se montre nu, et tout y trouve sa place."
   },
   "questions": [
     "Qu'est-ce que tu compliques alors qu'un seul geste suffirait ?",
@@ -34,7 +34,7 @@
     "seuil": "aucune porte ni aucun décor. Le jardin ancien se montre tel qu'il est, et tout y trouve sa place",
     "detail": "de la mousse pousse entre les dalles. Le temps a travaillé avec le jardinier, sans qu'il ait besoin de le lui demander"
   },
-  "micro_geste": "Choisis une chose compliquée et retire-lui une couche aujourd'hui.",
+  "micro_geste": "Bloque une heure dans ta journée et garde-la libre. Laisse la place aux surprises.",
   "positions": {
     "jour": "Aujourd'hui, peu de choses suffisent, et c'est une bonne nouvelle. La carte montre un jardin ancien qui n'a pas besoin de décorations. L'herbe pousse entre les dalles, et c'est elle qui contribue à la beauté du lieu. Prends ce que tu as à faire aujourd'hui et retire-en une couche. Ce qui reste tient mieux et apparaît plus clairement.",
     "amene": "Tu arrives avec une tendance à charger. Des précautions supplémentaires, des plans en double, des mots qui viennent s'ajouter aux gestes. On t'a peut-être appris que plus solide voulait dire plus lourd. Pourtant, tu sais déjà ce qui se passe lorsque tu fais simple. Les dalles posées avec soin peuvent tenir des années sans qu'on ait besoin d'y ajouter quoi que ce soit.",
@@ -51,5 +51,7 @@
     "eloigne": "Tu commences à abandonner le besoin de compliquer les choses pour être certaine qu'elles soient suffisamment bien faites. Jusqu'ici, tu avais tendance à ajouter des précautions, des explications ou des étapes supplémentaires, même lorsque ce n'était pas nécessaire. Tu apprends maintenant à faire confiance aux solutions simples. Tu découvres qu'une chose peut être réussie sans être compliquée ni parfaite.",
     "image_soi": "Tu as parfois l'impression que tu dois en faire beaucoup pour prouver que tu es compétente. Tu peux penser qu'un travail simple ne sera pas suffisamment apprécié ou qu'il donnera l'impression que tu n'as pas fourni assez d'efforts. Tu ajoutes donc des détails et des exigences qui ne sont pas toujours indispensables. Cette façon de fonctionner te donne le sentiment de faire les choses sérieusement, mais elle peut aussi te faire perdre de vue l'essentiel.",
     "entourage": "Les autres te trouvent soigneuse, minutieuse et attentive aux détails. Ils apprécient ton sérieux et savent que tu accordes de l'importance à la qualité de ton travail. Ils te confient donc facilement les tâches qui demandent de la précision. En revanche, ils ne se rendent pas toujours compte du temps et de l'énergie que tu consacres à ces détails, ni du fait que tu pourrais parfois faire les choses beaucoup plus simplement."
-  }
+  },
+  "source_livre": "McKeown",
+  "source_idee": "§14.11"
 }

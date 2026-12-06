@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "amoindri",
     "texte": "Tu te développes en dessous de ce dont tu serais capable, comme si atteindre ta pleine hauteur risquait de déranger quelqu'un. La couleur est présente et la tige est solide, mais tu limites volontairement ce qui pourrait devenir visible. Une ancienne crainte associe le fait de se montrer au risque de se mettre en danger. Alors, tu réduis ta présence et tu gardes tes pétales à moitié fermés. Les graines restent dans ta paume fermée, tandis que le jardin continue de pousser autour de toi sans demander la permission. Ce que tu retiens continue de grandir, mais ne peut pas encore s'épanouir pleinement.",
-    "issue": "Laisse aujourd'hui une seule chose apparaître dans toute son ampleur : un projet, un texte ou une table que tu as préparée avec soin. La lumière ne vient pas détruire la couleur, elle permet de mieux la voir. Une fleur pleinement ouverte donne aussi envie aux autres de s'épanouir. Les graines pourront ensuite poursuivre leur chemin."
+    "issue": "Invite quelqu'un à voir ce que tu as fait avec soin.\n\nFais-lui visiter ton projet, ta table dressée ou ton jardin. Montrer ce qu'on aime à quelqu'un permet de le redécouvrir. Sous ce regard, ce qui a grandi prend toute sa place.\n\nLes graines au creux de la paume ouverte trouveront leur terre."
   },
   "questions": [
     "À quelle hauteur te laisses-tu pousser en ce moment ?",
@@ -52,5 +52,7 @@
     "eloigne": "Tu commences à ne plus avoir peur de prendre pleinement ta place et de montrer ce dont tu es capable. Jusqu'ici, tu pouvais avoir tendance à réduire tes ambitions ou à cacher tes réussites pour ne pas faire de l'ombre aux autres. Tu apprends maintenant à reconnaître tes qualités et à laisser tes projets grandir. Tu comprends que tu peux réussir et t'épanouir sans que cela enlève quoi que ce soit aux autres.",
     "image_soi": "Tu as tendance à penser que tu dois rester discrète et ne pas trop montrer tes capacités. Tu peux craindre que ta réussite attire la jalousie, les critiques ou les remarques. Tu préfères alors encourager les autres et les aider à avancer plutôt que de mettre tes propres réalisations en avant. Cette modestie te rend appréciée, mais elle peut aussi t'empêcher de reconnaître pleinement ta valeur et de développer tout ton potentiel.",
     "entourage": "Les autres voient en toi une personne qui sait créer un environnement agréable et faire grandir les projets autour d'elle. Ils apprécient tes qualités, ta patience et ta capacité à accompagner les autres. Ils viennent facilement profiter de ce que tu construis et de ce que tu partages. Pourtant, ils ne remarquent pas toujours que tu pourrais avoir envie de prendre davantage de place et de faire reconnaître tes propres ambitions."
-  }
+  },
+  "source_livre": "Lyubomirsky",
+  "source_idee": "§26.21"
 }
