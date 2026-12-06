@@ -38,6 +38,14 @@ On vise environ **15 à 25 % de mots en moins**, jamais plus. Un texte sec ou t�
   `RETONE_TON_V2_BRIEF.md`).
 - Le **gender-safe** : pas d'adjectif accordé pour décrire la personne quand on peut l'éviter.
 
+## 2 bis. Chaque phrase modifiée reste correcte et limpide
+Relis chaque phrase retouchée SEULE, à voix haute : syntaxe juste, sens identique, aucun
+rattachement ambigu. Contre-exemple réel (Cap 1, 2026-12-04) : « tu prends le premier paquet
+correct au lieu de comparer les prix » est devenu « le premier paquet qui convient sans comparer
+les prix » — on lit que c'est le paquet qui ne compare pas. Dans le doute, garde l'original.
+Le rapport d'intégration (`outils/reformulation.py integrer`) liste désormais chaque phrase
+nouvelle avec sa phrase d'origine : Claude Code les relit une par une avant `--appliquer`.
+
 ## 3. Pilotes-étalons (déjà écrits)
 - `nombres_detail.json` → `cap.1` (tous les champs).
 - `ciel_signe_1.json` → `astre_signe.soleil_belier` (tous les champs).

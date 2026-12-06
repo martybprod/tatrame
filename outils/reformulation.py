@@ -68,7 +68,10 @@ Ils ont déjà été retravaillés une fois. Ta tâche : **la touche finale**, p
    « dans ta bulle », « de ton côté ». Et « tu es posé / calme / doux » devient « le calme revient », etc.
 8. **Même fond** : ne change pas le sens, n'ajoute aucune idée, aucune prédiction, aucun conseil médical.
    Un « piège » ou un « revers » finit toujours sur une note tournée vers l'avant.
-9. Si un champ te paraît mal posé, écris sous lui une ligne `Note : À REVOIR — pourquoi` plutôt que de deviner.
+9. **Chaque phrase modifiée doit rester correcte et limpide.** Relis-la seule, à voix haute : syntaxe juste,
+   sens identique à l'original, aucun rattachement ambigu (ex. « le paquet qui convient sans comparer » :
+   qui ne compare pas ?). Dans le doute, garde la phrase d'origine.
+10. Si un champ te paraît mal posé, écris sous lui une ligne `Note : À REVOIR — pourquoi` plutôt que de deviner.
 
 **Format de retour** (c'est ce qui permet de reprendre ton travail) :
 - **Rends toute ta réponse dans UN SEUL bloc de code Markdown** (entre ```markdown et ```).
@@ -169,6 +172,24 @@ def _controles(avant, apres):
     return r
 
 
+def _phrases(t):
+    return [p.strip() for p in re.split(r"(?<=[.!?])\s+", t) if p.strip()]
+
+
+def _phrases_changees(ident, etiquette, avant, apres):
+    """Phrases de `apres` absentes de `avant`, chacune avec la plus proche d'origine."""
+    import difflib
+    anciennes = _phrases(avant)
+    lignes = []
+    for p in _phrases(apres):
+        if p in anciennes:
+            continue
+        proche = difflib.get_close_matches(p, anciennes, n=1, cutoff=0.3)
+        lignes += [f"- **{ident} · {etiquette}**", f"  - avant : {proche[0] if proche else '(nouvelle)'}",
+                   f"  - après : {p}"]
+    return lignes
+
+
 def integrer(chemin, appliquer=False):
     chemin = pathlib.Path(chemin)
     retour = _lire_retour(chemin)
@@ -177,6 +198,7 @@ def integrer(chemin, appliquer=False):
     par_fichier = {}
     rapport = [f"# Rapport — {chemin.name}", ""]
     acc = ref = idem = 0
+    relire = []
     for ident, champs in retour.items():
         stem, section, cle = ident.split(":")
         d = par_fichier.setdefault(stem, _charger(stem))
@@ -200,9 +222,14 @@ def integrer(chemin, appliquer=False):
                             f"  - proposé : {neuf}", ""]
             else:
                 acc += 1
+                relire += _phrases_changees(ident, ETIQUETTES[k], e[k], neuf)
                 e[k] = neuf
     rapport[1:1] = [f"Appliqués : {acc} · inchangés : {idem} · refusés : {ref}"
                     + ("" if appliquer else " — (simulation : rien n'est écrit)"), ""]
+    if relire:
+        # Les contrôles automatiques mesurent la forme, pas le sens : chaque phrase
+        # nouvelle est relue seule (syntaxe, rattachements, sens) avant d'appliquer.
+        rapport += ["", "## Phrases nouvelles à relire une par une (sens et syntaxe)", ""] + relire
     sortie = chemin.with_name(chemin.name.replace(".reformule.md", ".rapport.md"))
     sortie.write_text("\n".join(rapport) + "\n")
     if appliquer:
