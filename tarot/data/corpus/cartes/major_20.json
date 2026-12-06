@@ -18,7 +18,7 @@
   "ombre": {
     "mode": "differe",
     "texte": "Tu sais déjà, mais tu trouves de bonnes raisons de reporter. La réponse existe au fond de toi, comme un visage sous la terre, et tu la recouvres d'objections solides. Tu argumentes, tu compares, tu attends une version encore plus claire de ce que tu sais pourtant déjà. Un raisonnement bien construit peut facilement cacher une peur. Pendant ce temps, les jours passent.",
-    "issue": "Choisis aujourd'hui une chose que tu sais déjà et formule-la dans une phrase simple. Dis-la à voix haute chez toi, puis à la personne concernée si le moment s'y prête. La vérité se précise en se disant, pas en s'accumulant des arguments."
+    "issue": "Écris aujourd'hui tes « je devrais », un par ligne. À côté, note ce que tu sais être vrai pour toi. Regarde les deux colonnes ensemble. Sur la page, les attentes des autres perdent de leur poids. Ce qui reste mérite d'être exprimé à voix haute."
   },
   "questions": [
     "Quelle chose connais-tu déjà, mais remets-tu à plus tard en attendant mieux ?",
@@ -31,7 +31,7 @@
     "seuil": "Le monticule d'herbe marque le seuil. Ce qui reste vrai se trouve juste sous ce que l'on foule chaque jour : enfoui, mais intact.",
     "detail": "Trois petites fleurs blanches sont déposées en offrande sur la pierre patinée par la mousse. Quelqu'un est venu reconnaître ce visage et lui a laissé des fleurs."
   },
-  "micro_geste": "Écris aujourd'hui sur un papier la phrase que tu sais déjà, puis relis-la une fois à voix haute.",
+  "micro_geste": "Écris tes « je devrais » dans une colonne et ce que tu sais être vrai dans l'autre. Regarde les deux ensemble.",
   "positions": {
     "jour": "Imagine un visage de pierre colossal, à moitié enfoui dans la terre, les yeux clos et le sourire doux. Les modes passent, les saisons le recouvrent d'herbe, et trois petites fleurs blanches reviennent se poser sur sa joue. Ce visage ne vieillit pas et ne fait aucun bruit. Ta journée possède ce même fond. Sous les rôles du matin et les échanges rapides, quelque chose de vrai demeure en toi, serein et reconnaissable. La carte te le montre pour que tu puisses t'y appuyer.",
     "amene": "Qu'apportes-tu aujourd'hui qui est déjà vrai ? Peut-être une chose que tu sais depuis longtemps, sans lui avoir encore donné de place officielle. Une décision, un sentiment ou une version de toi qui attend sous l'herbe. La carte ne demande rien de spectaculaire. Elle remarque simplement que tu portes déjà la réponse avec toi, et qu'elle n'attend qu'une phrase pour sortir. Qu'est-ce qui t'empêche de la reconnaître à voix haute, une première fois ?",
@@ -49,5 +49,7 @@
     "eloigne": "Tu n'as plus besoin de construire un argument complet avant de reconnaître ce qui te semble évident. Tu as longtemps ajouté des explications, des comparaisons et des précautions pour rendre ta position incontestable. Ce qui demeure, c'est une compréhension plus directe de la situation. Tu peux nommer ce que tu constates sans devoir préparer un dossier pour chaque parole.",
     "image_soi": "Tu te vois comme celle qui doit pouvoir défendre chacune de ses paroles. Avant de dire ce que tu penses, tu prépares les raisons, les exemples et les réponses aux objections possibles. Cette habitude te rend précise, mais elle peut aussi t'éloigner de l'essentiel. Tu passes parfois plus de temps à construire ton argument qu'à reconnaître ce que tu souhaites vraiment dire.",
     "entourage": "On te trouve franche et on te demande souvent ton avis. Les autres savent que tu peux nommer un problème sans beaucoup de détours. Cette réputation les amène parfois à attendre une réponse immédiate, même lorsque tu as besoin de réfléchir. Certains apprécient ta précision; d'autres peuvent hésiter à aborder un sujet délicat avec toi, de peur de recevoir une réponse trop directe."
-  }
+  },
+  "source_livre": "Brown",
+  "source_idee": "§20.38"
 }

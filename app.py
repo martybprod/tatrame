@@ -40,6 +40,7 @@ from moteur import periodes as PER
 from moteur import relations as REL
 from moteur import routeur
 from moteur import croisement as X
+from moteur import familles as FAMILLES
 from moteur import jour as J
 from moteur import numerologie as NUM
 from moteur import tarot as TAR
@@ -2482,6 +2483,37 @@ def _jour_pour(profil, date):
     Le dictionnaire stocké n'est plus touché après insertion ; on rend une
     copie profonde, car certains consommateurs enrichissent le leur.
     """
+    jour = _jour_brut(profil, date)
+    if jour.get("complet"):
+        jour["conseil_matin"] = _conseil_matin(profil, date, jour)
+    return jour
+
+
+# Les couches dont un pas peut prendre la carte du matin, à la place du message
+# du jour, quand la famille de celui-ci vient d'être servie (chantier variété).
+_COUCHES_MATIN = [("lune_maison", "La Lune aujourd'hui"), ("phase", "Le moment du cycle"),
+                  ("mois_perso", "Ton mois"), ("annee_perso", "Ton année")]
+
+
+def _conseil_matin(profil, date, jour):
+    """Le conseil de la carte du matin : l'amorce du message du jour par défaut,
+    sinon le pas d'une autre couche, dans une famille différente des deux jours
+    précédents (moteur/familles.py). Déterministe : ne dépend que de la date."""
+    def amorce(j):
+        t = j.get("titre") or (j.get("textes") or {}).get("transit") or {}
+        return t.get("amorce") or t.get("geste") or ""
+    veille = []
+    for n in (1, 2):
+        j = _jour_brut(profil, date - dt.timedelta(days=n))
+        if j.get("complet") and amorce(j):
+            veille.append(FAMILLES.famille(amorce(j)))
+    textes = jour.get("textes") or {}
+    couches = [(nom, (textes.get(g) or {}).get("geste") or "") for g, nom in _COUCHES_MATIN]
+    return FAMILLES.conseil_du_matin(date, ("Aujourd'hui", amorce(jour)), couches, veille)
+
+
+def _jour_brut(profil, date):
+    """Le calcul mémoïsé, sans le conseil du matin (qui lit les jours voisins)."""
     cle = (_signature(profil), date.isoformat())
     en_memoire = _MEMO_JOURS.get(cle)
     if en_memoire is None:
@@ -3327,8 +3359,8 @@ def _contenu_rappel(profil, date_loc, creneau, prefs):
     d = _jour_pour(profil, date_loc)
     if not d.get("complet"):
         return None
-    if creneau == "matin":                    # Message du jour = l'amorce
-        corps = (d["titre"] or {}).get("amorce")
+    if creneau == "matin":                    # Le conseil du matin (même que la carte d'accueil)
+        corps = (d.get("conseil_matin") or {}).get("texte") or (d["titre"] or {}).get("amorce")
         carte = {"carte": "jour"}
     elif creneau == "soir":                    # À méditer = la pensée du soir du transit
         corps = (d["textes"].get("transit") or {}).get("pensee_soir")

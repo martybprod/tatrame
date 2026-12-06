@@ -20,7 +20,7 @@
   "ombre": {
     "mode": "amoindri",
     "texte": "Tu sens qu'un nouveau départ devient possible, mais tu hésites encore à lui faire confiance. Tu attends de te sentir complètement prêt, d'avoir oublié les difficultés précédentes ou d'être certain de ne pas répéter les mêmes erreurs. Cette prudence finit par retenir ce qui cherche déjà à grandir. Tu regardes encore l'hiver alors que quelque chose commence à fleurir.",
-    "issue": "Choisis une habitude, une intention ou une action qui représente ton nouveau départ. Donne-lui une place concrète dans ta semaine et répète-la sans attendre des conditions parfaites."
+    "issue": "Donne à ton nouveau départ un rituel d'ouverture. Reprends le même geste, au même moment, chaque matin. Le rituel devient un repère qui lance l'action naturellement. Tu avances ainsi sans attendre que le moment parfait se présente."
   },
   "questions": [
     "Quel chapitre de ta vie semble désormais terminé ?",
@@ -33,7 +33,7 @@
     "seuil": "une ouverture lumineuse déchire le ciel sombre et éclaire directement la fleur.",
     "detail": "le cœur doré du crocus se détache au centre des pétales violets. La première floraison porte déjà sa propre lumière."
   },
-  "micro_geste": "Fais aujourd'hui une chose qui appartient à la prochaine étape de ta vie. Même modeste, qu'elle soit réelle et choisie.",
+  "micro_geste": "Ouvre chaque matin ton nouveau départ par le même petit geste, à la même heure. Ce rituel devient ton signal de départ.",
   "positions": {
     "jour": "Une nouvelle possibilité commence à prendre forme. Tu n'as peut-être pas encore toutes les preuves que les choses vont changer, mais certains signes sont déjà présents. La carte montre une fleur qui traverse la neige sans attendre que le paysage soit entièrement transformé. Aujourd'hui, autorise-toi à agir à partir de ce qui commence, plutôt qu'à partir de ce qui se termine.",
     "amene": "Tu arrives avec les habitudes d'une période qui t'a demandé beaucoup d'énergie. Tu as peut-être appris à te protéger, à anticiper les difficultés ou à ne plus espérer trop vite. Ces réflexes ont pu t'aider autrefois, mais ils ne doivent pas nécessairement diriger la suite. La carte t'invite à reconnaître que tu peux entrer dans une nouvelle saison sans avoir tout oublié de la précédente.",
@@ -51,5 +51,7 @@
     "eloigne": "Tu commences à comprendre que tu n'as pas besoin d'avoir complètement réglé ton passé pour pouvoir recommencer quelque chose. Jusqu'ici, tu pouvais attendre que tous tes problèmes soient résolus avant de prendre un nouveau départ. Tu voulais que tout soit terminé et parfaitement rangé avant d'avancer. Tu apprends maintenant que le changement peut commencer même lorsque certaines difficultés sont encore présentes. Tu peux avancer progressivement, sans attendre que tout soit parfait.",
     "image_soi": "Tu penses parfois que tu dois d'abord régler toutes les difficultés de ta vie avant de pouvoir recommencer. Tu as besoin de sentir que tout est terminé, que tu as fait le ménage dans ton passé et que tu es enfin prête. Tu repousses donc certains projets en attendant ce moment où tu te sentiras complètement libérée. Mais cette attente peut durer longtemps. Tu oublies que tu as aussi le droit de commencer une nouvelle étape alors que tout n'est pas encore réglé.",
     "entourage": "Les autres continuent parfois à te voir comme la personne que tu étais avant les changements que tu traverses. Ils peuvent encore te parler de ton passé ou penser que tu as besoin de temps pour te remettre de certaines difficultés. Certains sont surpris de te voir reprendre des projets ou envisager un nouveau départ. Ton entourage ne remarque pas toujours que tu es déjà en train de changer et que tu n'as plus envie de rester définie par ce que tu as vécu auparavant."
-  }
+  },
+  "source_livre": "Tharp",
+  "source_idee": "§7.4"
 }

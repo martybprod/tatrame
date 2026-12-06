@@ -3714,13 +3714,19 @@ async function chargerJour(donnees) {
     } else if (titre && titre.miroir) {
       carteAccueil.dataset.jour = j.date;   // clé « une fois par moment »
       carteAccueil.dataset.periode = 'jour';
+      /* Le conseil du matin (chantier variété, 2026-12-06) : l'amorce du message
+         du jour par défaut ; quand sa famille vient d'être servie les jours
+         précédents, le moteur prend le pas d'une autre couche (la Lune, la
+         phase, le mois, l'année) et le chapô dit d'où il vient. */
+      const cm = j.conseil_matin;
+      const viaCouche = cm && cm.texte && cm.origine !== "Aujourd'hui";
       carteAccueil.innerHTML = `<div class="carte">
-        <div class="chapo">Aujourd'hui</div>
-        ${titre.sous_titre ? `<p class="quoi" style="margin:-4px 0 12px">${T(titre.sous_titre)}</p>` : ''}
+        <div class="chapo">${viaCouche ? T(cm.origine) : "Aujourd'hui"}</div>
+        ${!viaCouche && titre.sous_titre ? `<p class="quoi" style="margin:-4px 0 12px">${T(titre.sous_titre)}</p>` : ''}
         ${/* L'amorce du matin : le cœur du message, rien d'autre — ni date ni
            geste (demande de Martin, 2026-10-17). Le geste reste dans le
            plein écran. */''}
-        <div class="miroir">${T(titre.amorce)}</div>
+        <div class="miroir">${T(viaCouche ? cm.texte : titre.amorce)}</div>
       </div>`;
     } else {
       delete carteAccueil.dataset.jour;   // rien à montrer, ni jour ni soir

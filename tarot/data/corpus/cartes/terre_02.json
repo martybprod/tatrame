@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "subi",
     "texte": "Tu marches, mais ce n'est plus ton propre rythme qui te guide. La journée te tire dans une direction, la liste des choses à faire décide de tes pas, et tu arrives au soir sans avoir vraiment avancé pour toi-même. Ton corps se déplace, mais ton attention est déjà ailleurs. Dans ces journées, tu trébuches plus facilement sur de petits détails. Tu crois manquer d'équilibre, alors que c'est surtout ta présence qui fait défaut. La marche t'appartient toujours. Il ne reste qu'à reprendre ton propre rythme.",
-    "issue": "Reprends aujourd'hui le contrôle d'un seul trajet et parcours-le à ta manière, sans consulter de liste ni penser à la prochaine tâche. Un pas posé en pleine conscience peut ramener ton équilibre mieux qu'une longue réflexion."
+    "issue": "Sors marcher aujourd'hui sans but, les pieds bien posés sur le sol. Sens chaque pas toucher la terre et le sol te répondre. Laisse le rythme revenir naturellement. Dix minutes de marche peuvent changer ton humeur plus vite que la réflexion. Le mieux-être arrive souvent après quelques pas."
   },
   "questions": [
     "Où sont tes pieds en ce moment, et où est ton attention ?",
@@ -34,7 +34,7 @@
     "seuil": "le mur suit la crête et sa largeur dépasse à peine celle d'un pied. D'un côté, la prairie descend doucement ; de l'autre, la pente disparaît dans la brume de la vallée",
     "detail": "ses mains restent vides, le long du corps. C'est précisément cette liberté qui lui permet de garder son équilibre"
   },
-  "micro_geste": "Parcours aujourd'hui une partie de ton chemin les mains libres, sans téléphone ni sac, en comptant dix pas pleinement posés.",
+  "micro_geste": "Marche aujourd'hui sans but, les pieds bien posés sur le sol. Laisse ton rythme revenir naturellement.",
   "positions": {
     "jour": "Sur un mur de pierre sèche, un homme marche pieds nus, un pied devant l'autre. D'un côté, la prairie descend doucement ; de l'autre, la vallée disparaît dans la brume. Il ne regarde ni l'une ni l'autre. Son attention se trouve dans le pied qui se pose. Ta journée ressemble à ce passage étroit. Le pas important est celui que tu poses maintenant, à l'endroit où tu te trouves. Le suivant viendra lorsque celui-ci sera terminé.",
     "amene": "Tu entres dans ta journée à toute vitesse, et ton corps semble suivre les consignes avant même que tu aies le temps d'y penser. La liste des tâches te tire d'un côté, une inquiétude t'entraîne ailleurs, et tes mains finissent toujours par être occupées. Tu maintiens cet équilibre grâce à ton rythme, jusqu'au moment où un petit détail te fait trébucher. La carte te propose une autre façon d'avancer : les mains libres, un pas après l'autre, et la même distance parcourue sans cette sensation de lourdeur.",
@@ -52,5 +52,7 @@
     "eloigne": "Tu commences à ralentir et à sortir de cette habitude de toujours courir après le temps. Jusqu'ici, tu avais tendance à penser constamment à ce que tu devais faire ensuite, même lorsque tu étais déjà occupée à autre chose. Tu apprends maintenant à être davantage présente dans ce que tu vis. Tu retrouves le plaisir de faire les choses à ton rythme, sans avoir toujours besoin de te dépêcher.",
     "image_soi": "Tu te vois comme une personne qui doit toujours être utile et avoir quelque chose à apporter. Tu as parfois du mal à arriver quelque part sans avoir prévu de rendre service, d'aider ou de prendre quelque chose en charge. Même lorsque tu rencontres simplement quelqu'un, tu peux ressentir le besoin d'avoir quelque chose à offrir. Cette attitude te rend serviable, mais elle t'empêche parfois de profiter simplement de la présence des autres.",
     "entourage": "Les autres te voient comme une personne active, régulière et toujours en mouvement. Ils savent que tu avances dans tes projets et que tu respectes généralement tes engagements. Ils comptent donc facilement sur toi pour organiser les choses et prendre des initiatives. En revanche, ils ne remarquent pas toujours que tu aimerais parfois ralentir, te reposer et ne plus avoir autant de responsabilités."
-  }
+  },
+  "source_livre": "Lyubomirsky",
+  "source_idee": "§26.55"
 }

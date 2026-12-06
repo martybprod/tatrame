@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "subi",
     "texte": "Tu as parfois l'impression d'être laissé de côté, et cette sensation revient chaque fois qu'un groupe se forme autour de toi. Tu regardes les autres avancer ensemble, occupés et chargés de leurs affaires, et une ancienne question refait surface : pourquoi ne suis-je pas avec eux ? Ce sentiment vient peut-être de loin. Il se rattache à des souvenirs très différents, mais il raconte toujours la même histoire. Alors, tu finis par voir une clôture là où il n'y a qu'une étendue d'herbe libre.",
-    "issue": "Le passage est toujours ouvert. Pour le vérifier, choisis une situation dans laquelle tu te sens à l'écart et tente une action simple et concrète. Pose une question au groupe ou prends ta place à une table. Tu découvriras peut-être que la marge peut redevenir un choix plutôt qu'une position imposée."
+    "issue": "La marge est peut-être une règle que tu suis sans même l'avoir écrite. Aujourd'hui, essaie son contraire dans une situation réelle. Pose ta question au groupe ou prends ta place à la table. Tu découvriras où tu te situes vraiment. Le passage s'ouvre souvent du côté où tu oses avancer."
   },
   "questions": [
     "Où est-ce que tu marches avec les autres, et où est-ce que tu marches à côté ?",
@@ -34,7 +34,7 @@
     "seuil": "une bande d'herbe et de chardons sépare le grand chemin d'un pré qui n'est plus fauché. Entre les deux, il n'y a que la largeur de quelques pas",
     "detail": "les silhouettes de la file projettent leurs ombres vers la crête, tandis que l'ombre de l'homme se dirige vers nous. Il est le seul à avancer dans cette direction"
   },
-  "micro_geste": "Prends aujourd'hui un objet que tu gardes habituellement à l'écart des regards et place-le au centre de la table.",
+  "micro_geste": "Essaie aujourd'hui le contraire de ta règle de rester à l'écart. Pose une question au groupe ou prends ta place à la table.",
   "positions": {
     "jour": "Quelle place occupes-tu aujourd'hui dans les groupes qui comptent pour toi ? La carte ne te demande pas de trouver immédiatement une réponse définitive. Elle t'invite d'abord à observer. Tu peux passer ta journée dans la file, à ta place habituelle, ou faire quelques pas de côté pour découvrir ce qui pousse dans le pré. Les deux directions sont possibles et aucune n'est mauvaise. Ce qui importe, c'est de reconnaître que tu as encore le choix.",
     "amene": "Lorsque tu entres dans une pièce, tu vérifies peut-être d'abord, presque automatiquement, si quelqu'un t'a réservé une place. Ton regard cherche le groupe avant même de découvrir l'espace autour de toi. Ce réflexe est ancien, mais il ne définit pas ta valeur. Dans ces moments, un sentiment de manque peut revenir sans prévenir. Tu le portes depuis longtemps, comme un petit caillou dans une chaussure. Il se fait surtout sentir lorsque tu as un seuil à franchir ou une place à trouver parmi les autres.",
@@ -52,5 +52,7 @@
     "eloigne": "Tu commences à ne plus ressentir le besoin de suivre le même chemin que tout le monde. Jusqu'ici, tu pouvais avoir tendance à te comparer aux autres et à essayer de rejoindre leur rythme pour ne pas te sentir différente. Tu apprends maintenant à avancer à ta manière, sans chercher constamment à correspondre aux attentes du groupe. Tu comprends que ton chemin peut être différent sans être moins valable.",
     "image_soi": "Tu te vois parfois comme une personne qui ne trouve pas vraiment sa place parmi les autres. Tu as peut-être pris l'habitude de te considérer comme différente, à part ou difficile à intégrer. Cette image peut te protéger des déceptions, car elle te permet de ne pas trop attendre des autres. Mais elle peut aussi t'enfermer dans la solitude, même lorsque tu aimerais être davantage entourée.",
     "entourage": "Les autres te trouvent indépendante et parfois difficile à approcher. Ils peuvent penser que tu préfères rester seule ou que tu n'aimes pas participer aux activités de groupe. Même lorsqu'ils t'apprécient, ils ne pensent pas toujours à t'inviter. Comme ils supposent que tu déclinerais leur proposition, ils finissent parfois par ne plus te solliciter. Cette image d'indépendance peut donc créer une distance que tu ne souhaites pas forcément."
-  }
+  },
+  "source_livre": "Rubin",
+  "source_idee": "§6.21"
 }

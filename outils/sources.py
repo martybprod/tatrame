@@ -40,16 +40,8 @@ CHAMPS_CONSEIL = {"geste", "invitation", "invitation_personnelle", "micro_geste"
                   "issue", "ce_que_tu_peux_en_faire"}
 MAX_USAGES_IDEE = 3
 
-FOCALISATION = re.compile(
-    r"\b(une|un) seule?s? (chose|t[âa]che|priorit[ée]|action|pas|objectif|affaire|"
-    r"décision|intention|projet|sujet|dossier|étape|question|geste|préoccupation|"
-    r"croyance|renoncement|plaisir|camp)\b"
-    r"|\bune? seule? (?!fois\b)(?!et\b)\w+"          # « un seul cran », « une seule limite »…
-    r"|\bpas (deux|trois|dix|une liste)\b"           # « …, pas dix »
-    r"|\bune chose,? (une seule|à la fois)"
-    r"|\bconcentre[- ]toi\b|\bà la fois\b|\bpriorit"
-    r"|\bchoisis (une|un) (chose|t[âa]che|action|seule|seul|petite? \w+)",
-    re.I)
+sys.path.insert(0, str(RACINE))
+from moteur.familles import FOCALISATION  # noqa: E402 — une seule définition
 
 # Le nom court d'un livre, quelle que soit la façon dont `source_livre` l'écrit
 # (« d'après Brené Brown », « les concepts de Brown — Daring Greatly »…).
@@ -97,8 +89,12 @@ def conseils():
         _cueillir(json.loads(p.read_text()), p.stem, sortie)
     for p in sorted(CARTES_TAROT.glob("*.json")):
         carte = json.loads(p.read_text())
-        # la source d'une carte du Tarot porte sur son ombre (issue) et son micro-geste
+        # la source d'une carte du Tarot porte sur son ombre (issue) et son micro-geste,
+        # qui la résume : la carte compte pour UN usage de l'idée (`porteur`).
+        debut = len(sortie)
         _cueillir(carte, "tarot_cartes", sortie)
+        for c in sortie[debut:]:
+            c["porteur"] = p.stem
     return sortie
 
 
@@ -123,10 +119,13 @@ def tableau(liste=None):
 
 def usages_idees(liste=None):
     liste = liste if liste is not None else conseils()
-    u = Counter()
-    for c in liste:
+    u, vus = Counter(), set()
+    for n, c in enumerate(liste):
         for i in re.findall(r"§\d+\.\d+", c["idee"] or ""):
-            u[i] += 1
+            cle = (i, c.get("porteur") or n)      # une carte du Tarot = un usage
+            if cle not in vus:
+                vus.add(cle)
+                u[i] += 1
     return u
 
 

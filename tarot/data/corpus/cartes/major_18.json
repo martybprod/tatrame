@@ -18,7 +18,7 @@
   "ombre": {
     "mode": "amoindri",
     "texte": "Tu vis au-dessus de ce qui te porte, sans jamais prendre le temps d'y descendre. Le lien avec tes racines existe encore, mais il s'est affaibli faute de visites. Il attend. Tu fonctionnes en surface, au jour le jour, avec l'impression de devoir tout porter par toi-même. Parfois, un vide sans nom remonte, et tu le remplis d'occupations. Ce qui repose en dessous ne demande plus rien depuis longtemps, et toi non plus. Le soutien perd de sa force lorsqu'on cesse de s'en servir.",
-    "issue": "Descends une seule fois aujourd'hui vers ce qui te relie, même pendant trois minutes. Ouvre une vieille photo ou redonne un prénom à quelqu'un de ta lignée. Le lien se rouvre par ce petit passage et se renforce à chaque visite."
+    "issue": "Ramène aujourd'hui ton attention vers toi en fermant les yeux quelques minutes. Au début, cet espace peut sembler vide et plein en même temps. C'est une étape normale. Reste quelques instants jusqu'à ce que le calme arrive. Ce qui te porte se retrouve les yeux clos, et chaque visite intérieure le ranime."
   },
   "questions": [
     "Qu'est-ce qui te porte depuis toujours, sans que tu y penses ?",
@@ -31,7 +31,7 @@
     "seuil": "La ligne du sol marque le seuil. La nuit du monde visible se trouve au-dessus, tandis que la lumière tranquille de ce qui soutient s'ouvre juste en dessous.",
     "detail": "Les trois objets sont suspendus, et non posés. Ils attendent d'être portés. Les chaînes qui les retiennent sont assez longues pour te rejoindre."
   },
-  "micro_geste": "Manipule aujourd'hui un objet de famille, une photo ou une lettre pendant deux minutes, en te demandant de qui il vient.",
+  "micro_geste": "Ferme les yeux quelques minutes aujourd'hui et ramène ton attention vers toi. Reste jusqu'à ce que le calme s'installe.",
   "positions": {
     "jour": "Un arbre tient debout dans la nuit, et personne ne voit la moitié de son travail. Sous la ligne du sol, ses racines dorées descendent vers une caverne lumineuse où pendent un anneau, une clé et une couronne. Ta journée ressemble à ce dessin, mais tu n'en verras peut-être que la partie située au-dessus du sol. La partie cachée travaille elle aussi, et elle te porte depuis toujours. La carte place cette image à côté de ta journée pour te rappeler d'où vient ta force.",
     "amene": "Tu peux remarquer que certains de tes gestes ne viennent pas uniquement de toi. Une expression entendue chez ta mère, une manière de tenir une maison transmise à travers les générations, un goût reçu sans explication. Ces emprunts sont des liens, et ils tiennent encore. La carte te montre ce soutien ancien, toujours présent. Tu en profites déjà aujourd'hui, sans même y penser. Un moment d'attention suffit pour le sentir.",
@@ -49,5 +49,7 @@
     "eloigne": "Tu n'as plus autant besoin de présenter ton parcours comme une réussite entièrement personnelle. Tu as longtemps mis de côté les soutiens reçus et les gestes transmis, parfois sans même les remarquer. Ce qui demeure, c'est la mémoire de ces liens : des habitudes, des savoir-faire et des histoires familiales. Tu peux reconnaître ce qui t'a portée sans diminuer ce que tu as accompli.",
     "image_soi": "Tu te vois comme quelqu'un qui s'est débrouillé seule. Cette image te donne de la fierté et te permet de préserver ton indépendance. Recevoir de l'aide ou reconnaître une influence extérieure peut te sembler difficile, comme si cela diminuait tes efforts. Tu risques alors d'oublier les gestes transmis, les personnes présentes et les ressources qui ont contribué à ton parcours.",
     "entourage": "Les autres racontent parfois ton parcours en insistant sur ton autonomie et ta capacité à t'en sortir. On te demande comment tu as réussi, mais on s'intéresse moins aux personnes et aux traditions qui ont compté dans ton histoire. Cette lecture n'est pas forcément malveillante. Elle donne simplement une version incomplète de ton parcours, où les racines restent peu visibles."
-  }
+  },
+  "source_livre": "André",
+  "source_idee": "§27.1"
 }

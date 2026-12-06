@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "retourne",
     "texte": "Tu accumules actuellement des choses qui devraient être partagées autour d'une table. Les réserves sont pleines, mais le repas est toujours repoussé à plus tard. Une vieille peur te fait croire que tu auras moins pour toi si tu commences par servir les autres. Alors, ce que tu gardes seul finit par rester trop longtemps au fond des sacs, jusqu'à devenir mou ou à se gâter. Ce qui est conservé sans jamais être partagé finit par ne plus nourrir personne, pas même celui qui le garde.",
-    "issue": "Choisis une bonne chose dans tes réserves et dépose-la aujourd'hui au milieu d'une table où plusieurs personnes pourront en profiter. Un plat suffit, une poignée de noix aussi. Ce qui circule ne reste pas enfermé dans les réserves et retrouve sa fonction : nourrir et rassembler."
+    "issue": "Regroupe aujourd'hui tes gestes de générosité dans la même journée. Ce que tu gardes dans les sacs devient un plat, un service, un mot transmis ou une part offerte. Ensemble, ces gestes prennent de l'ampleur et donnent de l'élan. Ce qui circule nourrit tout le monde et fait reculer la peur de manquer."
   },
   "questions": [
     "Qu'est-ce que tu gardes au fond de ta réserve en attendant le bon moment ?",
@@ -34,7 +34,7 @@
     "seuil": "il n'y a ni bout de table réservé ni plat d'honneur. Les places restent ouvertes des deux côtés, et chacune a la même valeur",
     "detail": "deux enfants sont assis sous la table, entre les pieds des adultes. Les différentes générations partagent le même repas, et les plus petits y ont eux aussi leur place"
   },
-  "micro_geste": "Ajoute aujourd'hui un plat au repas du soir et laisse chacun se servir librement.",
+  "micro_geste": "Enchaîne aujourd'hui plusieurs petits gestes de générosité. Un plat, un mot ou une part offerte. Ensemble, ils portent plus loin.",
   "positions": {
     "jour": "La journée approche de la fin d'une saison, et la longue table semble se préparer naturellement. La récolte est terminée, les réserves sont pleines et l'envie de réunir les gens commence à se faire sentir. Les repas se prolongent, les chaises changent de place et les conversations se poursuivent jusque dans la cuisine. Rien n'a besoin d'être organisé dans les moindres détails. La table de planches repose sur la terre battue, le vieil arbre offre son ombre et chacun repart avec un peu plus que ce qu'il avait apporté.",
     "amene": "Un sac de noix fermé dans un coin depuis la récolte peut représenter ta façon d'attendre. Tu préfères d'abord ranger et conserver, puis partager plus tard. Mais le moment de servir est repoussé chaque fois que de nouvelles réserves viennent s'ajouter aux anciennes. Cette habitude vient peut-être de périodes difficiles, dont tu as entendu parler ou que tu as connues, où les réserves étaient indispensables pour traverser l'hiver. Cette prudence a eu son utilité. Mais il manque maintenant quelque chose à cette histoire : la table autour de laquelle ces réserves pourraient être partagées.",
@@ -52,5 +52,7 @@
     "eloigne": "Tu commences à te libérer de la peur de ne pas avoir assez pour toi si tu partages avec les autres. Jusqu'ici, tu pouvais avoir tendance à calculer les quantités, à prévoir les parts et à garder certaines choses pour plus tard. Tu apprends maintenant à faire confiance au partage et à profiter davantage des moments de convivialité. Tu comprends que tu peux offrir ce que tu as sans avoir besoin de tout contrôler.",
     "image_soi": "Tu te vois comme une personne qui doit prendre soin des autres et veiller à ce que personne ne manque de rien. Tu associes souvent l'amour et l'attention au fait de nourrir, d'aider et de répondre aux besoins de ton entourage. Tu prends donc facilement en charge l'organisation et tu veilles à ce que tout le monde soit servi. Cette générosité est précieuse, mais elle peut aussi t'empêcher de profiter pleinement des moments partagés.",
     "entourage": "Les autres apprécient ton accueil et savent qu'ils peuvent compter sur toi pour organiser de bons moments ensemble. On aime venir chez toi et profiter de ta générosité. Tu es souvent reconnue pour ta capacité à recevoir et à prendre soin des autres. Cependant, cette réputation peut aussi faire oublier que tu as besoin de profiter des rencontres autant que les autres, sans devoir constamment t'occuper de tout le monde."
-  }
+  },
+  "source_livre": "Lyubomirsky",
+  "source_idee": "§26.28"
 }

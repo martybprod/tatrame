@@ -18,7 +18,7 @@
   "ombre": {
     "mode": "retourne",
     "texte": "Tu t'es progressivement isolé. Le retrait que tu avais choisi pour mieux t'entendre s'est transformé en fuite, et le silence est devenu un mur plutôt qu'un espace de repos. Tu réponds de moins en moins aux messages, tu laisses les invitations sans réponse et tu appelles cela la paix. Le froid de l'extérieur a fini par s'installer dans ton humeur, tandis que la petite lumière que tu portes diminue lorsque personne ne sait ce que tu traverses. La solitude qui nourrit laisse toujours une porte ouverte. Celle que tu vis maintenant semble s'être refermée de l'intérieur.",
-    "issue": "Envoie un seul message aujourd'hui, simplement pour faire savoir à quelqu'un que tu penses à cette personne, sans avoir à te justifier. La porte du retrait peut se rouvrir par un geste minuscule, et la lumière revient avec lui."
+    "issue": "Aujourd'hui, écoute un son jusqu'à sa fin. Une cloche, un oiseau ou une note, puis le silence qui suit. Ce silence est habité. Il ressemble à un espace ouvert plutôt qu'à un mur. Le retrait devient un repos, et la porte peut s'ouvrir à nouveau depuis cet endroit."
   },
   "questions": [
     "Ton retrait actuel te rapproche-t-il de toi-même ou te permet-il surtout d'éviter quelqu'un ?",
@@ -31,7 +31,7 @@
     "seuil": "La vallée s'ouvre devant lui, vaste et silencieuse. Il est entré volontairement dans cet espace blanc et désert, personne ne l'y a poussé.",
     "detail": "Une étoile blanche à six branches brille sur sa poitrine comme une lanterne. La lumière qui éclaire son chemin ne vient pas du ciel : il la porte en lui."
   },
-  "micro_geste": "Accorde-toi une demi-heure aujourd'hui, sans écran ni compagnie. Au retour, garde en mémoire la phrase qui t'est venue pendant ce moment.",
+  "micro_geste": "Écoute aujourd'hui un son jusqu'à sa fin, puis accueille le silence qui suit. Reste dans cet espace un moment.",
   "positions": {
     "jour": "Le bruit qui t'entoure te pèse peut-être davantage qu'à l'habitude, et une partie de toi réclame déjà un moment de silence. Tu peux lui réserver une véritable période de calme, même courte, plutôt que de laisser s'accumuler quelques minutes de solitude dispersées entre deux écrans. La carte montre une personne qui marche seule dans un froid immense, avec une lumière bien présente sur elle. Son pas est paisible. Il s'agit d'un moment choisi, pas d'une fuite. Le temps que tu passes seul aujourd'hui mérite une place dans ton horaire, comme un rendez-vous que tu ne déplaces pas.",
     "amene": "Tu sais déjà rester avec toi-même sans avoir besoin de te distraire constamment. Tu as développé cette capacité au cours de périodes où personne n'était présent, et elle continue de t'accompagner. Tu peux également constater que les personnes qui t'aiment n'attendent pas nécessairement que tu sois disponible à chaque instant. Aujourd'hui, tu apportes deux choses : un besoin sincère de silence et une vie qui demeure accessible lorsque tu décides de retrouver les autres.",
@@ -49,5 +49,7 @@
     "eloigne": "Tu n'as plus autant besoin de couper les liens pour retrouver ton calme. Tu as connu des périodes où le silence et la distance semblaient être les seuls moyens de te protéger. Ce qui demeure, c'est ta capacité à apprécier tes moments seule. Tu peux préserver cet espace sans disparaître complètement et sans fermer toutes les portes autour de toi.",
     "image_soi": "Tu te vois comme quelqu'un qui doit se débrouiller sans demander grand-chose. Cette autonomie te rend fière et te donne le sentiment de ne dépendre de personne. Tu préfères parfois garder tes difficultés pour toi plutôt que de risquer de déranger. Ce rôle te protège, mais il peut aussi t'empêcher de reconnaître le moment où la présence d'une autre personne te ferait du bien.",
     "entourage": "On te croit autonome et on te laisse souvent organiser ton temps comme tu le souhaites. Les invitations se font parfois moins fréquentes, parce que les autres supposent que tu préfères être seule. Cette distance n'est pas nécessairement volontaire de leur part. À force de respecter ton retrait, certains ne savent plus très bien quand une invitation serait bienvenue."
-  }
+  },
+  "source_livre": "André",
+  "source_idee": "§27.23"
 }

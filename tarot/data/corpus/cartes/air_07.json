@@ -20,7 +20,7 @@
   "ombre": {
     "mode": "retourne",
     "texte": "Tu finis par présenter à chacun la version de toi qu'il semble attendre. Tu ajustes tes réponses, modifies tes opinions et retiens certaines vérités pour éviter les réactions indésirables. Avec le temps, tu ne sais plus toujours quelle parole vient réellement de toi. L'adaptation devient une stratégie permanente et ton visage intérieur se retrouve derrière une succession de rôles.",
-    "issue": "Dans une relation où tu as l'habitude de te montrer sous un jour particulier, exprime une pensée sincère que tu aurais normalement gardée pour toi. Choisis une vérité que tu peux partager sans te mettre en difficulté."
+    "issue": "Dans une relation où tu as l'habitude de te montrer sous un jour particulier, exprime une pensée sincère que tu aurais normalement gardée pour toi. Prends une vérité que tu peux partager sans te mettre en difficulté."
   },
   "questions": [
     "Quel rôle prends-tu le plus facilement selon les personnes présentes ?",
@@ -51,5 +51,7 @@
     "eloigne": "Tu commences à ne plus adapter systématiquement ta personnalité et tes paroles pour plaire aux autres. Jusqu'ici, tu pouvais modifier ta façon de parler, tes opinions ou tes réactions selon la personne en face de toi. Tu cherchais à éviter les tensions et à faire en sorte que chacun se sente à l'aise. Tu conserves ta diplomatie et ta capacité à comprendre les autres, mais tu apprends à ne plus sacrifier ta propre personnalité pour maintenir de bonnes relations.",
     "image_soi": "Tu as tendance à penser que tu dois faire en sorte que chaque échange se passe bien. Tu réfléchis beaucoup à la manière dont les autres vont recevoir tes paroles et tu modifies parfois ton opinion pour éviter de les contrarier. Tu préfères adoucir tes propos plutôt que de risquer un désaccord. À force de t'adapter à tout le monde, tu peux finir par ne plus savoir ce que tu penses réellement ni quelle partie de toi tu montres aux autres.",
     "entourage": "Les autres te trouvent diplomate et savent que tu arrives généralement à communiquer avec des personnes très différentes. On te confie facilement les discussions délicates parce que tu sais trouver les bons mots. Cependant, certaines personnes peuvent avoir du mal à savoir ce que tu penses réellement, car tu sembles parfois être d'accord avec tout le monde. Ton entourage apprécie ta capacité à éviter les conflits, mais peut aussi se demander si tu exprimes toujours sincèrement ton avis."
-  }
+  },
+  "source_livre": "Brown",
+  "source_idee": "§12.2"
 }

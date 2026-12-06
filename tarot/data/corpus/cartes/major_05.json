@@ -18,7 +18,7 @@
   "ombre": {
     "mode": "subi",
     "texte": "Tu vis le vide comme une panne qui t'arrive et tu cherches aussitôt à le remplir. Un écran s'allume, une tâche apparaît ou une conversation vient occuper le moindre espace libre. À peine installé, ton calme est déjà interrompu. Tu n'es pas nécessairement opposé à la tranquillité. C'est plutôt l'espace sans contenu que tu évites, parce qu'il te semble inutile ou improductif. Ce remplissage constant te demande beaucoup d'énergie. Pourtant, le noir profond reste là, derrière toutes ces occupations, avec son œuf de lumière intact.",
-    "issue": "Accorde-toi une minute de silence aujourd'hui, sans écran, les mains posées, sans attendre qu'il se passe quelque chose. Ce qui se prépare dans le vide n'a pas besoin d'être provoqué. Une seule minute suffit pour commencer à l'accueillir."
+    "issue": "Accorde-toi une minute de silence aujourd'hui, sans écran, les mains posées, sans attendre qu'il se passe quelque chose. Ce qui se prépare dans le vide n'a pas besoin d'être provoqué. Cette minute ouvre déjà ce qui vient."
   },
   "questions": [
     "Qu'est-ce que tu cherches à remplir en premier lorsqu'un espace vide se présente ?",
@@ -49,5 +49,7 @@
     "eloigne": "Tu ressens moins le besoin de remplir chaque moment disponible. Les écrans, les tâches et les conversations occupaient autrefois le moindre silence. Cette agitation perd de son emprise. Ce qui demeure, c'est la possibilité de rester quelques instants sans chercher à produire ou à recevoir quelque chose. Tu découvres que le calme n'est pas nécessairement une absence : il peut simplement laisser de la place.",
     "image_soi": "Tu associes facilement ta valeur à ce que tu accomplis. Une journée peu productive te semble incomplète, même si tu avais besoin de repos. Tu occupes le rôle de celle qui avance, qui répond et qui trouve toujours quelque chose à faire. Cette image te donne une place, mais elle rend les pauses difficiles à accepter sans justification.",
     "entourage": "On sait que tu es disponible et on prend l'habitude de remplir ton agenda. Les demandes, les invitations et les petits services arrivent parce que tu as souvent accepté par le passé. Les autres peuvent croire que tu aimes être occupée. Ils ne voient pas nécessairement les moments de calme auxquels tu renonces pour rester présente et répondre à leurs attentes."
-  }
+  },
+  "source_livre": "André",
+  "source_idee": "§27.3"
 }

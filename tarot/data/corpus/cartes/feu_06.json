@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "differe",
     "texte": "Tu atteins un objectif, mais tu penses immédiatement au suivant.\n\nÀ peine as-tu terminé quelque chose que tu te demandes déjà ce qu'il reste à faire.\n\nTu te dis que tu prendras le temps de célébrer plus tard, lorsque tout sera terminé.\n\nMais il y a toujours un nouvel objectif, une nouvelle responsabilité ou un autre projet.\n\nRésultat : tu avances constamment sans jamais vraiment profiter de tes réussites.\n\nTu risques de ne plus remarquer tout ce que tu accomplis.",
-    "issue": "Choisis une réussite récente et prends le temps de la célébrer aujourd'hui.\n\nTu peux en parler à quelqu'un, remercier les personnes qui t'ont aidé ou simplement t'offrir un moment agréable.\n\nMême une petite réussite mérite d'être reconnue."
+    "issue": "Le bien-être devient bonheur quand tu prends le temps de le remarquer. Arrête-toi aujourd'hui sur ce que tu ressens après avoir terminé. La fierté, le soulagement ou l'énergie retrouvée. Savoure ces sensations quelques instants, avec quelqu'un ou pour toi, avant de passer au prochain objectif."
   },
   "questions": [
     "Quelle réussite récente n'as-tu pas encore pris le temps de célébrer ?",
@@ -33,7 +33,7 @@
     "seuil": "Le feu brûle au milieu d'un cercle de pierres. Les habitants se rassemblent autour de lui et personne ne reste obligé de regarder de loin.",
     "detail": "Des guirlandes décorent un grand mât et des étoiles filantes traversent le ciel au-dessus de la fête."
   },
-  "micro_geste": "Célèbre aujourd'hui une chose que tu as terminée. Parle-en à quelqu'un ou prends simplement un moment pour reconnaître ce que tu as accompli.",
+  "micro_geste": "Arrête-toi aujourd'hui sur ce que ta réussite te fait ressentir. Savoure pleinement ce moment avant de passer à la suite.",
   "positions": {
     "jour": "Tu as peut-être accompli quelque chose qui mérite d'être reconnu.\n\nPourtant, tu continues peut-être à avancer sans prendre le temps de t'arrêter et d'apprécier le résultat.\n\nCette carte montre un village réuni autour d'un grand feu pour célébrer une réussite.\n\nElle t'invite à faire la même chose à ta manière : reconnais tes efforts, accepte les compliments et prends le temps de profiter de ce que tu as accompli.\n\nTu as le droit d'être fier de toi.",
     "amene": "Tu as peut-être l'habitude de minimiser tes réussites.\n\nLorsque quelqu'un te félicite, tu réponds que ce n'était pas grand-chose ou que tu aurais pu faire mieux.\n\nTu passes rapidement à autre chose sans vraiment accueillir la reconnaissance que l'on te donne.\n\nCette carte t'invite à changer ce réflexe.\n\nTu as le droit d'apprécier ton travail et de recevoir les félicitations sans chercher immédiatement à diminuer tes mérites.",
@@ -52,5 +52,7 @@
     "eloigne": "Tu commences à abandonner l'habitude de repousser le moment de célébrer tes réussites. Jusqu'ici, tu avais tendance à considérer chaque résultat comme une étape parmi d'autres, en te disant que tu profiterais de ta réussite lorsque tout serait terminé. Tu apprends maintenant à reconnaître ce que tu as déjà accompli et à partager ta satisfaction avec les personnes qui comptent pour toi.",
     "image_soi": "Tu as du mal à te voir comme une personne qui a réussi quelque chose. Tu te concentres davantage sur ce qu'il te reste à faire que sur ce que tu as déjà accompli. Tu as parfois l'impression que célébrer une réussite serait prétentieux ou déplacé. Tu préfères donc minimiser tes résultats et passer rapidement à la suite. Cette attitude te permet de rester modeste, mais elle t'empêche aussi de profiter de tes propres succès.",
     "entourage": "Les autres te félicitent pour tes réussites, mais tu as tendance à répondre que ce n'était pas grand-chose. À force, ils peuvent avoir l'impression que leurs félicitations ne te touchent pas ou que tu n'as pas envie de célébrer. Certains finissent par moins insister, tandis que d'autres ne comprennent pas pourquoi tu ne profites pas davantage de tes accomplissements. Ton entourage voit ta modestie, mais ne mesure pas toujours la difficulté que tu as à reconnaître ta propre valeur."
-  }
+  },
+  "source_livre": "André",
+  "source_idee": "§27.55"
 }

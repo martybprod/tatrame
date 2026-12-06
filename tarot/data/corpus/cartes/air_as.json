@@ -20,7 +20,7 @@
   "ombre": {
     "mode": "subi",
     "texte": "Tu te laisses entraîner par tout ce qui traverse ton esprit. Une inquiétude en appelle une autre, une remarque revient en boucle et une vieille histoire colore ton présent. Tu finis par croire que chaque pensée exprime une vérité ou exige une réaction. Pourtant, une pensée n'est pas toujours un fait, pas plus qu'un nuage ne définit le ciel dans lequel il passe.",
-    "issue": "Choisis une pensée qui occupe beaucoup d'espace aujourd'hui. Écris-la précisément, puis demande-toi ce qui relève d'un fait, d'une interprétation ou d'une inquiétude. Cette distinction peut déjà rendre ton regard plus clair."
+    "issue": "Laisse ton attention s'ouvrir sur le monde. Va à la fenêtre ou sors dehors et regarde au loin, jusqu'à l'horizon. Dans ce grand paysage, tes pensées retrouvent leur juste taille. Une inquiétude peut alors devenir un simple nuage de passage."
   },
   "questions": [
     "Quelle pensée revient le plus souvent dans ton esprit actuellement ?",
@@ -33,7 +33,7 @@
     "seuil": "aucune frontière ne vient interrompre la perspective. La clarté n'a pas besoin d'être conquise.",
     "detail": "un petit nuage demeure visible au loin. Il rappelle qu'une pensée peut exister sans envahir tout l'espace."
   },
-  "micro_geste": "Observe une pensée récurrente aujourd'hui. Écris-la, puis laisse quelques instants s'écouler avant de décider si elle mérite une action.",
+  "micro_geste": "Regarde loin aujourd'hui, par une fenêtre ou dehors. Laisse tes pensées retrouver leur taille de nuages.",
   "positions": {
     "jour": "Ton regard peut gagner en netteté. Une situation qui semblait compliquée devient peut-être plus facile à comprendre lorsque tu cesses de la regarder à travers tes inquiétudes. La carte évoque une ouverture de l'esprit, une possibilité de distinguer les faits des suppositions. Profite de cette disponibilité pour regarder une question importante avec honnêteté. Tu n'as pas besoin d'avoir toutes les réponses pour voir plus clairement.",
     "amene": "Tu arrives avec un esprit qui peut être particulièrement lucide lorsqu'il dispose d'un peu de calme. Mais les sollicitations et les pensées répétitives finissent parfois par brouiller cette capacité. La carte t'invite à ne pas confondre le mouvement de ton esprit avec ta nature profonde. Tu peux observer tes préoccupations sans leur donner automatiquement le pouvoir de décider pour toi.",
@@ -51,5 +51,7 @@
     "eloigne": "Tu commences à ne plus accorder autant d'importance à chaque pensée qui traverse ton esprit. Jusqu'ici, tu pouvais analyser tes inquiétudes, chercher à comprendre leur origine et essayer de trouver une réponse à chacune d'elles. Cette activité mentale prenait parfois beaucoup de place dans tes journées. Tu apprends maintenant à prendre du recul et à comprendre qu'une pensée n'est pas nécessairement une vérité. Tu peux l'observer sans être obligée de la suivre.",
     "image_soi": "Tu te vois comme une personne qui doit garder les idées claires et rester lucide en toutes circonstances. Tu as parfois l'impression que tu ne dois pas te laisser envahir par tes émotions ou tes inquiétudes. Tu analyses donc beaucoup ce que tu ressens avant de prendre la parole ou de prendre une décision. Cette maîtrise te donne une image de personne réfléchie, mais elle peut aussi te fatiguer en t'obligeant à tout contrôler mentalement.",
     "entourage": "Les autres te considèrent comme une personne réfléchie qui sait garder son calme lorsque les situations deviennent compliquées. Ils viennent facilement te demander conseil parce qu'ils pensent que tu as une vision claire des choses. Tu as ainsi acquis une réputation de personne lucide et raisonnable. Pourtant, ton entourage ne remarque pas toujours que tu peux toi aussi avoir des périodes de confusion, de doute ou de surcharge mentale."
-  }
+  },
+  "source_livre": "André",
+  "source_idee": "§27.30"
 }

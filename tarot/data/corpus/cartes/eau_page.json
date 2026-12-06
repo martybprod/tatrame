@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "differe",
     "texte": "Tu repousses le moment de regarder une situation de plus près. Tu la trouves complexe, tu accumules les hypothèses et tu imagines plusieurs difficultés possibles. Pourtant, tu n'as peut-être pas encore pris le temps d'examiner les faits les plus simples. Tu restes à la surface, occupé à réfléchir à la profondeur supposée du problème. La carte montre une eau claire et peu profonde. Les pierres sont là, accessibles au regard. Ce qui manque n'est pas nécessairement une nouvelle explication, mais le courage tranquille de regarder ce qui existe déjà.",
-    "issue": "Choisis une question qui te semble compliquée et accorde-lui quelques minutes d'attention véritable. Écarte les suppositions et distingue les faits de tes interprétations. Essaie ensuite de résumer la situation en une phrase simple. La compréhension commence souvent lorsque les mots deviennent plus clairs."
+    "issue": "Une question compliquée s'éclaire souvent par la curiosité. Approche-la aujourd'hui par l'aspect qui t'intéresse, même s'il semble minuscule. Suis cette piste à ton rythme. Ce qui devient clair d'un côté aide souvent à comprendre le reste."
   },
   "questions": [
     "Quelle situation te paraît particulièrement difficile à comprendre en ce moment ?",
@@ -34,7 +34,7 @@
     "seuil": "La rive opposée est proche et couverte de végétation. L'eau reste peu profonde sur toute sa largeur, laissant apparaître un passage accessible.",
     "detail": "Les pierres plates forment une succession régulière au fond de la rivière. De fines herbes aquatiques ondulent entre elles."
   },
-  "micro_geste": "Choisis une difficulté actuelle et explique-la en une seule phrase de dix mots maximum.",
+  "micro_geste": "Approche la situation compliquée par l'aspect qui t'intéresse le plus, puis suis cette piste un peu plus loin.",
   "positions": {
     "jour": "Une réponse pourrait devenir plus évidente aujourd'hui. Une situation que tu examines depuis longtemps peut soudain se présenter sous un angle beaucoup plus simple. Peut-être qu'une information manquante arrive, qu'une conversation clarifie un malentendu ou que tu découvres que tu connaissais déjà une partie de la réponse. La carte montre une eau transparente dans laquelle chaque pierre est visible. Elle t'invite à regarder les choses directement avant de leur attribuer une profondeur qu'elles n'ont peut-être pas.",
     "amene": "Tu arrives avec une interrogation qui a pris beaucoup de place dans ton esprit. Tu as peut-être essayé plusieurs explications, consulté différentes personnes ou imaginé toutes les issues possibles. Pourtant, tu sens qu'un élément essentiel reste à reconnaître. La carte t'encourage à revenir aux choses concrètes. Qu'as-tu observé ? Qu'est-ce qui a réellement été dit ? Quelles informations possèdes-tu déjà ? Tu n'as pas besoin de tout résoudre d'un coup. Tu peux commencer par rendre la situation plus lisible.",
@@ -52,5 +52,7 @@
     "eloigne": "Tu commences à ne plus chercher une explication compliquée derrière chaque situation. Tu avais tendance à analyser longuement les événements, à multiplier les hypothèses et à vouloir comprendre tous les détails avant de te faire une opinion. Aujourd'hui, tu peux regarder les choses avec plus de simplicité. Tu conserves ta capacité à observer, à réfléchir et à remarquer ce qui échappe aux autres, mais tu n'as plus besoin de tout analyser. Tu peux parfois comprendre une situation en prenant simplement le temps de regarder ce qui se passe réellement.",
     "image_soi": "Tu as l'impression que tu dois tout comprendre avant de pouvoir agir. Tu veux connaître toutes les raisons, anticiper les conséquences et examiner chaque possibilité avant de prendre une décision. Avancer sans avoir toutes les réponses te donne l'impression de prendre un risque inutile ou d'agir trop rapidement. Alors tu réfléchis encore, tu analyses les différentes possibilités et tu repousses parfois le moment de passer à l'action. Mais certaines situations ne peuvent pas être entièrement comprises à l'avance. Tu peux aussi apprendre en avançant.",
     "entourage": "Ton entourage te demande souvent d'expliquer les situations, de donner ton avis ou d'apporter des précisions. On te considère comme une personne qui réfléchit beaucoup et qui remarque des détails que les autres ne voient pas. Mais certaines personnes ont parfois du mal à suivre ton raisonnement, surtout lorsque tu développes longuement une situation. Elles peuvent finir par simplifier les choses à ta place ou prendre une décision sans attendre ton explication. On oublie parfois de te demander simplement ce que tu penses, avec des mots directs et sans compliquer davantage le sujet."
-  }
+  },
+  "source_livre": "Gilbert",
+  "source_idee": "§2.34"
 }

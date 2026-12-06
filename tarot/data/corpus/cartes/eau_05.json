@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "retourne",
     "texte": "Tu avances dans ta vie, mais ton regard revient sans cesse vers une période passée. Tu revis certains épisodes, tu compares ce qui existe aujourd'hui avec ce qui existait autrefois et tu cherches à préserver une image intacte de ce que tu as connu. Tu crains peut-être qu'en laissant les souvenirs évoluer, tu perdes quelque chose d'important. Pourtant, cette surveillance te fatigue et détourne ton énergie du présent. Pendant que tu regardes derrière toi, le chemin continue de se dérouler devant tes pieds.",
-    "issue": "Choisis un souvenir qui occupe encore beaucoup de place dans ton esprit. Autorise-le à changer légèrement de forme, sans chercher à conserver chaque détail. Tu peux garder ce qui a compté sans maintenir toute l'histoire dans son état d'origine. Laisse le temps faire une partie du travail."
+    "issue": "Un souvenir garde toute sa valeur, même lorsqu'il appartient au passé. Revisite-le aujourd'hui comme on savoure la dernière bouchée d'un bon repas. Retrouve ce qui l'a rendu précieux, puis remercie-le pour ce qu'il t'a apporté. Le passé se garde mieux dans la gratitude que dans l'immobilité."
   },
   "questions": [
     "Quelle période de ta vie revisites-tu le plus souvent en pensée ?",
@@ -34,7 +34,7 @@
     "seuil": "L'écume recouvre progressivement les marques les plus anciennes. L'eau revient dans les creux du sable et efface les contours sans intervention humaine.",
     "detail": "Les empreintes les plus récentes sont encore bien dessinées. Plus loin, les traces se fondent déjà dans le sable humide."
   },
-  "micro_geste": "Fais une courte promenade aujourd'hui en gardant ton regard devant toi. Remarque ce qui reste derrière sans chercher à le retenir.",
+  "micro_geste": "Reprends aujourd'hui un souvenir précieux. Savoure-le comme quelque chose de terminé, puis remercie-le à voix basse.",
   "positions": {
     "jour": "Une ancienne situation pourrait encore attirer ton regard alors que quelque chose de nouveau demande ton attention. La carte montre un homme qui longe la mer, laissant derrière lui une suite d'empreintes vite recouvertes par l'écume. Il ne s'arrête pas pour vérifier ce qui disparaît. Il continue d'avancer. Tu peux adopter cette attitude aujourd'hui. Le passé ne s'efface pas parce que tu cesses de le regarder. Il trouve simplement une autre place dans ton histoire.",
     "amene": "Tu arrives avec des souvenirs qui ont peut-être perdu une partie de leur intensité, mais dont tu continues à vérifier la présence. Certaines périodes restent particulièrement importantes parce qu'elles ont marqué ta manière de vivre, d'aimer ou de te comprendre. Tu peux les garder précieusement sans devoir les revisiter chaque jour. La carte montre que le temps travaille même lorsque tu ne l'observes pas. Les contours deviennent moins nets, les détails se transforment et une nouvelle manière de porter ton histoire apparaît peu à peu.",
@@ -52,5 +52,7 @@
     "eloigne": "Tu commences à moins regarder vers le passé. Tu avais l'habitude de repenser à une période de ta vie, de revoir les événements et de comparer sans cesse le présent avec ce que tu avais connu auparavant. Tu cherchais à retrouver ce qui existait avant ou à vérifier que certains souvenirs n'avaient pas changé. Aujourd'hui, tu peux conserver ce que cette histoire t'a apporté sans avoir besoin d'y retourner constamment. Tu gardes les expériences, les leçons et les souvenirs importants, mais tu avances désormais vers la suite de ta vie.",
     "image_soi": "Tu as parfois l'impression que tourner la page revient à oublier ou à trahir ce qui a compté pour toi. Tu associes le fait de rester attachée à tes souvenirs à une forme de fidélité. Tu continues donc à repenser au passé, à entretenir certains souvenirs et à les comparer à ta vie actuelle. Mais cette fidélité peut finir par t'empêcher d'avancer. Tu peux reconnaître l'importance d'une période de ta vie sans être obligée de continuer à la porter chaque jour.",
     "entourage": "Ton entourage sait que certaines périodes de ton passé restent importantes pour toi. Certaines personnes abordent ces souvenirs avec précaution, de peur de te faire de la peine. D'autres évitent complètement le sujet, tandis que certaines le ramènent sans toujours savoir comment tu vas réagir. Il arrive que les autres te voient encore comme une personne tournée vers cette ancienne période de ta vie. Ils attendent parfois que tu sois prête à t'en détacher, sans forcément comprendre ce que cette histoire représente encore pour toi."
-  }
+  },
+  "source_livre": "André",
+  "source_idee": "§27.57"
 }

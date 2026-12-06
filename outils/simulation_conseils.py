@@ -36,30 +36,7 @@ import sources  # noqa: E402
 
 # Familles de gestes — même grille que l'analyse (ANALYSE_VARIETE_CONSEILS.md § 3),
 # première famille reconnue. Approximatif : sert à comparer, pas à juger un texte.
-FAMILLES = [
-    ("focalisation", sources.FOCALISATION.pattern),
-    ("savourer", r"savour|goûte|plaisir|lève ton verre|célèbre"),
-    ("gratitude", r"merci|remercie|gratitude|reconnaissan"),
-    ("douceur", r"comme (à|tu parlerais à) (une? ami|quelqu)|doux avec toi|indulgen|sans te (juger|reprocher)|accorde-toi"),
-    ("corps", r"\b(marche|bouge|étire|respire|respiration|corps|épaules|mains|danse|dors|couche-toi|sieste|eau)\b"),
-    ("dehors", r"dehors|ciel|arbre|lumière du jour|fenêtre|nature"),
-    ("lien", r"\b(appelle|écris à|texte|message|un proche|une amie?|quelqu'un|personne)\b"),
-    ("parole", r"\b(dis|demande|propose|réponds|exprime|parle)\b"),
-    ("ecriture", r"\b(écris|note|liste|carnet|papier)\b"),
-    ("observation", r"\b(remarque|observe|repère|regarde|écoute|nomme|identifie)\b"),
-    ("pause", r"\b(attends|pause|ralentis|prends le temps|avant de répondre)\b"),
-    ("limite", r"\b(refuse|dis non|limite|délègue|laisse tomber|renonce)\b"),
-    ("concret", r"\b(range|trie|termine|finis|répare|nettoie|prépare)\b"),
-    ("acceptation", r"\b(laisse|accepte|permets|pardonne)\b"),
-]
-FAM_RE = [(n, re.compile(p, re.I)) for n, p in FAMILLES]
-
-
-def famille(texte):
-    for n, p in FAM_RE:
-        if p.search(texte):
-            return n
-    return "autre"
+from moteur.familles import FAMILLES, famille  # noqa: E402,F401
 
 
 def conseils_du_jour(jour):

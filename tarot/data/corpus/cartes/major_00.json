@@ -20,7 +20,7 @@
   "ombre": {
     "mode": "differe",
     "texte": "Tu repousses le moment d'avancer. La prudence te pousse à attendre une garantie supplémentaire, puis une autre. Peu à peu, tu finis par rester au bord du chemin à regarder les autres avancer. Tu as appris à fonctionner ainsi, et les autres ont souvent encouragé cette prudence, au point que tu la considères comme une obligation. Tu consacres beaucoup d'énergie à éviter de faire un choix.",
-    "issue": "Choisis le plus petit pas que tu peux faire sans avoir besoin d'une garantie, puis fais-le aujourd'hui. La confiance ne se développe pas uniquement en réfléchissant. Elle se construit aussi par l'expérience, et même un premier pas peut déjà t'apprendre beaucoup."
+    "issue": "Vivre comporte toujours une part de risque, et aucune garantie ne peut tout prévoir. Tu peux toutefois décider où tu t'engages. Aujourd'hui, avance du côté du chemin, même par un tout petit pas. La confiance grandit avec le mouvement et se construit en marchant."
   },
   "questions": [
     "Qu'attends-tu de savoir avant d'oser avancer ?",
@@ -33,7 +33,7 @@
     "seuil": "le bord de la falaise représente la porte à franchir. Il est déjà derrière toi : tu as commencé la traversée avec tes vêtements ordinaires",
     "detail": "au fond de la brume, la rivière qui coule en contrebas présente les couleurs de l'arc-en-ciel. Ces couleurs du vide ne sont visibles que depuis cet endroit, au bord de la falaise"
   },
-  "micro_geste": "Garde un objet simple dans la main et fais aujourd'hui le petit pas que tu repousses.",
+  "micro_geste": "Fais aujourd'hui le plus petit pas possible sur le chemin. Laisse la confiance se construire en marchant.",
   "positions": {
     "jour": "Aujourd'hui, tu te trouves devant une situation dont tu ne connais pas toutes les possibilités. C'est ce qui peut rendre ce moment intéressant. Une partie de toi attend d'avoir des certitudes avant d'avancer, tandis qu'une autre est déjà prête à faire un pas. La carte ne te promet pas que tout se déroulera comme prévu. Elle te montre plutôt que le premier pas est peut-être beaucoup plus simple que tu ne le crois. Fais-le avec ce que tu as déjà, sans attendre d'être au point.",
     "amene": "Tu arrives avec une prudence apprise au fil du temps. On t'a souvent encouragé à tout vérifier avant d'agir, et tu as fini par prendre cette habitude. Pourtant, tu possèdes aussi une expérience faite de tous les moments où tu as avancé sans avoir de garanties. Ces expériences font déjà partie de toi. La carte t'invite à reconnaître que tu as davantage confiance en ta capacité d'avancer que tu ne le penses.",
@@ -50,5 +50,7 @@
     "eloigne": "Tu n'attends plus d'avoir toutes les preuves pour avancer. Pendant longtemps, tu as voulu connaître le terrain avant de poser le pied. Cette prudence t'a parfois retenue plus qu'elle ne t'a protégée. Ce qui demeure, c'est l'expérience des départs déjà tentés. Tu sais maintenant que tu peux avancer même lorsque la route n'est pas entièrement visible.",
     "image_soi": "Tu te vois comme celle qui doit être certaine avant de prendre la parole ou de faire un choix. Tu prépares tes réponses, tu vérifies les détails et tu préfères attendre plutôt que de risquer une erreur. Cette prudence te donne une impression de maîtrise. Mais elle te place souvent dans le rôle de celle qui observe le départ sans y prendre part.",
     "entourage": "Les autres te trouvent réfléchie et prennent souvent ton calme pour de l'assurance. On te demande de peser les options, de donner un avis ou de confirmer une décision. Cette réputation peut te suivre même lorsque tu as déjà changé de direction. On continue alors de solliciter ton jugement, sans toujours remarquer que tu es passée à autre chose."
-  }
+  },
+  "source_livre": "Brown",
+  "source_idee": "§12.3"
 }

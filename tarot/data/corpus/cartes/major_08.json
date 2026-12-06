@@ -18,7 +18,7 @@
   "ombre": {
     "mode": "differe",
     "texte": "Tu attends d'être parfaitement prêt. Tu peaufines ton projet, tu te formes davantage et tu répètes encore une fois le geste qui te permettra de sortir de ta coquille. Mais, devant toi, le vide demeure inchangé. Aucun temps d'attente ne le fait disparaître. Peu à peu, la coquille devient un lieu où tu t'installes plutôt qu'un point de départ. Tu finis même par confondre cette prudence avec de la sagesse. Pourtant, ton envie de prendre ton envol est toujours présente. Elle attend, et cette attente devient de plus en plus lourde.",
-    "issue": "Fais sortir une seule aile aujourd'hui. Pose le plus petit geste concret du projet que tu prépares depuis trop longtemps, sans attendre d'être complètement prêt. Le vide se traverse par étapes, rarement d'un seul mouvement."
+    "issue": "Le vide se traverse en agissant, même avec un peu de peur. Aujourd'hui, ouvre le projet que tu prépares depuis longtemps et pose le tout premier geste. La coquille se quitte par cette ouverture. Plus tu avances, plus la peur perd de sa force."
   },
   "questions": [
     "Qu'est-ce que tu prépares depuis si longtemps que la préparation est devenue ton lieu de résidence ?",
@@ -31,7 +31,7 @@
     "seuil": "Au bord du canyon, la brume semble tenir lieu de sol. Juste devant, un oiseau adulte traverse déjà le vide en plein vol. Il montre que ce passage est possible.",
     "detail": "Au loin, un grand vautour plane sans effort dans ce même espace qui paraît si impressionnant depuis le bord. Vu d'en haut, le vide qui semblait effrayant n'a plus la même apparence."
   },
-  "micro_geste": "Accomplis aujourd'hui le premier petit geste que tu répètes en pensée depuis trop longtemps.",
+  "micro_geste": "Ouvre aujourd'hui le projet que tu prépares depuis longtemps et pose le tout premier geste, même avec un peu de peur.",
   "positions": {
     "jour": "Ton attention se porte aujourd'hui sur quelque chose que tu repousses parce que les conditions ne te semblent pas encore réunies. Pourtant, elles ne le seront probablement jamais de manière parfaite. C'est ce que la carte vient te rappeler. Elle montre un oiseau qui sort à moitié formé de sa coquille, au bord du vide, tandis qu'un autre, déjà adulte, traverse cet espace juste devant lui. Le premier battement d'ailes compte davantage qu'un nouveau plan de préparation.",
     "amene": "Tu prends peut-être beaucoup de temps pour mesurer la porte avant de la franchir. Tu vérifies tes compétences, ton matériel et le moment choisi, puis tu ajoutes encore une étape à ta préparation. Cette lenteur minutieuse est visible de l'extérieur. Pourtant, ce que tu apportes de plus important, c'est ton envie, et elle n'a jamais disparu. Quelqu'un t'a peut-être conseillé un jour de ne pas te précipiter, et cette consigne a continué de t'accompagner bien après que la personne eut quitté ta vie.",
@@ -49,5 +49,7 @@
     "eloigne": "Tu repousses moins le début en attendant d'être parfaitement prête. Tu as accumulé les préparatifs, les formations et les vérifications, sans toujours passer à l'essai. Ce qui demeure, c'est l'envie qui t'a accompagnée pendant tout ce temps. Elle n'a pas disparu. Tu peux maintenant reconnaître qu'une première expérience n'exige pas de maîtriser d'avance toutes les étapes.",
     "image_soi": "Tu te vois comme une personne encore en apprentissage, qui doit acquérir une compétence de plus avant de se lancer. Il manque toujours une formation, une meilleure organisation ou une situation plus favorable. Cette position te donne une raison valable d'attendre. Elle peut aussi te faire oublier tout ce que tu sais déjà et que tu pourrais mettre à l'épreuve.",
     "entourage": "On te décrit comme prudente et sérieuse. Les autres apprécient que tu prennes le temps de réfléchir avant de t'engager. Ils peuvent même te consulter pour éviter les décisions précipitées. Cette image est parfois si bien installée qu'on ne remarque plus ton envie d'essayer autre chose. On respecte ton rythme, sans toujours savoir que tu hésites à franchir le premier pas."
-  }
+  },
+  "source_livre": "Pressfield",
+  "source_idee": "§8.21"
 }

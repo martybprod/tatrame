@@ -18,7 +18,7 @@
   "ombre": {
     "mode": "retourne",
     "texte": "Tu forces les choses. La situation avance peut-être, mais plus rien ne semble couler naturellement, et tu resserres encore ton contrôle chaque jour. Ta volonté s'est transformée en rigidité, comme si le moindre relâchement risquait de tout faire s'effondrer. Les deux parts de toi qui pourraient avancer ensemble tirent maintenant dans des directions opposées. Tu tiens leurs deux rênes avec force. Le mouvement continue, mais l'effort et la tension prennent toute la place, tandis que le vivant semble peu à peu s'en retirer.",
-    "issue": "Relâche légèrement une seule des rênes aujourd'hui et observe si ta progression devient plus facile. Tes deux parts avancent mieux ensemble lorsqu'aucune n'est maintenue sous un contrôle excessif."
+    "issue": "Une part du travail avance déjà sans toi. Aujourd'hui, relâche la rêne qui te semble la moins utile et observe ce qui continue d'avancer. La patience laisse le résultat prendre forme. La force que tu déploies peut alors servir à autre chose."
   },
   "questions": [
     "Dans quel domaine de ta vie contrôles-tu trop étroitement quelque chose qui pourrait avancer plus librement ?",
@@ -31,7 +31,7 @@
     "seuil": "Deux sphinx marchent de part et d'autre de lui, l'un crème et l'autre gris foncé. Ces deux instincts opposés avancent à sa hauteur, sans que l'un ou l'autre soit tenu en laisse.",
     "detail": "Un feu blanc et froid entoure son corps comme une aura. Il éclaire son chemin sans rien consumer. Sa force ne vient pas de ses bras, mais de cette énergie qui l'accompagne."
   },
-  "micro_geste": "Marche dix minutes aujourd'hui à un rythme qui ne t'épuise pas, et remarque ce que tu as tendance à contrôler trop étroitement.",
+  "micro_geste": "Relâche aujourd'hui la rêne qui te semble la moins utile et regarde ce qui avance de lui-même.",
   "positions": {
     "jour": "Ta journée possède une direction et tu sais où tu souhaites aller. La question n'est pas de savoir à quelle vitesse avancer, mais plutôt de quelle manière tu tiens les rênes. Tu peux progresser en contrôlant tout ce qui bouge autour de toi, ou choisir un rythme que tu pourras conserver tout au long de la journée. Ce qui se joue actuellement t'invite à privilégier cette deuxième manière. La carte ne promet pas un chemin court. Elle montre plutôt qu'une progression tranquille est possible, et qu'elle peut te mener loin sans t'épuiser.",
     "amene": "Tu sais déjà garder le cap. Tu l'as démontré lorsque tu as protégé ce qui comptait pour toi, traversé une situation difficile ou continué d'avancer malgré les moments de découragement. Cette capacité est toujours présente. Ce que tu peux remarquer aujourd'hui, c'est qu'elle n'a jamais besoin de se manifester par la dureté. Les fois où tu as avancé calmement comptent autant que celles où tu as dû serrer les dents.",
@@ -49,5 +49,7 @@
     "eloigne": "Tu ressens moins le besoin de prouver que tu peux tout porter. Tu as longtemps cru qu'un relâchement suffirait à désorganiser ce qui dépendait de toi. Ce qui demeure, c'est l'endurance acquise dans les périodes exigeantes. Tu connais ton rythme et tu sais reconnaître les efforts qui comptent. Ta force n'a plus besoin de se manifester par une tension constante.",
     "image_soi": "Tu t'attribues le rôle de celle qui doit maintenir l'ensemble en mouvement. Dans ta tête, si tu relâches une responsabilité, quelque chose risque de s'écrouler et tu en seras tenue responsable. Tu continues donc à organiser, prévoir et intervenir. Cette image de personne solide te donne une fonction claire, mais elle laisse peu de place à tes propres limites.",
     "entourage": "Les autres s'appuient volontiers sur toi pour les tâches difficiles et les décisions importantes. On te remercie pour ta fiabilité et on suppose que tu sauras trouver une solution. Comme tu montres rarement tes hésitations, on pense peu à te demander si tu as encore de la disponibilité. Cette confiance peut devenir une attente permanente, même lorsque tu aurais besoin d'un relais."
-  }
+  },
+  "source_livre": "Rubin",
+  "source_idee": "§6.39"
 }

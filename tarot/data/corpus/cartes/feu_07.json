@@ -21,7 +21,7 @@
   "ombre": {
     "mode": "retourne",
     "texte": "Tu as peut-être pris trop de responsabilités sans prendre le temps de vérifier si tu avais réellement la capacité de toutes les assumer.\n\nTu ajoutes un projet, puis une obligation, puis une autre tâche.\n\nPetit à petit, ta charge devient trop lourde.\n\nTu continues malgré la fatigue, parce que tu as l'impression que tu dois tout gérer.\n\nPourtant, il existe peut-être des solutions plus simples, des responsabilités que tu pourrais partager ou des tâches que tu pourrais simplement abandonner.\n\nTu n'es pas obligé de continuer à avancer dans des conditions qui te déséquilibrent.",
-    "issue": "Commence par identifier ce qui te pèse le plus actuellement.\n\nChoisis une responsabilité que tu peux supprimer, reporter, simplifier ou confier à quelqu'un d'autre.\n\nTu n'as pas besoin de tout régler aujourd'hui.\n\nLe simple fait de retirer une chose inutile peut déjà te permettre de respirer et de retrouver un peu d'équilibre."
+    "issue": "Ton corps porte la charge depuis des semaines. Il sait aussi comment la libérer. Offre-lui aujourd'hui un exutoire franc. Une course plus rapide, un coussin frappé ou une chanson criée à pleine voix. Le mouvement fait descendre la pression. Ce qui pèse redevient plus facile à porter, et ta tête retrouve de l'espace pour décider ce que tu veux déposer."
   },
   "questions": [
     "Quelles responsabilités portes-tu actuellement sans qu'elles soient vraiment nécessaires ?",
@@ -33,7 +33,7 @@
     "seuil": "Sous le fil, un pont de bois solide traverse un ruisseau. Pourtant, personne ne l'emprunte.",
     "detail": "L'homme a lui-même ajouté tous les objets sur sa tête, un par un. Sa charge ne s'est pas accumulée toute seule."
   },
-  "micro_geste": "Retire aujourd'hui une chose de ta charge : une tâche dans ton agenda, une responsabilité ou un objet que tu n'as plus besoin de garder.",
+  "micro_geste": "Offre aujourd'hui à ton corps un exutoire franc. Une course, un coussin frappé ou une chanson criée. Sens la pression descendre.",
   "positions": {
     "jour": "Tu portes peut-être beaucoup de responsabilités en ce moment.\n\nCertaines sont nécessaires, mais d'autres se sont peut-être ajoutées progressivement, sans que tu prennes le temps de vérifier si tu pouvais réellement les assumer.\n\nCette carte montre un homme qui avance sur un fil avec une pile d'objets sur la tête. Sous lui, un pont solide permettrait pourtant de traverser le ruisseau plus facilement.\n\nLe message est clair : tu n'es pas obligé de continuer à tout porter.\n\nAujourd'hui, prends le temps de regarder ce qui pourrait être retiré de ta charge.",
     "amene": "Tu arrives avec le réflexe de tout accepter et de trouver des solutions pour chaque problème.\n\nCette capacité à prendre des responsabilités a certainement été utile dans plusieurs situations.\n\nMais elle peut aussi devenir épuisante lorsque tu ne sais plus dire non ou demander de l'aide.\n\nCette carte t'invite à reconnaître que tu as peut-être accumulé trop de choses.\n\nTu n'as pas besoin de continuer à tout porter simplement parce que tu as toujours réussi à le faire jusqu'ici.",
@@ -52,5 +52,7 @@
     "eloigne": "Tu commences à comprendre que tu n'es pas obligée de tout gérer toute seule. Jusqu'ici, tu avais l'impression que tout reposait sur tes épaules et que le moindre relâchement risquait de provoquer des problèmes. Cette pression commence à diminuer. Tu conserves néanmoins toute l'expérience acquise en traversant les périodes difficiles et en apprenant à garder ton équilibre malgré les responsabilités.",
     "image_soi": "Tu te vois comme celle qui doit toujours être capable de tout gérer. Tu mesures parfois ta valeur à tout ce que tu acceptes de porter et aux responsabilités que tu assumes. Pour toi, refuser une demande revient presque à abandonner quelqu'un. Tu continues donc à prendre en charge les problèmes, même lorsque tu es déjà débordée. Cette image de personne forte et fiable impressionne les autres, mais elle finit par t'épuiser.",
     "entourage": "Ton entourage te considère comme une personne qui sait gérer les situations difficiles. Comme tu trouves généralement des solutions, les autres ont tendance à te confier encore davantage de responsabilités. On pense que tu es capable de tout supporter et que rien ne peut vraiment te déstabiliser. Cette confiance peut devenir un poids, car peu de personnes pensent spontanément à te proposer de l'aide ou à te demander si tu en as assez fait."
-  }
+  },
+  "source_livre": "Sapolsky",
+  "source_idee": "§24.7"
 }

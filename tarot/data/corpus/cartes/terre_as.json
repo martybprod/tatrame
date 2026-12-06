@@ -34,7 +34,7 @@
     "seuil": "le verger s'ouvre sans clôture autour de l'arbre, et la pomme ne tient plus qu'à un seul point de contact avec sa branche",
     "detail": "la lumière basse arrive de derrière et illumine le fruit de l'intérieur. Au-dessous, le sol semble déjà porter sa couleur, comme s'il se préparait à le recevoir"
   },
-  "micro_geste": "Choisis un objet terminé que tu conserves dans un coin, prends-le dans tes mains et donne-lui aujourd'hui une place bien visible.",
+  "micro_geste": "Prends un objet terminé que tu gardes dans un coin et donne-lui aujourd'hui une place bien visible.",
   "positions": {
     "jour": "Une pomme mûre pèse sur sa branche dans un verger au soleil couchant. Elle est restée inclinée pendant des semaines, et le moment de la cueillir est arrivé. La lumière ne vient pas du haut, mais de derrière le fruit, qu'elle semble éclairer de l'intérieur. Ta journée ressemble à ce verger tranquille. Une chose est déjà prête et demande probablement moins d'efforts que tu ne l'imagines. Il te reste à la reconnaître et à tendre la main.",
     "amene": "Tu possèdes déjà certaines choses qui méritent d'être reconnues. Une compétence que tu maîtrises depuis longtemps, une idée qui a pris forme ou une relation solide. Pourtant, ton attention se dirige souvent vers ce qui manque, et tu ne remarques pas toujours le fruit arrivé à maturité. La carte t'invite à inverser ce mouvement. Commence par observer ce qui est déjà prêt, sans chercher immédiatement à le modifier. Tes yeux peuvent reconnaître ce qui est là avant que ta main ne vienne le cueillir.",
@@ -52,5 +52,7 @@
     "eloigne": "Tu commences à ne plus attendre indéfiniment le moment idéal pour passer à l'action. Jusqu'ici, tu pouvais avoir l'impression qu'il fallait encore un peu de temps, d'expérience ou de préparation avant de te lancer. Tu hésitais à saisir certaines occasions parce que tu ne te sentais pas complètement prête. Tu apprends maintenant à reconnaître que tu possèdes déjà les ressources nécessaires pour avancer.",
     "image_soi": "Tu as tendance à penser que tu n'es pas encore suffisamment prête ou expérimentée pour entreprendre quelque chose d'important. Tu te dis qu'avec un peu plus de temps, tu seras plus compétente et plus sûre de toi. Tu peux aussi te comparer à des personnes qui semblent avoir davantage avancé. Cette exigence te pousse à vouloir progresser, mais elle peut t'empêcher de reconnaître tout ce que tu sais déjà faire.",
     "entourage": "Les autres te considèrent comme une personne compétente et prête à passer à une nouvelle étape. Ils connaissent tes capacités et se souviennent de tes réussites. Ils peuvent donc être surpris lorsque tu hésites ou que tu manques de confiance en toi. Ton entourage voit parfois davantage tes possibilités que tu ne les vois toi-même. Comme tu ne montres pas toujours tes doutes, les autres ne comprennent pas forcément ce qui te retient."
-  }
+  },
+  "source_livre": "Lyubomirsky",
+  "source_idee": "§26.24"
 }

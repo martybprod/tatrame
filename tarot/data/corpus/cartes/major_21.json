@@ -31,7 +31,7 @@
     "seuil": "Le métier à tisser marque le seuil entre l'ouvrage commencé et l'ouvrage habité. Les fils verticaux portent chacun une couleur, et toutes viennent de la même palette.",
     "detail": "Les bobines suspendues attendent leur tour en haut du métier. Rien n'est en désordre, et rien ne presse."
   },
-  "micro_geste": "Noue aujourd'hui un seul vrai nœud dans ton ouvrage en cours, puis laisse-le reposer bien en vue.",
+  "micro_geste": "Fais aujourd'hui un vrai nœud dans ton ouvrage en cours, puis laisse-le reposer bien en vue.",
   "positions": {
     "jour": "Devant un grand métier de haute lice, une femme d'âge mûr noue les derniers fils au centre du motif, à mains nues et sans hâte. Chaque fil vertical porte une couleur, et toutes s'accordent parce qu'elles viennent de la même palette. Ta journée ressemble à cet atelier. Tu approches de la fin d'un chemin, mais il ne s'agit pas de faire un grand saut : il s'agit de poser un nœud, puis un autre. Le dernier bout du chemin se parcourt comme le reste, et il t'attend avec le sourire.",
     "amene": "Tu es déjà avancé dans certains ouvrages de ta vie. Une relation qui a traversé les années, une habitude devenue une maison, un apprentissage transformé en geste sûr. La carte t'invite à regarder aujourd'hui le chemin parcouru, et pas seulement celui qu'il reste à faire. Ce regard change la journée, parce qu'il te montre la palette entière plutôt que le seul fil du moment. Tu as tissé davantage que tu ne le remarques habituellement.",
@@ -49,5 +49,7 @@
     "eloigne": "Tu ressens moins le besoin d'ouvrir un nouveau chantier dès qu'un projet se termine. Tu as longtemps enchaîné les étapes sans prendre le temps de regarder ce qui était déjà terminé. Ce qui demeure, c'est l'expérience acquise au fil de ton travail. Tu peux t'appuyer sur tes connaissances et reconnaître le chemin parcouru sans devoir immédiatement recommencer.",
     "image_soi": "Tu gardes l'image de celle qui doit encore apprendre et améliorer son travail. Même après une réalisation importante, tu remarques d'abord ce qui manque ou ce qui pourrait être repris. Cette exigence t'a permis de développer ton savoir-faire. Elle peut aussi t'empêcher de reconnaître la valeur de ce que tu as déjà construit, comme si le résultat restait toujours provisoire.",
     "entourage": "Les autres reconnaissent ton expérience et viennent te demander conseil. On parle volontiers de ton travail et de ce que tu sais accomplir. Les compliments portent souvent sur tes résultats, tes compétences ou ta fiabilité. On pense moins à te demander ce que tu souhaites maintenant que ce projet est terminé. Ta capacité à poursuivre peut être remarquée davantage que ton droit de faire une pause."
-  }
+  },
+  "source_livre": "Clear",
+  "source_idee": "§1.36"
 }

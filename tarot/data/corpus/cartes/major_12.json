@@ -31,7 +31,7 @@
     "seuil": "De petites ailes blanches longent son corps. Elles ne servent pas à fuir, mais à soutenir cette nouvelle position, différente de celle que l'on adopte habituellement debout.",
     "detail": "Un petit paysage surmonté d'un dôme occupe la partie supérieure de la carte, là où le sol se trouverait normalement. Dans le ciel peint à l'aquarelle, un cercle doré et un triangle encadrent le personnage immobile."
   },
-  "micro_geste": "Choisis une question qui tourne en rond dans ton esprit et réponds-y par écrit en te plaçant du point de vue d'une autre personne.",
+  "micro_geste": "Demande aujourd'hui à quelqu'un ce qu'il voit dans ta question qui tourne en rond. Écoute sa réponse jusqu'au bout.",
   "positions": {
     "jour": "Que verrais-tu aujourd'hui si tu regardais cette situation depuis l'autre côté ? La carte pose la question sans te demander de tout remettre en cause. La scène reste la même, mais ta position change, et le sens se transforme avec elle. Tu n'as rien à perdre en essayant. Ce qui apparaît depuis cette position suspendue ne se voit pas nécessairement depuis les autres angles. Une véritable minute de recul peut suffire à le découvrir.",
     "amene": "Tu possèdes une manière bien établie de regarder cette situation, et elle t'a probablement été utile. Elle vient peut-être de loin : des places que l'on t'attribuait lorsque tu étais plus jeune ou des points de vue que ton entourage approuvait. Cette fidélité à ton regard n'est pas un défaut en soi. La difficulté apparaît lorsqu'il ne peut plus évoluer alors que la situation, elle, a changé. Tu défends alors une ancienne manière de voir face à une réalité nouvelle, et l'effort augmente sans que rien ne se résolve.",
@@ -49,5 +49,7 @@
     "eloigne": "Tu relâches l'obligation de rester toujours dans la même position. Tu as longtemps défendu ton point de vue pour ne pas donner l'impression de céder. Ce qui demeure, c'est la possibilité de regarder une situation autrement. Le décor n'a pas forcément changé, mais ton angle s'est déplacé. Tu peux maintenant tenir compte de ce que tu n'avais pas vu auparavant.",
     "image_soi": "Tu tiens à l'image d'une personne constante, qui ne change pas d'avis au premier obstacle. Revenir sur une décision te semble parfois équivaloir à perdre la face. Cette position te donne de la stabilité, mais elle peut aussi t'enfermer dans une seule interprétation. Tu continues alors à regarder la situation du même endroit, même lorsque d'autres perspectives deviennent accessibles.",
     "entourage": "Les autres te décrivent comme une personne constante et prévisible. Ils viennent souvent chercher ton avis parce qu'ils savent à quoi s'attendre. Cette confiance peut être rassurante, mais elle laisse parfois peu de place à tes changements. On continue de te demander de confirmer une position ancienne, alors que ton regard a évolué et que tu n'as pas encore trouvé comment le faire comprendre."
-  }
+  },
+  "source_livre": "Lyubomirsky",
+  "source_idee": "§26.53"
 }
