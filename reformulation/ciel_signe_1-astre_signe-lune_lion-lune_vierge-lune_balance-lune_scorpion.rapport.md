@@ -1,0 +1,340 @@
+# Rapport — ciel_signe_1-astre_signe-lune_lion-lune_vierge-lune_balance-lune_scorpion.reformule.md
+Appliqués : 15 · inchangés : 0 · refusés : 1
+
+
+- **ciel_signe_1:astre_signe:lune_balance · Résumé** — REFUSÉ : allongé (25 → 31 mots)
+  - proposé : Une tension dans la pièce te traverse avant même que tu comprennes pourquoi. Tant que les gens autour de toi sont en conflit, ton esprit a du mal à se poser.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_1:astre_signe:lune_lion · Résumé**
+  - avant : Ton humeur a besoin d'un regard chaud.
+  - après : Ton humeur a besoin d'un regard chaleureux.
+- **ciel_signe_1:astre_signe:lune_lion · Résumé**
+  - avant : Un mot vrai, un rire partagé, et ça repart.
+  - après : Un mot sincère, un rire partagé, et ça repart.
+- **ciel_signe_1:astre_signe:lune_lion · Résumé**
+  - avant : Une indifférence polie refroidit plus que n'importe quelle mauvaise nouvelle.
+  - après : Une indifférence polie te refroidit plus qu'une mauvaise nouvelle.
+- **ciel_signe_1:astre_signe:lune_lion · Au quotidien**
+  - avant : Mardi, tu racontes ta journée et quelqu'un regarde son téléphone pendant.
+  - après : Mardi, tu racontes ta journée et quelqu'un regarde son téléphone pendant que tu parles.
+- **ciel_signe_1:astre_signe:lune_lion · Au quotidien**
+  - avant : Tu ne dis rien, mais quelque chose tombe.
+  - après : Tu ne dis rien, mais quelque chose retombe.
+- **ciel_signe_1:astre_signe:lune_lion · Au quotidien**
+  - avant : Tu prépares un dîner avec trois fois trop, parce que faire simple te semble mesquin.
+  - après : Tu prépares un dîner avec trois fois trop de nourriture, parce que faire simple te semble mesquin.
+- **ciel_signe_1:astre_signe:lune_lion · Au quotidien**
+  - avant : Tu félicites les autres en premier, vraiment, sans jalousie.
+  - après : Tu félicites les autres en premier, avec sincérité.
+- **ciel_signe_1:astre_signe:lune_lion · Au quotidien**
+  - avant : Le soir, tu rejoues une remarque tiède en cherchant si c'était une pique.
+  - après : Le soir, tu repenses à une remarque tiède en te demandant si c'était une pique.
+- **ciel_signe_1:astre_signe:lune_lion · Au quotidien**
+  - avant : Et quand un ami rit franchement à ta bêtise, ta semaine remonte d'un étage.
+  - après : Puis un ami rit franchement à ta bêtise, et ta semaine remonte d'un étage.
+- **ciel_signe_1:astre_signe:lune_lion · Comment ça marche**
+  - avant : Ce qui te rassure, c'est de compter pour quelqu'un, et de le voir.
+  - après : Tu as besoin de sentir que tu comptes pour quelqu'un.
+- **ciel_signe_1:astre_signe:lune_lion · Comment ça marche**
+  - avant : Un « ça fait plaisir de te voir » sincère te remet en état, et son absence te laisse dans un flottement que tu n'expliques pas bien.
+  - après : Un « ça fait plaisir de te voir » sincère te réchauffe, tandis que son absence te laisse dans un flottement difficile à expliquer.
+- **ciel_signe_1:astre_signe:lune_lion · Comment ça marche**
+  - avant : Tes émotions sont larges et lisibles.
+  - après : Tes émotions prennent de la place et se lisent facilement.
+- **ciel_signe_1:astre_signe:lune_lion · Comment ça marche**
+  - avant : Ta joie, toute la pièce la voit ; ta blessure aussi, même si tu essaies de la cacher.
+  - après : Tout le monde voit ta joie, et ta blessure aussi, même quand tu essaies de la cacher.
+- **ciel_signe_1:astre_signe:lune_lion · Comment ça marche**
+  - avant : Tu donnes en grand, affectivement, et tu tiens à donner en grand.
+  - après : Tu donnes beaucoup d'affection et tu aimes le faire avec générosité.
+- **ciel_signe_1:astre_signe:lune_lion · Comment ça marche**
+  - avant : Les cadeaux mesurés te dépriment.
+  - après : Les cadeaux trop mesurés te dépriment.
+- **ciel_signe_1:astre_signe:lune_lion · Comment ça marche**
+  - avant : Il y a aussi le jeu.
+  - après : Le jeu compte aussi.
+- **ciel_signe_1:astre_signe:lune_lion · Comment ça marche**
+  - avant : Rire, jouer, faire un peu l'enfant, rien d'accessoire, c'est ta manière de te réparer.
+  - après : Rire, jouer, faire un peu l'enfant, tout ça t'aide à retrouver ton équilibre.
+- **ciel_signe_1:astre_signe:lune_lion · Comment ça marche**
+  - avant : Tu as compris qu'il fallait briller pour être vu, et ça s'apprend, bien plus que ça ne s'hérite.
+  - après : Tu as compris qu'il fallait briller pour être vu, et cette habitude s'apprend autant qu'elle se transmet.
+- **ciel_signe_1:astre_signe:lune_lion · Le revers**
+  - avant : Quand la chaleur ne vient plus d'ailleurs, on se met à la réclamer sans le dire.
+  - après : Quand la chaleur se fait rare, tu peux te mettre à la réclamer sans le dire.
+- **ciel_signe_1:astre_signe:lune_lion · Le revers**
+  - avant : Des bouderies royales, des tests silencieux, une fierté qui refuse de demander ce qui manque et qui en veut de ne pas l'avoir reçu.
+  - après : Tu boudes, tu lances des tests silencieux, tu laisses ta fierté t'empêcher de demander ce qui te manque.
+- **ciel_signe_1:astre_signe:lune_lion · Le revers**
+  - avant : Des bouderies royales, des tests silencieux, une fierté qui refuse de demander ce qui manque et qui en veut de ne pas l'avoir reçu.
+  - après : Tu en veux alors aux autres de ne pas l'avoir deviné.
+- **ciel_signe_1:astre_signe:lune_lion · Le revers**
+  - avant : On force le trait pour occuper la pièce, on parle plus fort, on n'entend plus les autres.
+  - après : Tu peux aussi forcer le trait pour occuper la pièce, parler plus fort et moins écouter.
+- **ciel_signe_1:astre_signe:lune_lion · Le revers**
+  - avant : Ou l'inverse.
+  - après : Ou tu t'éteins complètement.
+- **ciel_signe_1:astre_signe:lune_lion · Le revers**
+  - avant : On s'éteint entièrement, et l'entourage croit à de la distance alors que c'est une blessure.
+  - après : Ton entourage croit alors que tu prends tes distances, tandis qu'une blessure cherche à se faire entendre.
+- **ciel_signe_1:astre_signe:lune_lion · Le revers**
+  - avant : Vouloir être vu peut transformer chaque geste en réclamation.
+  - après : Vouloir être vu peut transformer chaque geste en demande de reconnaissance.
+- **ciel_signe_1:astre_signe:lune_lion · Le revers**
+  - avant : Un cœur généreux qui attend encore son retour.
+  - après : Ton cœur généreux mérite aussi de recevoir.
+- **ciel_signe_1:astre_signe:lune_vierge · Résumé**
+  - avant : Tu t'inquiètes, et tu ranges.
+  - après : Tu t'inquiètes et tu ranges.
+- **ciel_signe_1:astre_signe:lune_vierge · Résumé**
+  - avant : Le désordre autour devient vite un désordre dedans.
+  - après : Le désordre autour de toi gagne vite ton esprit.
+- **ciel_signe_1:astre_signe:lune_vierge · Au quotidien**
+  - avant : Mardi, la journée a mal démarré, alors tu ranges le tiroir des câbles.
+  - après : Mardi, la journée a mal commencé, alors tu ranges le tiroir des câbles.
+- **ciel_signe_1:astre_signe:lune_vierge · Au quotidien**
+  - avant : Tu remarques le verre à moitié posé au bord de la table avant tout le monde.
+  - après : Tu remarques le verre posé trop près du bord de la table avant tout le monde.
+- **ciel_signe_1:astre_signe:lune_vierge · Au quotidien**
+  - avant : En fin de journée, ta mauvaise humeur s'explique : tu as sauté le dîner.
+  - après : En fin de journée, tu comprends ta mauvaise humeur : tu as sauté le dîner.
+- **ciel_signe_1:astre_signe:lune_vierge · Au quotidien**
+  - avant : Et une pièce en désordre te met une gêne physique que tu n'expliques à personne, parce que ça a l'air ridicule.
+  - après : Une pièce en désordre te cause aussi un malaise physique que tu gardes pour toi, parce que ça te semble ridicule.
+- **ciel_signe_1:astre_signe:lune_vierge · Comment ça marche**
+  - avant : Le sommeil, les repas, un cadre.
+  - après : L'ordre et les gestes utiles t'apaisent.
+- **ciel_signe_1:astre_signe:lune_vierge · Comment ça marche**
+  - avant : Là, ton intérieur retrouve sa place.
+  - après : Quand une émotion te trouble, tu passes à l'action.
+- **ciel_signe_1:astre_signe:lune_vierge · Comment ça marche**
+  - avant : Ranger, préparer, améliorer, aider quelqu'un.
+  - après : Tu ranges, tu prépares, tu améliores quelque chose ou tu aides quelqu'un.
+- **ciel_signe_1:astre_signe:lune_vierge · Comment ça marche**
+  - avant : Là, ton intérieur retrouve sa place.
+  - après : Ces gestes ramènent ton monde intérieur à sa place.
+- **ciel_signe_1:astre_signe:lune_vierge · Comment ça marche**
+  - avant : Le sommeil, les repas, un cadre.
+  - après : Le sommeil, les repas et un cadre régulier comptent beaucoup.
+- **ciel_signe_1:astre_signe:lune_vierge · Comment ça marche**
+  - avant : Sans ça, tout grince, et ça se sent d'abord dans le corps.
+  - après : Sans eux, tout devient plus difficile, et ton corps réagit en premier.
+- **ciel_signe_1:astre_signe:lune_vierge · Comment ça marche**
+  - avant : Le ventre, la nuque, le sommeil léger.
+  - après : Tu le sens dans le ventre, la nuque ou la légèreté de ton sommeil.
+- **ciel_signe_1:astre_signe:lune_vierge · Comment ça marche**
+  - avant : Tu prends soin des gens par des détails précis.
+  - après : Tu prends soin des gens avec des attentions précises.
+- **ciel_signe_1:astre_signe:lune_vierge · Comment ça marche**
+  - avant : Tu te rappelles ce qu'ils ne mangent pas, tu apportes ce qu'il fallait.
+  - après : Tu te rappelles ce qu'ils ne mangent pas et tu apportes ce qu'il leur fallait.
+- **ciel_signe_1:astre_signe:lune_vierge · Comment ça marche**
+  - avant : C'est ta manière de dire je t'aime, et beaucoup ne la lisent pas.
+  - après : C'est ta façon de dire je t'aime, même si plusieurs ne la comprennent pas.
+- **ciel_signe_1:astre_signe:lune_vierge · Comment ça marche**
+  - avant : On t'a appris que l'affection se prouve par ce qu'on fait.
+  - après : Tu as appris à montrer ton affection par tes gestes.
+- **ciel_signe_1:astre_signe:lune_vierge · Comment ça marche**
+  - avant : Tu le fais encore, et très bien.
+  - après : Tu continues de le faire, et avec beaucoup d'attention.
+- **ciel_signe_1:astre_signe:lune_vierge · Le revers**
+  - avant : Quand il n'y a plus rien de réel à ranger, on range l'imaginaire.
+  - après : Quand il n'y a plus rien de concret à ranger, ton imagination prend le relais.
+- **ciel_signe_1:astre_signe:lune_vierge · Le revers**
+  - avant : Tout passe au contrôle permanent.
+  - après : Tu veux alors tout contrôler.
+- **ciel_signe_1:astre_signe:lune_vierge · Le revers**
+  - avant : Anticiper des scénarios qui n'arriveront pas, refaire ce que quelqu'un a déjà fait, vérifier une troisième fois.
+  - après : Tu prévois des scénarios qui n'arriveront pas, tu refais ce que quelqu'un a déjà fait et tu vérifies une troisième fois.
+- **ciel_signe_1:astre_signe:lune_vierge · Le revers**
+  - avant : Le regard exigeant se pose d'abord sur soi, jamais assez bien, puis déborde en piques qui font plus mal qu'on le voudrait.
+  - après : Ton regard exigeant se tourne d'abord vers toi.
+- **ciel_signe_1:astre_signe:lune_vierge · Le revers**
+  - avant : Le regard exigeant se pose d'abord sur soi, jamais assez bien, puis déborde en piques qui font plus mal qu'on le voudrait.
+  - après : Tu trouves que tu n'en fais jamais assez, puis tes remarques deviennent parfois plus piquantes que tu le voudrais.
+- **ciel_signe_1:astre_signe:lune_vierge · Le revers**
+  - avant : Prendre soin devient une façon d'exister, alors on ne s'arrête plus, et l'on s'épuise en s'appelant utile.
+  - après : Prendre soin des autres devient une façon de te sentir utile, alors tu continues jusqu'à l'épuisement.
+- **ciel_signe_1:astre_signe:lune_vierge · Le revers**
+  - avant : Le corps finit par dire son mot.
+  - après : Ton corps finit par réclamer une pause.
+- **ciel_signe_1:astre_signe:lune_vierge · Le revers**
+  - avant : Une inquiétude que rien n'a jamais assez apaisée pour qu'elle se taise.
+  - après : L'inquiétude a besoin d'un peu d'espace pour se calmer.
+- **ciel_signe_1:astre_signe:lune_balance · Au quotidien**
+  - avant : Le sujet te concerne à peine, et ton ventre se serre.
+  - après : Le sujet te concerne à peine, mais ton ventre se serre.
+- **ciel_signe_1:astre_signe:lune_balance · Au quotidien**
+  - avant : Tu poses une question qui ramène le calme, et tout le monde croit que ça s'est arrangé tout seul.
+  - après : Tu poses une question qui ramène le calme, et tout le monde croit que les choses se sont arrangées d'elles-mêmes.
+- **ciel_signe_1:astre_signe:lune_balance · Au quotidien**
+  - avant : Au moment de dire non à un service, ton non devient « je vais voir ».
+  - après : Au moment de refuser un service, ton non devient « je vais voir ».
+- **ciel_signe_1:astre_signe:lune_balance · Au quotidien**
+  - avant : Tu envoies un message, tu enlèves la phrase trop dure, tu remets un adoucissant, tu relis encore.
+  - après : Tu écris un message, retires la phrase trop dure, adoucis le ton et relis encore.
+- **ciel_signe_1:astre_signe:lune_balance · Au quotidien**
+  - avant : Le soir, un désaccord non réglé t'empêche de dormir, alors que l'autre a oublié depuis six heures.
+  - après : Le soir, un désaccord resté sans réponse t'empêche de dormir, alors que l'autre l'a oublié depuis six heures.
+- **ciel_signe_1:astre_signe:lune_balance · Comment ça marche**
+  - avant : Ton confort dépend du climat entre les gens.
+  - après : Ton bien-être dépend du climat entre les gens.
+- **ciel_signe_1:astre_signe:lune_balance · Comment ça marche**
+  - avant : Une dispute à côté, même pas la tienne, et ton corps se contracte.
+  - après : Une dispute à côté de toi, même si elle ne te concerne pas, et ton corps se contracte.
+- **ciel_signe_1:astre_signe:lune_balance · Comment ça marche**
+  - avant : Tu veux que ça redevienne vivable.
+  - après : Tu veux surtout retrouver une ambiance agréable.
+- **ciel_signe_1:astre_signe:lune_balance · Comment ça marche**
+  - avant : Tu réconcilies, tu adoucis, tu reformules, souvent sans y penser, et souvent sans que quiconque remarque le travail.
+  - après : Tu réconcilies, tu adoucis et tu reformules, souvent sans y penser.
+- **ciel_signe_1:astre_signe:lune_balance · Comment ça marche**
+  - avant : Avoir raison t'importe peu.
+  - après : Le travail passe parfois inaperçu.
+- **ciel_signe_1:astre_signe:lune_balance · Comment ça marche**
+  - avant : Une compétence, et un poids.
+  - après : Une présence te suffit, sans avoir besoin d'une foule.
+- **ciel_signe_1:astre_signe:lune_balance · Comment ça marche**
+  - avant : Trop longtemps en solo, tu perds légèrement tes contours.
+  - après : Après trop de temps en solo, tu perds un peu tes repères.
+- **ciel_signe_1:astre_signe:lune_balance · Comment ça marche**
+  - avant : Un lieu joli, une musique juste, une phrase élégante, et ton intérieur se remet droit.
+  - après : Un lieu joli, une musique juste ou une phrase élégante, et ton esprit retrouve son équilibre.
+- **ciel_signe_1:astre_signe:lune_balance · Comment ça marche**
+  - avant : Tôt, tu as compris que la colère faisait des dégâts, et l'éviter est devenu ton talent.
+  - après : Tu as compris tôt que la colère pouvait faire des dégâts.
+- **ciel_signe_1:astre_signe:lune_balance · Comment ça marche**
+  - avant : Une compétence, et un poids.
+  - après : Éviter les conflits est devenu un talent, mais aussi un poids.
+- **ciel_signe_1:astre_signe:lune_balance · Le revers**
+  - avant : Quand la paix devient la seule règle, ta part disparaît du calcul.
+  - après : Quand la paix devient ta priorité absolue, tes propres besoins passent au second plan.
+- **ciel_signe_1:astre_signe:lune_balance · Le revers**
+  - avant : On avale, on arrondit, on s'adapte.
+  - après : Tu ravales tes mots, tu arrondis les angles et tu t'adaptes.
+- **ciel_signe_1:astre_signe:lune_balance · Le revers**
+  - avant : Et un jour tout sort d'un coup sur un sujet minuscule, ce qui décrédibilise tout le reste.
+  - après : Puis tout peut sortir d'un coup, à propos d'un détail, et le reste devient plus difficile à faire entendre.
+- **ciel_signe_1:astre_signe:lune_balance · Le revers**
+  - avant : Sentir l'humeur des autres finit par recouvrir la sienne.
+  - après : À force de sentir l'humeur des autres, tu perds parfois le contact avec la tienne.
+- **ciel_signe_1:astre_signe:lune_balance · Le revers**
+  - avant : On ne sait plus si l'on est triste ou si c'est la pièce.
+  - après : Tu ne sais plus si tu es triste ou si l'ambiance t'affecte.
+- **ciel_signe_1:astre_signe:lune_balance · Le revers**
+  - avant : Le besoin de l'autre devient une dépendance discrète où l'on se règle sur lui plutôt que sur soi-même.
+  - après : Le besoin de l'autre peut aussi prendre trop de place.
+- **ciel_signe_1:astre_signe:lune_balance · Le revers**
+  - avant : Le besoin de l'autre devient une dépendance discrète où l'on se règle sur lui plutôt que sur soi-même.
+  - après : Tu règles alors tes choix sur les siens plutôt que sur les tiens.
+- **ciel_signe_1:astre_signe:lune_balance · Le revers**
+  - avant : Et l'on garde des liens usés parce que rompre ferait du bruit.
+  - après : Tu gardes même des liens usés pour éviter une rupture difficile.
+- **ciel_signe_1:astre_signe:lune_balance · Le revers**
+  - avant : Un sens du lien à qui l'on n'a jamais dit qu'il avait droit à un avis.
+  - après : Ton sens du lien mérite de faire une place à tes propres avis.
+- **ciel_signe_1:astre_signe:lune_scorpion · Résumé**
+  - avant : Ce que tu ressens descend loin et reste longtemps.
+  - après : Ce que tu ressens va loin et reste longtemps.
+- **ciel_signe_1:astre_signe:lune_scorpion · Résumé**
+  - avant : Ce que tu ressens descend loin et reste longtemps.
+  - après : Chaque émotion prend toute sa place.
+- **ciel_signe_1:astre_signe:lune_scorpion · Résumé**
+  - avant : Une chose t'atteint entièrement, ou bien elle glisse sur toi sans laisser la moindre trace.
+  - après : Une chose t'atteint profondément ou glisse sur toi sans laisser de trace.
+- **ciel_signe_1:astre_signe:lune_scorpion · Au quotidien**
+  - avant : Mardi, quelqu'un dit « tout va bien » et tu sais que non, immédiatement, sans pouvoir dire comment.
+  - après : Mardi, quelqu'un dit « tout va bien » et tu sens immédiatement que quelque chose cloche, sans pouvoir expliquer comment.
+- **ciel_signe_1:astre_signe:lune_scorpion · Au quotidien**
+  - avant : Tu ne demandes rien, tu observes.
+  - après : Tu ne poses pas de question.
+- **ciel_signe_1:astre_signe:lune_scorpion · Au quotidien**
+  - avant : Tu ne demandes rien, tu observes.
+  - après : Tu observes.
+- **ciel_signe_1:astre_signe:lune_scorpion · Au quotidien**
+  - avant : Une phrase entendue la semaine dernière tourne encore ce soir, à la virgule près.
+  - après : Une phrase entendue la semaine dernière tourne encore dans ta tête ce soir, à la virgule près.
+- **ciel_signe_1:astre_signe:lune_scorpion · Au quotidien**
+  - avant : Quand on te pose une question personnelle trop tôt, tu réponds à côté, avec une aisance parfaite, et l'autre n'y voit rien.
+  - après : Quand on te pose une question personnelle trop tôt, tu réponds à côté avec une aisance parfaite.
+- **ciel_signe_1:astre_signe:lune_scorpion · Au quotidien**
+  - avant : Tu remarques qui a évité ton regard.
+  - après : L'autre n'y voit que du feu.
+- **ciel_signe_1:astre_signe:lune_scorpion · Au quotidien**
+  - avant : Le soir, tu préfères une conversation dure avec une personne à trois heures de bavardage agréable.
+  - après : Le soir, tu préfères une conversation difficile avec une personne à trois heures de bavardage agréable.
+- **ciel_signe_1:astre_signe:lune_scorpion · Au quotidien**
+  - avant : Et si quelqu'un t'a manqué de loyauté, la politesse reste de mise.
+  - après : Si quelqu'un manque à sa parole, tu restes poli.
+- **ciel_signe_1:astre_signe:lune_scorpion · Au quotidien**
+  - avant : En dedans, une porte vient de se refermer, sans bruit.
+  - après : Mais en dedans, une porte vient de se refermer sans bruit.
+- **ciel_signe_1:astre_signe:lune_scorpion · Comment ça marche**
+  - avant : Ton intérieur fonctionne en profondeur.
+  - après : Ton monde intérieur fonctionne en profondeur.
+- **ciel_signe_1:astre_signe:lune_scorpion · Comment ça marche**
+  - avant : Une émotion, chez toi, ne survole pas.
+  - après : Une émotion ne fait pas que passer.
+- **ciel_signe_1:astre_signe:lune_scorpion · Comment ça marche**
+  - avant : Elle s'installe, elle travaille, elle ressort transformée des mois plus tard.
+  - après : Elle s'installe, travaille en toi et peut ressortir transformée des mois plus tard.
+- **ciel_signe_1:astre_signe:lune_scorpion · Comment ça marche**
+  - avant : Tu ne t'attaches pas souvent, et quand ça arrive, c'est entier.
+  - après : Tu t'attaches rarement, mais quand ça arrive, tu t'engages pleinement.
+- **ciel_signe_1:astre_signe:lune_scorpion · Comment ça marche**
+  - avant : La demi-mesure ne fait pas partie de tes options.
+  - après : La demi-mesure te convient peu.
+- **ciel_signe_1:astre_signe:lune_scorpion · Comment ça marche**
+  - avant : Dis-moi ce qui se passe vraiment, même si c'est dur, et je tiendrai.
+  - après : Dis-moi ce qui se passe vraiment, même si c'est difficile, et je tiendrai.
+- **ciel_signe_1:astre_signe:lune_scorpion · Comment ça marche**
+  - avant : C'est le flou poli qui t'affole.
+  - après : Le flou poli te déstabilise.
+- **ciel_signe_1:astre_signe:lune_scorpion · Comment ça marche**
+  - avant : Tu as un radar pour ce qui est caché.
+  - après : Tu repères facilement ce qui se cache derrière les apparences.
+- **ciel_signe_1:astre_signe:lune_scorpion · Comment ça marche**
+  - avant : La contrariété derrière un sourire, le froid dans une pièce, le mensonge de politesse.
+  - après : Une contrariété derrière un sourire, une froideur dans une pièce ou un mensonge de politesse.
+- **ciel_signe_1:astre_signe:lune_scorpion · Comment ça marche**
+  - avant : Tu as un radar pour ce qui est caché.
+  - après : Tu remarques ces détails sans même les chercher.
+- **ciel_signe_1:astre_signe:lune_scorpion · Comment ça marche**
+  - avant : Et tu montres très peu.
+  - après : Tu te dévoiles très peu.
+- **ciel_signe_1:astre_signe:lune_scorpion · Comment ça marche**
+  - avant : On t'a fait comprendre quelque part que se découvrir revenait à tendre une prise.
+  - après : Tu as compris quelque part que montrer tes émotions pouvait te rendre vulnérable.
+- **ciel_signe_1:astre_signe:lune_scorpion · Comment ça marche**
+  - avant : Alors tu regardes d'abord, longtemps.
+  - après : Alors tu observes longtemps avant de t'ouvrir.
+- **ciel_signe_1:astre_signe:lune_scorpion · Le revers**
+  - avant : Sans lieu où déposer cette intensité, elle travaille contre soi.
+  - après : Sans espace pour accueillir cette intensité, elle peut se retourner contre toi.
+- **ciel_signe_1:astre_signe:lune_scorpion · Le revers**
+  - avant : Tu vois clair, et ça devient du soupçon.
+  - après : Ta capacité à voir les détails devient parfois du soupçon.
+- **ciel_signe_1:astre_signe:lune_scorpion · Le revers**
+  - avant : On cherche l'intention cachée là où il n'y avait qu'une maladresse.
+  - après : Tu cherches une intention cachée là où il n'y avait qu'une maladresse.
+- **ciel_signe_1:astre_signe:lune_scorpion · Le revers**
+  - avant : On teste les gens sans le leur dire, puis on constate qu'ils ont échoué.
+  - après : Tu mets les gens à l'épreuve sans leur dire, puis tu leur reproches d'avoir échoué.
+- **ciel_signe_1:astre_signe:lune_scorpion · Le revers**
+  - avant : On rumine au lieu de parler.
+  - après : Tu rumines au lieu de parler.
+- **ciel_signe_1:astre_signe:lune_scorpion · Le revers**
+  - avant : Dix jours sur une phrase, et l'autre ignore tout.
+  - après : Une phrase peut t'occuper pendant dix jours, tandis que l'autre ignore tout.
+- **ciel_signe_1:astre_signe:lune_scorpion · Le revers**
+  - avant : On coupe plutôt que d'expliquer, parce qu'expliquer supposerait d'avouer qu'on a été atteint.
+  - après : Tu coupes les liens plutôt que d'expliquer ce qui t'a blessé.
+- **ciel_signe_1:astre_signe:lune_scorpion · Le revers**
+  - avant : On veut tout contrôler exactement à l'endroit de la peur.
+  - après : Tu veux tout contrôler là où la peur se fait sentir.
+- **ciel_signe_1:astre_signe:lune_scorpion · Le revers**
+  - avant : Dix jours sur une phrase, et l'autre ignore tout.
+  - après : Ta sensibilité profonde a besoin d'un espace où elle peut être accueillie sans faire reculer l'autre.

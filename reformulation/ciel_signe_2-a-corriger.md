@@ -1,0 +1,191 @@
+# ciel_signe_2 — phrases à reprendre (genre ou négative)
+
+- `venus_belier.comment_ca_marche` — Tu n'es pas impatient.
+- `venus_belier.comment_ca_marche` — Il y a une honnêteté brute là-dedans qu'on ne mesure pas toujours à sa juste valeur.
+- `venus_belier.comment_ca_marche` — Les gens qui plaisent ainsi ne font pas semblant.
+- `venus_belier.le_revers` — Tu n'es pas inconstant de caractère.
+- `venus_belier.le_revers` — C'est un goût qui n'a reçu qu'un seul carburant, le premier jour, et à qui personne n'a montré que la dixième fois pouvait aussi être une première.
+- `venus_taureau.au_quotidien` — Le pull est troué à l'épaule et tu le gardes, parce que sa matière n'a pas d'équivalent.
+- `venus_gemeaux.au_quotidien` — Tu envoies un article à 9 h, une blague à 11 h, une question à 15 h, et le fil de la journée se tient tout seul.
+- `venus_gemeaux.au_quotidien` — Le dîner avec des gens intéressants te repose plus qu'une soirée seul.
+- `venus_gemeaux.au_quotidien` — Rien de froid là-dedans, juste rien à faire avec.
+- `venus_cancer.comment_ca_marche` — Ce qui rappelle quelque chose plaît davantage que ce qui n'a pas encore d'histoire.
+- `venus_cancer.au_quotidien` — Un ami dit qu'il ne va pas bien.
+- `venus_cancer.au_quotidien` — Une chanson passe à la radio et te ramène à une cuisine d'il y a quinze ans, entière, avec l'heure et la lumière.
+- `venus_cancer.au_quotidien` — Quand une nouvelle personne arrive dans le groupe, tu es souvent la dernière à t'ouvrir.
+- `venus_cancer.le_revers` — Le même soin, quand il ne circule pas, se transforme en protection étroite.
+- `venus_cancer.le_revers` — Le foyer se referme sur trois personnes, puis deux, et le connu devient le seul lieu où le plaisir est possible.
+- `venus_cancer.le_revers` — Tu n'es pas avare de ton affection.
+- `venus_lion.comment_ca_marche` — Tu n'aimes pas le luxe.
+- `venus_lion.comment_ca_marche` — Ce qui est tiède ne prend pas.
+- `venus_lion.comment_ca_marche` — Deviné ne suffit pas ; l'affection silencieuse traverse mal.
+- `venus_lion.comment_ca_marche` — Le compliment n'est pas de la vanité, c'est la preuve d'existence du lien.
+- `venus_vierge.resume` — Le détail se voit tout seul.
+- `venus_vierge.comment_ca_marche` — Ce qui est approximatif n'est pas laid, il est simplement inconfortable, comme une note fausse qu'on serait seul à entendre.
+- `venus_vierge.au_quotidien` — Quelqu'un t'offre une grande phrase enflammée et tu ne sais pas quoi en faire ; quelqu'un t'apporte le bon café à la bonne heure et ça te touche pendant trois jours.
+- `venus_balance.resume` — Une pièce mal agencée te dérange physiquement, une conversation où quelqu'un domine te gâche la soirée, même si la personne écrasée n'est pas toi.
+- `venus_balance.comment_ca_marche` — La beauté d'un objet isolé ne compte pas.
+- `venus_balance.comment_ca_marche` — Être à deux devant une chose vaut mieux qu'être seul devant une plus belle.
+- `venus_balance.le_revers` — Pas par faiblesse, mais parce qu'on a passé tant de temps à mesurer l'envie des autres qu'on a perdu l'accès à la sienne.
+- `venus_balance.le_revers` — Ce qui n'a jamais été dit ne disparaît pas ; ça s'entasse simplement du côté où personne ne regarde.
+- `venus_scorpion.resume` — Une personne avec une zone d'ombre, une chose qu'on ne comprend pas du premier coup.
+- `venus_scorpion.comment_ca_marche` — La demi-mesure n'existe pas, l'entre-deux non plus.
+- `venus_scorpion.le_revers` — Cette même intensité, quand elle n'a pas de lieu, se change en surveillance.
+- `venus_sagittaire.comment_ca_marche` — Ce qui n'a pas de direction ennuie, même confortable.
+- `venus_sagittaire.comment_ca_marche` — La promesse ne fait pas peur, la cage si, et la différence entre les deux se joue parfois sur trois mots.
+- `venus_sagittaire.au_quotidien` — Le mardi, tu regardes des billets d'avion pour un mois que tu n'as pas encore décidé.
+- `venus_sagittaire.le_revers` — Et dire vrai, sans le temps de la nuance, blesse des gens qu'on n'a pas voulu perdre.
+- `venus_sagittaire.le_revers` — La liberté reste précieuse ; c'est le lien qui n'a jamais eu le temps de prouver qu'il n'enferme pas.
+- `venus_capricorne.resume` — Le brillant qui s'écaille ne t'a jamais fait rêver bien longtemps.
+- `venus_capricorne.au_quotidien` — Le mardi, tu ne dis pas « je t'aime », tu changes le pneu.
+- `venus_capricorne.au_quotidien` — Tu es en retard sur rien, jamais.
+- `venus_capricorne.au_quotidien` — On te confie des choses, parce que ça se voit que tu ne lâches pas.
+- `venus_capricorne.le_revers` — Et ce moment ne vient pas.
+- `venus_capricorne.le_revers` — Elle attend un feu vert que personne n'est chargé de donner.
+- `venus_verseau.comment_ca_marche` — Ce qui n'a pas de public, en revanche, devient fascinant.
+- `venus_verseau.comment_ca_marche` — Vouloir posséder ne semble pas romantique, ça semble étrange.
+- `venus_verseau.comment_ca_marche` — Recevoir de l'affection est facile tant que ça reste léger ; quand ça devient collant, quelque chose recule tout seul.
+- `venus_verseau.le_revers` — Ce même besoin d'air, quand il n'a pas de sécurité, devient distance.
+- `venus_poissons.resume` — Ton goût n'a pas de bord net.
+- `venus_poissons.resume` — Une chanson te fait quelque chose que tu ne saurais pas expliquer, et tu aimes souvent les gens avant d'avoir décidé quoi que ce soit.
+- `venus_poissons.comment_ca_marche` — Tu es poreux, et l'attirance passe par là.
+- `venus_poissons.comment_ca_marche` — Elle ne trie pas beaucoup, elle accueille.
+- `venus_poissons.comment_ca_marche` — La lumière de fin de journée, une voix, un film où il ne se passe presque rien.
+- `venus_poissons.comment_ca_marche` — Et cette précision-là ne vient pas naturellement.
+- `venus_poissons.au_quotidien` — Une chanson passe dans le tram et tu as les yeux qui piquent, pour rien.
+- `venus_poissons.au_quotidien` — Tu prêtes le livre, tu prêtes l'argent, tu ne relances pas.
+- `venus_poissons.le_revers` — Tu n'es pas naïf ; c'est un radar réglé sur les autres, jamais sur soi.
+- `venus_poissons.le_revers` — La générosité n'est pas en cause ; c'est la place du « moi » qui n'a jamais été réservée.
+- `mars_belier.comment_ca_marche` — Tu démarres à froid, sans échauffement et sans plan complet.
+- `mars_belier.comment_ca_marche` — Ce qui est perdu en préparation est gagné en réalité.
+- `mars_belier.au_quotidien` — Un problème apparaît à 10 h, tu es dessus à 10 h 02, avec la mauvaise méthode peut-être, mais dessus.
+- `mars_belier.le_revers` — Et dire vrai à pleine vitesse laisse des dégâts qu'on ne voit pas soi-même.
+- `mars_taureau.au_quotidien` — Tu ne cèdes pas non plus, et l'affaire s'enlise jusqu'à ce qu'on vienne de ton côté.
+- `mars_taureau.au_quotidien` — Le soir, tu es fatigué comme après un déménagement, alors que tu n'as fait que tenir.
+- `mars_gemeaux.comment_ca_marche` — C'est une force réelle, qu'on sous-estime parce qu'elle ne transpire pas.
+- `mars_gemeaux.au_quotidien` — Le mardi, tu gagnes le débat en réunion avec un argument trouvé sur place, que tu n'avais pas préparé.
+- `mars_gemeaux.au_quotidien` — Et le soir tu es vidé sans avoir bougé de ta chaise.
+- `mars_gemeaux.le_revers` — On parle d'agir plutôt que d'agir, on planifie, on discute, on trouve chaque fois un meilleur angle, et la chose ne démarre pas.
+- `mars_cancer.comment_ca_marche` — On ne frappe pas, on se retire, on met une carapace, on attend.
+- `mars_cancer.au_quotidien` — Tu ranges quand tu es contrarié.
+- `mars_cancer.le_revers` — On ne dit pas ce qui fâche, on le fait sentir, et l'entourage doit deviner un message qui n'a jamais été formulé.
+- `mars_cancer.le_revers` — On n'apprend pas à demander à qui a grandi en s'occupant des besoins des autres.
+- `mars_lion.comment_ca_marche` — On affronte, on ne complote pas.
+- `mars_lion.au_quotidien` — Et ce que tu détestes le plus n'est pas le conflit.
+- `mars_lion.au_quotidien` — C'est d'être traité comme si tu n'étais pas là.
+- `mars_lion.le_revers` — La même chaleur, quand elle ne trouve pas d'enjeu réel, cherche un public.
+- `mars_vierge.comment_ca_marche` — Elle ne charge pas, elle démonte.
+- `mars_vierge.comment_ca_marche` — Quand tu t'emportes, ça ne ressemble pas à de la rage.
+- `mars_vierge.au_quotidien` — Tu ne cries pas, mais tu fais une remarque tellement exacte que la personne y pense encore le lendemain.
+- `mars_vierge.au_quotidien` — Et la tâche que tu remets depuis trois semaines, c'est celle dont tu n'as pas encore la méthode.
+- `mars_vierge.le_revers` — Tu n'es pas dur.
+- `mars_balance.comment_ca_marche` — Tu ne pars jamais seul.
+- `mars_balance.comment_ca_marche` — Elle a juste appris qu'elle n'était pas présentable.
+- `mars_balance.au_quotidien` — Quelqu'un est désagréable au téléphone, tu restes courtois, tu raccroches, et tu y repenses toute la soirée.
+- `mars_balance.le_revers` — On cède, on lisse, on remet le désaccord à un meilleur moment qui n'arrive pas.
+- `mars_scorpion.comment_ca_marche` — Rien ne s'éparpille, parce que rien ne sort avant d'être sûr.
+- `mars_scorpion.comment_ca_marche` — Ton calme apparent n'est pas de l'indifférence, c'est de la retenue tenue à bout de bras.
+- `mars_scorpion.au_quotidien` — Tu ne réponds pas, tu notes.
+- `mars_scorpion.au_quotidien` — Et ce qu'on t'a fait il y a six ans, tu pourrais encore le raconter à la virgule près.
+- `mars_scorpion.le_revers` — Ce qui n'a pas été dit s'accumule et finit par sortir d'un coup, disproportionné, ou pas du tout.
+- `mars_scorpion.le_revers` — C'est une puissance à qui on n'a jamais offert d'endroit sûr où être vue avant d'être prête.
+- `mars_sagittaire.comment_ca_marche` — Le geste sans horizon s'éteint tout seul, et ta volonté n'y est pour rien.
+- `mars_sagittaire.comment_ca_marche` — C'est le carburant qui n'est pas le bon.
+- `mars_sagittaire.comment_ca_marche` — Tu t'emportes franchement et bruyamment, tu dis tout, y compris ce qu'il ne fallait pas.
+- `mars_sagittaire.comment_ca_marche` — Et ça tombe presque aussitôt, sincèrement étonné que l'autre en garde une trace.
+- `mars_sagittaire.le_revers` — Tu ne manques pas de sérieux.
+- `mars_capricorne.comment_ca_marche` — On ne charge pas.
+- `mars_capricorne.comment_ca_marche` — Quand tu t'emportes, c'est froid.
+- `mars_capricorne.comment_ca_marche` — Ça ne crie pas, ça baisse la température de la pièce, et le silence installé pèse plus lourd qu'un éclat.
+- `mars_capricorne.comment_ca_marche` — Ça ne pardonne pas vite non plus.
+- `mars_capricorne.au_quotidien` — Quelqu'un te double, et tu ne réagis pas.
+- `mars_capricorne.au_quotidien` — Tu es malade et tu travailles quand même, et l'idée de t'arrêter ne t'est pas venue.
+- `mars_capricorne.au_quotidien` — Le collègue plein d'énergie du lundi a disparu au bout d'un mois, et toi tu es encore là.
+- `mars_capricorne.au_quotidien` — Et quand tu es fâché, on ne t'entend pas.
+- `mars_capricorne.au_quotidien` — On remarque juste que tu es devenu très, très poli.
+- `mars_verseau.comment_ca_marche` — Tu ne construis pas en ligne droite, tu fais un saut.
+- `mars_verseau.comment_ca_marche` — C'est imparable, parce qu'on ne peut pas forcer quelqu'un qui a déjà quitté la table.
+- `mars_verseau.comment_ca_marche` — Ça ne vise pas la personne, ça vise le système, ce qui rend la chose étonnamment froide, et parfois plus déstabilisante qu'un cri.
+- `mars_verseau.au_quotidien` — Une injustice touche un inconnu et tu écris le message que tu n'écrirais pas pour toi.
+- `mars_verseau.au_quotidien` — On te dit « fais-le parce que je te le demande », et quelque chose se ferme, tout seul, avant même que tu aies décidé quoi que ce soit.
+- `mars_poissons.resume` — Tu ne manques pas de volonté, et l'excuse n'a pas sa place ici.
+- `mars_poissons.comment_ca_marche` — Tu n'agis pas en ligne droite.
+- `mars_poissons.comment_ca_marche` — On ne force pas la porte, on trouve la fenêtre, et ça marche plus souvent qu'on ne le croit.
+- `mars_poissons.comment_ca_marche` — On ne discute pas, on s'absente, on brouille, on ne se laisse pas attraper.
+- `mars_poissons.comment_ca_marche` — Elle sait qu'elle existe, elle ne trouve pas sa forme, alors elle sort en fatigue, en tristesse, en un flou soudain.
+- `mars_poissons.au_quotidien` — Quelqu'un te demande un service que tu ne veux pas rendre.
+- `mars_poissons.au_quotidien` — Tu ne dis pas non, tu réponds « je regarde », et tu regardes longtemps.
+- `mars_poissons.le_revers` — Tu n'es pas mou.
+- `mars_poissons.le_revers` — La puissance ne manque pas.
+- `asc_belier.resume` — C'est la première impression que tu produis, et elle ne dit rien de qui tu es au fond.
+- `asc_belier.comment_ca_marche` — Et c'est précisément la partie de toi que tu ne vois jamais, parce que tu n'es pas dans la pièce quand tu y entres.
+- `asc_belier.comment_ca_marche` — On te lit comme franc, un peu impatient, prêt à foncer.
+- `asc_belier.au_quotidien` — On te dit « tu as l'air pressé » alors que tu es détendu.
+- `asc_belier.au_quotidien` — Et le compliment « toi au moins tu ne tournes pas autour du pot » revient si souvent que tu as cessé de l'entendre.
+- `asc_belier.le_revers` — On ne demande pas à quelqu'un qui a l'air solide s'il tient le coup.
+- `asc_taureau.au_quotidien` — On te dit « toi, rien ne te stresse » le jour même où tu n'as pas dormi.
+- `asc_taureau.au_quotidien` — Quelqu'un te décrit comme « rassurant », et tu ne comprends pas d'où ça sort.
+- `asc_taureau.au_quotidien` — Et on te croit d'accord, parce que tu n'as pas haussé le ton.
+- `asc_taureau.le_revers` — On ne prend pas de nouvelles de quelqu'un qui a l'air si tranquille.
+- `asc_gemeaux.comment_ca_marche` — Tu ne peux pas assister à ta propre arrivée dans une pièce.
+- `asc_gemeaux.au_quotidien` — Dans un groupe où tu ne connais personne, tu es celui qui aura discuté avec cinq personnes en une heure, sans l'avoir voulu.
+- `asc_gemeaux.au_quotidien` — Et quand tu es simplement fatigué, on te demande ce qui ne va pas, parce que ton silence, chez toi, se remarque plus que chez les autres.
+- `asc_gemeaux.le_revers` — On te lit comme sympathique et peu profond, on te confie le divertissement plutôt que la responsabilité, et les choses graves que tu portes ne trouvent pas de porte pour sortir.
+- `asc_gemeaux.le_revers` — Celle qu'on emprunte n'est pas faite pour ça.
+- `asc_cancer.comment_ca_marche` — Et c'est précisément ce que les autres voient et que tu ne peux pas voir toi-même, faute de pouvoir te regarder entrer.
+- `asc_cancer.comment_ca_marche` — Un abord prudent, un sourire qui vient au bout de quelques secondes, quelqu'un qui n'occupe pas tout de suite le terrain.
+- `asc_cancer.au_quotidien` — On te dit « tu es quelqu'un de gentil » et tu ne sais jamais quoi en faire.
+- `asc_cancer.au_quotidien` — Et lorsque tu es contrarié, tout le monde le remarque.
+- `asc_cancer.au_quotidien` — Ton visage ne sait pas mentir.
+- `asc_cancer.le_revers` — On dépose chez toi ce qu'on n'ose pas déposer ailleurs, on suppose que tu comprendras, on te suppose disponible.
+- `asc_cancer.le_revers` — Et l'allure protégée peut se lire comme du retrait : certains n'osent pas venir vers toi, croyant que tu ne veux pas, alors que tu attendais qu'on fasse le pas.
+- `asc_lion.comment_ca_marche` — Pas de qui tu es au fond.
+- `asc_lion.comment_ca_marche` — Et cette allure, tu ne la vois pas, tu ne peux pas.
+- `asc_lion.comment_ca_marche` — Les gens supposent que tu es sûr de toi, qu'on doit t'écouter, que tu as l'habitude.
+- `asc_lion.au_quotidien` — On te demande de dire un mot au pot de départ, alors que tu ne connaissais pas la personne.
+- `asc_lion.au_quotidien` — Quelqu'un te trouve « sûr de toi » le jour où tu tremblais.
+- `asc_lion.au_quotidien` — On répète tes phrases en réunion, y compris celles qui n'étaient pas très bonnes.
+- `asc_lion.le_revers` — Ce même éclat, quand il n'a pas d'ombre où se reposer, épuise.
+- `asc_vierge.comment_ca_marche` — Ceci ne parle pas de ce que tu es au fond, mais de ta porte d'entrée.
+- `asc_vierge.comment_ca_marche` — Les gens en concluent que tu es fiable, compétent, calme.
+- `asc_vierge.au_quotidien` — Ta manière de poser une question fait croire qu'il y a un problème, même quand tu es simplement curieux.
+- `asc_vierge.le_revers` — La porte est impeccable, et on ne toque pas à une porte impeccable pour rien.
+- `asc_balance.comment_ca_marche` — Il est question ici de la porte d'entrée, ce que les gens perçoivent en premier, pas ce que tu es en profondeur.
+- `asc_balance.comment_ca_marche` — Cette impression-là est le seul aspect de toi que tout le monde connaît sauf toi.
+- `asc_balance.comment_ca_marche` — On ne peut pas se voir arriver dans une pièce.
+- `asc_balance.au_quotidien` — On te dit « tu es toujours de bonne humeur » un jour où tu n'y arrives plus du tout.
+- `asc_balance.le_revers` — On suppose que tu ne t'opposeras pas, alors on ne demande pas ton avis.
+- `asc_balance.le_revers` — Le désaccord, quand il vient de toi, choque plus que chez un autre, comme s'il n'était pas prévu au programme.
+- `asc_scorpion.comment_ca_marche` — C'est le seul morceau de toi qui échappe entièrement à ton regard, puisqu'on n'assiste jamais à sa propre arrivée.
+- `asc_scorpion.comment_ca_marche` — Un regard qui ne lâche pas, un silence qui pèse, quelque chose qu'on n'arrive pas à situer.
+- `asc_scorpion.comment_ca_marche` — Rien de tout ça n'a été décidé par toi, et rien de tout ça n'indique si tu es doux à l'intérieur, ce qui est parfaitement possible.
+- `asc_scorpion.au_quotidien` — Un inconnu te livre un secret énorme au bout de vingt minutes, et tu ne sais pas ce que tu as fait pour ça.
+- `asc_scorpion.au_quotidien` — Ton visage au repos fait croire que tu es contrarié.
+- `asc_scorpion.au_quotidien` — Et l'expression « tu es quelqu'un de mystérieux » revient depuis l'adolescence, alors que tu as l'impression de tout dire.
+- `asc_scorpion.le_revers` — On te prête des intentions que tu n'as pas, on interprète ton silence, on garde ses distances par prudence.
+- `asc_sagittaire.comment_ca_marche` — Les gens te croient optimiste, sans problème, prêt à partir demain.
+- `asc_sagittaire.au_quotidien` — On te dit « toi tu es toujours partant », et tu te demandes d'où vient cette réputation.
+- `asc_sagittaire.au_quotidien` — Et quand tu annonces que tu ne vas pas bien, il faut souvent le répéter deux fois.
+- `asc_sagittaire.le_revers` — Cette même ouverture, prise pour tout le personnage, ne laisse pas de place au poids.
+- `asc_capricorne.comment_ca_marche` — Pas de qui tu es au fond.
+- `asc_capricorne.comment_ca_marche` — Et c'est la partie de toi que tu ne verras jamais, parce qu'on n'assiste pas à sa propre arrivée.
+- `asc_capricorne.comment_ca_marche` — Les gens supposent que tu es fiable, compétent, un peu distant, capable de porter des choses lourdes.
+- `asc_capricorne.comment_ca_marche` — On ne vient pas jouer avec quelqu'un qui a l'air si sérieux.
+- `asc_capricorne.au_quotidien` — Et « détends-toi », on te le dit alors que tu es parfaitement détendu.
+- `asc_capricorne.le_revers` — On ne te propose pas la sortie, on ne demande pas comment tu vas, on suppose.
+- `asc_verseau.resume` — Et tu es souvent le dernier informé de cet effet-là.
+- `asc_verseau.comment_ca_marche` — Un détail qui ne colle pas, une distance amicale, l'air de ne pas jouer tout à fait le même jeu que la pièce.
+- `asc_verseau.comment_ca_marche` — Ils te croient sûr de toi, ou indifférent au regard des autres, ce qui est rarement exact.
+- `asc_verseau.au_quotidien` — Dans un groupe, on te dit « toi tu es différent », et tu ne comprends pas de quoi on parle.
+- `asc_verseau.au_quotidien` — On te croit détaché, alors que la scène t'a touché.
+- `asc_verseau.au_quotidien` — Tu es très amical avec tout le monde et proche de deux personnes, et personne ne fait la différence.
+- `asc_verseau.au_quotidien` — Et l'idée que tu puisses être blessé par un commentaire étonne.
+- `asc_verseau.le_revers` — À force qu'on te lise froid, la tendresse ne trouve pas de guichet.
+- `asc_poissons.resume` — Ils ne savent pas te situer.
+- `asc_poissons.comment_ca_marche` — Ce dont il s'agit ici, c'est de la porte d'entrée — la toute première impression, l'allure — pas de ce que tu es au fond.
+- `asc_poissons.comment_ca_marche` — Et c'est le seul aspect de toi dont les autres sont mieux informés que toi, puisque personne ne se voit arriver dans une pièce.
+- `asc_poissons.comment_ca_marche` — Ils se détendent, ils projettent sur toi ce qu'ils ont envie d'y voir — et ils ne voient pas les mêmes choses d'une personne à l'autre.
+- `asc_poissons.au_quotidien` — Le mardi, on te double dans la file, sans méchanceté — comme si tu n'étais pas tout à fait là.
+- `asc_poissons.au_quotidien` — On te croit fragile, y compris les jours où tu es le plus solide de la pièce.
+- `asc_poissons.au_quotidien` — Et quand tu poses une limite, les gens ont l'air surpris qu'elle vienne de toi.
+- `asc_poissons.le_revers` — On décide qui tu es à ta place, on te croit disponible, on suppose que tu diras oui.

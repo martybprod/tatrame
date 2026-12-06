@@ -9,7 +9,7 @@
   "formules": 1,
   "mots": 39,
   "negatives": 18,
-  "echos": 666
+  "echos": 663
  },
  "arcanes": {
   "formules": 3,
@@ -69,37 +69,37 @@
   "formules": 33,
   "mots": 14,
   "negatives": 29,
-  "echos": 617
+  "echos": 591
  },
  "ciel_maison_2": {
   "formules": 0,
   "mots": 24,
   "negatives": 30,
-  "echos": 279
+  "echos": 267
  },
  "ciel_maison_3": {
   "formules": 11,
   "mots": 12,
   "negatives": 35,
-  "echos": 788
+  "echos": 778
  },
  "ciel_signe_1": {
-  "formules": 6,
-  "mots": 6,
-  "negatives": 22,
-  "echos": 331
+  "formules": 0,
+  "mots": 0,
+  "negatives": 0,
+  "echos": 10
  },
  "ciel_signe_2": {
-  "formules": 1,
-  "mots": 2,
-  "negatives": 10,
-  "echos": 177
+  "formules": 0,
+  "mots": 0,
+  "negatives": 0,
+  "echos": 110
  },
  "ciel_signe_3": {
   "formules": 2,
   "mots": 14,
   "negatives": 32,
-  "echos": 614
+  "echos": 606
  },
  "fil": {
   "formules": 2,
@@ -141,7 +141,7 @@
   "formules": 0,
   "mots": 25,
   "negatives": 11,
-  "echos": 683
+  "echos": 680
  },
  "noeuds": {
   "formules": 26,
@@ -159,7 +159,7 @@
   "formules": 0,
   "mots": 11,
   "negatives": 0,
-  "echos": 150
+  "echos": 148
  },
  "periodes": {
   "formules": 0,

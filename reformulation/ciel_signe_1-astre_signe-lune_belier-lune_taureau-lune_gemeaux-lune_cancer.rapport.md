@@ -1,0 +1,262 @@
+# Rapport — ciel_signe_1-astre_signe-lune_belier-lune_taureau-lune_gemeaux-lune_cancer.reformule.md
+Appliqués : 12 · inchangés : 1 · refusés : 3
+
+
+- **ciel_signe_1:astre_signe:lune_belier · Le revers** — REFUSÉ : allongé (88 → 113 mots)
+  - proposé : Quand tu n'as aucun moyen d'évacuer ce qui monte, ta réactivité s'accroche à tout ce qui passe. Un détail sans importance déclenche une réaction démesurée. Tes proches avancent avec précaution, faute de savoir ce qui risque de te faire réagir. La vitesse t'empêche parfois de sentir ce qui se cache sous la colère. Tu t'emportes avant même d'avoir reconnu ta tristesse, qui finit par rester sans voix. Ton besoin d'indépendance peut aussi devenir une porte fermée à double tour. Tu préfères souffrir en solo plutôt que d'avouer que tu as besoin de quelqu'un. Ton énergie a besoin de mouvement, mais aussi d'un espace où tu peux exprimer ce qui se passe en toi.
+
+- **ciel_signe_1:astre_signe:lune_gemeaux · Le revers** — REFUSÉ : allongé (93 → 115 mots)
+  - proposé : Quand parler devient ta seule façon de faire face, les mots passent devant l'émotion et finissent par prendre sa place. Tu analyses avec brio ce que tu ne prends plus le temps de ressentir. Tu plaisantes au moment où tu aurais besoin de pleurer, et ta plaisanterie est si bonne que personne n'insiste. Ta tête prend toute la place. Tu ne rumines pas, tu commentes sans arrêt, et ça devient épuisant. La stimulation peut aussi servir à éviter les situations qui demandent de s'arrêter et de ressentir. Tu changes de sujet, de personne ou de conversation. Ta vivacité a besoin de savoir qu'elle peut aussi faire une pause sans que quelque chose de grave arrive.
+
+- **ciel_signe_1:astre_signe:lune_cancer · Le revers** — REFUSÉ : allongé (95 → 143 mots)
+  - proposé : Quand tu as absolument besoin de ton abri pour te sentir bien, le monde extérieur devient difficile à vivre. À la moindre distance, tu te refermes, tu interprètes les gestes et tu prêtes parfois à l'autre une intention qui n'existe pas. Prendre soin peut aussi devenir une façon de garder les gens près de toi. Tu t'occupes des autres pour te sentir indispensable, puis tu attends un retour que tu n'as jamais demandé. Tu leur en veux ensuite de ne pas te l'avoir donné. Le passé te nourrit tellement qu'il finit parfois par te retenir. Tu revis un souvenir plus souvent que tu ne vois un ami qui est toujours là. Et tu gardes la porte fermée par prudence, longtemps après la disparition du danger. Ton grand besoin d'attachement mérite des liens qui te rassurent assez pour te permettre de t'ouvrir au présent.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_1:astre_signe:lune_belier · Au quotidien**
+  - avant : Mardi, une remarque te pique et tu réponds avant d'avoir décidé de répondre.
+  - après : Mardi, une remarque te pique et tu réponds avant même d'avoir décidé de le faire.
+- **ciel_signe_1:astre_signe:lune_belier · Au quotidien**
+  - avant : Trois minutes plus tard, tu ris avec la même personne, et c'est elle qui reste tendue, pas toi.
+  - après : Trois minutes plus tard, tu ris avec la même personne, alors qu'elle reste tendue.
+- **ciel_signe_1:astre_signe:lune_belier · Au quotidien**
+  - avant : Ruminer pendant trois jours te semble un mystère.
+  - après : Ruminer pendant trois jours te semble incompréhensible.
+- **ciel_signe_1:astre_signe:lune_belier · Au quotidien**
+  - avant : Le soir, tu vides ta contrariété au sport, et ça marche.
+  - après : Le soir, tu évacues ta contrariété en faisant du sport, et ça marche.
+- **ciel_signe_1:astre_signe:lune_belier · Au quotidien**
+  - avant : Une file d'attente, un site qui charge lentement, et la chaleur monte au visage.
+  - après : Une file d'attente, un site qui charge lentement, et la chaleur te monte au visage.
+- **ciel_signe_1:astre_signe:lune_belier · Au quotidien**
+  - avant : Tu dis « ça va » d'un ton qui prouve le contraire, et si on insiste, tu déballes tout d'un coup.
+  - après : Tu dis « ça va » d'un ton qui prouve le contraire.
+- **ciel_signe_1:astre_signe:lune_belier · Au quotidien**
+  - avant : Tu dis « ça va » d'un ton qui prouve le contraire, et si on insiste, tu déballes tout d'un coup.
+  - après : Si on insiste, tu déballes tout d'un coup.
+- **ciel_signe_1:astre_signe:lune_belier · Au quotidien**
+  - avant : Un plan annulé au dernier moment ne t'embête pas.
+  - après : Un plan annulé à la dernière minute ne t'embête pas.
+- **ciel_signe_1:astre_signe:lune_belier · Au quotidien**
+  - avant : Tu improvises, et souvent c'est mieux.
+  - après : Tu improvises, et souvent, c'est mieux.
+- **ciel_signe_1:astre_signe:lune_belier · Comment ça marche**
+  - avant : Ton monde intérieur saute l'étape de la macération.
+  - après : Ton monde intérieur passe directement de l'émotion à la réaction.
+- **ciel_signe_1:astre_signe:lune_belier · Comment ça marche**
+  - avant : Ce que tu ressens est immédiat, franc, sans épaisseur de politesse.
+  - après : Ce que tu ressens est immédiat, franc, sans détour.
+- **ciel_signe_1:astre_signe:lune_belier · Comment ça marche**
+  - avant : Les gens en restent surpris et rassurés, parce qu'au moins, on sait.
+  - après : Les gens en restent parfois surpris, mais aussi rassurés, parce qu'au moins, ils savent à quoi s'en tenir.
+- **ciel_signe_1:astre_signe:lune_belier · Comment ça marche**
+  - avant : Marcher, faire, taper dans quelque chose, régler la chose maintenant.
+  - après : Marcher, agir, frapper dans quelque chose, régler la situation maintenant.
+- **ciel_signe_1:astre_signe:lune_belier · Comment ça marche**
+  - avant : Une émotion coincée dans un corps immobile devient une douleur ; une émotion en train de bouger passe.
+  - après : Une émotion coincée dans un corps immobile devient une douleur.
+- **ciel_signe_1:astre_signe:lune_belier · Comment ça marche**
+  - avant : Quelqu'un t'a fait comprendre tôt que personne ne viendrait, alors tu as pris les devants.
+  - après : Quand elle peut bouger, elle finit par passer.
+- **ciel_signe_1:astre_signe:lune_belier · Comment ça marche**
+  - avant : Tu as besoin d'indépendance en dedans.
+  - après : Tu as aussi besoin de garder ton indépendance intérieure.
+- **ciel_signe_1:astre_signe:lune_belier · Comment ça marche**
+  - avant : Décider en solo, garder les comptes à zéro, avoir les coudées franches.
+  - après : Décider en solo, ne rien devoir à personne, avoir les coudées franches.
+- **ciel_signe_1:astre_signe:lune_belier · Comment ça marche**
+  - avant : Quand on te retient, même gentiment, quelque chose panique.
+  - après : Quand on te retient, même gentiment, quelque chose en toi panique.
+- **ciel_signe_1:astre_signe:lune_belier · Comment ça marche**
+  - avant : Quelqu'un t'a fait comprendre tôt que personne ne viendrait, alors tu as pris les devants.
+  - après : Quelqu'un t'a fait comprendre tôt que tu devais compter sur toi-même.
+- **ciel_signe_1:astre_signe:lune_belier · Comment ça marche**
+  - avant : Quelqu'un t'a fait comprendre tôt que personne ne viendrait, alors tu as pris les devants.
+  - après : Alors tu as pris les devants.
+- **ciel_signe_1:astre_signe:lune_belier · Comment ça marche**
+  - avant : Ça fait une force réelle, et une difficulté à demander de l'aide sans avoir l'impression de perdre.
+  - après : Ça te donne une vraie force, mais aussi de la difficulté à demander de l'aide sans avoir l'impression de perdre ton autonomie.
+- **ciel_signe_1:astre_signe:lune_taureau · Résumé**
+  - avant : Ton calme passe par des choses qu'on touche.
+  - après : Ton calme passe par des choses qu'on peut toucher.
+- **ciel_signe_1:astre_signe:lune_taureau · Résumé**
+  - avant : La même tasse, un plat mijoté, un corps posé quelque part.
+  - après : La même tasse, un plat mijoté, un corps bien installé quelque part.
+- **ciel_signe_1:astre_signe:lune_taureau · Résumé**
+  - avant : L'apaisement, chez toi, est concret ou n'est pas.
+  - après : Pour t'apaiser, il te faut du concret.
+- **ciel_signe_1:astre_signe:lune_taureau · Au quotidien**
+  - avant : Quelqu'un la prend, tu ne dis rien, ça te contrarie.
+  - après : Quelqu'un la prend, tu ne dis rien, mais ça te contrarie.
+- **ciel_signe_1:astre_signe:lune_taureau · Au quotidien**
+  - avant : Un changement de programme annoncé, et ton corps dit non avant ta bouche.
+  - après : On t'annonce un changement de programme, et ton corps dit non avant même que tu ouvres la bouche.
+- **ciel_signe_1:astre_signe:lune_taureau · Au quotidien**
+  - avant : Et si quelqu'un cuisine pour toi, ça te désarme.
+  - après : Et si quelqu'un cuisine pour toi, ça te touche profondément.
+- **ciel_signe_1:astre_signe:lune_taureau · Comment ça marche**
+  - avant : Ton intérieur se règle par les sens.
+  - après : Ton monde intérieur se règle par les sens.
+- **ciel_signe_1:astre_signe:lune_taureau · Comment ça marche**
+  - avant : Tu peux comprendre que rien de grave ne se passe et garder le ventre noué ; en revanche, une soupe chaude, une couverture, une odeur familière, et ça se dénoue vraiment.
+  - après : Tu peux comprendre que rien de grave ne se passe et garder le ventre noué.
+- **ciel_signe_1:astre_signe:lune_taureau · Comment ça marche**
+  - avant : Tu peux comprendre que rien de grave ne se passe et garder le ventre noué ; en revanche, une soupe chaude, une couverture, une odeur familière, et ça se dénoue vraiment.
+  - après : En revanche, une soupe chaude, une couverture ou une odeur familière peuvent vraiment te détendre.
+- **ciel_signe_1:astre_signe:lune_taureau · Comment ça marche**
+  - avant : La gourmandise, chez toi, est un mode d'apaisement.
+  - après : La gourmandise est aussi une façon de t'apaiser.
+- **ciel_signe_1:astre_signe:lune_taureau · Comment ça marche**
+  - avant : Tu as aussi besoin de continuité.
+  - après : Tu as besoin de continuité.
+- **ciel_signe_1:astre_signe:lune_taureau · Comment ça marche**
+  - avant : Que les choses restent à peu près à leur place, que le rythme tienne, que l'imprévu se montre rare.
+  - après : Que les choses restent à peu près à leur place, que le rythme se maintienne et que l'imprévu reste rare.
+- **ciel_signe_1:astre_signe:lune_taureau · Comment ça marche**
+  - avant : La stabilité ne t'ennuie pas, elle te rend disponible.
+  - après : La stabilité te fait du bien et te permet de profiter davantage du quotidien.
+- **ciel_signe_1:astre_signe:lune_taureau · Comment ça marche**
+  - avant : Et tu prends du temps à sentir.
+  - après : Tu prends aussi du temps à reconnaître ce que tu ressens.
+- **ciel_signe_1:astre_signe:lune_taureau · Comment ça marche**
+  - avant : Une contrariété du lundi arrive parfois le jeudi, et ce qui te traverse t'est annoncé en dernier.
+  - après : Une contrariété du lundi peut te rejoindre le jeudi, et tu es parfois la dernière personne à comprendre ce qui te traverse.
+- **ciel_signe_1:astre_signe:lune_taureau · Comment ça marche**
+  - avant : Cette lenteur fait ta solidité.
+  - après : Cette lenteur fait aussi ta solidité.
+- **ciel_signe_1:astre_signe:lune_taureau · Comment ça marche**
+  - avant : Tu ne t'affoles pas, et dans une tempête les gens s'accrochent à toi sans même demander.
+  - après : Tu gardes ton calme quand tout s'agite, et les gens s'appuient sur toi sans même avoir à le demander.
+- **ciel_signe_1:astre_signe:lune_taureau · Le revers**
+  - avant : Quand le besoin de calme devient une condition, tout ce qui bouge fait peur.
+  - après : Quand le calme devient une condition essentielle, tout changement peut faire peur.
+- **ciel_signe_1:astre_signe:lune_taureau · Le revers**
+  - avant : On garde une situation usée parce que la connaître vaut mieux que l'inconnu.
+  - après : Tu gardes une situation qui ne te convient plus parce que tu connais ses habitudes et que l'inconnu t'inquiète.
+- **ciel_signe_1:astre_signe:lune_taureau · Le revers**
+  - avant : Le réconfort peut devenir anesthésie.
+  - après : Le réconfort peut aussi devenir une façon d'engourdir tes émotions.
+- **ciel_signe_1:astre_signe:lune_taureau · Le revers**
+  - avant : On mange, on achète, on remet la même série, et ça tasse une émotion au lieu de la laisser passer.
+  - après : Tu manges, tu achètes, tu regardes encore la même série, et tu repousses ce que tu ressens au lieu de le laisser passer.
+- **ciel_signe_1:astre_signe:lune_taureau · Le revers**
+  - avant : Le réconfort peut devenir anesthésie.
+  - après : Tes émotions arrivent parfois en retard.
+- **ciel_signe_1:astre_signe:lune_taureau · Le revers**
+  - avant : Le ressenti arrive en retard, il s'accumule discrètement, puis sort d'un bloc.
+  - après : Elles s'accumulent discrètement, puis ressortent toutes ensemble.
+- **ciel_signe_1:astre_signe:lune_taureau · Le revers**
+  - avant : L'entourage, qui n'avait rien vu venir, récolte six mois de rancune en une soirée.
+  - après : Tes proches, qui n'avaient rien vu venir, découvrent alors des mois de rancune en une soirée.
+- **ciel_signe_1:astre_signe:lune_taureau · Le revers**
+  - avant : Un besoin de sécurité que personne n'a jamais assez rassuré pour qu'il ose lâcher.
+  - après : Ton besoin de sécurité mérite de trouver assez d'appuis pour que tu puisses aussi accueillir le changement.
+- **ciel_signe_1:astre_signe:lune_gemeaux · Résumé**
+  - avant : Les émotions passent par les mots avant d'être vraiment senties.
+  - après : Les émotions passent par les mots avant que tu les ressentes pleinement.
+- **ciel_signe_1:astre_signe:lune_gemeaux · Résumé**
+  - avant : Le silence te met plus mal à l'aise que le problème.
+  - après : Le silence te met plus mal à l'aise que le problème lui-même.
+- **ciel_signe_1:astre_signe:lune_gemeaux · Au quotidien**
+  - avant : Pour t'endormir, il te faut un podcast, sinon la tête devient trop bruyante.
+  - après : Pour t'endormir, il te faut un podcast, sinon ta tête devient trop bruyante.
+- **ciel_signe_1:astre_signe:lune_gemeaux · Au quotidien**
+  - avant : Une gêne dans une pièce, tu la combles par une plaisanterie.
+  - après : Tu sens un malaise dans une pièce et tu le fais disparaître avec une plaisanterie.
+- **ciel_signe_1:astre_signe:lune_gemeaux · Au quotidien**
+  - avant : Quelqu'un te dit « on en parle sérieusement » et tu sens un léger recul.
+  - après : Quelqu'un te dit « on en parle sérieusement » et tu prends un peu de recul.
+- **ciel_signe_1:astre_signe:lune_gemeaux · Au quotidien**
+  - avant : Le soir, tu lis deux pages, tu regardes ton téléphone, tu reprends.
+  - après : Le soir, tu lis deux pages, tu regardes ton téléphone, puis tu reprends.
+- **ciel_signe_1:astre_signe:lune_gemeaux · Au quotidien**
+  - avant : Et quand quelqu'un boude sans expliquer, ça te rend dingue.
+  - après : Et quand quelqu'un boude sans expliquer pourquoi, ça te rend fou.
+- **ciel_signe_1:astre_signe:lune_gemeaux · Comment ça marche**
+  - avant : Ton intérieur se calme en se disant.
+  - après : Ton monde intérieur s'apaise quand tu arrives à mettre des mots sur ce que tu ressens.
+- **ciel_signe_1:astre_signe:lune_gemeaux · Comment ça marche**
+  - avant : Nommer, raconter, tourner la chose dans une conversation.
+  - après : Nommer, raconter, reprendre une situation dans une conversation : c'est ainsi que tu la digères.
+- **ciel_signe_1:astre_signe:lune_gemeaux · Comment ça marche**
+  - avant : Tu peux appeler quelqu'un, raconter la même histoire trois fois de trois manières, et à la troisième tu sais enfin ce que tu ressens.
+  - après : Tu peux appeler quelqu'un, raconter la même histoire de trois façons différentes, et comprendre enfin ce que tu ressens à la troisième.
+- **ciel_signe_1:astre_signe:lune_gemeaux · Comment ça marche**
+  - avant : Sans cette sortie, ça tourne dans la tête et le sommeil part en morceaux.
+  - après : Sans cette sortie, tout tourne dans ta tête et ton sommeil devient agité.
+- **ciel_signe_1:astre_signe:lune_gemeaux · Comment ça marche**
+  - avant : Tu allèges aussi les moments lourds, tu trouves le mot qui fait respirer, un vrai soin.
+  - après : Tu sais aussi alléger les moments lourds.
+- **ciel_signe_1:astre_signe:lune_gemeaux · Comment ça marche**
+  - avant : Tu allèges aussi les moments lourds, tu trouves le mot qui fait respirer, un vrai soin.
+  - après : Tu trouves le mot qui fait respirer, et c'est une vraie façon de prendre soin des autres.
+- **ciel_signe_1:astre_signe:lune_gemeaux · Comment ça marche**
+  - avant : Ton humeur, elle, change vite.
+  - après : Ton humeur change vite.
+- **ciel_signe_1:astre_signe:lune_gemeaux · Comment ça marche**
+  - avant : Une bonne conversation te remonte, une phrase de travers te plombe, et une heure plus tard tout est différent.
+  - après : Une bonne conversation te remonte, une phrase de travers te plombe, et une heure plus tard, tout a changé.
+- **ciel_signe_1:astre_signe:lune_gemeaux · Comment ça marche**
+  - avant : La curiosité, elle, t'apaise.
+  - après : La curiosité t'apaise aussi.
+- **ciel_signe_1:astre_signe:lune_gemeaux · Comment ça marche**
+  - avant : Apprendre quelque chose de neuf au milieu d'une mauvaise journée, et la journée devient tenable.
+  - après : Découvrir quelque chose de neuf au milieu d'une mauvaise journée suffit parfois à la rendre plus supportable.
+- **ciel_signe_1:astre_signe:lune_cancer · Résumé**
+  - avant : Rien ne t'apaise comme un lieu connu et des gens à toi.
+  - après : Rien ne t'apaise comme un lieu familier et des gens qui comptent pour toi.
+- **ciel_signe_1:astre_signe:lune_cancer · Résumé**
+  - avant : La porte se ferme, l'épaule descend d'un cran.
+  - après : La porte se ferme, tes épaules se relâchent.
+- **ciel_signe_1:astre_signe:lune_cancer · Résumé**
+  - avant : Le foyer est un besoin, au-delà du décor.
+  - après : Le foyer est un besoin profond, bien au-delà du décor.
+- **ciel_signe_1:astre_signe:lune_cancer · Au quotidien**
+  - avant : Mardi, rentrer chez toi, enlever tes chaussures.
+  - après : Mardi, tu rentres chez toi et tu enlèves tes chaussures.
+- **ciel_signe_1:astre_signe:lune_cancer · Au quotidien**
+  - avant : Ton corps se dépose d'un coup, avant même la lumière.
+  - après : Ton corps se détend d'un coup, avant même que tu allumes la lumière.
+- **ciel_signe_1:astre_signe:lune_cancer · Au quotidien**
+  - avant : Une remarque sèche du matin te suit jusqu'au soir, tu la rejoues.
+  - après : Une remarque sèche du matin te suit jusqu'au soir, et tu la repasses dans ta tête.
+- **ciel_signe_1:astre_signe:lune_cancer · Au quotidien**
+  - avant : Tu appelles ta mère, ou tu évites de l'appeler, et les deux prennent de la place.
+  - après : Tu appelles ta mère, ou tu évites de l'appeler, et les deux prennent de la place dans tes pensées.
+- **ciel_signe_1:astre_signe:lune_cancer · Au quotidien**
+  - avant : Quand ça blesse, tu gardes le silence, et l'autre met trois jours à comprendre.
+  - après : Quand quelque chose te blesse, tu gardes le silence, et l'autre met trois jours à comprendre.
+- **ciel_signe_1:astre_signe:lune_cancer · Au quotidien**
+  - avant : Et une soirée à deux chez toi te repose infiniment plus qu'une fête de trente.
+  - après : Et une soirée à deux chez toi te repose infiniment plus qu'une fête de trente personnes.
+- **ciel_signe_1:astre_signe:lune_cancer · Comment ça marche**
+  - avant : Ton intérieur cherche l'abri, et l'abri se mesure en présence.
+  - après : Ton monde intérieur cherche un abri, et cet abri se trouve dans les liens et les lieux familiers.
+- **ciel_signe_1:astre_signe:lune_cancer · Comment ça marche**
+  - avant : Là, tu te recharges vraiment.
+  - après : C'est là que tu retrouves vraiment ton énergie.
+- **ciel_signe_1:astre_signe:lune_cancer · Comment ça marche**
+  - avant : Ailleurs, tu tiens, mais ça consomme.
+  - après : Ailleurs, tu tiens le coup, mais ça te demande des efforts.
+- **ciel_signe_1:astre_signe:lune_cancer · Comment ça marche**
+  - avant : Tu ressens fort et longtemps.
+  - après : Tu ressens les émotions avec intensité, et elles restent longtemps en toi.
+- **ciel_signe_1:astre_signe:lune_cancer · Comment ça marche**
+  - avant : Ta mémoire affective est redoutable.
+  - après : Ta mémoire affective est remarquable.
+- **ciel_signe_1:astre_signe:lune_cancer · Comment ça marche**
+  - avant : Ton intérieur cherche l'abri, et l'abri se mesure en présence.
+  - après : Tu sens ce que les autres vivent avant même qu'ils aient parlé.
+- **ciel_signe_1:astre_signe:lune_cancer · Comment ça marche**
+  - avant : Tu sens les autres avant qu'ils aient parlé, et tu t'occupes d'eux presque automatiquement, parce que prendre soin des autres te calme toi-même.
+  - après : Tu prends soin d'eux presque automatiquement, parce que ça t'apaise aussi.
+- **ciel_signe_1:astre_signe:lune_cancer · Comment ça marche**
+  - avant : Tu le fais toujours, souvent sans que quiconque le remarque.
+  - après : Cette habitude s'est construite au fil des années.
+- **ciel_signe_1:astre_signe:lune_cancer · Comment ça marche**
+  - avant : On t'a fait comprendre que tenir la maison émotionnelle était ton rôle.
+  - après : On t'a fait comprendre que veiller au bien-être de la famille était ton rôle.
+- **ciel_signe_1:astre_signe:lune_cancer · Comment ça marche**
+  - avant : Tu le fais toujours, souvent sans que quiconque le remarque.
+  - après : Tu continues à le faire, souvent sans que personne le remarque.

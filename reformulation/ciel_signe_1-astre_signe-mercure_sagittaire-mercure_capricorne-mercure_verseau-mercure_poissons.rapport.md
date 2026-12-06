@@ -1,0 +1,244 @@
+# Rapport — ciel_signe_1-astre_signe-mercure_sagittaire-mercure_capricorne-mercure_verseau-mercure_poissons.reformule.md
+Appliqués : 15 · inchangés : 0 · refusés : 1
+
+
+- **ciel_signe_1:astre_signe:mercure_sagittaire · Le revers** — REFUSÉ : allongé (90 → 110 mots)
+  - proposé : Quand ta vision d'ensemble ne mène à rien de concret, elle devient une opinion sur tout. Tu affirmes le principe général sans vérifier les faits. Le principe est joli, mais il ne tient pas dans cette situation. Le détail négligé revient toujours par la porte de service. L'étape oubliée, la date mal notée, la phrase promise. Dire vrai sans penser à la personne qui reçoit tes paroles peut blesser. Tu te défends alors en disant que tu as simplement été honnête. Et convaincre glisse doucement vers prêcher, sans que tu voies le moment où ça arrive. Ta pensée a besoin de trouver un point d'appui concret pour aller plus loin.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_1:astre_signe:mercure_sagittaire · Résumé**
+  - avant : Tes idées voient large.
+  - après : Le détail attendra.
+- **ciel_signe_1:astre_signe:mercure_sagittaire · Résumé**
+  - avant : Le détail attendra ; ce qui t'intéresse, c'est où ça mène, ce que ça veut dire, à quoi ça se relie de plus grand.
+  - après : Ce qui t'intéresse, c'est où ça mène, ce que ça veut dire et à quoi ça se relie de plus grand.
+- **ciel_signe_1:astre_signe:mercure_sagittaire · Au quotidien**
+  - avant : Tu demandes en pleine réunion « mais on fait ça pour quoi, au fond ?
+  - après : En pleine réunion, tu demandes « mais on fait ça pour quoi, au fond ?
+- **ciel_signe_1:astre_signe:mercure_sagittaire · Au quotidien**
+  - avant : Et un débat de détail te fait décrocher instantanément.
+  - après : Un débat sur un détail te fait décrocher instantanément.
+- **ciel_signe_1:astre_signe:mercure_sagittaire · Comment ça marche**
+  - avant : Ta tête cherche le sens, pas la procédure.
+  - après : Ta tête cherche le sens avant la procédure.
+- **ciel_signe_1:astre_signe:mercure_sagittaire · Comment ça marche**
+  - avant : À quoi ça sert ?
+  - après : À quoi sert cette chose ?
+- **ciel_signe_1:astre_signe:mercure_sagittaire · Comment ça marche**
+  - avant : Le fond de l'affaire ?
+  - après : Quel est le fond de l'affaire ?
+- **ciel_signe_1:astre_signe:mercure_sagittaire · Comment ça marche**
+  - avant : Ça fait de toi quelqu'un qui voit la direction que les autres ratent en comptant les cailloux, et quelqu'un qui rate les cailloux.
+  - après : Tu repères la direction que les autres perdent de vue en comptant les cailloux, mais tu peux aussi manquer ces cailloux.
+- **ciel_signe_1:astre_signe:mercure_sagittaire · Comment ça marche**
+  - avant : Un sujet t'attrape, tu y passes deux mois, tu en ressors avec une vraie compréhension et zéro diplôme.
+  - après : Un sujet t'attrape, tu y passes deux mois et tu en ressors avec une vraie compréhension, mais zéro diplôme.
+- **ciel_signe_1:astre_signe:mercure_sagittaire · Comment ça marche**
+  - avant : On t'a probablement laissé de l'espace pour penser, ou tu te l'es pris.
+  - après : On t'a probablement laissé de l'espace pour penser, ou tu l'as pris.
+- **ciel_signe_1:astre_signe:mercure_sagittaire · Comment ça marche**
+  - avant : Ta tête ne travaille bien qu'au large.
+  - après : Ta tête fonctionne mieux quand elle voit large.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Résumé**
+  - avant : Le reste, tu écoutes poliment et tu classes.
+  - après : Le reste, tu l'écoutes poliment et tu le classes.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Au quotidien**
+  - avant : Tu réponds à un mail en une ligne, exacte.
+  - après : Tu réponds à un courriel en une ligne, avec précision.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Au quotidien**
+  - avant : Tu prépares une décision pendant deux semaines, puis tu l'annonces, et elle est déjà appliquée.
+  - après : Tu prépares une décision pendant deux semaines, puis tu l'annonces alors qu'elle est déjà appliquée.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Au quotidien**
+  - avant : Et l'on parle de dureté, là où tu cherchais seulement la précision.
+  - après : Et les autres parlent de dureté alors que tu cherchais seulement la précision.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Comment ça marche**
+  - avant : Les fondations, puis le rang au-dessus, et rien ne s'appuie sur du vide.
+  - après : Les fondations d'abord, puis le rang au-dessus.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Comment ça marche**
+  - avant : Un non, lui, reste ferme.
+  - après : Rien ne repose sur du vide.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Comment ça marche**
+  - avant : Ça prend du temps, et à la fin ça ne tombe pas.
+  - après : Ça prend du temps, mais à la fin, ça tient.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Comment ça marche**
+  - avant : Tu penses en conséquences.
+  - après : Tu penses aux conséquences.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Comment ça marche**
+  - avant : Quand tu dis oui, c'est fait.
+  - après : Tu te demandes moins « c'est beau ?
+- **ciel_signe_1:astre_signe:mercure_capricorne · Comment ça marche**
+  - avant : Moins « c'est beau » que « ça donne quoi dans trois ans ».
+  - après : » que « ça donne quoi dans trois ans ?
+- **ciel_signe_1:astre_signe:mercure_capricorne · Comment ça marche**
+  - avant : (nouvelle)
+  - après : ».
+- **ciel_signe_1:astre_signe:mercure_capricorne · Comment ça marche**
+  - avant : Devant une idée séduisante, ta première question porte sur ce que ça demande vraiment, et elle refroidit les enthousiastes, ce dont tu te soucies peu.
+  - après : Devant une idée séduisante, ta première question porte sur ce qu'elle demande vraiment.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Comment ça marche**
+  - avant : Devant une idée séduisante, ta première question porte sur ce que ça demande vraiment, et elle refroidit les enthousiastes, ce dont tu te soucies peu.
+  - après : Elle refroidit les enthousiastes, ce dont tu te soucies peu.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Comment ça marche**
+  - avant : Ta parole est rare et pèse.
+  - après : Ta parole est rare et elle a du poids.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Comment ça marche**
+  - avant : Un non, lui, reste ferme.
+  - après : Ton non, lui, reste ferme.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Comment ça marche**
+  - avant : L'humour est là aussi, sec, à contretemps, exactement quand personne ne l'attendait.
+  - après : L'humour est là aussi, sec et à contretemps, exactement quand personne ne l'attend.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Comment ça marche**
+  - avant : Quand tu dis oui, c'est fait.
+  - après : Depuis, tu choisis tes mots.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Le revers**
+  - avant : Quand la rigueur ne rencontre rien qui l'ouvre, elle se referme sur le possible.
+  - après : Quand ta rigueur ne laisse aucune place à l'imprévu, elle referme les portes du possible.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Le revers**
+  - avant : Tout ce qui n'est pas prouvé devient suspect, et l'on rate ce qui demandait un pari.
+  - après : Tout ce qui n'est pas prouvé devient suspect, et tu risques de manquer une occasion qui demandait simplement un pari.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Le revers**
+  - avant : Chaque projet trouve son objection, et l'objection est toujours bonne, et rien ne part jamais.
+  - après : Chaque projet trouve son objection.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Le revers**
+  - avant : Chaque projet trouve son objection, et l'objection est toujours bonne, et rien ne part jamais.
+  - après : Elle est toujours bonne, mais rien ne démarre.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Le revers**
+  - avant : Et le silence, chez toi si économe, laisse les autres deviner un jugement que tu n'avais pas porté.
+  - après : Ton silence, si économe, laisse aussi les autres deviner un jugement que tu n'avais pas porté.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Le revers**
+  - avant : C'est une tête qui a dû prévoir le pire très tôt, et à qui personne n'a dit que ce n'était plus obligatoire.
+  - après : Tu as peut-être pris l'habitude de prévoir le pire très tôt.
+- **ciel_signe_1:astre_signe:mercure_capricorne · Le revers**
+  - avant : Quand la rigueur ne rencontre rien qui l'ouvre, elle se referme sur le possible.
+  - après : Tu peux maintenant laisser une place à ce qui mérite d'être tenté.
+- **ciel_signe_1:astre_signe:mercure_verseau · Résumé**
+  - avant : Tu vois le système derrière la scène, l'angle que personne n'a pris.
+  - après : Tu vois le système derrière la scène et l'angle que personne n'a pris.
+- **ciel_signe_1:astre_signe:mercure_verseau · Au quotidien**
+  - avant : Ton idée que personne n'osait proposer en réunion reviendra dans six mois, sans ton nom.
+  - après : Ton idée, que personne n'osait proposer en réunion, reviendra six mois plus tard sans ton nom.
+- **ciel_signe_1:astre_signe:mercure_verseau · Au quotidien**
+  - avant : Il voulait de la compassion, tu offrais une analyse.
+  - après : Cette personne voulait de la compassion, tu lui offres une analyse.
+- **ciel_signe_1:astre_signe:mercure_verseau · Au quotidien**
+  - avant : Tu lis sur un sujet à quinze ans de distance de ta vie.
+  - après : Tu lis sur un sujet qui se situe à quinze ans de distance de ta vie.
+- **ciel_signe_1:astre_signe:mercure_verseau · Comment ça marche**
+  - avant : Tu penses par écart.
+  - après : Tu penses par contraste.
+- **ciel_signe_1:astre_signe:mercure_verseau · Comment ça marche**
+  - avant : Devant une évidence partagée, quelque chose en toi demande automatiquement si c'est bien vrai.
+  - après : Devant une évidence partagée, quelque chose en toi demande automatiquement si elle est bien vraie.
+- **ciel_signe_1:astre_signe:mercure_verseau · Comment ça marche**
+  - avant : Tu penses par écart.
+  - après : Tu ne cherches pas à provoquer.
+- **ciel_signe_1:astre_signe:mercure_verseau · Comment ça marche**
+  - avant : Tu ne provoques personne, c'est un réflexe de vérification, et il trouve des choses.
+  - après : C'est un réflexe de vérification, et il te fait découvrir des choses.
+- **ciel_signe_1:astre_signe:mercure_verseau · Comment ça marche**
+  - avant : Tu ne regardes pas la personne qui se plaint, tu regardes le mécanisme qui produit la plainte.
+  - après : Tu regardes le mécanisme qui produit la plainte plutôt que la personne qui se plaint.
+- **ciel_signe_1:astre_signe:mercure_verseau · Comment ça marche**
+  - avant : Ça t'aide à repérer un problème de fond, et ça te rend gauche quand quelqu'un voulait juste être écouté.
+  - après : Ça t'aide à repérer un problème de fond, mais ça te rend gauche quand quelqu'un voulait simplement être écouté.
+- **ciel_signe_1:astre_signe:mercure_verseau · Comment ça marche**
+  - avant : Tu changes d'avis pour un argument, jamais pour une pression, et cette distinction te paraît évidente alors qu'elle est rare.
+  - après : Tu changes d'avis devant un argument, jamais sous la pression.
+- **ciel_signe_1:astre_signe:mercure_verseau · Comment ça marche**
+  - avant : Tu changes d'avis pour un argument, jamais pour une pression, et cette distinction te paraît évidente alors qu'elle est rare.
+  - après : Cette distinction te paraît évidente, alors qu'elle est rare.
+- **ciel_signe_1:astre_signe:mercure_verseau · Comment ça marche**
+  - avant : On t'a peut-être fait sentir que tu pensais de travers.
+  - après : On t'a peut-être fait sentir que ta façon de penser était de travers.
+- **ciel_signe_1:astre_signe:mercure_verseau · Comment ça marche**
+  - avant : Tu as décidé que c'était le contraire.
+  - après : Tu as décidé de l'assumer.
+- **ciel_signe_1:astre_signe:mercure_verseau · Le revers**
+  - avant : Quand l'écart n'a pas de contradicteur, il devient un automatisme.
+  - après : Quand personne ne vient confronter tes idées, le besoin de prendre le contre-pied devient un automatisme.
+- **ciel_signe_1:astre_signe:mercure_verseau · Le revers**
+  - avant : Refuser ce que pense le groupe, simplement parce que le groupe le pense, ce qui reste une façon d'être commandé par lui.
+  - après : Refuser ce que pense le groupe simplement parce que le groupe le pense reste une façon de lui obéir.
+- **ciel_signe_1:astre_signe:mercure_verseau · Le revers**
+  - avant : Les idées prennent toute la place et les gens deviennent des cas à démontrer ; on a raison, on a même souvent raison, et il n'y a plus personne dans la pièce.
+  - après : Les idées prennent toute la place et les gens deviennent des cas à démontrer.
+- **ciel_signe_1:astre_signe:mercure_verseau · Le revers**
+  - avant : Les idées prennent toute la place et les gens deviennent des cas à démontrer ; on a raison, on a même souvent raison, et il n'y a plus personne dans la pièce.
+  - après : Tu as raison, souvent même, mais il n'y a plus personne dans la pièce.
+- **ciel_signe_1:astre_signe:mercure_verseau · Le revers**
+  - avant : On se durcit exactement là où l'on se croyait le plus libre.
+  - après : Tu risques de te durcir là où tu te croyais le plus libre.
+- **ciel_signe_1:astre_signe:mercure_verseau · Le revers**
+  - avant : Et l'émotion d'en face, mal traduite, passe pour du bruit.
+  - après : Et l'émotion de l'autre, que tu comprends mal, finit par te sembler être du bruit.
+- **ciel_signe_1:astre_signe:mercure_verseau · Le revers**
+  - avant : Une pensée originale à qui personne n'a offert d'interlocuteur à sa hauteur.
+  - après : Ta pensée originale gagne à rencontrer des personnes capables de la questionner et de lui répondre.
+- **ciel_signe_1:astre_signe:mercure_poissons · Résumé**
+  - avant : Ça pense par images, par impressions, par choses qui arrivent de côté.
+  - après : Ta pensée avance par images, par impressions et par associations inattendues.
+- **ciel_signe_1:astre_signe:mercure_poissons · Résumé**
+  - avant : La réponse nette écrase toujours quelque chose que tu voyais encore.
+  - après : Une réponse nette risque d'effacer quelque chose que tu voyais encore.
+- **ciel_signe_1:astre_signe:mercure_poissons · Au quotidien**
+  - avant : Tu écris un message, tu le supprimes, tu recommences, tu finis par mettre un emoji.
+  - après : Tu écris un message, tu le supprimes, tu recommences et tu finis par mettre un emoji.
+- **ciel_signe_1:astre_signe:mercure_poissons · Au quotidien**
+  - avant : On te demande une date ferme et le mot « ferme » te serre.
+  - après : On te demande une date ferme et ce mot te serre.
+- **ciel_signe_1:astre_signe:mercure_poissons · Comment ça marche**
+  - avant : Tu comprends d'un bloc, sans étapes, et le chemin ne s'explique pas.
+  - après : Tu comprends d'un bloc, sans passer par des étapes, et le chemin qui t'y mène est difficile à expliquer.
+- **ciel_signe_1:astre_signe:mercure_poissons · Comment ça marche**
+  - avant : Juste une certitude tranquille qui a souvent raison.
+  - après : Il te reste une certitude tranquille qui a souvent raison.
+- **ciel_signe_1:astre_signe:mercure_poissons · Comment ça marche**
+  - avant : Tu penses en images, en métaphores, en analogies.
+  - après : Tu penses en images, en métaphores et en analogies.
+- **ciel_signe_1:astre_signe:mercure_poissons · Comment ça marche**
+  - avant : C'est ainsi que ça prend sens pour toi, et que tu le rends compréhensible aux autres, mieux qu'une démonstration.
+  - après : C'est ainsi que les choses prennent sens pour toi et que tu les rends compréhensibles aux autres, parfois mieux qu'avec une démonstration.
+- **ciel_signe_1:astre_signe:mercure_poissons · Comment ça marche**
+  - avant : L'information te parvient donc plus riche et plus floue.
+  - après : L'information te parvient donc plus riche, mais aussi plus floue.
+- **ciel_signe_1:astre_signe:mercure_poissons · Comment ça marche**
+  - avant : Trancher revient à jeter une partie du réel, et tu détestes jeter.
+  - après : Trancher revient à laisser de côté une partie du réel, et tu détestes ça.
+- **ciel_signe_1:astre_signe:mercure_poissons · Comment ça marche**
+  - avant : À l'école, on réclamait des étapes claires et rapides, là où ta pensée prend des détours.
+  - après : À l'école, on réclamait des étapes claires et rapides, alors que ta pensée prenait des détours.
+- **ciel_signe_1:astre_signe:mercure_poissons · Comment ça marche**
+  - avant : Ta pensée avait son propre rythme.
+  - après : Elle avait son propre rythme.
+- **ciel_signe_1:astre_signe:mercure_poissons · Comment ça marche**
+  - avant : Tu voyais autrement, et tu refusais de simplifier trop tôt.
+  - après : Tu voyais autrement et tu refusais de simplifier trop tôt.
+- **ciel_signe_1:astre_signe:mercure_poissons · Le revers**
+  - avant : Quand rien ne demande de trancher, la pensée reste en suspension.
+  - après : Quand rien ne t'oblige à trancher, ta pensée reste en suspension.
+- **ciel_signe_1:astre_signe:mercure_poissons · Le revers**
+  - avant : On dit oui pour ne pas fermer une porte, puis on n'y va pas.
+  - après : Tu dis oui pour ne pas fermer une porte, puis tu n'y vas pas.
+- **ciel_signe_1:astre_signe:mercure_poissons · Le revers**
+  - avant : Le flou peut aussi servir d'abri.
+  - après : Le flou peut aussi devenir un abri.
+- **ciel_signe_1:astre_signe:mercure_poissons · Le revers**
+  - avant : Tant que rien n'a été dit clairement, ça n'engage à rien, et personne ne peut contredire.
+  - après : Tant que rien n'a été dit clairement, tu n'as pas à t'engager et personne ne peut te contredire.
+- **ciel_signe_1:astre_signe:mercure_poissons · Le revers**
+  - avant : La perception fine, sans vérification, devient une conviction sans preuve, et l'on s'y accroche parce qu'elle ne s'explique pas.
+  - après : Sans vérification, une perception fine peut devenir une conviction sans preuve.
+- **ciel_signe_1:astre_signe:mercure_poissons · Le revers**
+  - avant : La perception fine, sans vérification, devient une conviction sans preuve, et l'on s'y accroche parce qu'elle ne s'explique pas.
+  - après : Tu risques alors de t'y accrocher parce que tu as du mal à l'expliquer.
+- **ciel_signe_1:astre_signe:mercure_poissons · Le revers**
+  - avant : Et l'on s'absente au milieu d'une phrase importante.
+  - après : Tu peux aussi décrocher au milieu d'une phrase importante.
+- **ciel_signe_1:astre_signe:mercure_poissons · Le revers**
+  - avant : Le flou peut aussi servir d'abri.
+  - après : Ta pensée voit beaucoup de possibilités.
+- **ciel_signe_1:astre_signe:mercure_poissons · Le revers**
+  - avant : On dit oui pour ne pas fermer une porte, puis on n'y va pas.
+  - après : Tu peux lui faire confiance tout en choisissant une direction.

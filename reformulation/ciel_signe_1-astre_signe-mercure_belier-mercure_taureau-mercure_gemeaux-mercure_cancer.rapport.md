@@ -1,0 +1,346 @@
+# Rapport — ciel_signe_1-astre_signe-mercure_belier-mercure_taureau-mercure_gemeaux-mercure_cancer.reformule.md
+Appliqués : 14 · inchangés : 0 · refusés : 2
+
+
+- **ciel_signe_1:astre_signe:mercure_belier · Résumé** — REFUSÉ : allongé (27 → 33 mots)
+  - proposé : Ta tête va vite. Tu vois une situation et, trois secondes plus tard, tu as déjà un avis. Souvent juste, parfois beaucoup trop tôt. Mais hésiter t'est bien plus pénible que te tromper.
+
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Le revers** — REFUSÉ : allongé (93 → 118 mots)
+  - proposé : Quand rien ne canalise ta rapidité, tu risques de survoler les sujets tout en ayant l'impression de les maîtriser. Tu peux avoir un avis sur tout et trouver les bons mots sans en connaître le fond. Tu t'en rends compte quand quelqu'un creuse un peu plus. La parole peut aussi devenir une façon d'éviter ce qui te dérange. Tant que tu parles, tu n'as pas à t'arrêter sur le sujet difficile. Tu restes charmant tout au long de la conversation. Mais ta tête ne s'arrête jamais et ton sommeil en souffre. Tu changes parfois de sujet au moment même où la discussion devient intéressante. Ton agilité intellectuelle gagne à rencontrer des questions assez difficiles pour retenir ton attention.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_1:astre_signe:mercure_belier · Au quotidien**
+  - avant : Un mail de douze lignes arrive.
+  - après : Un courriel de douze lignes arrive.
+- **ciel_signe_1:astre_signe:mercure_belier · Au quotidien**
+  - avant : Souvent ça suffit, parfois la réponse était en ligne neuf.
+  - après : Souvent, ça suffit.
+- **ciel_signe_1:astre_signe:mercure_belier · Au quotidien**
+  - avant : Souvent ça suffit, parfois la réponse était en ligne neuf.
+  - après : Parfois, la réponse se trouvait à la neuvième ligne.
+- **ciel_signe_1:astre_signe:mercure_belier · Au quotidien**
+  - avant : En réunion, tu dis « bon, on fait quoi, concrètement ?
+  - après : En réunion, tu demandes « bon, on fait quoi, concrètement ?
+- **ciel_signe_1:astre_signe:mercure_belier · Au quotidien**
+  - avant : » à la quarantième minute, et ça débloque tout.
+  - après : » après quarante minutes, et ça débloque tout.
+- **ciel_signe_1:astre_signe:mercure_belier · Au quotidien**
+  - avant : Quelqu'un raconte lentement et tu finis sa phrase.
+  - après : Quelqu'un raconte lentement et tu termines sa phrase.
+- **ciel_signe_1:astre_signe:mercure_belier · Au quotidien**
+  - avant : Tu lis un mode d'emploi seulement après avoir tout raté.
+  - après : Tu voulais aider, pas lui couper la parole.
+- **ciel_signe_1:astre_signe:mercure_belier · Au quotidien**
+  - avant : Tu envoies un message avec deux fautes parce que la vitesse comptait plus.
+  - après : Tu envoies un message avec deux fautes parce que tu voulais aller vite.
+- **ciel_signe_1:astre_signe:mercure_belier · Au quotidien**
+  - avant : Le soir, une discussion s'échauffe, tu balances une phrase tranchante, et ça t'étonne sincèrement qu'elle blesse.
+  - après : Le soir, une discussion s'échauffe.
+- **ciel_signe_1:astre_signe:mercure_belier · Au quotidien**
+  - avant : Le soir, une discussion s'échauffe, tu balances une phrase tranchante, et ça t'étonne sincèrement qu'elle blesse.
+  - après : Tu lances une phrase tranchante et tu t'étonnes sincèrement qu'elle blesse.
+- **ciel_signe_1:astre_signe:mercure_belier · Au quotidien**
+  - avant : Pour toi, c'est un argument, bien plus qu'une attaque.
+  - après : Pour toi, c'est un argument, pas une attaque.
+- **ciel_signe_1:astre_signe:mercure_belier · Au quotidien**
+  - avant : Tu lis un mode d'emploi seulement après avoir tout raté.
+  - après : Tu lis le mode d'emploi après avoir tout raté.
+- **ciel_signe_1:astre_signe:mercure_belier · Comment ça marche**
+  - avant : Tu penses en avançant.
+  - après : Tu réfléchis en avançant.
+- **ciel_signe_1:astre_signe:mercure_belier · Comment ça marche**
+  - avant : L'idée se forme pendant la phrase, et tu découvres parfois ton opinion en l'entendant sortir.
+  - après : L'idée se forme pendant que tu parles, et tu découvres parfois ton opinion en l'entendant sortir.
+- **ciel_signe_1:astre_signe:mercure_belier · Comment ça marche**
+  - avant : Ça donne une vivacité rare.
+  - après : Ça te donne une vivacité rare.
+- **ciel_signe_1:astre_signe:mercure_belier · Comment ça marche**
+  - avant : Dans une discussion embourbée, tu poses la question qui coupe le nœud, et tout le monde souffle.
+  - après : Dans une discussion qui tourne en rond, tu poses la question qui dénoue tout et les autres soufflent.
+- **ciel_signe_1:astre_signe:mercure_belier · Comment ça marche**
+  - avant : Tu vas droit au point.
+  - après : Tu vas droit au but.
+- **ciel_signe_1:astre_signe:mercure_belier · Comment ça marche**
+  - avant : Les préambules t'ennuient, et tu dis ce que les autres tournaient depuis vingt minutes.
+  - après : Les préambules t'ennuient, alors tu dis ce que les autres cherchent à formuler depuis vingt minutes.
+- **ciel_signe_1:astre_signe:mercure_belier · Comment ça marche**
+  - avant : Tu penses en avançant.
+  - après : Tu privilégies l'efficacité.
+- **ciel_signe_1:astre_signe:mercure_belier · Comment ça marche**
+  - avant : Une chose qui demande six mois de patience mentale sort de ta tête en trois jours.
+  - après : Une tâche qui demanderait six mois de réflexion à d'autres peut se régler dans ta tête en trois jours.
+- **ciel_signe_1:astre_signe:mercure_belier · Comment ça marche**
+  - avant : On a récompensé ta vitesse et ta justesse, rarement ta patience.
+  - après : On a souvent récompensé ta rapidité et ta justesse, bien moins ta patience.
+- **ciel_signe_1:astre_signe:mercure_belier · Le revers**
+  - avant : Quand la vitesse n'a rien de solide à mordre, elle se met à couper à côté.
+  - après : Quand rien de solide ne retient ta vitesse, tu risques de viser à côté.
+- **ciel_signe_1:astre_signe:mercure_belier · Le revers**
+  - avant : On tranche avant d'avoir lu, on affirme avant d'avoir vérifié, et l'on défend ensuite une position choisie en trois secondes.
+  - après : Tu tranches avant d'avoir tout lu, tu affirmes avant d'avoir vérifié, puis tu défends une position choisie en trois secondes.
+- **ciel_signe_1:astre_signe:mercure_belier · Le revers**
+  - avant : Le débat devient un sport et l'on gagne des échanges qu'il aurait mieux valu ne pas ouvrir.
+  - après : Le débat devient un sport et tu gagnes parfois des échanges qu'il aurait mieux valu éviter.
+- **ciel_signe_1:astre_signe:mercure_belier · Le revers**
+  - avant : Tu écoutes trop peu, et tu rates précisément l'information qui manquait.
+  - après : Tu écoutes trop peu et tu rates l'information qui te manquait.
+- **ciel_signe_1:astre_signe:mercure_belier · Le revers**
+  - avant : Et l'on se contredit une semaine plus tard sans s'en souvenir, ce qui use les gens autour.
+  - après : Une semaine plus tard, tu peux te contredire sans même t'en souvenir.
+- **ciel_signe_1:astre_signe:mercure_belier · Le revers**
+  - avant : Et l'on se contredit une semaine plus tard sans s'en souvenir, ce qui use les gens autour.
+  - après : À la longue, ça use les gens autour de toi.
+- **ciel_signe_1:astre_signe:mercure_belier · Le revers**
+  - avant : Une intelligence rapide à qui personne n'a proposé de sujet assez grand pour l'occuper vraiment.
+  - après : Ton intelligence rapide gagne à trouver des sujets assez stimulants pour l'occuper pleinement.
+- **ciel_signe_1:astre_signe:mercure_taureau · Résumé**
+  - avant : Penser, chez toi, prend le temps que ça prend.
+  - après : Chez toi, la réflexion prend le temps qu'il faut.
+- **ciel_signe_1:astre_signe:mercure_taureau · Résumé**
+  - avant : Tu n'avances pas d'une case tant que la précédente n'est pas sûre.
+  - après : Tu n'avances pas d'une case tant que la précédente n'est pas solide.
+- **ciel_signe_1:astre_signe:mercure_taureau · Résumé**
+  - avant : Ce que tu finis par dire, tu le tiens.
+  - après : Et ce que tu finis par dire, tu le tiens.
+- **ciel_signe_1:astre_signe:mercure_taureau · Au quotidien**
+  - avant : Tu réponds « je vais y réfléchir », et tu y penses vraiment.
+  - après : Tu réponds « je vais y réfléchir », et tu le fais vraiment.
+- **ciel_signe_1:astre_signe:mercure_taureau · Au quotidien**
+  - avant : Jeudi, tu reviens avec quelque chose de propre, et personne ne se souvient d'avoir demandé.
+  - après : Jeudi, tu reviens avec une réponse bien construite, et personne ne se souvient de t'avoir posé la question.
+- **ciel_signe_1:astre_signe:mercure_taureau · Au quotidien**
+  - avant : Avant de brancher un appareil, tu as tout lu.
+  - après : Avant de brancher un appareil, tu as lu toutes les instructions.
+- **ciel_signe_1:astre_signe:mercure_taureau · Au quotidien**
+  - avant : Tu écris un message, tu le laisses en brouillon, tu l'envoies le lendemain, et il est meilleur.
+  - après : Tu écris un message, tu le laisses en brouillon et tu l'envoies le lendemain.
+- **ciel_signe_1:astre_signe:mercure_taureau · Au quotidien**
+  - avant : On te presse et ta tête se ferme, littéralement.
+  - après : Il est meilleur ainsi.
+- **ciel_signe_1:astre_signe:mercure_taureau · Au quotidien**
+  - avant : Quelqu'un t'explique une idée abstraite et tu demandes un exemple, encore un exemple.
+  - après : Quelqu'un t'explique une idée abstraite et tu demandes un exemple, puis un autre.
+- **ciel_signe_1:astre_signe:mercure_taureau · Au quotidien**
+  - avant : On te presse et ta tête se ferme, littéralement.
+  - après : On te presse et ta tête se ferme.
+- **ciel_signe_1:astre_signe:mercure_taureau · Au quotidien**
+  - avant : Le soir, tu apprends un geste en le refaisant vingt fois, sans t'énerver.
+  - après : Le soir, tu apprends un geste en le répétant vingt fois, sans t'énerver.
+- **ciel_signe_1:astre_signe:mercure_taureau · Au quotidien**
+  - avant : Et quand tu as dit non, revenir dessus demanderait des arguments neufs, pas de l'insistance.
+  - après : Et quand tu as dit non, il faut de nouveaux arguments pour te faire changer d'avis.
+- **ciel_signe_1:astre_signe:mercure_taureau · Au quotidien**
+  - avant : Plus rien ne sort.
+  - après : L'insistance ne suffit pas.
+- **ciel_signe_1:astre_signe:mercure_taureau · Comment ça marche**
+  - avant : Ta réflexion travaille par assise.
+  - après : Ta réflexion a besoin de bases solides.
+- **ciel_signe_1:astre_signe:mercure_taureau · Comment ça marche**
+  - avant : L'idée brillante t'attire moins que celle qui tiendra l'an prochain.
+  - après : Une idée brillante t'attire moins qu'une idée qui tiendra encore l'an prochain.
+- **ciel_signe_1:astre_signe:mercure_taureau · Comment ça marche**
+  - avant : Pour ça, il faut la poser, la retourner, la laisser reposer.
+  - après : Tu dois la poser, la retourner et la laisser reposer.
+- **ciel_signe_1:astre_signe:mercure_taureau · Comment ça marche**
+  - avant : Les gens y voient de la lenteur.
+  - après : Les autres peuvent y voir de la lenteur, mais tu cherches surtout la solidité.
+- **ciel_signe_1:astre_signe:mercure_taureau · Comment ça marche**
+  - avant : Quand tu donnes enfin ton avis, il ne bougera plus, et souvent il avait raison.
+  - après : Quand tu donnes enfin ton avis, il change rarement, et souvent, tu avais vu juste.
+- **ciel_signe_1:astre_signe:mercure_taureau · Comment ça marche**
+  - avant : Tu penses par le concret.
+  - après : Tu réfléchis à partir du concret.
+- **ciel_signe_1:astre_signe:mercure_taureau · Comment ça marche**
+  - avant : Les concepts en l'air glissent, mais donne un exemple et tout devient limpide.
+  - après : Les concepts abstraits te glissent entre les doigts, mais un exemple rend tout limpide.
+- **ciel_signe_1:astre_signe:mercure_taureau · Comment ça marche**
+  - avant : On t'a appris que les mots engagent.
+  - après : Tu apprends à ton rythme et tu retiens longtemps.
+- **ciel_signe_1:astre_signe:mercure_taureau · Comment ça marche**
+  - avant : Ta parole est économe.
+  - après : Tu choisis tes mots avec soin.
+- **ciel_signe_1:astre_signe:mercure_taureau · Comment ça marche**
+  - avant : Tu prends la parole pour dire une chose utile, et le silence te va très bien.
+  - après : Tu prends la parole pour dire quelque chose d'utile, et le silence te convient très bien.
+- **ciel_signe_1:astre_signe:mercure_taureau · Comment ça marche**
+  - avant : On t'a appris que les mots engagent.
+  - après : Tu as appris que les mots engagent, alors tu les pèses.
+- **ciel_signe_1:astre_signe:mercure_taureau · Le revers**
+  - avant : Quand rien ne vient déranger l'assise, la pensée s'immobilise.
+  - après : Quand rien ne vient remettre tes certitudes en question, ta pensée peut s'immobiliser.
+- **ciel_signe_1:astre_signe:mercure_taureau · Le revers**
+  - avant : L'avis solide devient une position qu'on défend par habitude, longtemps après que la situation a changé.
+  - après : Ton avis solide devient une position que tu défends par habitude, même quand la situation a changé.
+- **ciel_signe_1:astre_signe:mercure_taureau · Le revers**
+  - avant : On rejette le neuf avant de l'examiner, parce que le neuf n'a pas encore fait ses preuves.
+  - après : Tu rejettes les nouveautés avant de les examiner, parce qu'elles n'ont pas encore fait leurs preuves.
+- **ciel_signe_1:astre_signe:mercure_taureau · Le revers**
+  - avant : Et il n'aura jamais l'occasion de les faire.
+  - après : Tu risques ainsi de ne jamais leur en donner l'occasion.
+- **ciel_signe_1:astre_signe:mercure_taureau · Le revers**
+  - avant : Vouloir être certain fait rater des occasions qui demandaient un pas dans le flou.
+  - après : Vouloir tout vérifier peut aussi te faire manquer des occasions qui demandaient simplement d'avancer malgré l'incertitude.
+- **ciel_signe_1:astre_signe:mercure_taureau · Le revers**
+  - avant : Et l'on garde le silence là où un mot aurait tout réglé, parce que parler engage.
+  - après : Tu gardes parfois le silence alors qu'un mot aurait tout réglé, parce que parler engage.
+- **ciel_signe_1:astre_signe:mercure_taureau · Le revers**
+  - avant : Une pensée qui a besoin de sol, et à qui l'on n'a jamais offert de filet.
+  - après : Ta pensée a besoin de bases solides, mais elle peut aussi avancer avec un peu d'incertitude.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Résumé**
+  - avant : Ça pense à voix haute, vite, dans plusieurs directions.
+  - après : Tu penses à voix haute, vite et dans plusieurs directions.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Résumé**
+  - avant : Une idée en appelle trois, la conversation part ailleurs, et c'est souvent là que le meilleur arrive.
+  - après : Une idée en entraîne trois autres, la conversation bifurque, et c'est souvent là que surgit le meilleur.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Au quotidien**
+  - avant : Mardi, tu cherches un horaire de train et vingt minutes plus tard tu lis l'histoire des gares du dix-neuvième.
+  - après : Mardi, tu cherches un horaire de train et, vingt minutes plus tard, tu lis l'histoire des gares du dix-neuvième siècle.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Au quotidien**
+  - avant : L'autre est perdu, toi non.
+  - après : L'autre a perdu le fil, mais pas toi.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Au quotidien**
+  - avant : Au bureau, tu fais le pont entre deux équipes qui parlaient deux langues différentes.
+  - après : Au bureau, tu fais le lien entre deux équipes qui ne parlaient pas le même langage.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Au quotidien**
+  - avant : Tu poses une question à quelqu'un dans la file d'attente.
+  - après : Tu poses une question à quelqu'un dans une file d'attente.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Au quotidien**
+  - avant : Tu retiens la formulation exacte d'une phrase d'il y a un mois.
+  - après : Tu retiens la formulation exacte d'une phrase entendue il y a un mois.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Au quotidien**
+  - avant : Le soir, tu écoutes un podcast en accéléré en faisant la vaisselle, parce qu'un seul flux ne suffit pas.
+  - après : Le soir, tu écoutes un balado en accéléré en faisant la vaisselle, parce qu'un seul fil de pensée ne te suffit pas.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Au quotidien**
+  - avant : Et un silence de plus de six secondes dans une pièce, tu le combles.
+  - après : Et si un silence dure plus de six secondes dans une pièce, tu le combles.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Comment ça marche**
+  - avant : Ta tête fonctionne par branchements.
+  - après : Ta tête fonctionne par associations.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Comment ça marche**
+  - avant : C'est ta manière de comprendre.
+  - après : C'est ainsi que tu comprends le monde.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Comment ça marche**
+  - avant : Tu apprends en discutant, pas en méditant.
+  - après : Tu apprends en discutant plutôt qu'en réfléchissant en solo.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Comment ça marche**
+  - avant : Une idée reste floue tant qu'elle n'a pas été dite à quelqu'un, et elle devient claire pendant que tu l'expliques.
+  - après : Une idée reste floue tant que tu ne l'as pas expliquée à quelqu'un.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Comment ça marche**
+  - avant : Une idée reste floue tant qu'elle n'a pas été dite à quelqu'un, et elle devient claire pendant que tu l'expliques.
+  - après : Elle devient claire pendant que tu en parles.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Comment ça marche**
+  - avant : D'où le réflexe de parler beaucoup, qui tient lieu de laboratoire.
+  - après : Tu as donc souvent besoin de parler pour mettre tes idées à l'épreuve.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Comment ça marche**
+  - avant : Tu attrapes vite.
+  - après : Tu comprends vite.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Comment ça marche**
+  - avant : Une notion, un logiciel, une langue, un jargon de métier.
+  - après : Une notion, un logiciel, une langue ou le vocabulaire d'un métier : quelques heures suffisent pour suivre la conversation.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Comment ça marche**
+  - avant : Une fois la mécanique saisie, creuser ressemble à une corvée.
+  - après : Une fois que tu as compris le fonctionnement, approfondir peut te sembler fastidieux.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Comment ça marche**
+  - avant : Tu adaptes ton langage à n'importe qui, en toute sincérité.
+  - après : Tu adaptes sincèrement ton langage à la personne devant toi.
+- **ciel_signe_1:astre_signe:mercure_gemeaux · Comment ça marche**
+  - avant : C'est ta manière de comprendre.
+  - après : Tu trouves les mots qui lui permettent de te comprendre.
+- **ciel_signe_1:astre_signe:mercure_cancer · Résumé**
+  - avant : Tes idées gardent le goût de ce que tu as senti.
+  - après : Tes idées gardent la trace de ce que tu as ressenti.
+- **ciel_signe_1:astre_signe:mercure_cancer · Résumé**
+  - avant : Tu ne retiens pas un fait, tu retiens une atmosphère.
+  - après : Tu retiens une atmosphère autant qu'un fait.
+- **ciel_signe_1:astre_signe:mercure_cancer · Résumé**
+  - avant : Tes idées gardent le goût de ce que tu as senti.
+  - après : C'est souvent ce qui te permet de comprendre une situation avec justesse.
+- **ciel_signe_1:astre_signe:mercure_cancer · Au quotidien**
+  - avant : Tu as raison, mais tu ne peux pas prouver pourquoi.
+  - après : Tu as raison, mais tu ne peux pas expliquer pourquoi.
+- **ciel_signe_1:astre_signe:mercure_cancer · Au quotidien**
+  - avant : Tu retrouves un mot écrit il y a huit ans et tu retombes dedans vingt minutes.
+  - après : Tu retrouves un mot écrit il y a huit ans et tu replonges dans tes souvenirs pendant vingt minutes.
+- **ciel_signe_1:astre_signe:mercure_cancer · Au quotidien**
+  - avant : Quelqu'un te contredit sèchement et ta tête se vide d'un coup, l'argument revient à vingt-trois heures, parfait, trop tard.
+  - après : Quelqu'un te contredit sèchement et ta tête se vide.
+- **ciel_signe_1:astre_signe:mercure_cancer · Au quotidien**
+  - avant : Quelqu'un te contredit sèchement et ta tête se vide d'un coup, l'argument revient à vingt-trois heures, parfait, trop tard.
+  - après : L'argument parfait te revient à vingt-trois heures, trop tard.
+- **ciel_signe_1:astre_signe:mercure_cancer · Au quotidien**
+  - avant : Tu relis un message reçu quatre fois pour deviner le ton derrière.
+  - après : Tu relis un message quatre fois pour en deviner le ton.
+- **ciel_signe_1:astre_signe:mercure_cancer · Au quotidien**
+  - avant : Tu sais quel collègue va mal avant qu'il l'ait dit.
+  - après : Tu sais quel collègue va mal avant même qu'il en parle.
+- **ciel_signe_1:astre_signe:mercure_cancer · Au quotidien**
+  - avant : Le soir, tu ressasses une conversation en cherchant le mot exact qui a fait basculer l'ambiance.
+  - après : Le soir, tu repasses une conversation dans ta tête pour retrouver le mot exact qui a changé l'ambiance.
+- **ciel_signe_1:astre_signe:mercure_cancer · Comment ça marche**
+  - avant : Ta pensée passe par le ressenti, sans s'en excuser.
+  - après : Ta pensée passe par les émotions, et c'est une vraie forme d'intelligence.
+- **ciel_signe_1:astre_signe:mercure_cancer · Comment ça marche**
+  - avant : Tu comprends une situation par son climat.
+  - après : Tu comprends une situation en percevant son atmosphère.
+- **ciel_signe_1:astre_signe:mercure_cancer · Comment ça marche**
+  - avant : Qui est mal à l'aise, qu'est-ce qui n'a pas été dit, d'où ça vient.
+  - après : Tu remarques qui est mal à l'aise, ce qui reste sous silence et d'où vient la tension.
+- **ciel_signe_1:astre_signe:mercure_cancer · Comment ça marche**
+  - avant : L'école mesure mal cette intelligence, qui voit ce que l'analyse pure rate.
+  - après : L'école mesure mal cette capacité à voir ce que l'analyse pure peut manquer.
+- **ciel_signe_1:astre_signe:mercure_cancer · Comment ça marche**
+  - avant : Ta mémoire est faite pareil.
+  - après : Ta mémoire fonctionne de la même façon.
+- **ciel_signe_1:astre_signe:mercure_cancer · Comment ça marche**
+  - avant : Tu te rappelles le ton d'une phrase et la lumière du jour, mieux qu'une donnée.
+  - après : Tu te rappelles le ton d'une phrase et la lumière du jour mieux qu'une donnée précise.
+- **ciel_signe_1:astre_signe:mercure_cancer · Comment ça marche**
+  - avant : Tu parles avec des images, des histoires, des souvenirs, et les gens retiennent, parce que ça les touche.
+  - après : Tu expliques les choses avec des images, des histoires et des souvenirs.
+- **ciel_signe_1:astre_signe:mercure_cancer · Comment ça marche**
+  - avant : Tu parles avec des images, des histoires, des souvenirs, et les gens retiennent, parce que ça les touche.
+  - après : Les gens s'en souviennent parce que ça les touche.
+- **ciel_signe_1:astre_signe:mercure_cancer · Comment ça marche**
+  - avant : Il te faut de la sécurité pour penser.
+  - après : Tu as besoin de sécurité pour réfléchir.
+- **ciel_signe_1:astre_signe:mercure_cancer · Comment ça marche**
+  - avant : Dans un climat hostile, ta tête se ferme, tandis qu'un endroit calme et bienveillant la fait briller.
+  - après : Dans un climat hostile, ta pensée se bloque.
+- **ciel_signe_1:astre_signe:mercure_cancer · Comment ça marche**
+  - avant : Dans un climat hostile, ta tête se ferme, tandis qu'un endroit calme et bienveillant la fait briller.
+  - après : Un endroit calme et bienveillant lui permet de s'épanouir.
+- **ciel_signe_1:astre_signe:mercure_cancer · Comment ça marche**
+  - avant : Tu comprends une situation par son climat.
+  - après : C'est une condition importante pour toi.
+- **ciel_signe_1:astre_signe:mercure_cancer · Comment ça marche**
+  - avant : On t'a appris jeune à écouter le dessous des mots.
+  - après : Tu as appris très jeune à écouter ce qui se cache derrière les mots.
+- **ciel_signe_1:astre_signe:mercure_cancer · Comment ça marche**
+  - avant : C'est devenu ta seconde nature.
+  - après : C'est devenu une seconde nature.
+- **ciel_signe_1:astre_signe:mercure_cancer · Le revers**
+  - avant : Quand le ressenti pilote tout, il finit par écrire l'histoire.
+  - après : Quand tes émotions guident toute ta réflexion, elles peuvent finir par déformer ton interprétation.
+- **ciel_signe_1:astre_signe:mercure_cancer · Le revers**
+  - avant : On prête à une phrase neutre une intention qu'elle n'avait pas, et l'on répond à cette intention imaginaire.
+  - après : Tu prêtes parfois à une phrase neutre une intention qu'elle n'avait pas, puis tu réagis à cette intention imaginée.
+- **ciel_signe_1:astre_signe:mercure_cancer · Le revers**
+  - avant : La mémoire, qui garde tout, ressort une chose de l'an dernier au milieu du désaccord d'aujourd'hui, et le débat devient impossible.
+  - après : Ta mémoire conserve beaucoup de détails et peut faire resurgir un événement de l'an dernier pendant un désaccord actuel.
+- **ciel_signe_1:astre_signe:mercure_cancer · Le revers**
+  - avant : (nouvelle)
+  - après : La discussion devient alors difficile.
+- **ciel_signe_1:astre_signe:mercure_cancer · Le revers**
+  - avant : Devant un ton dur, l'esprit se ferme au lieu de répondre, alors on se tait et l'on rumine pendant des jours.
+  - après : Devant un ton dur, ton esprit se bloque au lieu de répondre.
+- **ciel_signe_1:astre_signe:mercure_cancer · Le revers**
+  - avant : Devant un ton dur, l'esprit se ferme au lieu de répondre, alors on se tait et l'on rumine pendant des jours.
+  - après : Tu te tais et tu repenses à la scène pendant des jours.
+- **ciel_signe_1:astre_signe:mercure_cancer · Le revers**
+  - avant : Et l'on n'ose pas dire ce qu'on pense pour ne pas casser l'ambiance.
+  - après : Tu peux aussi retenir ce que tu penses pour préserver l'ambiance.
+- **ciel_signe_1:astre_signe:mercure_cancer · Le revers**
+  - avant : Une pensée branchée sur l'émotion, à qui l'on n'a jamais donné d'endroit assez sûr pour parler.
+  - après : Ta pensée a besoin d'un climat assez sûr pour exprimer ce qu'elle voit et ce qu'elle ressent.

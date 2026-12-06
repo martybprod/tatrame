@@ -1,0 +1,178 @@
+# Rapport — ciel_signe_1-astre_signe-soleil_belier-soleil_taureau-soleil_gemeaux-soleil_cancer.reformule.md
+Appliqués : 15 · inchangés : 0 · refusés : 1
+
+
+- **ciel_signe_1:astre_signe:soleil_gemeaux · Comment ça marche** — REFUSÉ : tournure négative ajoutée
+  - proposé : Plus que te fixer, tu cherches à relier. Ce qui te construit, c'est la circulation entre des choses qui n'ont rien en commun. Un livre, une conversation dans le train, une vidéo idiote, et soudain, trois idées se rencontrent. C'est là que tu te reconnais le mieux. Ceux qui demandent « mais concrètement, tu fais quoi ? » te mettent mal à l'aise, parce qu'une seule étiquette en ampute les trois quarts. Ta curiosité n'est pas un simple passe-temps. Elle fait partie de ta façon d'exister. Tant que tu apprends, tu te sens vivant. Quand tout est connu, quelque chose s'éteint. On parle parfois d'ennui facile. C'est plus simple : tu respires par le neuf.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_1:astre_signe:soleil_belier · Résumé**
+  - avant : Le fond de toi se reconnaît au démarrage, à la seconde où ça part.
+  - après : Tu te reconnais dans le démarrage, à la seconde où ça part.
+- **ciel_signe_1:astre_signe:soleil_belier · Résumé**
+  - avant : Te tromper te coûte bien moins qu'attendre.
+  - après : Te tromper te coûte bien moins que d'attendre.
+- **ciel_signe_1:astre_signe:soleil_belier · Au quotidien**
+  - avant : » Le soir, le placard branle, et tu prends le tournevis avant d'avoir enlevé ton manteau.
+  - après : » Le soir, le placard branle, et tu prends le tournevis avant même d'avoir enlevé ton manteau.
+- **ciel_signe_1:astre_signe:soleil_belier · Au quotidien**
+  - avant : Et au feu orange, ton pied décide avant ta tête.
+  - après : Au feu orange, ton pied décide avant ta tête.
+- **ciel_signe_1:astre_signe:soleil_belier · Comment ça marche**
+  - avant : Tant que quelque chose bouge par toi, la question reste tranquille.
+  - après : Tant que quelque chose avance grâce à toi, la question reste tranquille.
+- **ciel_signe_1:astre_signe:soleil_belier · Comment ça marche**
+  - avant : Bouger, pour toi, c'est te sentir réel.
+  - après : Bouger, pour toi, c'est sentir que tu es bien là.
+- **ciel_signe_1:astre_signe:soleil_belier · Comment ça marche**
+  - avant : Voilà pourquoi trois heures de discussion t'usent plus qu'un échec franc : l'échec, au moins, tu l'as produit.
+  - après : Voilà pourquoi trois heures de discussion t'usent plus qu'un échec franc.
+- **ciel_signe_1:astre_signe:soleil_belier · Comment ça marche**
+  - avant : Voilà pourquoi trois heures de discussion t'usent plus qu'un échec franc : l'échec, au moins, tu l'as produit.
+  - après : L'échec, au moins, tu l'as provoqué.
+- **ciel_signe_1:astre_signe:soleil_belier · Comment ça marche**
+  - avant : Tôt, tu as compris qu'à trop attendre son tour, on risque de le perdre.
+  - après : Tu as compris tôt qu'à trop attendre ton tour, tu risques de le perdre.
+- **ciel_signe_1:astre_signe:soleil_belier · Le revers**
+  - avant : Parfois c'est l'inverse : tout s'éteint d'un coup, plus rien ne démarre, et cette panne t'inquiète plus qu'un conflit.
+  - après : Parfois, c'est l'inverse : tout s'éteint d'un coup, plus rien ne démarre, et cette panne t'inquiète davantage qu'un conflit.
+- **ciel_signe_1:astre_signe:soleil_belier · Le revers**
+  - avant : Dans les deux cas, c'est une poussée qui cherche une route à sa taille.
+  - après : Dans les deux cas, cette énergie cherche une route à sa taille.
+- **ciel_signe_1:astre_signe:soleil_belier · Le revers**
+  - avant : Donne-lui un vrai départ, et elle redevient ta meilleure force.
+  - après : Trouve-lui un vrai départ, et elle redevient ta meilleure force.
+- **ciel_signe_1:astre_signe:soleil_taureau · Résumé**
+  - avant : Une chose vraie se touche, se garde, revient demain pareille.
+  - après : Une chose vraie se touche, se garde et revient demain, toujours aussi solide.
+- **ciel_signe_1:astre_signe:soleil_taureau · Au quotidien**
+  - avant : Au travail, on propose de changer l'outil qui marche depuis six ans.
+  - après : Au travail, on propose de changer l'outil qui fonctionne depuis six ans.
+- **ciel_signe_1:astre_signe:soleil_taureau · Au quotidien**
+  - avant : Le soir, tu cuisines pour de vrai, avec les mains, une heure sans t'en apercevoir.
+  - après : Le soir, tu cuisines pour de vrai, avec les mains, pendant une heure sans t'en apercevoir.
+- **ciel_signe_1:astre_signe:soleil_taureau · Au quotidien**
+  - avant : Quelqu'un déplace un objet chez toi et tu le remarques dans la seconde, sans savoir pourquoi ça t'agace autant.
+  - après : Quelqu'un déplace un objet chez toi et tu le remarques aussitôt, sans comprendre pourquoi ça t'agace autant.
+- **ciel_signe_1:astre_signe:soleil_taureau · Comment ça marche**
+  - avant : Tu ne t'engages qu'une fois, alors tu regardes longtemps avant.
+  - après : Tu ne t'engages qu'une fois, alors tu prends le temps de regarder avant.
+- **ciel_signe_1:astre_signe:soleil_taureau · Comment ça marche**
+  - avant : Et une fois lancée, ta décision tient bon, ce qui déroute ceux qui changent d'avis le mardi.
+  - après : Et une fois ta décision prise, elle tient bon.
+- **ciel_signe_1:astre_signe:soleil_taureau · Comment ça marche**
+  - avant : Et une fois lancée, ta décision tient bon, ce qui déroute ceux qui changent d'avis le mardi.
+  - après : Ça déroute ceux qui changent d'avis le mardi.
+- **ciel_signe_1:astre_signe:soleil_taureau · Comment ça marche**
+  - avant : Une idée brillante t'intéresse le jour où elle produit quelque chose à poser sur une table.
+  - après : Une idée brillante t'intéresse quand elle produit quelque chose à poser sur une table.
+- **ciel_signe_1:astre_signe:soleil_taureau · Comment ça marche**
+  - avant : On t'a appris tôt que la sécurité s'accumule patiemment, et que ce qui s'accumule prend du temps à remplacer.
+  - après : Tu as compris tôt que la sécurité se construit patiemment et que ce qui s'accumule prend du temps à remplacer.
+- **ciel_signe_1:astre_signe:soleil_taureau · Le revers**
+  - avant : Quand rien ne vient bousculer l'installé, le solide se referme en immobile.
+  - après : Quand rien ne vient bousculer tes habitudes, le solide peut devenir immobile.
+- **ciel_signe_1:astre_signe:soleil_taureau · Le revers**
+  - avant : Une habitude devient une petite prison confortable, la porte grande ouverte.
+  - après : Une habitude devient une petite prison confortable, avec la porte grande ouverte.
+- **ciel_signe_1:astre_signe:soleil_taureau · Le revers**
+  - avant : Tu tiens à ce qui est là, et ça peut virer en peur de tout ce qui bouge.
+  - après : Tu tiens à ce qui est là, et ça peut se transformer en peur de tout ce qui bouge.
+- **ciel_signe_1:astre_signe:soleil_taureau · Le revers**
+  - avant : Il arrive aussi que le confort serve d'anesthésie.
+  - après : Parfois, le confort sert aussi d'anesthésie.
+- **ciel_signe_1:astre_signe:soleil_taureau · Le revers**
+  - avant : Un besoin de sol qui n'a pas trouvé où se poser autrement.
+  - après : Ce besoin de stabilité mérite aussi de trouver de nouveaux appuis.
+- **ciel_signe_1:astre_signe:soleil_gemeaux · Résumé**
+  - avant : Des sujets, des gens, des manières d'être toi, le même jour.
+  - après : Des sujets, des gens, plusieurs façons d'être toi, tout ça dans la même journée.
+- **ciel_signe_1:astre_signe:soleil_gemeaux · Au quotidien**
+  - avant : Mardi, tu ouvres onze onglets pour vérifier une seule chose, et deux heures plus tard tu lis un article sur les phares islandais.
+  - après : Mardi, tu ouvres onze onglets pour vérifier une seule chose, et deux heures plus tard, tu lis un article sur les phares islandais.
+- **ciel_signe_1:astre_signe:soleil_gemeaux · Au quotidien**
+  - avant : Le soir, tu expliques à quelqu'un un sujet appris ce matin, avec l'aplomb d'un vieux spécialiste.
+  - après : Le soir, tu expliques à quelqu'un un sujet découvert le matin, avec l'aplomb d'un vieux spécialiste.
+- **ciel_signe_1:astre_signe:soleil_gemeaux · Au quotidien**
+  - avant : Tu changes de ton selon la personne en face, sans y penser, sans jouer la comédie.
+  - après : Tu changes de ton selon la personne en face, sans y penser et sans jouer la comédie.
+- **ciel_signe_1:astre_signe:soleil_gemeaux · Le revers**
+  - avant : Douze choses commencées, zéro achevée, et un ennui qui revient vite.
+  - après : Douze choses commencées, zéro achevée, et l'ennui qui revient vite.
+- **ciel_signe_1:astre_signe:soleil_gemeaux · Le revers**
+  - avant : Bouger peut servir à éviter l'arrêt.
+  - après : Bouger peut aussi servir à éviter l'arrêt.
+- **ciel_signe_1:astre_signe:soleil_gemeaux · Le revers**
+  - avant : Ça donne des conversations brillantes qui ne descendent jamais d'un étage.
+  - après : Ça donne des conversations brillantes qui ne vont jamais plus loin.
+- **ciel_signe_1:astre_signe:soleil_gemeaux · Le revers**
+  - avant : Et ce petit malaise, parfois, de ne plus savoir laquelle des versions était la vraie.
+  - après : Et parfois, ce petit malaise de ne plus savoir laquelle de tes versions te ressemble vraiment.
+- **ciel_signe_1:astre_signe:soleil_gemeaux · Le revers**
+  - avant : C'est une intelligence rapide à qui personne n'a proposé de profondeur assez intéressante pour la retenir.
+  - après : Ta curiosité a besoin de trouver des sujets assez riches pour te donner envie d'aller plus loin.
+- **ciel_signe_1:astre_signe:soleil_cancer · Résumé**
+  - avant : Tu te reconnais surtout au lien.
+  - après : Tu te reconnais surtout dans le lien.
+- **ciel_signe_1:astre_signe:soleil_cancer · Résumé**
+  - avant : Ce que tu es se lit dans ta manière de t'occuper des tiens, dans ce que tu gardes, dans ce dont tu te souviens.
+  - après : Ce que tu es se lit dans ta manière de prendre soin des tiens, dans ce que tu gardes et dans ce dont tu te souviens.
+- **ciel_signe_1:astre_signe:soleil_cancer · Au quotidien**
+  - avant : Tu gardes un tiroir de choses inutiles.
+  - après : Tu gardes un tiroir rempli de choses inutiles.
+- **ciel_signe_1:astre_signe:soleil_cancer · Au quotidien**
+  - avant : La porte se ferme et ton corps se dépose.
+  - après : La porte se ferme et ton corps se détend.
+- **ciel_signe_1:astre_signe:soleil_cancer · Au quotidien**
+  - avant : Tu envoies un message à ta sœur juste pour rien.
+  - après : Tu envoies un message à ta sœur juste pour prendre de ses nouvelles.
+- **ciel_signe_1:astre_signe:soleil_cancer · Comment ça marche**
+  - avant : Ton centre de gravité est du côté de l'attachement, et c'est ta manière d'être quelqu'un.
+  - après : Ton centre de gravité se trouve du côté de l'attachement.
+- **ciel_signe_1:astre_signe:soleil_cancer · Comment ça marche**
+  - avant : Tu sens aussi les gens avant de les comprendre.
+  - après : C'est par les liens que tu te construis.
+- **ciel_signe_1:astre_signe:soleil_cancer · Comment ça marche**
+  - avant : Les gens, les souvenirs, les lieux, une idée du chez-soi qui dépasse les mètres carrés.
+  - après : Tu prends soin de ce que tu veux protéger : les gens, les souvenirs, les lieux, une idée du chez-soi qui dépasse les mètres carrés.
+- **ciel_signe_1:astre_signe:soleil_cancer · Comment ça marche**
+  - avant : Le passé vit en toi, actif.
+  - après : Le passé reste vivant en toi.
+- **ciel_signe_1:astre_signe:soleil_cancer · Comment ça marche**
+  - avant : Tu sens aussi les gens avant de les comprendre.
+  - après : Tu sens aussi les gens avant même de les comprendre.
+- **ciel_signe_1:astre_signe:soleil_cancer · Comment ça marche**
+  - avant : Ça arrive avant l'analyse, et ça se trompe rarement.
+  - après : Ça te vient avant l'analyse, et tu te trompes rarement.
+- **ciel_signe_1:astre_signe:soleil_cancer · Comment ça marche**
+  - avant : Ton centre de gravité est du côté de l'attachement, et c'est ta manière d'être quelqu'un.
+  - après : Tu as souvent eu à prendre soin de la maison et de ceux qui y vivent.
+- **ciel_signe_1:astre_signe:soleil_cancer · Comment ça marche**
+  - avant : Tu as pris l'habitude.
+  - après : Tu en as pris l'habitude.
+- **ciel_signe_1:astre_signe:soleil_cancer · Le revers**
+  - avant : Quand le lien devient le seul appui, tout passe par lui.
+  - après : Quand le lien devient ton seul appui, tout passe par lui.
+- **ciel_signe_1:astre_signe:soleil_cancer · Le revers**
+  - avant : Prendre soin peut se transformer en surveillance douce, et l'attention en présence un peu lourde.
+  - après : Prendre soin peut se transformer en surveillance discrète, et ton attention devenir un peu envahissante.
+- **ciel_signe_1:astre_signe:soleil_cancer · Le revers**
+  - avant : Au premier froid, on se replie, on n'ose pas dire ce qui blesse, on garde tout en dedans et ça ressort trois mois plus tard méconnaissable.
+  - après : Au premier froid, tu te replies.
+- **ciel_signe_1:astre_signe:soleil_cancer · Le revers**
+  - avant : Au premier froid, on se replie, on n'ose pas dire ce qui blesse, on garde tout en dedans et ça ressort trois mois plus tard méconnaissable.
+  - après : Tu n'oses pas dire ce qui te blesse, tu gardes tout en dedans et ça ressort trois mois plus tard, sous une autre forme.
+- **ciel_signe_1:astre_signe:soleil_cancer · Le revers**
+  - avant : Le passé nourrit, et il peut aussi coller.
+  - après : Le passé nourrit, mais il peut aussi te retenir.
+- **ciel_signe_1:astre_signe:soleil_cancer · Le revers**
+  - avant : Une nostalgie entretenue empêche d'habiter le présent.
+  - après : Une nostalgie entretenue empêche parfois d'habiter le présent.
+- **ciel_signe_1:astre_signe:soleil_cancer · Le revers**
+  - avant : Et l'on donne beaucoup en attendant, sans le dire, qu'on nous rende.
+  - après : Et tu donnes beaucoup en espérant, sans le dire, qu'on te rende la pareille.
+- **ciel_signe_1:astre_signe:soleil_cancer · Le revers**
+  - avant : Une capacité d'attachement immense à qui il faudrait plus d'un seul endroit où aller.
+  - après : Ton grand besoin d'attachement gagne à s'appuyer sur plusieurs liens et plusieurs lieux où tu peux trouver du réconfort.

@@ -1,0 +1,307 @@
+# Rapport — ciel_signe_1-astre_signe-mercure_lion-mercure_vierge-mercure_balance-mercure_scorpion.reformule.md
+Appliqués : 15 · inchangés : 0 · refusés : 1
+
+
+- **ciel_signe_1:astre_signe:mercure_vierge · Comment ça marche** — REFUSÉ : allongé (119 → 147 mots)
+  - proposé : Ta tête travaille dans le détail. Tu repères une erreur sur une page avant même de l'avoir lue au complet. Elle te saute aux yeux. Tu réfléchis en décomposant les choses. Tu cherches les éléments, leur ordre et ce qui manque. Tu repères parfois une incohérence dans un raisonnement que tout le monde accepte. Tu as raison, mais personne ne se réjouit de l'entendre. Pour toi, la précision des mots compte autant que celle des chiffres pour un comptable. Dire « à peu près » fait perdre de l'information. Tu doutes souvent de toi, même quand tu sais très bien ce que tu fais. Cette combinaison déroute ton entourage. Tu apprends par la pratique, avec méthode, et tu maîtrises vraiment ce que tu as appris. Tu as grandi avec l'idée que la qualité de ton travail te donnait le droit d'être là. Tu continues de tout vérifier.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_1:astre_signe:mercure_lion · Résumé**
+  - avant : Parler, pour toi, c'est raconter.
+  - après : Pour toi, parler, c'est raconter.
+- **ciel_signe_1:astre_signe:mercure_lion · Résumé**
+  - avant : Une info nue ne suffit pas.
+  - après : Une information toute seule ne suffit pas.
+- **ciel_signe_1:astre_signe:mercure_lion · Résumé**
+  - avant : Il faut une histoire, un ton, une chute.
+  - après : Il lui faut une histoire, un ton et une chute.
+- **ciel_signe_1:astre_signe:mercure_lion · Résumé**
+  - avant : Et ça marche, les gens écoutent vraiment.
+  - après : Et ça fonctionne : les gens t'écoutent vraiment.
+- **ciel_signe_1:astre_signe:mercure_lion · Au quotidien**
+  - avant : Mardi, tu racontes une histoire à la pause et trois personnes s'arrêtent pour écouter.
+  - après : Mardi, tu racontes une histoire à la pause et trois personnes s'arrêtent pour t'écouter.
+- **ciel_signe_1:astre_signe:mercure_lion · Au quotidien**
+  - avant : Ta présentation a une vraie ouverture, parce que commencer par « alors voilà les chiffres » te paraît un gâchis.
+  - après : Ta présentation commence en force, parce que lancer avec « alors voilà les chiffres » te semble être un gâchis.
+- **ciel_signe_1:astre_signe:mercure_lion · Au quotidien**
+  - avant : Tu expliques quelque chose à quelqu'un et tu y mets des mains, des voix, un dessin.
+  - après : Tu expliques quelque chose avec des gestes, des voix et même un dessin.
+- **ciel_signe_1:astre_signe:mercure_lion · Au quotidien**
+  - avant : Ton message écrit contient trois majuscules et un point d'exclamation assumé.
+  - après : Ton message écrit contient trois majuscules et un point d'exclamation bien assumé.
+- **ciel_signe_1:astre_signe:mercure_lion · Au quotidien**
+  - avant : En désaccord, tu montes d'un ton sans t'en apercevoir.
+  - après : En désaccord, tu hausses le ton sans t'en rendre compte.
+- **ciel_signe_1:astre_signe:mercure_lion · Au quotidien**
+  - avant : Le soir, tu rejoues une réponse un peu tiède de la journée en te demandant si c'était une critique.
+  - après : Le soir, tu repenses à une réponse un peu tiède reçue dans la journée et tu te demandes si c'était une critique.
+- **ciel_signe_1:astre_signe:mercure_lion · Au quotidien**
+  - avant : Et quand quelqu'un reprend ton idée sans citer ton nom, ça reste en travers.
+  - après : Et quand quelqu'un reprend ton idée sans mentionner ton nom, tu as du mal à passer à autre chose.
+- **ciel_signe_1:astre_signe:mercure_lion · Comment ça marche**
+  - avant : Ta pensée a besoin d'une forme.
+  - après : Tes idées ont besoin d'une forme pour prendre vie.
+- **ciel_signe_1:astre_signe:mercure_lion · Comment ça marche**
+  - avant : L'idée juste mais mal dite se retravaille jusqu'à porter.
+  - après : Tu retravailles une idée juste, mais mal formulée, jusqu'à ce qu'elle porte.
+- **ciel_signe_1:astre_signe:mercure_lion · Comment ça marche**
+  - avant : Une chose vraie mérite d'être entendue, et pour ça, elle doit briller un peu.
+  - après : Tu veux qu'une chose vraie soit entendue, et tu lui donnes de l'éclat pour y arriver.
+- **ciel_signe_1:astre_signe:mercure_lion · Comment ça marche**
+  - avant : Tu convaincs par la chaleur plus que par la démonstration, et ça vexe les gens de la démonstration.
+  - après : Tu convaincs par la chaleur plus que par les démonstrations, ce qui peut dérouter les personnes qui privilégient les faits.
+- **ciel_signe_1:astre_signe:mercure_lion · Comment ça marche**
+  - avant : Tu prends aussi position.
+  - après : Tu aimes aussi prendre position.
+- **ciel_signe_1:astre_signe:mercure_lion · Comment ça marche**
+  - avant : Tes opinions te ressemblent, tu les signes, et les défendre engage un peu ta personne, ce qui rend les désaccords plus vifs qu'ils ne devraient.
+  - après : Tes opinions te ressemblent et tu les assumes.
+- **ciel_signe_1:astre_signe:mercure_lion · Comment ça marche**
+  - avant : Tes opinions te ressemblent, tu les signes, et les défendre engage un peu ta personne, ce qui rend les désaccords plus vifs qu'ils ne devraient.
+  - après : Les défendre engage donc une part de toi, ce qui rend parfois les désaccords plus vifs qu'ils ne devraient l'être.
+- **ciel_signe_1:astre_signe:mercure_lion · Comment ça marche**
+  - avant : Expliquer, montrer, faire comprendre, ça te donne de l'énergie.
+  - après : Expliquer, montrer et faire comprendre te donnent de l'énergie.
+- **ciel_signe_1:astre_signe:mercure_lion · Comment ça marche**
+  - avant : Très tôt, on a prêté l'oreille à tes mots, et la parole est devenue l'endroit où tu existes.
+  - après : Très tôt, les gens ont prêté attention à tes paroles.
+- **ciel_signe_1:astre_signe:mercure_lion · Comment ça marche**
+  - avant : Très tôt, on a prêté l'oreille à tes mots, et la parole est devenue l'endroit où tu existes.
+  - après : La parole est devenue une façon de prendre ta place, et tu y tiens encore.
+- **ciel_signe_1:astre_signe:mercure_lion · Le revers**
+  - avant : Quand la parole n'a plus de public réel, elle en cherche un à tout prix.
+  - après : Quand personne ne semble vraiment écouter, tu peux chercher à attirer l'attention à tout prix.
+- **ciel_signe_1:astre_signe:mercure_lion · Le revers**
+  - avant : On prend la place, on parle plus longtemps que nécessaire, on ne voit pas les regards partir.
+  - après : Tu prends toute la place, tu parles plus longtemps que nécessaire et tu remarques à peine les regards qui se détournent.
+- **ciel_signe_1:astre_signe:mercure_lion · Le revers**
+  - avant : La forme finit par passer devant le fond.
+  - après : La forme finit par prendre le dessus sur le fond.
+- **ciel_signe_1:astre_signe:mercure_lion · Le revers**
+  - avant : On tient une position parce qu'on l'a dite en public, et la lâcher ressemblerait à une chute.
+  - après : Tu défends une position parce que tu l'as affirmée en public, et changer d'avis te donne l'impression de perdre la face.
+- **ciel_signe_1:astre_signe:mercure_lion · Le revers**
+  - avant : Être contredit devient un affront personnel, alors on défend au lieu d'écouter.
+  - après : Tu prends parfois une contradiction comme une attaque personnelle, alors tu défends ton point de vue au lieu d'écouter.
+- **ciel_signe_1:astre_signe:mercure_lion · Le revers**
+  - avant : Et le silence des autres est lu comme un désaveu, quand c'était juste du silence.
+  - après : Tu peux aussi interpréter le silence des autres comme un désaveu, alors qu'ils n'avaient simplement rien à ajouter.
+- **ciel_signe_1:astre_signe:mercure_lion · Le revers**
+  - avant : Quand la parole n'a plus de public réel, elle en cherche un à tout prix.
+  - après : Ta parole a besoin d'un public qui lui donne envie de s'exprimer pleinement.
+- **ciel_signe_1:astre_signe:mercure_vierge · Résumé**
+  - avant : Tu relis ton message quatre fois avant de l'envoyer, et tu trouves encore une virgule à corriger.
+  - après : Tu relis ton message quatre fois avant de l'envoyer et tu trouves encore une virgule à corriger.
+- **ciel_signe_1:astre_signe:mercure_vierge · Résumé**
+  - avant : Le mot approximatif te gêne physiquement, comme une chaise bancale.
+  - après : Un mot approximatif te gêne presque physiquement, comme une chaise bancale.
+- **ciel_signe_1:astre_signe:mercure_vierge · Au quotidien**
+  - avant : Tu envoies ton document relu, nommé proprement, aligné.
+  - après : Tu envoies un document relu, bien nommé et parfaitement aligné.
+- **ciel_signe_1:astre_signe:mercure_vierge · Au quotidien**
+  - avant : » et l'autre te trouve pénible.
+  - après : » et l'autre te trouve exigeant.
+- **ciel_signe_1:astre_signe:mercure_vierge · Au quotidien**
+  - avant : Tu prends des notes que personne ne prend, puis tout le monde te les demande.
+  - après : Tu prends des notes que personne d'autre ne prend, puis tout le monde te les demande.
+- **ciel_signe_1:astre_signe:mercure_vierge · Au quotidien**
+  - avant : Le soir, tu réécris un message de deux lignes trois fois.
+  - après : Le soir, tu réécris trois fois un message de deux lignes.
+- **ciel_signe_1:astre_signe:mercure_vierge · Au quotidien**
+  - avant : Et on te dit merci pour un travail et tu réponds « il y avait une erreur au milieu ».
+  - après : On te remercie pour ton travail et tu réponds « il y avait une erreur au milieu ».
+- **ciel_signe_1:astre_signe:mercure_vierge · Le revers**
+  - avant : Quand l'exigence n'a pas de fin définie, elle empêche de rendre.
+  - après : Quand tu ne sais pas où arrêter, ton exigence t'empêche de livrer ton travail.
+- **ciel_signe_1:astre_signe:mercure_vierge · Le revers**
+  - avant : On corrige, on reprend, on repousse, et la chose ne sort jamais, ce qui protège de tout jugement.
+  - après : Tu corriges, tu reprends, tu repousses, et le résultat ne sort jamais.
+- **ciel_signe_1:astre_signe:mercure_vierge · Le revers**
+  - avant : Et l'on rate parfois le sens global à force de compter les virgules.
+  - après : Ça te protège du jugement des autres.
+- **ciel_signe_1:astre_signe:mercure_vierge · Le revers**
+  - avant : Le regard qui trouve le défaut se retourne d'abord contre soi, en boucle, puis déborde en remarques précises qui atteignent plus fort qu'on ne croyait.
+  - après : Ton regard critique se tourne d'abord contre toi et tourne en boucle.
+- **ciel_signe_1:astre_signe:mercure_vierge · Le revers**
+  - avant : Le regard qui trouve le défaut se retourne d'abord contre soi, en boucle, puis déborde en remarques précises qui atteignent plus fort qu'on ne croyait.
+  - après : Puis il déborde en remarques précises qui blessent plus que tu ne le voulais.
+- **ciel_signe_1:astre_signe:mercure_vierge · Le revers**
+  - avant : L'esprit se met à tourner sur des détails minuscules à trois heures du matin.
+  - après : Ton esprit peut aussi s'accrocher à des détails minuscules au beau milieu de la nuit.
+- **ciel_signe_1:astre_signe:mercure_vierge · Le revers**
+  - avant : Et l'on rate parfois le sens global à force de compter les virgules.
+  - après : À force de compter les virgules, tu risques de perdre de vue le sens général.
+- **ciel_signe_1:astre_signe:mercure_vierge · Le revers**
+  - avant : Un œil précis qui attend encore la permission de se reposer.
+  - après : Ton œil précis mérite aussi des moments de repos.
+- **ciel_signe_1:astre_signe:mercure_balance · Résumé**
+  - avant : Tu penses en tenant les deux bouts, et trancher te demande un effort réel.
+  - après : Tu réfléchis en tenant compte des deux côtés, et trancher te demande un véritable effort.
+- **ciel_signe_1:astre_signe:mercure_balance · Au quotidien**
+  - avant : Un message s'écrit, la ligne sèche enlevée, un mot doux ajouté, la relecture, puis la moitié de la ligne sèche revient.
+  - après : Tu écris un message, enlèves la phrase trop sèche, ajoutes un mot plus doux, relis le tout, puis remets la moitié de la phrase initiale.
+- **ciel_signe_1:astre_signe:mercure_balance · Au quotidien**
+  - avant : En réunion, deux positions s'opposent et tu dis « en fait vous dites la même chose autrement ».
+  - après : En réunion, deux positions s'opposent et tu dis « en fait, vous dites la même chose autrement ».
+- **ciel_signe_1:astre_signe:mercure_balance · Au quotidien**
+  - avant : On te demande ton avis franc et tu commences par « ça dépend », honnêtement.
+  - après : On te demande ton avis franchement et tu commences par « ça dépend », parce que c'est sincère.
+- **ciel_signe_1:astre_signe:mercure_balance · Au quotidien**
+  - avant : Tu choisis entre deux plats pendant huit minutes, puis tu prends comme l'autre.
+  - après : Tu hésites huit minutes entre deux plats, puis tu choisis comme l'autre.
+- **ciel_signe_1:astre_signe:mercure_balance · Au quotidien**
+  - avant : Quelqu'un s'emporte et tu reformules son propos en version tenable, il se calme sans savoir pourquoi.
+  - après : Quelqu'un s'emporte et tu reformules ses propos de façon plus acceptable.
+- **ciel_signe_1:astre_signe:mercure_balance · Au quotidien**
+  - avant : Quelqu'un s'emporte et tu reformules son propos en version tenable, il se calme sans savoir pourquoi.
+  - après : La personne se calme sans trop savoir pourquoi.
+- **ciel_signe_1:astre_signe:mercure_balance · Au quotidien**
+  - avant : Le soir, tu repenses à une phrase que tu as dite un peu vite, en te demandant comment elle a été reçue.
+  - après : Le soir, tu repenses à une phrase dite un peu vite et tu te demandes comment elle a été reçue.
+- **ciel_signe_1:astre_signe:mercure_balance · Comment ça marche**
+  - avant : Ta pensée fonctionne par mise en balance.
+  - après : Ta pensée fonctionne en pesant le pour et le contre.
+- **ciel_signe_1:astre_signe:mercure_balance · Comment ça marche**
+  - avant : Une idée seule te paraît suspecte tant qu'elle n'a pas rencontré son contraire.
+  - après : Une idée te semble incomplète tant que tu n'as pas considéré son contraire.
+- **ciel_signe_1:astre_signe:mercure_balance · Comment ça marche**
+  - avant : Et tu vois vraiment ce contraire.
+  - après : Et tu arrives vraiment à voir les deux côtés.
+- **ciel_signe_1:astre_signe:mercure_balance · Comment ça marche**
+  - avant : C'est précieux pour arbitrer, et douloureusement lent pour choisir.
+  - après : C'est précieux pour trouver un terrain d'entente, mais ça peut rendre les choix péniblement lents.
+- **ciel_signe_1:astre_signe:mercure_balance · Comment ça marche**
+  - avant : Tu soignes la forme parce que la forme fait partie du message.
+  - après : Tu soignes la forme parce qu'elle fait partie du message.
+- **ciel_signe_1:astre_signe:mercure_balance · Comment ça marche**
+  - avant : Une vérité balancée brutalement n'est pas plus vraie, elle est juste inaudible.
+  - après : Une vérité lancée brutalement reste difficile à entendre.
+- **ciel_signe_1:astre_signe:mercure_balance · Comment ça marche**
+  - avant : Alors tu tournes la phrase jusqu'à ce qu'elle passe.
+  - après : Tu retravailles donc tes phrases jusqu'à trouver les bons mots.
+- **ciel_signe_1:astre_signe:mercure_balance · Comment ça marche**
+  - avant : Tu penses aussi mieux à deux.
+  - après : Tu réfléchis aussi mieux à deux.
+- **ciel_signe_1:astre_signe:mercure_balance · Comment ça marche**
+  - avant : Et tu as le don de reformuler ce que l'autre voulait dire, souvent mieux que lui.
+  - après : Tu sais reformuler ce que l'autre voulait dire, parfois mieux que cette personne.
+- **ciel_signe_1:astre_signe:mercure_balance · Comment ça marche**
+  - avant : On t'a appris tôt que dire les choses crûment blessait.
+  - après : Tu as appris tôt que les paroles trop directes pouvaient blesser.
+- **ciel_signe_1:astre_signe:mercure_balance · Comment ça marche**
+  - avant : Tu as développé une élégance, et une hésitation.
+  - après : Tu as développé une grande finesse, mais aussi une certaine hésitation.
+- **ciel_signe_1:astre_signe:mercure_balance · Le revers**
+  - avant : Quand ne pas heurter devient la règle, la pensée s'arrête à mi-chemin.
+  - après : Quand tu veux éviter toute blessure, ta réflexion peut s'arrêter à mi-chemin.
+- **ciel_signe_1:astre_signe:mercure_balance · Le revers**
+  - avant : On voit les deux côtés jusqu'à ne plus avoir de côté, on attend que la situation choisisse, puis on lui en veut.
+  - après : Tu vois tellement bien les deux côtés que tu finis par ne plus savoir lequel choisir.
+- **ciel_signe_1:astre_signe:mercure_balance · Le revers**
+  - avant : On voit les deux côtés jusqu'à ne plus avoir de côté, on attend que la situation choisisse, puis on lui en veut.
+  - après : Tu attends alors que la situation décide à ta place, puis tu lui en veux.
+- **ciel_signe_1:astre_signe:mercure_balance · Le revers**
+  - avant : La phrase est si bien tournée qu'elle ne dit plus rien de ferme, et l'autre repart en ayant compris ce qu'il voulait.
+  - après : Tes phrases sont parfois si bien tournées qu'elles ne révèlent plus clairement ton avis.
+- **ciel_signe_1:astre_signe:mercure_balance · Le revers**
+  - avant : La phrase est si bien tournée qu'elle ne dit plus rien de ferme, et l'autre repart en ayant compris ce qu'il voulait.
+  - après : L'autre repart en ayant compris ce qu'il voulait.
+- **ciel_signe_1:astre_signe:mercure_balance · Le revers**
+  - avant : On dit oui pour éviter un froid, puis on tient un non muet pendant trois semaines.
+  - après : Tu dis oui pour éviter un malaise, puis tu gardes ton désaccord pour toi pendant trois semaines.
+- **ciel_signe_1:astre_signe:mercure_balance · Le revers**
+  - avant : Quand ne pas heurter devient la règle, la pensée s'arrête à mi-chemin.
+  - après : Les tensions que tu n'exprimes pas finissent par s'accumuler et ressortent maladroitement.
+- **ciel_signe_1:astre_signe:mercure_balance · Le revers**
+  - avant : Un sens réel de la nuance à qui personne n'a dit qu'un avis se dit sans agresser.
+  - après : Ton sens de la nuance peut aussi laisser toute la place à un avis ferme, exprimé avec respect.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Résumé**
+  - avant : Ce que les gens disent ne t'intéresse qu'à moitié.
+  - après : Les paroles des gens ne t'intéressent qu'en partie.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Résumé**
+  - avant : Tu écoutes ce que ça cache.
+  - après : Tu écoutes surtout ce qu'elles cachent.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Résumé**
+  - avant : Ta tête cherche le motif réel, celui qu'on n'a pas mis dans la phrase.
+  - après : Ta tête cherche le vrai motif derrière les mots.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Au quotidien**
+  - avant : Tu venais de nommer ce que tout le monde contournait depuis vingt minutes.
+  - après : Tu viens de nommer ce que tout le monde évitait depuis vingt minutes.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Au quotidien**
+  - avant : Tu remarques que le chiffre du tableau ne colle pas avec ce qui a été dit la semaine dernière ; tu ne le dis pas tout de suite.
+  - après : Tu remarques que le chiffre du tableau ne correspond pas à ce qui a été dit la semaine dernière, mais tu gardes ton observation pour toi un moment.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Au quotidien**
+  - avant : Quelqu'un te raconte une histoire et tu penses immédiatement à ce qu'il a omis.
+  - après : Quelqu'un te raconte une histoire et tu te demandes aussitôt ce qu'il a oublié de mentionner.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Au quotidien**
+  - avant : Tu lis quarante pages sur un sujet que personne n'aborde à table.
+  - après : Tu lis quarante pages sur un sujet dont personne ne parle à table.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Au quotidien**
+  - avant : Une question personnelle arrive trop tôt et la réponse part de côté, avec fluidité.
+  - après : Une question personnelle arrive trop tôt et tu réponds habilement à côté.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Au quotidien**
+  - avant : Le soir, une phrase du jour tourne encore dans ta tête.
+  - après : Le soir, une phrase entendue dans la journée tourne encore dans ta tête.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Au quotidien**
+  - avant : Et le bavardage sur la météo te vide.
+  - après : Et les conversations sur la météo t'épuisent.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Comment ça marche**
+  - avant : Ta pensée creuse.
+  - après : Ta pensée aime aller au fond des choses.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Comment ça marche**
+  - avant : Une explication de surface ne te satisfait jamais.
+  - après : Une explication de surface te satisfait rarement.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Comment ça marche**
+  - avant : Tu sais d'expérience qu'il y a autre chose dessous, et presque toujours, il y en a.
+  - après : Tu sais par expérience que des éléments importants se cachent parfois derrière les apparences.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Comment ça marche**
+  - avant : Tu poses la question que personne n'ose, calmement, et le silence qui suit te renseigne autant que la réponse.
+  - après : Tu poses calmement la question que personne n'ose poser, et le silence qui suit t'en apprend autant que la réponse.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Comment ça marche**
+  - avant : Tu retiens tout.
+  - après : Tu retiens beaucoup de détails.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Comment ça marche**
+  - avant : Les contradictions entre ce qui a été dit lundi et jeudi, le mot évité, la phrase trop lisse.
+  - après : Les contradictions entre ce qui a été dit lundi et jeudi, les mots évités, les phrases trop lisses.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Comment ça marche**
+  - avant : Tu apprends en profondeur, un seul sujet à fond, jusqu'à l'os.
+  - après : Tu apprends en profondeur.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Comment ça marche**
+  - avant : Tu apprends en profondeur, un seul sujet à fond, jusqu'à l'os.
+  - après : Tu choisis un sujet et tu l'explores jusqu'au bout.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Comment ça marche**
+  - avant : Le survol te dégoûte.
+  - après : Le survol t'intéresse peu.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Comment ça marche**
+  - avant : Et tu parles peu, par choix.
+  - après : Tu parles aussi avec parcimonie.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Comment ça marche**
+  - avant : Ce que tu sais est une ressource, et tu ne la distribues pas au hasard.
+  - après : Ce que tu sais a de la valeur à tes yeux, et tu ne le partages pas au hasard.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Comment ça marche**
+  - avant : On t'a appris que l'information sert et qu'elle blesse.
+  - après : Tu as appris que l'information pouvait être utile et parfois blessante.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Comment ça marche**
+  - avant : Tu as gardé les deux leçons.
+  - après : Tu gardes ces deux leçons en tête.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Le revers**
+  - avant : Quand le creusement n'a pas de vraie mine, il cherche du sens là où il n'y en a pas.
+  - après : Quand il n'y a rien de concret à examiner, tu peux chercher des intentions cachées là où il n'y en a pas.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Le revers**
+  - avant : Une maladresse fait office de signal, un retard de message, et l'on bâtit un raisonnement solide sur du vent.
+  - après : Une maladresse devient un signe, un retard de réponse prend de l'importance, et tu construis un raisonnement solide sur de simples suppositions.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Le revers**
+  - avant : Garder l'information devient une position.
+  - après : Garder l'information pour toi peut aussi devenir une façon de garder le contrôle.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Le revers**
+  - avant : On sonde les gens sans annoncer qu'on les sonde, puis on les juge sur un test qu'ils ignoraient.
+  - après : Tu observes les gens sans leur dire que tu les mets à l'épreuve, puis tu les juges selon des critères qu'ils ignorent.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Le revers**
+  - avant : Et l'on rumine au lieu de poser la question simple qui aurait tout réglé en dix secondes.
+  - après : Tu rumines parfois au lieu de poser la question simple qui aurait tout réglé en dix secondes.
+- **ciel_signe_1:astre_signe:mercure_scorpion · Le revers**
+  - avant : Une maladresse fait office de signal, un retard de message, et l'on bâtit un raisonnement solide sur du vent.
+  - après : Ton esprit pénétrant gagne à trouver des situations où il peut explorer des choses vraiment importantes.

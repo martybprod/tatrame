@@ -1,0 +1,310 @@
+# Rapport — ciel_signe_1-astre_signe-lune_sagittaire-lune_capricorne-lune_verseau-lune_poissons.reformule.md
+Appliqués : 13 · inchangés : 0 · refusés : 3
+
+
+- **ciel_signe_1:astre_signe:lune_capricorne · Le revers** — REFUSÉ : allongé (91 → 111 mots)
+  - proposé : Quand tu dois tenir en permanence, le repos finit par te sembler coupable. Tu t'imposes une austérité que personne ne t'a demandée. Tu te prives, tu remets les choses à plus tard et tu ne demandes jamais d'aide. Tu peux finir en solo, faute d'avoir laissé une porte ouverte. Les gens sentent que tu n'attends rien d'eux et cessent de proposer leur aide. Tu y vois alors une confirmation qu'il faut compter sur toi-même. Tu te montres très exigeant envers toi. Rien ne semble jamais suffisant. Ton corps finit aussi par réclamer son dû. Il y a en toi une part qui a dû faire preuve de solidité bien avant l'âge.
+
+- **ciel_signe_1:astre_signe:lune_verseau · Le revers** — REFUSÉ : allongé (84 → 112 mots)
+  - proposé : Quand tu prends toujours tes distances, tu risques de te couper des autres et de tes propres émotions. Tu peux expliquer parfaitement ce que tu ressens sans vraiment le vivre. Les gens s'approchent, tu recules avec politesse et tu appelles ça de l'indépendance. Cette réaction est devenue automatique. Les émotions mises de côté peuvent ressortir brusquement, avec une intensité qui surprend tout le monde, toi compris. Le groupe peut aussi te servir de refuge. Tu as beaucoup de monde autour de toi, mais peu de personnes vraiment proches. Ta sensibilité a appris très tôt à observer de loin. Elle peut aussi trouver sa place dans une relation où la proximité reste confortable.
+
+- **ciel_signe_1:astre_signe:lune_poissons · Le revers** — REFUSÉ : allongé (99 → 119 mots)
+  - proposé : Quand rien ne filtre, tu absorbes les humeurs des autres et tu finis épuisé sans savoir pourquoi. Le brouillard s'installe. Tu ne sais plus ce que tu veux, ni si ta tristesse vient de toi ou de ce que tu as absorbé. L'évasion peut alors devenir une habitude quotidienne. Tu t'absentes, tu repousses les décisions et tu rêves d'une vie où tu n'aurais rien à choisir. Dire non te semble parfois violent. Tu dis oui, puis tu disparais, ce qui peut causer plus de dégâts qu'un refus clair. Tu peux aussi te fondre dans une relation jusqu'à perdre tes propres repères. Ta grande sensibilité gagne à trouver ce qu'elle laisse entrer et ce qu'elle choisit de garder à distance.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_1:astre_signe:lune_sagittaire · Résumé**
+  - avant : Un horizon bouché te pèse bien plus lourd qu'un vrai problème.
+  - après : Un horizon bouché te pèse bien plus qu'un vrai problème.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Résumé**
+  - avant : Ce qui te remet d'aplomb, c'est de l'air, du large, et l'idée qu'autre chose reste possible ailleurs.
+  - après : Ce qui te remet d'aplomb, c'est de l'air, de l'espace et la possibilité d'un ailleurs.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Au quotidien**
+  - avant : Mardi, journée pénible.
+  - après : Mardi, la journée est pénible.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Au quotidien**
+  - avant : Tu regardes des billets d'avion pendant vingt minutes sans intention d'acheter, et ça suffit à te calmer.
+  - après : Tu regardes des billets d'avion pendant vingt minutes sans avoir l'intention d'acheter, et ça suffit à te calmer.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Au quotidien**
+  - avant : Quand la discussion s'enlise dans les détails, tu regardes déjà la porte.
+  - après : Quand une discussion s'enlise dans les détails, tu regardes déjà vers la porte.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Au quotidien**
+  - avant : Tu proposes un plan énorme pour le week-end, à quelqu'un qui voulait juste un café.
+  - après : Tu proposes un plan énorme pour le week-end à quelqu'un qui voulait simplement prendre un café.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Au quotidien**
+  - avant : On te raconte un malheur et tu trouves la remarque qui fait rire, et ça aide, sauf quand ça n'aide pas du tout.
+  - après : On te raconte un malheur et tu trouves la remarque qui fait rire.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Au quotidien**
+  - avant : Et si on te dit « ce sera comme ça pour toujours », quelque chose se serre.
+  - après : Ça aide parfois, mais pas toujours.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Au quotidien**
+  - avant : Le soir, tu commences un cours en ligne sur un sujet sans rapport avec ta vie.
+  - après : Le soir, tu commences un cours en ligne sur un sujet qui n'a aucun rapport avec ta vie.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Au quotidien**
+  - avant : Et si on te dit « ce sera comme ça pour toujours », quelque chose se serre.
+  - après : Et quand on te dit « ce sera comme ça pour toujours », quelque chose se serre en toi.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Comment ça marche**
+  - avant : Tu n'as pas besoin de partir, tu as besoin de savoir que tu pourrais.
+  - après : Tu retrouves ton équilibre quand ton horizon s'élargit.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Comment ça marche**
+  - avant : Tu veux la fenêtre ouverte.
+  - après : Tu veux de l'air.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Comment ça marche**
+  - avant : Un voyage, un projet, une idée neuve, la simple certitude que rien n'est définitif, et l'humeur remonte.
+  - après : Un voyage, un projet, une idée neuve ou la simple certitude que rien n'est définitif, et ton humeur remonte.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Comment ça marche**
+  - avant : À l'inverse, une situation sans issue visible t'étouffe pour de bon, même confortable.
+  - après : À l'inverse, une situation sans issue visible t'étouffe, même si elle est confortable.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Comment ça marche**
+  - avant : Ton fond de bonne humeur tient de la lucidité, bien plus que de la naïveté.
+  - après : Ton optimisme repose sur une forme de lucidité, bien plus que sur la naïveté.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Comment ça marche**
+  - avant : Tu vois le pire, tu choisis autre chose.
+  - après : Tu vois le pire, puis tu choisis de regarder ailleurs.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Comment ça marche**
+  - avant : Ça fait de toi quelqu'un qu'on aime avoir dans les moments durs, parce que tu allèges sans mentir.
+  - après : Dans les moments difficiles, tu aides les autres à respirer parce que tu sais alléger les choses sans mentir.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Comment ça marche**
+  - avant : Ta liberté est intérieure.
+  - après : Ta liberté est d'abord intérieure.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Comment ça marche**
+  - avant : Tu n'as pas besoin de partir, tu as besoin de savoir que tu pourrais.
+  - après : Tu n'as pas besoin de partir, mais de savoir que tu pourrais le faire.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Comment ça marche**
+  - avant : On t'a peut-être trop tenu, ou pas assez tenu du tout ; dans les deux cas, l'espace est devenu ta condition.
+  - après : Tu as peut-être manqué d'espace ou connu trop de contraintes.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Comment ça marche**
+  - avant : Ta liberté est intérieure.
+  - après : Dans les deux cas, la liberté est devenue essentielle à ton équilibre.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Le revers**
+  - avant : Quand l'air manque, on fuit tout ce qui pèse, y compris ce qui aurait mérité qu'on reste.
+  - après : Quand tu manques d'air, tu peux fuir tout ce qui pèse, même les situations qui mériteraient que tu restes.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Le revers**
+  - avant : L'optimisme devient un couvercle.
+  - après : Ton optimisme peut alors servir à étouffer tes émotions.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Le revers**
+  - avant : On sourit, on relativise, on trouve la bonne raison, et l'émotion qui voulait sortir reste dessous.
+  - après : Tu souris, tu relativises, tu trouves une bonne raison, et ce que tu ressens reste enfoui.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Le revers**
+  - avant : Les grands projets servent de porte de sortie, on part en pensée dès que le réel devient étroit.
+  - après : Les grands projets deviennent des portes de sortie.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Le revers**
+  - avant : Dire vrai sans regarder qui écoute peut blesser, avec les meilleures intentions.
+  - après : Dès que la réalité se resserre, ton esprit part ailleurs.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Le revers**
+  - avant : Dire vrai sans regarder qui écoute peut blesser, avec les meilleures intentions.
+  - après : Ta franchise peut aussi blesser quand tu oublies de tenir compte de la personne qui t'écoute.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Le revers**
+  - avant : Et l'on collectionne les départs en les appelant liberté.
+  - après : Tu risques alors d'accumuler les départs en les appelant liberté.
+- **ciel_signe_1:astre_signe:lune_sagittaire · Le revers**
+  - avant : Un besoin d'espace à qui personne n'a montré qu'on peut respirer aussi en restant.
+  - après : Ton besoin d'espace peut aussi trouver sa place dans une vie où tu choisis de rester.
+- **ciel_signe_1:astre_signe:lune_capricorne · Résumé**
+  - avant : Tes émotions attendent d'avoir un motif solide avant de sortir.
+  - après : Tes émotions attendent un motif solide avant de sortir.
+- **ciel_signe_1:astre_signe:lune_capricorne · Résumé**
+  - avant : Le contrecoup arrive après, quand la porte est fermée.
+  - après : Le contrecoup arrive après, une fois la porte fermée.
+- **ciel_signe_1:astre_signe:lune_capricorne · Au quotidien**
+  - avant : Midi, une mauvaise nouvelle.
+  - après : À midi, tu reçois une mauvaise nouvelle.
+- **ciel_signe_1:astre_signe:lune_capricorne · Au quotidien**
+  - avant : Tu finis ta journée normalement, tu réponds à tout le monde, et à vingt-deux heures, en solo, ça descend d'un coup.
+  - après : Tu termines ta journée normalement, tu réponds à tout le monde et, à vingt-deux heures, en solo, tout te retombe dessus.
+- **ciel_signe_1:astre_signe:lune_capricorne · Au quotidien**
+  - avant : Quelqu'un te demande comment tu vas, tu réponds « ça va » et tu changes de sujet dans la même respiration.
+  - après : Quelqu'un te demande comment tu vas.
+- **ciel_signe_1:astre_signe:lune_capricorne · Au quotidien**
+  - avant : Quelqu'un te demande comment tu vas, tu réponds « ça va » et tu changes de sujet dans la même respiration.
+  - après : Tu réponds « ça va » et changes aussitôt de sujet.
+- **ciel_signe_1:astre_signe:lune_capricorne · Au quotidien**
+  - avant : Tu n'appelles pas à l'aide, tu attends que ça passe.
+  - après : Tu ne demandes pas d'aide.
+- **ciel_signe_1:astre_signe:lune_capricorne · Au quotidien**
+  - avant : Tu n'appelles pas à l'aide, tu attends que ça passe.
+  - après : Tu attends que ça passe.
+- **ciel_signe_1:astre_signe:lune_capricorne · Au quotidien**
+  - avant : Ton compte à jour t'apaise plus qu'un week-end.
+  - après : Voir tes comptes à jour t'apaise plus qu'un week-end de repos.
+- **ciel_signe_1:astre_signe:lune_capricorne · Au quotidien**
+  - avant : Un ami pleure et tu proposes une solution.
+  - après : Un ami pleure et tu lui proposes une solution.
+- **ciel_signe_1:astre_signe:lune_capricorne · Au quotidien**
+  - avant : C'est ta manière d'être tendre, il ne la reçoit pas comme ça.
+  - après : C'est ta façon de lui montrer ton affection, même s'il ne la reçoit pas ainsi.
+- **ciel_signe_1:astre_signe:lune_capricorne · Au quotidien**
+  - avant : Le soir, tu relis ta liste de choses faites, et c'est ça, ton apaisement.
+  - après : Le soir, tu relis ta liste de choses accomplies, et ça te rassure.
+- **ciel_signe_1:astre_signe:lune_capricorne · Au quotidien**
+  - avant : Et un compliment direct te met franchement mal à l'aise.
+  - après : Un compliment direct te met franchement mal à l'aise.
+- **ciel_signe_1:astre_signe:lune_capricorne · Comment ça marche**
+  - avant : Ton intérieur est discipliné, et rien de froid là-dedans.
+  - après : Ton monde intérieur suit une discipline ancienne, qui n'a rien de froid.
+- **ciel_signe_1:astre_signe:lune_capricorne · Comment ça marche**
+  - avant : On t'a appris que craquer pesait plus lourd qu'encaisser, alors tu as appris à encaisser, et c'est devenu ta grande force.
+  - après : Tu as appris qu'encaisser était préférable à craquer.
+- **ciel_signe_1:astre_signe:lune_capricorne · Comment ça marche**
+  - avant : Ton intérieur est discipliné, et rien de froid là-dedans.
+  - après : Cette habitude est devenue une grande force.
+- **ciel_signe_1:astre_signe:lune_capricorne · Comment ça marche**
+  - avant : Dans la crise, ton calme frappe tout le monde.
+  - après : Dans une crise, ton calme impressionne tout le monde.
+- **ciel_signe_1:astre_signe:lune_capricorne · Comment ça marche**
+  - avant : Tu fais le nécessaire, tu organises, tu portes.
+  - après : Tu fais ce qu'il faut, tu organises et tu prends les choses en charge.
+- **ciel_signe_1:astre_signe:lune_capricorne · Comment ça marche**
+  - avant : Ce qui te rassure, c'est la situation sous contrôle, réglée, fiable.
+  - après : Tu te sens en sécurité quand la situation est sous contrôle, bien réglée et fiable.
+- **ciel_signe_1:astre_signe:lune_capricorne · Comment ça marche**
+  - avant : Une promesse tenue te fait plus d'effet qu'un compliment.
+  - après : Une promesse tenue te touche plus qu'un compliment.
+- **ciel_signe_1:astre_signe:lune_capricorne · Comment ça marche**
+  - avant : Tu ressens beaucoup, en fait, mais l'accès est étroit et ça prend du temps.
+  - après : Tu ressens beaucoup, mais tu accèdes lentement à tes émotions et tu as besoin de temps pour les exprimer.
+- **ciel_signe_1:astre_signe:lune_capricorne · Comment ça marche**
+  - avant : Rien de vide là-dedans : c'est une pièce dont la clé a été rangée haut, il y a longtemps, par quelqu'un qui pensait bien faire.
+  - après : Elles occupent une pièce dont la clé a été rangée très haut, il y a longtemps, par quelqu'un qui pensait bien faire.
+- **ciel_signe_1:astre_signe:lune_verseau · Résumé**
+  - avant : Comprendre te calme plus que consoler.
+  - après : Comprendre te calme davantage que recevoir des paroles de réconfort.
+- **ciel_signe_1:astre_signe:lune_verseau · Résumé**
+  - avant : Tes émotions se regardent d'un mètre, et de là elles deviennent tenables.
+  - après : En observant tes émotions à distance, tu arrives à mieux les accueillir.
+- **ciel_signe_1:astre_signe:lune_verseau · Au quotidien**
+  - avant : Mardi, quelqu'un pleure en face de toi.
+  - après : Mardi, quelqu'un pleure devant toi.
+- **ciel_signe_1:astre_signe:lune_verseau · Au quotidien**
+  - avant : Tu poses une question logique pour aider, et ça tombe à plat.
+  - après : Tu poses une question logique pour aider, mais ta réponse tombe à plat.
+- **ciel_signe_1:astre_signe:lune_verseau · Au quotidien**
+  - avant : Quand ça va mal, tu lis trois articles sur le mécanisme exact de ce que tu vis, et étrangement ça te calme.
+  - après : Quand ça va mal, tu lis trois articles sur le mécanisme exact de ce que tu vis.
+- **ciel_signe_1:astre_signe:lune_verseau · Au quotidien**
+  - avant : En dedans, c'était plein.
+  - après : Étrangement, ça te calme.
+- **ciel_signe_1:astre_signe:lune_verseau · Au quotidien**
+  - avant : Un ami absent depuis un an revient et vous reprenez au milieu de la phrase.
+  - après : Un ami absent depuis un an revient et vous reprenez la conversation au milieu d'une phrase.
+- **ciel_signe_1:astre_signe:lune_verseau · Au quotidien**
+  - avant : Ça ne t'a pas manqué et pourtant tu l'aimes.
+  - après : Il t'a manqué à sa façon, et tu l'aimes toujours.
+- **ciel_signe_1:astre_signe:lune_verseau · Au quotidien**
+  - avant : Quelqu'un veut « parler de nous ce soir » et ton corps cherche la sortie.
+  - après : Quelqu'un veut « parler de nous ce soir » et tu cherches déjà comment sortir de la situation.
+- **ciel_signe_1:astre_signe:lune_verseau · Au quotidien**
+  - avant : Le soir, tu passes trois heures avec ton groupe, et tu rentres rechargé.
+  - après : Le soir, tu passes trois heures avec ton groupe et tu rentres avec plus d'énergie.
+- **ciel_signe_1:astre_signe:lune_verseau · Au quotidien**
+  - avant : Et quand on te reproche ta froideur, ta surprise est sincère.
+  - après : Quand on te reproche ta froideur, tu es sincèrement surpris.
+- **ciel_signe_1:astre_signe:lune_verseau · Au quotidien**
+  - avant : En dedans, c'était plein.
+  - après : En dedans, tes émotions étaient bien présentes.
+- **ciel_signe_1:astre_signe:lune_verseau · Comment ça marche**
+  - avant : Ton apaisement passe par la distance.
+  - après : Tu retrouves ton calme en prenant de la distance.
+- **ciel_signe_1:astre_signe:lune_verseau · Comment ça marche**
+  - avant : Tu ressens, puis tu montes d'un étage pour observer, et de là ça devient supportable.
+  - après : Tu ressens une émotion, puis tu prends du recul pour l'observer.
+- **ciel_signe_1:astre_signe:lune_verseau · Comment ça marche**
+  - avant : On t'a fait comprendre que le proche était étouffant ou imprévisible.
+  - après : Ça la rend plus facile à vivre.
+- **ciel_signe_1:astre_signe:lune_verseau · Comment ça marche**
+  - avant : Comprendre pourquoi tu réagis ainsi t'apaise réellement, là où d'autres attendent un câlin.
+  - après : Comprendre pourquoi tu réagis ainsi t'apaise vraiment.
+- **ciel_signe_1:astre_signe:lune_verseau · Comment ça marche**
+  - avant : Tu ressens, puis tu montes d'un étage pour observer, et de là ça devient supportable.
+  - après : D'autres ont besoin d'un câlin, tandis que toi, tu cherches d'abord à comprendre.
+- **ciel_signe_1:astre_signe:lune_verseau · Comment ça marche**
+  - avant : Tu as un besoin d'air non négociable.
+  - après : Tu as besoin d'air et de liberté.
+- **ciel_signe_1:astre_signe:lune_verseau · Comment ça marche**
+  - avant : Qu'on te laisse de l'air, qu'on te réclame peu.
+  - après : Tu veux qu'on respecte ton espace et qu'on te demande peu.
+- **ciel_signe_1:astre_signe:lune_verseau · Comment ça marche**
+  - avant : Quand une émotion déborde en face, tu recules d'un pas, presque physiquement, et on le lit comme du froid.
+  - après : Quand une émotion déborde chez quelqu'un, tu recules presque physiquement.
+- **ciel_signe_1:astre_signe:lune_verseau · Comment ça marche**
+  - avant : La bonne distance est devenue ta forme de sécurité.
+  - après : Les autres peuvent interpréter cette réaction comme de la froideur.
+- **ciel_signe_1:astre_signe:lune_verseau · Comment ça marche**
+  - avant : C'est ta manière de ne pas être noyé.
+  - après : C'est ta façon de garder tes repères.
+- **ciel_signe_1:astre_signe:lune_verseau · Comment ça marche**
+  - avant : Le collectif, en revanche, te convient.
+  - après : Les groupes te conviennent mieux.
+- **ciel_signe_1:astre_signe:lune_verseau · Comment ça marche**
+  - avant : Un groupe, une bande, une cause partagée.
+  - après : Une bande, un collectif ou une cause partagée te font du bien.
+- **ciel_signe_1:astre_signe:lune_verseau · Comment ça marche**
+  - avant : On t'a fait comprendre que le proche était étouffant ou imprévisible.
+  - après : Tu as compris que la proximité pouvait devenir étouffante ou imprévisible.
+- **ciel_signe_1:astre_signe:lune_verseau · Comment ça marche**
+  - avant : La bonne distance est devenue ta forme de sécurité.
+  - après : Depuis, garder une certaine distance te rassure.
+- **ciel_signe_1:astre_signe:lune_poissons · Résumé**
+  - avant : Souvent, ce que tu ressens à dix-huit heures ne t'appartenait même pas au départ.
+  - après : Ce que tu ressens à dix-huit heures vient parfois de l'humeur des autres.
+- **ciel_signe_1:astre_signe:lune_poissons · Au quotidien**
+  - avant : Mardi, tu entres dans un bureau et tu sais qu'il s'y est passé quelque chose.
+  - après : Mardi, tu entres dans un bureau et tu sens qu'il s'y est passé quelque chose.
+- **ciel_signe_1:astre_signe:lune_poissons · Au quotidien**
+  - avant : Ton collègue va mal, et à quinze heures une vague tristesse te gagne sans raison.
+  - après : Ton collègue va mal et, à quinze heures, une vague de tristesse te gagne sans raison apparente.
+- **ciel_signe_1:astre_signe:lune_poissons · Au quotidien**
+  - avant : Tes écouteurs remettent ton morceau, et ça te remet à peu près d'aplomb.
+  - après : Tu remets ton morceau préféré dans tes écouteurs, et ça te remet à peu près d'aplomb.
+- **ciel_signe_1:astre_signe:lune_poissons · Au quotidien**
+  - avant : Un inconnu te raconte sa vie à la caisse ; tu y penses encore le soir.
+  - après : Un inconnu te raconte sa vie à la caisse.
+- **ciel_signe_1:astre_signe:lune_poissons · Au quotidien**
+  - avant : Un inconnu te raconte sa vie à la caisse ; tu y penses encore le soir.
+  - après : Tu y penses encore le soir.
+- **ciel_signe_1:astre_signe:lune_poissons · Au quotidien**
+  - avant : Une demi-heure à regarder par la fenêtre, et ça te fait un bien réel.
+  - après : Une demi-heure à regarder par la fenêtre te fait vraiment du bien.
+- **ciel_signe_1:astre_signe:lune_poissons · Au quotidien**
+  - avant : On te demande un oui ferme et tu réponds oui alors que c'était non, puis trois jours à chercher comment défaire ça.
+  - après : On te demande un oui ferme et tu réponds oui alors que tu voulais dire non.
+- **ciel_signe_1:astre_signe:lune_poissons · Au quotidien**
+  - avant : On te demande un oui ferme et tu réponds oui alors que c'était non, puis trois jours à chercher comment défaire ça.
+  - après : Tu passes ensuite trois jours à chercher comment revenir sur ta réponse.
+- **ciel_signe_1:astre_signe:lune_poissons · Au quotidien**
+  - avant : Le soir, une scène minuscule d'un film te met en larmes, à la surprise de tout le monde autour.
+  - après : Le soir, une scène toute simple d'un film te met en larmes, à la surprise de ton entourage.
+- **ciel_signe_1:astre_signe:lune_poissons · Comment ça marche**
+  - avant : Ta frontière intérieure est perméable, et ça marche dans les deux sens.
+  - après : Tes frontières intérieures sont perméables, dans les deux sens.
+- **ciel_signe_1:astre_signe:lune_poissons · Comment ça marche**
+  - avant : Tu perçois ce que les autres taisent, et tu prends aussi ce qui traîne.
+  - après : Tu perçois ce que les autres taisent et tu absorbes aussi les émotions qui circulent autour de toi.
+- **ciel_signe_1:astre_signe:lune_poissons · Comment ça marche**
+  - avant : Ça arrive sans effort et sans choix, comme un courant d'air.
+  - après : Ça arrive sans effort et sans que tu le choisisses, comme un courant d'air.
+- **ciel_signe_1:astre_signe:lune_poissons · Comment ça marche**
+  - avant : Tu as besoin de temps sans utilité, sans rien de paresseux là-dedans.
+  - après : Tu retrouves ton calme avec des activités qui laissent l'esprit libre.
+- **ciel_signe_1:astre_signe:lune_poissons · Comment ça marche**
+  - avant : La musique, l'eau, le sommeil, une longue rêverie, un film, la mer.
+  - après : La musique, l'eau, le sommeil, une longue rêverie, un film ou la mer.
+- **ciel_signe_1:astre_signe:lune_poissons · Comment ça marche**
+  - avant : Tu as besoin de temps sans utilité, sans rien de paresseux là-dedans.
+  - après : Tu as besoin de temps sans objectif précis.
+- **ciel_signe_1:astre_signe:lune_poissons · Comment ça marche**
+  - avant : C'est ainsi que tu te vides de ce qui n'est pas à toi.
+  - après : Ces moments t'aident à laisser partir les émotions qui viennent des autres.
+- **ciel_signe_1:astre_signe:lune_poissons · Comment ça marche**
+  - avant : Tu consoles très bien, sans conseil, juste en étant là.
+  - après : Tu sais consoler sans donner de conseils, simplement en étant présent.
+- **ciel_signe_1:astre_signe:lune_poissons · Comment ça marche**
+  - avant : Les gens s'ouvrent près de toi sans savoir pourquoi.
+  - après : Les gens se confient à toi sans trop savoir pourquoi.
+- **ciel_signe_1:astre_signe:lune_poissons · Comment ça marche**
+  - avant : Et l'on a souvent pris ta douceur pour une pièce manquante.
+  - après : On a parfois pris ta douceur pour un manque de force.
+- **ciel_signe_1:astre_signe:lune_poissons · Comment ça marche**
+  - avant : Ce qui t'apaise, c'est ce qui n'a pas de contour dur.
+  - après : Pourtant, elle fait pleinement partie de toi.

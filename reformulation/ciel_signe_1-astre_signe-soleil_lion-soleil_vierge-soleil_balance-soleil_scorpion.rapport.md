@@ -1,0 +1,274 @@
+# Rapport — ciel_signe_1-astre_signe-soleil_lion-soleil_vierge-soleil_balance-soleil_scorpion.reformule.md
+Appliqués : 12 · inchangés : 0 · refusés : 4
+
+
+- **ciel_signe_1:astre_signe:soleil_lion · Résumé** — REFUSÉ : allongé (22 → 30 mots)
+  - proposé : Tu as besoin de chaleur pour te sentir bien. Un regard, un rire, quelqu'un qui remarque ce que tu fais. Sans ça, même une réussite perd vite de son éclat.
+
+- **ciel_signe_1:astre_signe:soleil_vierge · Résumé** — REFUSÉ : allongé (25 → 32 mots)
+  - proposé : Tu t'affirmes en rendant les choses meilleures. Tu aimes que tout soit utile, précis et à sa place. Le tapage, très peu pour toi. Tu veux surtout que les choses fonctionnent vraiment.
+
+- **ciel_signe_1:astre_signe:soleil_scorpion · Au quotidien** — REFUSÉ : tournure négative ajoutée
+  - proposé : Mardi, quelqu'un dit « tout va bien » et tu sens aussitôt que ce n'est pas vrai, sans savoir comment tu le sais. Tu passes deux heures à lire sur un sujet sombre que personne n'aborde au dîner. Une conversation de couloir sur la météo te vide plus qu'une réunion difficile. Tu remarques qui regarde qui. Quand on te pose une question personnelle trop tôt, tu réponds à côté sans même y penser, et l'autre ne s'aperçoit de rien. Tu gardes un secret pendant dix ans sans effort. Le soir, tu regardes un documentaire sur une affaire non résolue. Après une trahison, tu gardes un ton poli, impeccable. Mais quelque chose s'est fermé définitivement, sans que tu aies besoin de l'annoncer.
+
+- **ciel_signe_1:astre_signe:soleil_scorpion · Le revers** — REFUSÉ : allongé (97 → 123 mots)
+  - proposé : Quand tu manques de situations assez riches pour accueillir ton intensité, elle peut se retourner contre toi. Ton radar devient méfiance. Tu cherches des motifs cachés là où il n'y en a pas, tu mets les gens à l'épreuve sans le leur dire, tu gardes en réserve ce que tu sais. Ta recherche de profondeur se transforme alors en rumination. Une phrase entendue mardi tourne encore dans ta tête le dimanche. Tu coupes les ponts plutôt que d'expliquer, parce qu'expliquer suppose de montrer que tu as été touché. Et ta peur prend parfois la forme d'un besoin de tout surveiller. Ta capacité à regarder ce que les autres évitent mérite de trouver des relations où tu peux aussi déposer ce que tu portes.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_1:astre_signe:soleil_lion · Au quotidien**
+  - avant : Tu n'as rien demandé, ça s'est fait.
+  - après : Tu n'as rien demandé, ça s'est fait naturellement.
+- **ciel_signe_1:astre_signe:soleil_lion · Au quotidien**
+  - avant : Tu ne dis rien, et l'après-midi a un goût plat.
+  - après : Tu ne dis rien, mais l'après-midi te semble fade.
+- **ciel_signe_1:astre_signe:soleil_lion · Au quotidien**
+  - avant : Le soir, tu rejoues la remarque sèche du matin, quatre fois, en cherchant ce qu'elle voulait dire.
+  - après : Le soir, tu repenses quatre fois à la remarque sèche du matin, en cherchant ce qu'elle voulait dire.
+- **ciel_signe_1:astre_signe:soleil_lion · Au quotidien**
+  - avant : Et quand quelqu'un rit de bon cœur à ta blague, ta journée remonte.
+  - après : Et quand quelqu'un rit de bon cœur à ta blague, ta journée reprend des couleurs.
+- **ciel_signe_1:astre_signe:soleil_lion · Comment ça marche**
+  - avant : Quelque chose en toi cherche à se donner en entier.
+  - après : Quelque chose en toi cherche à se donner en entier, bien plus qu'à impressionner.
+- **ciel_signe_1:astre_signe:soleil_lion · Comment ça marche**
+  - avant : Quand tu fais une chose, tu la fais avec ton nom dessus, ta manière, ton excès, et l'idée de la faire à moitié te semble absurde.
+  - après : Quand tu fais une chose, tu y mets ta signature, ta manière et ton enthousiasme.
+- **ciel_signe_1:astre_signe:soleil_lion · Comment ça marche**
+  - avant : Quand tu fais une chose, tu la fais avec ton nom dessus, ta manière, ton excès, et l'idée de la faire à moitié te semble absurde.
+  - après : L'idée de la faire à moitié te semble absurde.
+- **ciel_signe_1:astre_signe:soleil_lion · Comment ça marche**
+  - avant : Tu as besoin que ce que tu donnes arrive quelque part.
+  - après : Tu as besoin que ce que tu donnes soit reçu.
+- **ciel_signe_1:astre_signe:soleil_lion · Comment ça marche**
+  - avant : Un cadeau que personne n'ouvre ne sert à rien.
+  - après : Un cadeau que personne n'ouvre perd son sens.
+- **ciel_signe_1:astre_signe:soleil_lion · Comment ça marche**
+  - avant : La générosité vient dans le même mouvement.
+  - après : Ta générosité suit le même mouvement.
+- **ciel_signe_1:astre_signe:soleil_lion · Comment ça marche**
+  - avant : Tu donnes de l'espace, du crédit, de l'enthousiasme, sans compter.
+  - après : Tu donnes de l'espace, du crédit et de l'enthousiasme, sans compter.
+- **ciel_signe_1:astre_signe:soleil_lion · Comment ça marche**
+  - avant : Et tu tiens à une droiture qui te coûte.
+  - après : Tu tiens aussi à agir avec droiture, même quand ça te coûte.
+- **ciel_signe_1:astre_signe:soleil_lion · Comment ça marche**
+  - avant : Les combines en douce te dégoûtent, tu préfères perdre en plein jour.
+  - après : Les combines en douce te dégoûtent.
+- **ciel_signe_1:astre_signe:soleil_lion · Comment ça marche**
+  - avant : Les combines en douce te dégoûtent, tu préfères perdre en plein jour.
+  - après : Tu préfères perdre au grand jour.
+- **ciel_signe_1:astre_signe:soleil_lion · Comment ça marche**
+  - avant : On a souvent aimé ce que tu rayonnais.
+  - après : On a souvent aimé ton rayonnement.
+- **ciel_signe_1:astre_signe:soleil_lion · Comment ça marche**
+  - avant : Tu as besoin que ce que tu donnes arrive quelque part.
+  - après : Tu as appris à faire briller ce que tu portes en toi.
+- **ciel_signe_1:astre_signe:soleil_lion · Comment ça marche**
+  - avant : C'est plus fragile qu'il n'y paraît.
+  - après : Cette force est plus fragile qu'il n'y paraît.
+- **ciel_signe_1:astre_signe:soleil_lion · Le revers**
+  - avant : C'est un feu qui cherche une cheminée.
+  - après : Quand cette chaleur manque de public, tu cherches à attirer l'attention.
+- **ciel_signe_1:astre_signe:soleil_lion · Le revers**
+  - avant : On force le trait, on prend toute la place, on parle trop fort, et on rate les visages qui se ferment.
+  - après : Tu forces le trait, prends toute la place, parles trop fort et rates les visages qui se ferment.
+- **ciel_signe_1:astre_signe:soleil_lion · Le revers**
+  - avant : Vouloir être reconnu peut devenir un péage.
+  - après : Le besoin de reconnaissance peut devenir une condition à tout.
+- **ciel_signe_1:astre_signe:soleil_lion · Le revers**
+  - avant : Plus rien ne se fait sans compter ce que ça rapporte en estime.
+  - après : Tu finis par mesurer chaque geste à l'estime qu'il peut t'apporter.
+- **ciel_signe_1:astre_signe:soleil_lion · Le revers**
+  - avant : Une remarque anodine passe pour un affront, et l'orgueil se dresse là où il n'y avait rien à défendre.
+  - après : Une remarque anodine ressemble alors à un affront, et l'orgueil se dresse là où il n'y avait rien à défendre.
+- **ciel_signe_1:astre_signe:soleil_lion · Le revers**
+  - avant : Ou alors tout s'inverse.
+  - après : Parfois, c'est l'inverse.
+- **ciel_signe_1:astre_signe:soleil_lion · Le revers**
+  - avant : On s'éteint, on se retire, on n'ose plus rien montrer.
+  - après : Tu t'éteins, tu te retires et tu n'oses plus rien montrer.
+- **ciel_signe_1:astre_signe:soleil_lion · Le revers**
+  - avant : C'est un feu qui cherche une cheminée.
+  - après : Cette sensibilité a besoin d'un espace où ta chaleur peut circuler librement.
+- **ciel_signe_1:astre_signe:soleil_vierge · Au quotidien**
+  - avant : Mardi, tu repères la faute de frappe sur l'affiche du couloir, et tu la revois à chaque passage.
+  - après : Mardi, tu repères la faute de frappe sur l'affiche du couloir, et tu la remarques à chaque passage.
+- **ciel_signe_1:astre_signe:soleil_vierge · Au quotidien**
+  - avant : Le document que tu envoies est relu, aligné, bien nommé, et tu trouves quand même une virgule après l'envoi.
+  - après : Le document que tu envoies est relu, bien présenté et bien nommé.
+- **ciel_signe_1:astre_signe:soleil_vierge · Au quotidien**
+  - avant : Le document que tu envoies est relu, aligné, bien nommé, et tu trouves quand même une virgule après l'envoi.
+  - après : Pourtant, tu repères encore une virgule à corriger après l'envoi.
+- **ciel_signe_1:astre_signe:soleil_vierge · Au quotidien**
+  - avant : À l'épicerie, tu lis la liste d'ingrédients jusqu'au bout.
+  - après : À l'épicerie, tu lis la liste des ingrédients jusqu'au bout.
+- **ciel_signe_1:astre_signe:soleil_vierge · Au quotidien**
+  - avant : Quelqu'un dit « c'est bon comme ça » et tu sens un petit crissement en dedans.
+  - après : Quelqu'un dit « c'est bon comme ça » et tu ressens un petit malaise.
+- **ciel_signe_1:astre_signe:soleil_vierge · Au quotidien**
+  - avant : Tu ranges le tiroir des câbles un dimanche, et la joie est là.
+  - après : Tu ranges le tiroir des câbles un dimanche, et ça te fait du bien.
+- **ciel_signe_1:astre_signe:soleil_vierge · Comment ça marche**
+  - avant : La chose est juste, ou elle ne l'est pas.
+  - après : Pour toi, une chose est juste ou elle ne l'est pas.
+- **ciel_signe_1:astre_signe:soleil_vierge · Comment ça marche**
+  - avant : Ton œil voit d'abord ce qui cloche, par réflexe.
+  - après : Ton œil repère spontanément ce qui cloche.
+- **ciel_signe_1:astre_signe:soleil_vierge · Comment ça marche**
+  - avant : Le détail de travers saute au visage.
+  - après : Le détail de travers te saute aux yeux.
+- **ciel_signe_1:astre_signe:soleil_vierge · Comment ça marche**
+  - avant : Ça fait de toi quelqu'un sur qui on compte.
+  - après : Ça fait de toi une personne sur qui on peut compter.
+- **ciel_signe_1:astre_signe:soleil_vierge · Comment ça marche**
+  - avant : On remarque ce qui casse, donc ton travail se voit surtout quand il manque.
+  - après : Comme tu remarques ce qui ne fonctionne pas, ton travail se voit surtout quand il manque.
+- **ciel_signe_1:astre_signe:soleil_vierge · Comment ça marche**
+  - avant : Tu n'as pas besoin de gloire, tu as besoin que ce soit propre.
+  - après : Tu n'as pas besoin de gloire.
+- **ciel_signe_1:astre_signe:soleil_vierge · Comment ça marche**
+  - avant : Tu te construis par le travail bien fait.
+  - après : Tu veux que les choses soient bien faites.
+- **ciel_signe_1:astre_signe:soleil_vierge · Comment ça marche**
+  - avant : Servir ne t'humilie pas ; l'inutile, oui.
+  - après : Rendre service te fait du bien, perdre ton temps avec l'inutile, beaucoup moins.
+- **ciel_signe_1:astre_signe:soleil_vierge · Comment ça marche**
+  - avant : La chose est juste, ou elle ne l'est pas.
+  - après : Ta modestie est sincère, mais elle peut jouer contre toi.
+- **ciel_signe_1:astre_signe:soleil_vierge · Comment ça marche**
+  - avant : On t'a appris tôt que la valeur se mérite par la qualité, jamais par la place.
+  - après : Tu as appris tôt que ta valeur dépendait de la qualité de ton travail, bien plus que de la place que tu occupes.
+- **ciel_signe_1:astre_signe:soleil_vierge · Comment ça marche**
+  - avant : Tu appliques encore.
+  - après : Tu fonctionnes encore ainsi.
+- **ciel_signe_1:astre_signe:soleil_vierge · Le revers**
+  - avant : Sans vrai chantier, la précision se retourne vers l'intérieur.
+  - après : Quand tu n'as pas de vrai chantier où mettre ton énergie, ta précision se retourne contre toi.
+- **ciel_signe_1:astre_signe:soleil_vierge · Le revers**
+  - avant : Toujours une préparation à refaire, un rangement à reprendre, une liste qui s'allonge plus vite qu'elle ne se coche.
+  - après : Il y a toujours une préparation à refaire, un rangement à reprendre, une liste qui s'allonge plus vite qu'elle ne se coche.
+- **ciel_signe_1:astre_signe:soleil_vierge · Le revers**
+  - avant : Le regard qui repère les défauts passe aux tiens en priorité, puis aux autres, et ça sort en petites remarques qui blessent plus que prévu.
+  - après : Ton regard repère d'abord tes défauts, puis ceux des autres.
+- **ciel_signe_1:astre_signe:soleil_vierge · Le revers**
+  - avant : Le regard qui repère les défauts passe aux tiens en priorité, puis aux autres, et ça sort en petites remarques qui blessent plus que prévu.
+  - après : Ça ressort parfois en petites remarques qui blessent plus que prévu.
+- **ciel_signe_1:astre_signe:soleil_vierge · Le revers**
+  - avant : Le ventre, le sommeil, la nuque.
+  - après : Cette tension peut aussi se faire sentir dans ton corps, dans le ventre, le sommeil ou la nuque.
+- **ciel_signe_1:astre_signe:soleil_vierge · Le revers**
+  - avant : Et perfectionner devient une façon de ne jamais rendre, donc de ne jamais être jugé.
+  - après : Perfectionner devient parfois une façon de ne jamais remettre ton travail, donc de ne jamais être jugé.
+- **ciel_signe_1:astre_signe:soleil_vierge · Le revers**
+  - avant : Une exigence à qui l'on n'a jamais dit où s'arrêter.
+  - après : Ton exigence a besoin de trouver sa juste limite.
+- **ciel_signe_1:astre_signe:soleil_balance · Résumé**
+  - avant : Rien ne va tant que le déséquilibre reste dans la pièce.
+  - après : Tu ressens vite les déséquilibres autour de toi.
+- **ciel_signe_1:astre_signe:soleil_balance · Résumé**
+  - avant : Ce qu'il renvoie, ce qui se joue entre vous, ce qui tient droit.
+  - après : Tu te construis dans la relation, à travers l'autre, ce qu'il te renvoie et ce qui se passe entre vous.
+- **ciel_signe_1:astre_signe:soleil_balance · Au quotidien**
+  - avant : L'ambiance retombe, et personne ne te remercie parce que personne n'a vu.
+  - après : L'ambiance retombe, et personne ne te remercie parce que personne n'a remarqué ton intervention.
+- **ciel_signe_1:astre_signe:soleil_balance · Au quotidien**
+  - avant : Tu mets huit minutes à choisir entre deux plats, puis tu demandes ce que prend l'autre.
+  - après : Tu mets huit minutes à choisir entre deux plats, puis tu demandes ce que l'autre prend.
+- **ciel_signe_1:astre_signe:soleil_balance · Au quotidien**
+  - avant : Au moment de dire non, ta voix monte d'un demi-ton et le non devient un peut-être.
+  - après : Au moment de dire non, ta voix monte d'un demi-ton et ton refus devient un peut-être.
+- **ciel_signe_1:astre_signe:soleil_balance · Au quotidien**
+  - avant : Une engueulade dans la rue te reste dans le corps une heure.
+  - après : Une engueulade dans la rue te reste dans le corps pendant une heure.
+- **ciel_signe_1:astre_signe:soleil_balance · Comment ça marche**
+  - avant : Tu te construis dans la relation : c'est ta façon de penser.
+  - après : Tu te construis dans la relation.
+- **ciel_signe_1:astre_signe:soleil_balance · Comment ça marche**
+  - avant : Tu te construis dans la relation : c'est ta façon de penser.
+  - après : C'est aussi ta façon de penser.
+- **ciel_signe_1:astre_signe:soleil_balance · Comment ça marche**
+  - avant : Une idée seule te paraît incomplète tant qu'elle n'a pas rencontré une objection.
+  - après : Une idée te semble incomplète tant qu'elle n'a pas rencontré un autre point de vue.
+- **ciel_signe_1:astre_signe:soleil_balance · Comment ça marche**
+  - avant : Tu vois les deux côtés, réellement.
+  - après : Tu vois réellement les deux côtés d'une situation.
+- **ciel_signe_1:astre_signe:soleil_balance · Comment ça marche**
+  - avant : Ça fait ta valeur dans les moments de bagarre, et ta lenteur dans les moments de choix.
+  - après : Cette capacité fait ta force dans les conflits, mais elle ralentit tes choix.
+- **ciel_signe_1:astre_signe:soleil_balance · Comment ça marche**
+  - avant : Il y a aussi une affaire de forme.
+  - après : Tu accordes aussi beaucoup d'importance à la forme.
+- **ciel_signe_1:astre_signe:soleil_balance · Comment ça marche**
+  - avant : Une phrase brutale te heurte comme une fausse note, un lieu laid te fatigue vraiment.
+  - après : Une phrase brutale te heurte comme une fausse note, et un lieu laid te fatigue vraiment.
+- **ciel_signe_1:astre_signe:soleil_balance · Comment ça marche**
+  - avant : L'harmonie est un besoin d'air.
+  - après : L'harmonie est pour toi un besoin essentiel.
+- **ciel_signe_1:astre_signe:soleil_balance · Comment ça marche**
+  - avant : On t'a appris que la violence blessait, et tu as développé une compétence rare.
+  - après : Tu as compris tôt que la violence blessait, et tu as développé une capacité rare à apaiser les tensions.
+- **ciel_signe_1:astre_signe:soleil_balance · Comment ça marche**
+  - avant : Tu gardes la pièce vivable.
+  - après : Tu contribues à garder les relations vivables.
+- **ciel_signe_1:astre_signe:soleil_balance · Comment ça marche**
+  - avant : Personne n'a mesuré ce que ça demande.
+  - après : Personne ne mesure toujours ce que ça te demande.
+- **ciel_signe_1:astre_signe:soleil_balance · Le revers**
+  - avant : Quand garder la paix devient la seule règle, la tienne disparaît.
+  - après : Quand préserver la paix devient ta seule règle, tes propres besoins passent au second plan.
+- **ciel_signe_1:astre_signe:soleil_balance · Le revers**
+  - avant : On dit oui, on arrondit, on avale, et ça s'entasse jusqu'à un éclat sans lien avec la goutte du jour.
+  - après : Tu dis oui, tu arrondis les angles, tu encaisses, et tout s'accumule jusqu'à une explosion qui semble disproportionnée.
+- **ciel_signe_1:astre_signe:soleil_balance · Le revers**
+  - avant : Voir les deux côtés peut se figer en incapacité de trancher.
+  - après : Voir les deux côtés peut aussi t'empêcher de trancher.
+- **ciel_signe_1:astre_signe:soleil_balance · Le revers**
+  - avant : On attend que la situation choisisse à notre place, puis on lui en veut.
+  - après : Tu attends que la situation choisisse à ta place, puis tu lui en veux.
+- **ciel_signe_1:astre_signe:soleil_balance · Le revers**
+  - avant : Le charme sert parfois d'anesthésiant.
+  - après : Le charme et les paroles agréables servent parfois à éviter les sujets difficiles.
+- **ciel_signe_1:astre_signe:soleil_balance · Le revers**
+  - avant : Tout est agréable, rien n'est dit.
+  - après : Tout semble harmonieux, mais rien n'est dit.
+- **ciel_signe_1:astre_signe:soleil_balance · Le revers**
+  - avant : Et l'on finit par vivre dans le désir des autres sans plus savoir où était le sien.
+  - après : Tu finis par vivre selon les désirs des autres sans savoir où sont passés les tiens.
+- **ciel_signe_1:astre_signe:soleil_balance · Le revers**
+  - avant : Un sens de la justesse à qui l'on n'a jamais appris que soi-même compte dans la balance.
+  - après : Ton sens de la justesse gagne à faire une place aussi à tes propres besoins.
+- **ciel_signe_1:astre_signe:soleil_scorpion · Résumé**
+  - avant : Ce qui te fait exister, c'est ce qu'on ne dit pas.
+  - après : Ce qui te fait vibrer, c'est ce qui se cache sous les apparences.
+- **ciel_signe_1:astre_signe:soleil_scorpion · Résumé**
+  - avant : Le dessous d'une histoire, le vrai motif, ce que ça remue pour de bon.
+  - après : Le fond d'une histoire, les vrais motifs, ce qu'elle remue pour de bon.
+- **ciel_signe_1:astre_signe:soleil_scorpion · Comment ça marche**
+  - avant : Le tiède, chez toi, c'est du vide.
+  - après : Le tiède te laisse un sentiment de vide.
+- **ciel_signe_1:astre_signe:soleil_scorpion · Comment ça marche**
+  - avant : Ce fond-là cherche la vérité d'une situation, et il la cherche là où elle est cachée, dans ce que les gens évitent.
+  - après : Tu cherches à comprendre la vérité d'une situation, surtout là où elle se cache, dans ce que les gens évitent.
+- **ciel_signe_1:astre_signe:soleil_scorpion · Comment ça marche**
+  - avant : Tu sens le mensonge poli, le non-dit dans une famille, la peur derrière une agressivité.
+  - après : Tu sens le mensonge poli, les non-dits dans une famille, la peur derrière une agressivité.
+- **ciel_signe_1:astre_signe:soleil_scorpion · Comment ça marche**
+  - avant : Ça arrive sans que tu le cherches.
+  - après : Tu perçois tout ça sans même le chercher.
+- **ciel_signe_1:astre_signe:soleil_scorpion · Comment ça marche**
+  - avant : Tu te construis aussi par ce que tu traverses.
+  - après : Tu te construis aussi à travers ce que tu traverses.
+- **ciel_signe_1:astre_signe:soleil_scorpion · Comment ça marche**
+  - avant : Les périodes qui cassent quelque chose ne te détruisent pas, elles te refont, et tu en ressors avec une solidité que les autres ne comprennent pas.
+  - après : Les périodes qui bouleversent ta vie te transforment, et tu en ressors avec une solidité que les autres comprennent mal.
+- **ciel_signe_1:astre_signe:soleil_scorpion · Comment ça marche**
+  - avant : Ta confiance se donne rarement, mais alors entièrement, et une seule fois.
+  - après : Tu accordes rarement ta confiance, mais quand tu le fais, tu t'engages entièrement.
+- **ciel_signe_1:astre_signe:soleil_scorpion · Comment ça marche**
+  - avant : On t'a appris jeune que tout n'était pas dit à voix haute.
+  - après : Tu as compris jeune que tout ne se disait pas à voix haute.
+- **ciel_signe_1:astre_signe:soleil_scorpion · Comment ça marche**
+  - avant : Tu as développé l'oreille pour le reste.
+  - après : Tu as développé une oreille attentive à tout le reste.

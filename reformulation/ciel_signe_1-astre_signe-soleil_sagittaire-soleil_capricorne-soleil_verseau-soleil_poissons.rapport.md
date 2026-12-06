@@ -1,0 +1,283 @@
+# Rapport — ciel_signe_1-astre_signe-soleil_sagittaire-soleil_capricorne-soleil_verseau-soleil_poissons.reformule.md
+Appliqués : 14 · inchangés : 0 · refusés : 2
+
+
+- **ciel_signe_1:astre_signe:soleil_capricorne · Comment ça marche** — REFUSÉ : formule toute faite ajoutée : il y a une chose que
+  - proposé : Tu te bâtis dans la durée, avec une patience qui vient du réalisme plus que de la sagesse. Tu sais ce que les choses demandent réellement, et tu fournis les efforts nécessaires. Là où d'autres espèrent, tu calcules. Ce sérieux t'accompagne depuis longtemps. Beaucoup de personnes qui ont grandi dans un contexte comme le tien ont dû devenir adultes tôt. Cette habitude est restée. Tu es plus à l'aise avec les responsabilités qu'avec la légèreté, et les gens te confient des choses lourdes sans même te prévenir. Tu as aussi un grand sens de la parole donnée. Tu tiens tes engagements même quand ça ne t'arrange plus, et ça te surprend de voir à quel point c'est rare. Ton ambition n'est pas de briller, mais de bâtir quelque chose de solide. Et il y a une chose que peu de gens remarquent : ton humour est excellent, sec, et il surgit exactement quand on ne l'attend pas.
+
+- **ciel_signe_1:astre_signe:soleil_verseau · Le revers** — REFUSÉ : allongé (89 → 117 mots)
+  - proposé : Quand tu ne trouves pas de communauté où ta différence a sa place, tu peux finir par prendre tes distances avec tout le monde. Ton originalité devient alors un réflexe. Refuser ce que les autres font simplement parce qu'ils le font, c'est encore leur laisser décider pour toi. Tes idées peuvent prendre toute la place, au point de réduire les gens à des opinions à analyser. Tu te tiens à l'écart, avec politesse, et tu appelles ça de l'indépendance. Tu peux aussi devenir rigide sur tes convictions, précisément là où tu tiens le plus à ta liberté. Ton besoin d'indépendance gagne à s'appuyer sur des liens où tu peux rester toi-même sans avoir à garder tes distances.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Résumé**
+  - avant : Il te faut du sens, de l'ailleurs, une raison plus grande que la semaine en cours.
+  - après : Tu as besoin de sens, de découvertes et d'une raison plus grande que la semaine en cours.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Résumé**
+  - avant : Sinon tout devient corvée.
+  - après : Sinon, tout devient une corvée.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Au quotidien**
+  - avant : Mardi, quelqu'un déforme un sujet qui compte et tu réponds franchement, à voix haute.
+  - après : Mardi, quelqu'un déforme un sujet qui compte pour toi et tu réponds franchement, à voix haute.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Au quotidien**
+  - avant : Tu vois trois secondes trop tard que c'était trop direct.
+  - après : Trois secondes plus tard, tu réalises que tu as été trop direct.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Au quotidien**
+  - avant : Tu t'inscris à un cours du soir sur un sujet sans lien avec ta vie.
+  - après : Tu t'inscris à un cours du soir sur un sujet qui n'a aucun lien avec ta vie.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Au quotidien**
+  - avant : Une réunion qui tourne aux détails procéduriers donne envie de sortir par la fenêtre.
+  - après : Une réunion qui s'enlise dans les détails de procédure te donne envie de sortir par la fenêtre.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Au quotidien**
+  - avant : Le soir, tu expliques à quelqu'un pourquoi tout ça a un sens plus large, et il te trouve fatigant, ou contagieux.
+  - après : Le soir, tu expliques à quelqu'un pourquoi tout ça a un sens plus large.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Au quotidien**
+  - avant : Le soir, tu expliques à quelqu'un pourquoi tout ça a un sens plus large, et il te trouve fatigant, ou contagieux.
+  - après : La personne te trouve fatigant ou contagieux.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Au quotidien**
+  - avant : Tu promets un coup de main pour samedi, chaleureusement, sans regarder ton agenda.
+  - après : Tu promets chaleureusement un coup de main pour samedi, sans même regarder ton agenda.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Comment ça marche**
+  - avant : Cet élan, loin d'une fuite, est ton carburant.
+  - après : Cet élan est ton carburant.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Comment ça marche**
+  - avant : Un travail, une histoire, une ville sans perspective te fait dépérir pour de bon, physiquement.
+  - après : Un travail, une histoire ou une ville sans perspective finit par t'épuiser, jusque dans ton corps.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Comment ça marche**
+  - avant : Tu as besoin de croire à ce que tu fais, et cette croyance te met debout le matin.
+  - après : Tu as besoin de croire à ce que tu fais, et cette conviction te donne envie de te lever le matin.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Comment ça marche**
+  - avant : Ta franchise vient de là aussi.
+  - après : Ta franchise vient aussi de là.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Comment ça marche**
+  - avant : Mentir prendrait de la place dans un espace que tu veux dégagé, alors tu dis les choses, parfois avant d'avoir vérifié l'effet.
+  - après : Mentir prendrait trop de place dans un espace que tu veux dégagé.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Comment ça marche**
+  - avant : Mentir prendrait de la place dans un espace que tu veux dégagé, alors tu dis les choses, parfois avant d'avoir vérifié l'effet.
+  - après : Alors tu dis les choses, parfois avant d'avoir vérifié leur effet.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Comment ça marche**
+  - avant : Tu apprends toute ta vie, pour le plaisir bien plus que pour un diplôme.
+  - après : Tu apprends toute ta vie, bien plus pour le plaisir que pour obtenir un diplôme.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Comment ça marche**
+  - avant : Un monde plus grand est un monde plus respirable.
+  - après : Un monde plus grand te permet de mieux respirer.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Comment ça marche**
+  - avant : Peut-être qu'on t'a ouvert le large très tôt, ou qu'on t'a tenu si serré que tu t'es promis de respirer.
+  - après : Peut-être qu'on t'a fait découvrir le large très tôt, ou qu'on t'a tellement retenu que tu t'es promis de respirer librement.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Comment ça marche**
+  - avant : Tu apprends toute ta vie, pour le plaisir bien plus que pour un diplôme.
+  - après : Dans les deux cas, le besoin reste le même.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Le revers**
+  - avant : Quand l'horizon ne s'ouvre nulle part, il se met à s'ouvrir n'importe où.
+  - après : Quand aucun horizon ne s'ouvre, tu cherches une direction un peu partout.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Le revers**
+  - avant : Ça donne des projets énormes annoncés le mardi et morts le vendredi, des promesses sincères que le calendrier ne peut pas tenir, une agitation qui ressemble à de l'élan et n'en est plus.
+  - après : Ça donne des projets énormes annoncés le mardi et abandonnés le vendredi, des promesses sincères que ton calendrier ne peut pas tenir, une agitation qui finit par ressembler à de la fuite.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Le revers**
+  - avant : Dire vrai sans destinataire devient une manière de blesser en croyant bien faire.
+  - après : Dire la vérité sans penser à la personne qui la reçoit peut blesser, même quand tu veux bien faire.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Le revers**
+  - avant : Croire sans contradiction devient une leçon que personne n'a demandée.
+  - après : Ta conviction peut aussi devenir une leçon que personne n'a demandée.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Le revers**
+  - avant : Et partir, de ville, d'histoire, de poste, sert parfois à ne pas voir ce qui coince ici.
+  - après : Et partir, changer de ville, d'histoire ou de poste, sert parfois à éviter de regarder ce qui coince ici.
+- **ciel_signe_1:astre_signe:soleil_sagittaire · Le revers**
+  - avant : Un appétit large qui n'a rien trouvé d'assez grand à mordre.
+  - après : Ton appétit de découvertes a besoin de trouver un horizon qui lui donne vraiment envie d'avancer.
+- **ciel_signe_1:astre_signe:soleil_capricorne · Résumé**
+  - avant : Ce qui te définit se construit, pierre après pierre.
+  - après : Tu te construis pierre après pierre.
+- **ciel_signe_1:astre_signe:soleil_capricorne · Résumé**
+  - avant : Pour toi, la valeur se gagne à l'effort.
+  - après : Pour toi, la valeur se gagne par l'effort.
+- **ciel_signe_1:astre_signe:soleil_capricorne · Résumé**
+  - avant : Tu vises loin et tu acceptes que ce soit long.
+  - après : Tu vises loin et tu acceptes que le chemin soit long.
+- **ciel_signe_1:astre_signe:soleil_capricorne · Au quotidien**
+  - avant : Au travail, on te met sur le dossier compliqué, encore, parce que tu ne lâches pas, et personne ne trouve ça remarquable, à commencer par toi.
+  - après : Au travail, on te confie encore le dossier compliqué parce que tu ne lâches pas.
+- **ciel_signe_1:astre_signe:soleil_capricorne · Au quotidien**
+  - avant : Au travail, on te met sur le dossier compliqué, encore, parce que tu ne lâches pas, et personne ne trouve ça remarquable, à commencer par toi.
+  - après : Personne ne trouve ça remarquable, à commencer par toi.
+- **ciel_signe_1:astre_signe:soleil_capricorne · Au quotidien**
+  - avant : Tu remarques qui promet et ne fait pas ; tu ne dis rien, tu classes.
+  - après : Tu remarques qui promet et ne fait pas.
+- **ciel_signe_1:astre_signe:soleil_capricorne · Au quotidien**
+  - avant : Tu remarques qui promet et ne fait pas ; tu ne dis rien, tu classes.
+  - après : Tu ne dis rien, tu prends note.
+- **ciel_signe_1:astre_signe:soleil_capricorne · Au quotidien**
+  - avant : Un compliment te met mal à l'aise, tu changes de sujet.
+  - après : Un compliment te met mal à l'aise, alors tu changes de sujet.
+- **ciel_signe_1:astre_signe:soleil_capricorne · Le revers**
+  - avant : Quand l'effort n'a plus de fin visible, il devient une peine à perpétuité.
+  - après : Quand l'effort ne mène plus à une fin visible, il devient une peine à perpétuité.
+- **ciel_signe_1:astre_signe:soleil_capricorne · Le revers**
+  - avant : Un contrôle serré sur tout, une difficulté à déléguer, une méfiance envers ce qui vient facile.
+  - après : Tu veux tout contrôler, tu as du mal à déléguer et tu te méfies de ce qui arrive trop facilement.
+- **ciel_signe_1:astre_signe:soleil_capricorne · Le revers**
+  - avant : Le repos se met à ressembler à une faute, alors on ne se repose pas, on se répare.
+  - après : Le repos finit par te sembler fautif.
+- **ciel_signe_1:astre_signe:soleil_capricorne · Le revers**
+  - avant : Et il arrive qu'on grimpe longtemps une échelle avant de voir contre quel mur elle était posée.
+  - après : Alors, tu ne prends pas vraiment de pause : tu attends d'être à bout pour récupérer.
+- **ciel_signe_1:astre_signe:soleil_capricorne · Le revers**
+  - avant : On te prête de la froideur, et c'est souvent une porte fermée sur quelque chose qui n'a pas eu le droit d'exister.
+  - après : On te trouve parfois froid, alors que tu gardes simplement enfermée une partie de toi qui n'a pas eu le droit de s'exprimer.
+- **ciel_signe_1:astre_signe:soleil_capricorne · Le revers**
+  - avant : Et il arrive qu'on grimpe longtemps une échelle avant de voir contre quel mur elle était posée.
+  - après : Il arrive aussi que tu grimpes longtemps une échelle avant de regarder contre quel mur elle est posée.
+- **ciel_signe_1:astre_signe:soleil_capricorne · Le revers**
+  - avant : Et il arrive qu'on grimpe longtemps une échelle avant de voir contre quel mur elle était posée.
+  - après : Ta capacité à porter de lourdes responsabilités mérite aussi de connaître le repos.
+- **ciel_signe_1:astre_signe:soleil_verseau · Résumé**
+  - avant : Faire comme tout le monde te coûte plus cher que d'être à part.
+  - après : Faire comme tout le monde te coûte plus cher que d'assumer ta différence.
+- **ciel_signe_1:astre_signe:soleil_verseau · Résumé**
+  - avant : Il y a chez toi un écart assumé, une manière de voir la chose que le groupe n'a pas vue.
+  - après : Tu as ta propre façon de voir les choses, et tu remarques souvent ce qui échappe au groupe.
+- **ciel_signe_1:astre_signe:soleil_verseau · Au quotidien**
+  - avant : Sincèrement, pas pour embêter, et ça met un froid.
+  - après : Tu poses la question sincèrement, sans chercher à embêter, mais ça crée un malaise.
+- **ciel_signe_1:astre_signe:soleil_verseau · Au quotidien**
+  - avant : Tu as un ami que tu adores et que tu n'as pas appelé depuis huit mois ; pour toi, rien n'a changé.
+  - après : Tu as un ami que tu adores et que tu n'as pas appelé depuis huit mois.
+- **ciel_signe_1:astre_signe:soleil_verseau · Au quotidien**
+  - avant : Tu as un ami que tu adores et que tu n'as pas appelé depuis huit mois ; pour toi, rien n'a changé.
+  - après : Pour toi, rien n'a changé.
+- **ciel_signe_1:astre_signe:soleil_verseau · Au quotidien**
+  - avant : Tu t'habilles à ta façon sans y penser, et on croit que c'est un message.
+  - après : Tu t'habilles à ta façon sans y penser, et les autres croient que tu veux faire passer un message.
+- **ciel_signe_1:astre_signe:soleil_verseau · Au quotidien**
+  - avant : En réunion, tu proposes l'idée que personne n'osait dire ; elle est bonne, on la reprendra dans six mois sans citer ton nom.
+  - après : En réunion, tu proposes l'idée que personne n'osait exprimer.
+- **ciel_signe_1:astre_signe:soleil_verseau · Au quotidien**
+  - avant : En réunion, tu proposes l'idée que personne n'osait dire ; elle est bonne, on la reprendra dans six mois sans citer ton nom.
+  - après : Elle est bonne, mais on la reprendra dans six mois sans citer ton nom.
+- **ciel_signe_1:astre_signe:soleil_verseau · Au quotidien**
+  - avant : L'autre trouve ça glacial, toi tu essayais d'aider.
+  - après : L'autre trouve ça glacial, alors que tu essayais d'aider.
+- **ciel_signe_1:astre_signe:soleil_verseau · Au quotidien**
+  - avant : Le soir, tu lis sur un sujet lointain, en te disant que tout ça est une histoire de systèmes.
+  - après : Le soir, tu lis sur un sujet lointain en te disant que tout ça est une histoire de systèmes.
+- **ciel_signe_1:astre_signe:soleil_verseau · Comment ça marche**
+  - avant : Tu te construis à distance.
+  - après : Tu te construis en gardant une certaine distance.
+- **ciel_signe_1:astre_signe:soleil_verseau · Comment ça marche**
+  - avant : À côté, avec un angle.
+  - après : Tu restes à côté des gens, avec ton propre angle de vue.
+- **ciel_signe_1:astre_signe:soleil_verseau · Comment ça marche**
+  - avant : Cet écart est premier, et il fait partie de toi.
+  - après : Cet écart fait partie de toi.
+- **ciel_signe_1:astre_signe:soleil_verseau · Comment ça marche**
+  - avant : Tu vois la règle, tu vois d'où elle vient, et, à tes yeux, son ancienneté reste un argument bien mince.
+  - après : Tu vois les règles, tu comprends d'où elles viennent, mais leur ancienneté ne suffit pas à te convaincre.
+- **ciel_signe_1:astre_signe:soleil_verseau · Comment ça marche**
+  - avant : Ça peut agacer, et ça sauve des situations.
+  - après : Ça peut agacer, mais aussi débloquer des situations.
+- **ciel_signe_1:astre_signe:soleil_verseau · Comment ça marche**
+  - avant : Tu tiens beaucoup aux autres, mais dans une forme large.
+  - après : Tu tiens beaucoup aux autres, mais tu vis cet attachement à grande échelle.
+- **ciel_signe_1:astre_signe:soleil_verseau · Comment ça marche**
+  - avant : L'humanité en général, tes amis comme famille choisie, un projet collectif qui a du sens.
+  - après : L'humanité en général, tes amis, ta famille choisie, un projet collectif qui a du sens.
+- **ciel_signe_1:astre_signe:soleil_verseau · Comment ça marche**
+  - avant : Le proche, le collant, l'émotion qui déborde, ça te met sur la réserve.
+  - après : Les relations trop rapprochées, l'émotion qui déborde et les échanges très intimes te rendent plus réservé.
+- **ciel_signe_1:astre_signe:soleil_verseau · Comment ça marche**
+  - avant : Tu penses mieux à distance.
+  - après : Tu réfléchis mieux quand tu gardes un peu de distance.
+- **ciel_signe_1:astre_signe:soleil_verseau · Comment ça marche**
+  - avant : Il y a aussi une fidélité rare à tes idées.
+  - après : Tu as aussi une grande fidélité à tes idées.
+- **ciel_signe_1:astre_signe:soleil_verseau · Comment ça marche**
+  - avant : Tu changes d'avis pour un argument, jamais pour une pression.
+  - après : Tu changes d'avis devant un bon argument, jamais sous la pression.
+- **ciel_signe_1:astre_signe:soleil_verseau · Comment ça marche**
+  - avant : On t'a fait sentir tôt que tu ne rentrais pas dans la case.
+  - après : On t'a fait sentir tôt que tu ne rentrais pas dans le moule.
+- **ciel_signe_1:astre_signe:soleil_verseau · Comment ça marche**
+  - avant : Tu as fait de l'écart un endroit habitable.
+  - après : Tu as fini par faire de ta différence un lieu où tu peux vivre à ta façon.
+- **ciel_signe_1:astre_signe:soleil_poissons · Résumé**
+  - avant : Les contours nets ne te ressemblent pas.
+  - après : Les contours nets te ressemblent peu.
+- **ciel_signe_1:astre_signe:soleil_poissons · Résumé**
+  - avant : La musique, l'imaginaire, l'émotion d'un autre qui devient un peu la tienne.
+  - après : La vie passe chez toi par ce qui déborde : la musique, l'imaginaire, l'émotion d'une autre personne qui devient un peu la tienne.
+- **ciel_signe_1:astre_signe:soleil_poissons · Au quotidien**
+  - avant : Mardi, tu entres dans une pièce et tu sais en trois secondes que ça vient de se disputer.
+  - après : Mardi, tu entres dans une pièce et tu sais en trois secondes qu'une dispute vient d'avoir lieu.
+- **ciel_signe_1:astre_signe:soleil_poissons · Au quotidien**
+  - avant : Tu écoutes le même morceau six fois et il te fait quelque chose de neuf à la sixième.
+  - après : Tu écoutes le même morceau six fois et il te fait découvrir une nouvelle émotion à la sixième.
+- **ciel_signe_1:astre_signe:soleil_poissons · Au quotidien**
+  - avant : Tu perds vingt minutes à regarder la pluie sans culpabilité.
+  - après : Tu passes vingt minutes à regarder la pluie sans culpabilité.
+- **ciel_signe_1:astre_signe:soleil_poissons · Au quotidien**
+  - avant : Tu prêtes de l'argent à quelqu'un qui ne rendra pas, en le sachant à moitié.
+  - après : Tu prêtes de l'argent à quelqu'un qui ne te le rendra probablement pas, et tu le sais à moitié.
+- **ciel_signe_1:astre_signe:soleil_poissons · Au quotidien**
+  - avant : Le soir, un film te met en larmes pour une scène minuscule que les autres n'ont pas vue.
+  - après : Le soir, un film te fait pleurer pour une scène minuscule que les autres n'ont même pas remarquée.
+- **ciel_signe_1:astre_signe:soleil_poissons · Comment ça marche**
+  - avant : Ta frontière avec le dehors est fine, et c'est ta manière d'être là.
+  - après : Ta frontière avec le monde extérieur est mince, et c'est ta manière d'être présent.
+- **ciel_signe_1:astre_signe:soleil_poissons · Comment ça marche**
+  - avant : Tu perçois ce qui n'est pas dit, l'atmosphère d'un lieu, la tristesse sous une plaisanterie.
+  - après : Tu perçois ce qui n'est pas dit, l'atmosphère d'un lieu, la tristesse cachée derrière une plaisanterie.
+- **ciel_signe_1:astre_signe:soleil_poissons · Comment ça marche**
+  - avant : Ça t'arrive sans effort de devinette, comme la température.
+  - après : Tu ressens tout ça spontanément, comme on perçoit la température d'une pièce.
+- **ciel_signe_1:astre_signe:soleil_poissons · Comment ça marche**
+  - avant : Accueillir quelqu'un qui a fauté, et comprendre vraiment d'où c'est parti.
+  - après : Tu te construis davantage en accueillant ce qui vient vers toi qu'en affirmant ta volonté.
+- **ciel_signe_1:astre_signe:soleil_poissons · Comment ça marche**
+  - avant : On t'a probablement demandé plus de solidité, de clarté, de décision.
+  - après : Cette ouverture demande pourtant une force immense.
+- **ciel_signe_1:astre_signe:soleil_poissons · Comment ça marche**
+  - avant : Tu es capable d'une compassion que peu tiennent.
+  - après : Tu as une capacité de compassion que peu de gens possèdent.
+- **ciel_signe_1:astre_signe:soleil_poissons · Comment ça marche**
+  - avant : Accueillir quelqu'un qui a fauté, et comprendre vraiment d'où c'est parti.
+  - après : Tu peux accueillir quelqu'un qui a fait une erreur et comprendre sincèrement ce qui l'a amené là.
+- **ciel_signe_1:astre_signe:soleil_poissons · Comment ça marche**
+  - avant : Il y a aussi un besoin d'échapper au monde utile.
+  - après : Tu as aussi besoin de t'éloigner parfois du monde pratique.
+- **ciel_signe_1:astre_signe:soleil_poissons · Comment ça marche**
+  - avant : L'art, la fiction, l'eau, le sommeil, une longue rêverie.
+  - après : L'art, la fiction, l'eau, le sommeil, les longues rêveries.
+- **ciel_signe_1:astre_signe:soleil_poissons · Comment ça marche**
+  - avant : Tu es capable d'une compassion que peu tiennent.
+  - après : Tout ça est essentiel à ton équilibre.
+- **ciel_signe_1:astre_signe:soleil_poissons · Comment ça marche**
+  - avant : On t'a probablement demandé plus de solidité, de clarté, de décision.
+  - après : On t'a probablement demandé plus de solidité, de clarté et de décisions.
+- **ciel_signe_1:astre_signe:soleil_poissons · Comment ça marche**
+  - avant : L'art, la fiction, l'eau, le sommeil, une longue rêverie.
+  - après : Pourtant, ta force se trouve ailleurs, dans ta sensibilité au monde.
+- **ciel_signe_1:astre_signe:soleil_poissons · Le revers**
+  - avant : Quand la porosité n'a pas de bord, on se remplit de ce qui n'est pas à soi.
+  - après : Quand tu ne poses aucune limite, tu absorbes les émotions qui appartiennent aux autres.
+- **ciel_signe_1:astre_signe:soleil_poissons · Le revers**
+  - avant : On sort d'une journée à plat sans rien avoir fait, on porte l'humeur d'un autre en croyant que c'est la sienne.
+  - après : Tu termines une journée épuisé sans avoir fait grand-chose, parce que tu portes l'humeur de quelqu'un d'autre en croyant que c'est la tienne.
+- **ciel_signe_1:astre_signe:soleil_poissons · Le revers**
+  - avant : Le refuge sert tout le temps.
+  - après : Le refuge devient alors une habitude.
+- **ciel_signe_1:astre_signe:soleil_poissons · Le revers**
+  - avant : On s'absente, on repousse, on préfère la version rêvée à la version qui demande une décision.
+  - après : Tu t'absentes, tu repousses les décisions et tu préfères parfois la version rêvée à celle qui demande de choisir.
+- **ciel_signe_1:astre_signe:soleil_poissons · Le revers**
+  - avant : Le refuge sert tout le temps.
+  - après : Dire non te semble impossible.
+- **ciel_signe_1:astre_signe:soleil_poissons · Le revers**
+  - avant : Dire non paraît impossible, alors on dit oui puis on disparaît, et personne ne comprend.
+  - après : Alors tu dis oui, puis tu disparais, et personne ne comprend.
+- **ciel_signe_1:astre_signe:soleil_poissons · Le revers**
+  - avant : Et l'on peut se dévouer à quelqu'un jusqu'à ne plus savoir où l'on est passé.
+  - après : Tu peux aussi te dévouer à quelqu'un jusqu'à ne plus savoir où tu en es.
+- **ciel_signe_1:astre_signe:soleil_poissons · Le revers**
+  - avant : Une sensibilité immense à qui personne n'a montré comment fermer une porte.
+  - après : Ta grande sensibilité mérite des limites qui te permettent de rester ouvert sans te perdre dans les émotions des autres.
