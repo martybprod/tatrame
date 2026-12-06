@@ -1,0 +1,436 @@
+# Rapport — nombres_detail-elan-1-2-3.reformule.md
+Appliqués : 19 · inchangés : 0 · refusés : 2
+
+
+- **nombres_detail:elan:2 · Le piège** — REFUSÉ : formule toute faite ajoutée : on t'a peut-être appris
+  - proposé : À force d'apaiser les autres sans limite, tu finis par t'effacer. Un jour, on te demande ce que tu veux, et tu as du mal à trouver une réponse. Tu as tellement pris l'habitude de dégager de la tranquillité que les gens oublient parfois que tu as tes propres envies et tes propres besoins. Il existe aussi un autre risque, moins visible. Ce calme peut devenir une cachette. Tant que tu apaises les autres, tu n'as pas à trancher ni à déranger, et le silence devient un refuge. On t'a peut-être appris très tôt à calmer les autres, à ne pas ajouter de bruit et à atténuer les tensions des adultes. Cette responsabilité confiée à un enfant qui ne pouvait guère la refuser a façonné ta douceur. Elle peut encore t'amener à disparaître quand tu n'y prends pas garde.
+
+- **nombres_detail:elan:3 · Avec les autres** — REFUSÉ : allongé (129 → 161 mots)
+  - proposé : La première chose qu'on retient, c'est ta présence. Tu dégages quelque chose de vivant, de drôle et de lumineux, et ça attire rapidement les gens. On s'approche de toi comme d'une fenêtre allumée dans une rue sombre. Tu réchauffes les ambiances, tu aides les personnes timides à sortir de leur réserve, tu donnes le ton d'une soirée. Peu de gens devinent le travail derrière cette légèreté. Ton éclat demande de l'énergie et peut finir par t'épuiser. Il peut aussi devenir un mur. Tant que tu brilles, personne ne demande comment tu vas vraiment. C'est parfois exactement ce que tu recherches. On te range dans la case de la personne joyeuse, et cette image finit par coller à la peau. Le jour où tu manques d'énergie et où tu te montres plus ordinaire, les gens s'inquiètent ou s'éloignent. Ils s'étaient attachés à ta version toujours lumineuse. Le compliment qui te toucherait vraiment, c'est peut-être : « Je te trouve reposant aussi. »
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **nombres_detail:elan:1 · Résumé**
+  - avant : Tu dégages du départ.
+  - après : Tu dégages de l'élan.
+- **nombres_detail:elan:1 · Résumé**
+  - avant : Avant même de parler, on sent chez toi quelqu'un déjà en route.
+  - après : Avant même de parler, on sent chez toi une énergie déjà en mouvement.
+- **nombres_detail:elan:1 · Résumé**
+  - avant : L'air d'un moteur qui tourne, une allure qui pousse en avant, une envie de commencer qui se voit à distance.
+  - après : Comme un moteur qui tourne, une allure qui pousse vers l'avant, une envie de commencer qui se remarque à distance.
+- **nombres_detail:elan:1 · Le mouvement**
+  - avant : Il y a une allure en toi qui va vers l'avant.
+  - après : Il y a en toi une énergie qui va naturellement vers l'avant.
+- **nombres_detail:elan:1 · Le mouvement**
+  - avant : Les gens la sentent avant de te connaître.
+  - après : Les gens la sentent avant même de te connaître.
+- **nombres_detail:elan:1 · Le mouvement**
+  - avant : Tu entres quelque part et quelque chose s'accélère un peu, sans que tu aies rien fait de précis.
+  - après : Tu entres quelque part et quelque chose s'accélère un peu, sans que tu aies fait quoi que ce soit.
+- **nombres_detail:elan:1 · Le mouvement**
+  - avant : Ce qui se remarque n'est pas la direction que tu prends, c'est le rythme.
+  - après : Ce qui se remarque, c'est ton rythme.
+- **nombres_detail:elan:1 · Le mouvement**
+  - avant : De loin, ça ressemble à de l'entrain.
+  - après : Tu sembles peu apprécier les temps morts.
+- **nombres_detail:elan:1 · Le mouvement**
+  - avant : Une conversation qui traîne, une file qui n'avance pas, une réunion qui tourne en rond, et on te sent bouger de l'intérieur alors que tu ne bouges pas.
+  - après : Une conversation qui traîne, une file qui n'avance pas, une réunion qui tourne en rond, et on te sent bouger de l'intérieur alors que tu restes immobile.
+- **nombres_detail:elan:1 · Le mouvement**
+  - avant : Cette énergie ne réclame rien aux autres.
+  - après : Cette énergie n'attend rien des autres.
+- **nombres_detail:elan:1 · Le mouvement**
+  - avant : Elle se contente d'exister à un régime plus élevé que la moyenne.
+  - après : Elle suit simplement un rythme plus rapide que la moyenne.
+- **nombres_detail:elan:1 · Le mouvement**
+  - avant : De près, c'est plutôt une impatience de fond, propre, qui cherche où se poser.
+  - après : De près, on découvre une impatience de fond qui cherche où se poser.
+- **nombres_detail:elan:1 · Le mouvement**
+  - avant : C'est juste l'air que tu as.
+  - après : C'est simplement l'effet de ta présence.
+- **nombres_detail:elan:1 · Au quotidien**
+  - avant : Tu n'as rien dit.
+  - après : Tu n'as encore rien dit.
+- **nombres_detail:elan:1 · Au quotidien**
+  - avant : Le matin, tu es debout avant le réveil, déjà en train de penser à la première chose de la journée.
+  - après : Le matin, tu te lèves avant le réveil, déjà occupé à penser à la première chose de la journée.
+- **nombres_detail:elan:1 · Au quotidien**
+  - avant : Tu attaques le café en marchant.
+  - après : Tu attaques ton café en marchant.
+- **nombres_detail:elan:1 · Au quotidien**
+  - avant : À la boulangerie, tu tapes du pied pendant que ça avance.
+  - après : À la boulangerie, tu tapes du pied pendant que la file avance.
+- **nombres_detail:elan:1 · Au quotidien**
+  - avant : En voiture, tu changes de file.
+  - après : En voiture, tu changes de voie.
+- **nombres_detail:elan:1 · Au quotidien**
+  - avant : Au travail, tu es celui vers qui les autres se tournent quand il faut lancer un truc, parce que tu as l'air prêt avant tout le monde.
+  - après : Au travail, les autres se tournent vers toi quand il faut lancer quelque chose, parce que tu sembles déjà prêt à commencer.
+- **nombres_detail:elan:1 · Au quotidien**
+  - avant : Dans un groupe qui hésite, ton énergie tranche l'hésitation sans que tu forces.
+  - après : Dans un groupe qui hésite, ton énergie aide à trancher sans que tu aies besoin de forcer.
+- **nombres_detail:elan:1 · Au quotidien**
+  - avant : On te suit à cause du rythme, pas à cause de l'argument.
+  - après : On te suit pour le rythme que tu donnes, autant que pour tes arguments.
+- **nombres_detail:elan:1 · Avec les autres**
+  - avant : La première chose qu'on sent chez toi, c'est de l'élan.
+  - après : La première chose qu'on sent chez toi, c'est ton élan.
+- **nombres_detail:elan:1 · Avec les autres**
+  - avant : Quelqu'un de vif, de direct, qui n'a pas l'air d'attendre après la vie.
+  - après : Tu parais vif, direct, toujours prêt à avancer.
+- **nombres_detail:elan:1 · Avec les autres**
+  - avant : Ça rassure les hésitants et ça bouscule les tranquilles.
+  - après : Ça rassure les personnes qui hésitent et ça bouscule celles qui préfèrent prendre leur temps.
+- **nombres_detail:elan:1 · Avec les autres**
+  - avant : On te trouve dynamique avant de te trouver quoi que ce soit d'autre.
+  - après : On te trouve dynamique avant de découvrir les autres facettes de ta personnalité.
+- **nombres_detail:elan:1 · Avec les autres**
+  - avant : Certains s'appuient sur cette énergie sans le dire, ils te mettent devant, ils te laissent ouvrir la marche.
+  - après : Certaines personnes s'appuient sur cette énergie sans le dire.
+- **nombres_detail:elan:1 · Avec les autres**
+  - avant : Certains s'appuient sur cette énergie sans le dire, ils te mettent devant, ils te laissent ouvrir la marche.
+  - après : Elles te mettent devant et te laissent ouvrir la marche.
+- **nombres_detail:elan:1 · Avec les autres**
+  - avant : D'autres se sentent poussés, un peu fatigués rien qu'à te regarder, et ils te trouvent trop rapide.
+  - après : D'autres se sentent poussées, un peu fatiguées rien qu'à te regarder, et te trouvent trop rapide.
+- **nombres_detail:elan:1 · Avec les autres**
+  - avant : Les deux impressions sont justes.
+  - après : Les deux impressions se comprennent.
+- **nombres_detail:elan:1 · Avec les autres**
+  - avant : Ce que personne ne devine, c'est que cette allure te coûte aussi.
+  - après : Cette allure te demande aussi beaucoup d'énergie.
+- **nombres_detail:elan:1 · Avec les autres**
+  - avant : Tenir ce régime demande de l'énergie, et il t'arrive de ralentir en privé, loin des regards, épuisé d'avoir eu l'air pressé toute la journée.
+  - après : Il t'arrive de ralentir en privé, loin des regards, épuisé après avoir gardé ce rythme toute la journée.
+- **nombres_detail:elan:1 · Avec les autres**
+  - avant : Ils ont vu la façade rapide, jamais le moment où tu t'assois enfin, vidé, dans une voiture à l'arrêt.
+  - après : Ils voient ton allure rapide, mais rarement le moment où tu t'assois enfin, vidé, dans une voiture à l'arrêt.
+- **nombres_detail:elan:1 · Les canaux**
+  - avant : Cette énergie se déploie bien partout où il y a des choses à lancer et un rythme à donner.
+  - après : Cette énergie s'exprime bien partout où il y a des choses à lancer et un rythme à donner.
+- **nombres_detail:elan:1 · Les canaux**
+  - avant : Les débuts, les ouvertures, les moments où il faut décoincer un groupe qui piétine.
+  - après : Les débuts, les ouvertures, les moments où il faut débloquer un groupe qui piétine.
+- **nombres_detail:elan:1 · Les canaux**
+  - avant : On te sent à ta place quand la situation demande de l'allant plutôt que de la patience.
+  - après : Tu te sens à ta place quand la situation demande de l'allant et de la rapidité.
+- **nombres_detail:elan:1 · Les canaux**
+  - avant : Les milieux qui bougent te vont bien, ceux qui honorent la vitesse, où décider vite passe pour une qualité.
+  - après : Les milieux qui bougent te conviennent, surtout ceux où la vitesse est appréciée et où décider vite est une qualité.
+- **nombres_detail:elan:1 · Les canaux**
+  - avant : Le sport, l'effort physique, tout ce qui laisse ton corps dépenser ce trop-plein te repose plus qu'un canapé.
+  - après : Le sport, l'effort physique et tout ce qui permet à ton corps de dépenser ce trop-plein te reposent souvent plus qu'un canapé.
+- **nombres_detail:elan:1 · Les canaux**
+  - avant : Un projet à toi, une chose à démarrer le matin, une raison de te lever qui va vers l'avant.
+  - après : Un projet à toi, une chose à démarrer le matin, une raison de te lever qui te pousse vers l'avant.
+- **nombres_detail:elan:1 · Les canaux**
+  - avant : À l'inverse, les contextes où l'on t'installe pour attendre éteignent cette énergie sans la calmer.
+  - après : À l'inverse, les contextes où l'on te demande simplement d'attendre finissent par éteindre cette énergie.
+- **nombres_detail:elan:1 · Les canaux**
+  - avant : Le repos ne l'apaise pas.
+  - après : Le repos seul ne suffit pas à l'apaiser.
+- **nombres_detail:elan:1 · Les canaux**
+  - avant : Ce qui l'apaise, c'est un endroit où elle sert, où l'allure que tu as trouve enfin une pente pour descendre.
+  - après : Tu retrouves ton équilibre dans un environnement où elle peut servir et où ton élan trouve enfin sa direction.
+- **nombres_detail:elan:1 · Le piège**
+  - avant : À plein régime sans rien pour l'employer, cette allure devient de l'agitation.
+  - après : À plein régime sans rien pour l'employer, cette énergie devient de l'agitation.
+- **nombres_detail:elan:1 · Le piège**
+  - avant : Tu bouges pour bouger, tu remplis les silences, tu presses des gens qui n'avaient pas besoin de l'être.
+  - après : Tu bouges pour bouger, tu remplis les silences, tu presses des gens qui auraient préféré prendre leur temps.
+- **nombres_detail:elan:1 · Le piège**
+  - avant : Ton énergie fatigue l'entourage avant de te fatiguer toi.
+  - après : Ton énergie fatigue l'entourage avant même de t'épuiser.
+- **nombres_detail:elan:1 · Le piège**
+  - avant : On finit par te trouver épuisant, et tu ne comprends pas, parce que de l'intérieur tu te sens simplement vivant.
+  - après : On finit par te trouver épuisant, alors que tu te sens simplement vivant.
+- **nombres_detail:elan:1 · Le piège**
+  - avant : Il y a une autre pente, plus rare et plus triste.
+  - après : Il existe aussi une autre pente, plus rare et plus triste.
+- **nombres_detail:elan:1 · Le piège**
+  - avant : L'allant s'éteint.
+  - après : Ton allant finit par s'éteindre.
+- **nombres_detail:elan:1 · Le piège**
+  - avant : À force qu'on te dise de te calmer, de ralentir, de laisser les autres passer devant, tu finis par tout freiner, et cette énergie coincée se retourne en une lourdeur permanente.
+  - après : À force d'entendre qu'il faut te calmer, ralentir et laisser les autres passer devant, tu freines tout.
+- **nombres_detail:elan:1 · Le piège**
+  - avant : À force qu'on te dise de te calmer, de ralentir, de laisser les autres passer devant, tu finis par tout freiner, et cette énergie coincée se retourne en une lourdeur permanente.
+  - après : Cette énergie retenue se transforme alors en lourdeur permanente.
+- **nombres_detail:elan:1 · Le piège**
+  - avant : Ton énergie fatigue l'entourage avant de te fatiguer toi.
+  - après : Tu perds une partie de ce qui te fait avancer.
+- **nombres_detail:elan:1 · Le piège**
+  - avant : Quelqu'un t'a fait comprendre tôt que ton rythme dérangeait, qu'aller vite était impoli, qu'il fallait attendre son tour même quand ton corps disait le contraire.
+  - après : Quelqu'un t'a peut-être fait comprendre tôt que ton rythme dérangeait, qu'aller vite était impoli et qu'il fallait attendre son tour même quand ton corps disait le contraire.
+- **nombres_detail:elan:1 · Le piège**
+  - avant : Une consigne de patience, bien loin d'une vérité sur toi, et elle agit encore.
+  - après : Cette consigne de patience, apprise trop tôt, peut encore influencer ta façon d'avancer.
+- **nombres_detail:elan:1 · Si tu ne te reconnais pas**
+  - avant : Alors cette lecture ne te ressemble pas, et ça se retient sans drame.
+  - après : Si cette lecture ne te ressemble pas, tu peux simplement la laisser de côté.
+- **nombres_detail:elan:1 · Si tu ne te reconnais pas**
+  - avant : L'Élan sort d'une addition faite sur ta date, pas d'une rencontre avec toi.
+  - après : L'Élan vient d'une addition faite à partir de ta date de naissance.
+- **nombres_detail:elan:1 · Si tu ne te reconnais pas**
+  - avant : Une addition ne t'a jamais vu entrer dans une pièce.
+  - après : Ce calcul ne connaît pas ta façon d'entrer dans une pièce.
+- **nombres_detail:elan:1 · Si tu ne te reconnais pas**
+  - avant : Si tu ne te sens ni vif ni pressé, si les gens te décrivent plutôt comme quelqu'un de posé, alors cette énergie-là n'est pas la tienne, et le savoir vaut mieux que de te forcer.
+  - après : Si tu ne te sens ni vif ni pressé, si les gens te décrivent plutôt comme quelqu'un de posé, cette énergie ne correspond probablement pas à ton tempérament.
+- **nombres_detail:elan:1 · Si tu ne te reconnais pas**
+  - avant : Garde peut-être la phrase qui t'a fait tiquer, s'il y en a une, et laisse le reste.
+  - après : Garde peut-être la phrase qui t'a fait réfléchir, s'il y en a une, et laisse le reste.
+- **nombres_detail:elan:1 · Si tu ne te reconnais pas**
+  - avant : Un calcul n'a pas le dernier mot sur l'air que tu as.
+  - après : Un calcul ne peut pas définir à lui seul l'impression que tu dégages.
+- **nombres_detail:elan:2 · Résumé**
+  - avant : Tu dégages une douceur qui se remarque avant les mots.
+  - après : Tu dégages une douceur qui se remarque avant même les mots.
+- **nombres_detail:elan:2 · Résumé**
+  - avant : Le ton d'une pièce descend quand tu entres, les épaules se détendent, et personne ne sait pourquoi.
+  - après : Le ton d'une pièce descend quand tu entres, les épaules se détendent et personne ne sait vraiment pourquoi.
+- **nombres_detail:elan:2 · Le mouvement**
+  - avant : Ta présence adoucit l'air.
+  - après : Ta présence adoucit l'atmosphère.
+- **nombres_detail:elan:2 · Le mouvement**
+  - avant : Tu ne prends pas de place, et c'est justement pour ça qu'on te remarque.
+  - après : Tu prends peu de place, et c'est justement ce qui rend ta présence particulière.
+- **nombres_detail:elan:2 · Le mouvement**
+  - avant : Cette énergie ne travaille pas l'accord entre les gens, elle le dégage comme une température.
+  - après : Ton énergie favorise naturellement l'entente entre les gens.
+- **nombres_detail:elan:2 · Le mouvement**
+  - avant : Près de toi, on se sent moins seul et moins jugé, sans raison identifiable.
+  - après : Près de toi, on se sent moins seul et moins jugé, sans raison précise.
+- **nombres_detail:elan:2 · Le mouvement**
+  - avant : Une chose se voit quand on t'observe longtemps.
+  - après : Quand on t'observe longtemps, une chose apparaît.
+- **nombres_detail:elan:2 · Le mouvement**
+  - avant : Tu absorbes une partie de ce qui traîne dans une pièce, les humeurs, les gênes, les silences lourds.
+  - après : Tu absorbes une partie de ce qui circule dans une pièce : les humeurs, les gênes, les silences lourds.
+- **nombres_detail:elan:2 · Le mouvement**
+  - avant : Ça part vers toi et ça se calme, et personne ne voit le trajet.
+  - après : Tout cela semble venir vers toi et s'apaiser, sans que personne remarque ce qui se passe.
+- **nombres_detail:elan:2 · Le mouvement**
+  - avant : Dehors, on te croit simplement tranquille.
+  - après : À l'extérieur, on te trouve simplement tranquille.
+- **nombres_detail:elan:2 · Le mouvement**
+  - avant : Dedans, c'est un travail permanent qui ne dit pas son nom, et ton soir est plus lourd que ton agenda ne l'explique.
+  - après : Pourtant, cette attention constante te demande de l'énergie, et tes soirées sont parfois plus lourdes que ton agenda ne le laisse croire.
+- **nombres_detail:elan:2 · Au quotidien**
+  - avant : À la maison, deux personnes montent en pression, ta seule présence entre les deux fait souvent redescendre.
+  - après : À la maison, deux personnes commencent à s'énerver.
+- **nombres_detail:elan:2 · Au quotidien**
+  - avant : À la maison, deux personnes montent en pression, ta seule présence entre les deux fait souvent redescendre.
+  - après : Ta seule présence entre les deux suffit souvent à faire redescendre la tension.
+- **nombres_detail:elan:2 · Au quotidien**
+  - avant : Tu n'as pas arbitré.
+  - après : Tu n'as rien arbitré.
+- **nombres_detail:elan:2 · Au quotidien**
+  - avant : Tu étais là, calme, et le calme s'est répandu.
+  - après : Tu étais là, avec ton calme, et il s'est répandu.
+- **nombres_detail:elan:2 · Au quotidien**
+  - avant : Le temps du café, le regard par la fenêtre, rien d'attaqué de front.
+  - après : Tu prends le temps de boire ton café, de regarder par la fenêtre, de laisser les choses venir.
+- **nombres_detail:elan:2 · Au quotidien**
+  - avant : Au travail, les gens viennent se plaindre à ton bureau parce qu'ils en ressortent apaisés, alors que tu as à peine parlé.
+  - après : Au travail, les gens viennent se confier à ton bureau parce qu'ils en ressortent apaisés, même si tu as à peine parlé.
+- **nombres_detail:elan:2 · Au quotidien**
+  - avant : Dans un groupe bruyant, tu es le point immobile autour duquel les autres se posent.
+  - après : Dans un groupe bruyant, tu deviens le point tranquille autour duquel les autres se posent.
+- **nombres_detail:elan:2 · Au quotidien**
+  - avant : Tu te retires dans un coin, ton verre à la main, soulagé d'être un peu à l'écart.
+  - après : Et quand une soirée devient trop agitée, tu te retires discrètement dans un coin, ton verre à la main, soulagé de retrouver un peu de tranquillité.
+- **nombres_detail:elan:2 · Avec les autres**
+  - avant : Quelqu'un de paisible devant qui on baisse la garde sans y penser.
+  - après : Tu dégages une telle tranquillité que les gens baissent leur garde sans même y penser.
+- **nombres_detail:elan:2 · Avec les autres**
+  - avant : Des inconnus te racontent des choses intimes dans un train, si souvent que tu as cessé de t'en étonner.
+  - après : Des inconnus te racontent des choses intimes dans le train, si souvent que tu as cessé de t'en étonner.
+- **nombres_detail:elan:2 · Avec les autres**
+  - avant : On te sent sans agressivité, et c'est rare, alors ça attire.
+  - après : Ton absence d'agressivité attire les confidences.
+- **nombres_detail:elan:2 · Avec les autres**
+  - avant : Ta douceur cache une écoute totale.
+  - après : Ta douceur s'accompagne d'une grande capacité d'écoute.
+- **nombres_detail:elan:2 · Avec les autres**
+  - avant : Sous le calme, tu perçois tout, les tensions, les non-dits, les faux airs.
+  - après : Sous ton calme, tu perçois tout : les tensions, les non-dits, les faux airs.
+- **nombres_detail:elan:2 · Avec les autres**
+  - avant : Tu ne réagis pas, mais tu enregistres.
+  - après : Tu réagis peu, mais tu enregistres beaucoup.
+- **nombres_detail:elan:2 · Avec les autres**
+  - avant : Le prix du rôle, eux l'ignorent.
+  - après : Le prix de cette présence, les autres le connaissent rarement.
+- **nombres_detail:elan:2 · Avec les autres**
+  - avant : L'endroit tranquille où les autres viennent se poser, tu absorbes leurs humeurs et tu repars avec.
+  - après : Tu accueilles leurs humeurs et tu repars parfois avec une partie de ce qu'ils ont déposé auprès de toi.
+- **nombres_detail:elan:2 · Avec les autres**
+  - avant : Personne ne se demande où toi, tu iras les déposer.
+  - après : Personne ne se demande toujours où tu peux aller déposer tout ça à ton tour.
+- **nombres_detail:elan:2 · Avec les autres**
+  - avant : On te croit sans besoin, parce que tu as l'air de n'en avoir aucun.
+  - après : On te croit sans besoins particuliers parce que tu sembles toujours disponible pour les autres.
+- **nombres_detail:elan:2 · Les canaux**
+  - avant : Cette énergie s'ouvre partout où le calme est une ressource.
+  - après : Cette énergie s'exprime partout où le calme devient une ressource.
+- **nombres_detail:elan:2 · Les canaux**
+  - avant : L'accompagnement, tout ce qui demande une présence stable plutôt qu'une performance.
+  - après : L'accompagnement et tout ce qui demande une présence stable plutôt qu'une performance.
+- **nombres_detail:elan:2 · Les canaux**
+  - avant : Le duo te réussit mieux que la foule, une relation à deux où ta douceur a quelqu'un à qui s'adresser.
+  - après : Le duo te convient souvent mieux que la foule, dans une relation à deux où ta douceur trouve quelqu'un à qui s'adresser.
+- **nombres_detail:elan:2 · Les canaux**
+  - avant : Les ambiances lentes te vont, celles qui ne récompensent pas la vitesse.
+  - après : Les ambiances lentes te vont bien, surtout celles où la vitesse n'est pas récompensée.
+- **nombres_detail:elan:2 · Les canaux**
+  - avant : Les milieux agressifs, ceux où il faut jouer des coudes, t'usent vite, parce que tu absorbes tout et que rien ne te protège.
+  - après : Les milieux agressifs, où il faut jouer des coudes, t'usent rapidement parce que tu absorbes beaucoup et que tu as peu de protection.
+- **nombres_detail:elan:2 · Les canaux**
+  - avant : Ce qui te repose vraiment, c'est un endroit où l'on prend soin de ton calme au lieu de simplement s'en servir.
+  - après : Ce qui te repose vraiment, c'est un endroit où les autres prennent soin de ton calme au lieu de simplement en profiter.
+- **nombres_detail:elan:2 · Si tu ne te reconnais pas**
+  - avant : Alors cette énergie n'est pas la tienne, et rien à forcer.
+  - après : Si cette énergie ne te ressemble pas, tu peux simplement la laisser de côté.
+- **nombres_detail:elan:2 · Si tu ne te reconnais pas**
+  - avant : Ta Trame additionne des chiffres tirés de ta date, puis leur prête une couleur.
+  - après : Ta Trame additionne des chiffres tirés de ta date de naissance, puis leur associe une couleur.
+- **nombres_detail:elan:2 · Si tu ne te reconnais pas**
+  - avant : La couleur n'est pas garantie.
+  - après : Cette couleur ne correspond pas forcément à ton tempérament.
+- **nombres_detail:elan:2 · Si tu ne te reconnais pas**
+  - avant : Si les gens te décrivent plutôt comme quelqu'un de vif, de tranchant, la douceur décrite ici tombe à côté, et c'est une information utile.
+  - après : Si les gens te décrivent plutôt comme quelqu'un de vif et de tranchant, la douceur présentée ici tombe à côté.
+- **nombres_detail:elan:2 · Si tu ne te reconnais pas**
+  - avant : Alors cette énergie n'est pas la tienne, et rien à forcer.
+  - après : C'est déjà une information utile.
+- **nombres_detail:elan:2 · Si tu ne te reconnais pas**
+  - avant : S'il ne va pas, tu le reposes, tu ne changes pas de corps pour lui plaire.
+  - après : S'il ne te va pas, tu le reposes.
+- **nombres_detail:elan:2 · Si tu ne te reconnais pas**
+  - avant : S'il ne va pas, tu le reposes, tu ne changes pas de corps pour lui plaire.
+  - après : Tu n'as pas à changer pour lui correspondre.
+- **nombres_detail:elan:3 · Résumé**
+  - avant : Une présence qui remplit la pièce, un peu de couleur, un peu de bruit.
+  - après : Ta présence remplit la pièce, avec un peu de couleur et de bruit.
+- **nombres_detail:elan:3 · Résumé**
+  - avant : Les gens te repèrent vite, avant même que tu aies ouvert la bouche.
+  - après : Les gens te remarquent rapidement, avant même que tu aies ouvert la bouche.
+- **nombres_detail:elan:3 · Le mouvement**
+  - avant : Quelque chose brille en toi, et ça se voit de loin.
+  - après : Quelque chose brille en toi, et ça se remarque de loin.
+- **nombres_detail:elan:3 · Le mouvement**
+  - avant : Tu occupes l'espace naturellement.
+  - après : Tu entres et les têtes se tournent.
+- **nombres_detail:elan:3 · Le mouvement**
+  - avant : Tu entres et les têtes se tournent, parce qu'il y a une couleur autour de toi que les autres n'ont pas.
+  - après : Tu apportes une couleur particulière que les autres remarquent aussitôt.
+- **nombres_detail:elan:3 · Le mouvement**
+  - avant : Ton tempo est vif, chaleureux, un peu théâtral même quand tu ne dis rien.
+  - après : Ton rythme est vif, chaleureux, parfois un peu théâtral, même quand tu ne dis rien.
+- **nombres_detail:elan:3 · Le mouvement**
+  - avant : Tu occupes l'espace naturellement.
+  - après : Tu occupes naturellement l'espace.
+- **nombres_detail:elan:3 · Le mouvement**
+  - avant : Cette énergie ne s'exprime pas sur un sujet précis.
+  - après : Cette énergie rayonne avant même que tu abordes un sujet.
+- **nombres_detail:elan:3 · Le mouvement**
+  - avant : Ce que peu soupçonnent, c'est que cette lumière a besoin de regards pour tenir.
+  - après : Peu de gens soupçonnent que cette lumière a besoin de regards pour rester vive.
+- **nombres_detail:elan:3 · Le mouvement**
+  - avant : Seul dans une pièce vide, l'éclat baisse d'un coup, comme un feu qu'on prive d'air.
+  - après : En solo, dans une pièce vide, ton éclat peut baisser d'un coup, comme un feu privé d'air.
+- **nombres_detail:elan:3 · Le mouvement**
+  - avant : Quelque chose brille en toi, et ça se voit de loin.
+  - après : Ce qui brille en public laisse parfois place à un grand vide en privé.
+- **nombres_detail:elan:3 · Le mouvement**
+  - avant : Ce qui brille en public devient un creux en privé, et le passage est parfois brutal, du plein au vide en une porte qui se ferme.
+  - après : Le passage peut être brutal, du plein au vide dès que la porte se referme.
+- **nombres_detail:elan:3 · Au quotidien**
+  - avant : Le matin, ta journée démarre avec un peu de mise en scène, une tenue choisie, une phrase pour faire rire le collègue, une façon de raconter le week-end qui transforme trois heures banales en histoire.
+  - après : Le matin, ta journée démarre avec un peu de mise en scène : une tenue choisie, une phrase pour faire rire un collègue, une façon de raconter ton week-end qui transforme trois heures banales en histoire.
+- **nombres_detail:elan:3 · Au quotidien**
+  - avant : Au travail, on t'appelle quand il faut présenter, animer, réveiller une salle qui s'endort.
+  - après : Au travail, on t'appelle quand il faut présenter, animer ou réveiller une salle qui s'endort.
+- **nombres_detail:elan:3 · Au quotidien**
+  - avant : Tu improvises, ça passe, on te remercie.
+  - après : Tu improvises, ça fonctionne et on te remercie.
+- **nombres_detail:elan:3 · Au quotidien**
+  - avant : Tu remplis les silences par réflexe, tu mets de la couleur là où il n'y en avait pas.
+  - après : Tu remplis les silences par réflexe et tu mets de la couleur là où il n'y en avait pas.
+- **nombres_detail:elan:3 · Au quotidien**
+  - avant : Dans un groupe, l'attention glisse vers toi toute seule, et tu t'y sens presque au repos.
+  - après : Dans un groupe, l'attention vient naturellement vers toi, et tu t'y sens presque au repos.
+- **nombres_detail:elan:3 · Au quotidien**
+  - avant : Et puis le retour chez toi, seul, la porte fermée.
+  - après : Puis vient le retour chez toi, la porte fermée.
+- **nombres_detail:elan:3 · Au quotidien**
+  - avant : L'éclat retombe.
+  - après : Ton éclat retombe.
+- **nombres_detail:elan:3 · Au quotidien**
+  - avant : Tu tournes dans le salon, tu cherches à qui écrire, parce que le silence après le plein a un goût que personne dans la salle n'aurait deviné.
+  - après : Tu tournes dans le salon, tu cherches à qui écrire, parce que le silence qui suit toute cette animation a un goût que personne dans la salle n'aurait deviné.
+- **nombres_detail:elan:3 · Les canaux**
+  - avant : Cette énergie s'ouvre partout où il y a un public et de la lumière à donner.
+  - après : Cette énergie s'exprime partout où il y a un public et de la lumière à donner.
+- **nombres_detail:elan:3 · Les canaux**
+  - avant : La scène au sens large, animer, présenter, raconter, tout ce qui met une présence en face de gens à réveiller.
+  - après : La scène au sens large, l'animation, la présentation, le récit, tout ce qui te permet de rencontrer des gens et de capter leur attention.
+- **nombres_detail:elan:3 · Les canaux**
+  - avant : On te veut là où il faut de la couleur, où il faut rendre vivant un sujet mort.
+  - après : On te recherche là où il faut de la couleur, où il faut rendre vivant un sujet qui manque d'intérêt.
+- **nombres_detail:elan:3 · Les canaux**
+  - avant : Les milieux créatifs te vont, ceux où l'on montre souvent.
+  - après : Les milieux créatifs te conviennent, surtout ceux où tu peux montrer régulièrement ce que tu fais.
+- **nombres_detail:elan:3 · Les canaux**
+  - avant : Tu te déploies mieux avec des retours fréquents, en voyant l'effet produit, que dans le long tunnel solitaire où l'éclat se perd.
+  - après : Tu t'épanouis davantage avec des retours fréquents, en voyant l'effet que tu produis, que dans un long travail en solo où ton éclat finit par s'éteindre.
+- **nombres_detail:elan:3 · Les canaux**
+  - avant : Un endroit où tu n'as pas à briller, où l'on t'aime éteint, où personne n'attend le spectacle.
+  - après : Une chose peut aussi te faire beaucoup de bien : un endroit où tu n'as pas à briller, où l'on t'apprécie même quand ton énergie baisse et où personne n'attend de spectacle.
+- **nombres_detail:elan:3 · Les canaux**
+  - avant : Il te permet de vérifier qu'on te garde même quand elle baisse.
+  - après : Il te permet de sentir qu'on tient à toi même quand elle baisse.
+- **nombres_detail:elan:3 · Le piège**
+  - avant : À plein régime pour les regards, l'éclat devient un numéro permanent.
+  - après : À plein régime pour attirer les regards, ton éclat devient un numéro permanent.
+- **nombres_detail:elan:3 · Le piège**
+  - avant : Tu allumes toutes les pièces, tu fais rire toutes les tables, et tu rentres aussi seul qu'avant.
+  - après : Tu animes toutes les pièces, tu fais rire toutes les tables, et tu rentres avec le même sentiment de solitude.
+- **nombres_detail:elan:3 · Le piège**
+  - avant : L'attention occupe une minute et creuse ensuite.
+  - après : L'attention te nourrit un instant, puis le vide revient.
+- **nombres_detail:elan:3 · Le piège**
+  - avant : Tu cours après la dose suivante, un public, une réaction, n'importe quoi qui rallume le feu un instant.
+  - après : Tu cours après la prochaine dose, un public, une réaction, n'importe quoi qui rallume le feu pour quelques instants.
+- **nombres_detail:elan:3 · Le piège**
+  - avant : Et la pente plus sourde.
+  - après : Il existe aussi une pente plus sourde.
+- **nombres_detail:elan:3 · Le piège**
+  - avant : Privé de regards, tu t'éteins pour de bon, tu deviens gris, et cette grisaille ne te ressemble pas mieux que le numéro.
+  - après : Sans les regards, tu perds peu à peu ton éclat, tu deviens gris, et cette grisaille finit par peser.
+- **nombres_detail:elan:3 · Le piège**
+  - avant : On t'a félicité, enfant, d'être drôle et lumineux, et rarement demandé si tu allais bien.
+  - après : On t'a peut-être félicité, enfant, parce que tu étais drôle et lumineux, sans souvent te demander si tu allais bien.
+- **nombres_detail:elan:3 · Le piège**
+  - avant : Il ne ment pas.
+  - après : Il ne joue pas la comédie.
+- **nombres_detail:elan:3 · Le piège**
+  - avant : On lui a donné un rôle trop tôt, et il le joue encore quand la salle est vide.
+  - après : Il a simplement reçu un rôle trop tôt et continue parfois à le jouer quand la salle est vide.
+- **nombres_detail:elan:3 · Si tu ne te reconnais pas**
+  - avant : Un texte qui te plaît sans te ressembler ne t'apprend rien.
+  - après : Si ce portrait ne te ressemble pas, tu peux tout laisser de côté.
+- **nombres_detail:elan:3 · Si tu ne te reconnais pas**
+  - avant : L'éclat décrit ici sort d'un calcul, pas d'une observation de toi, et un calcul ne t'a jamais vu entrer quelque part.
+  - après : L'éclat décrit ici vient d'un calcul, pas d'une observation de ta personnalité.
+- **nombres_detail:elan:3 · Si tu ne te reconnais pas**
+  - avant : Si tu es plutôt discret, si passer inaperçu te convient, si personne ne dirait de toi que tu remplis une pièce, alors cette énergie n'est pas la tienne.
+  - après : Si tu es plutôt discret, si passer inaperçu te convient et si personne ne dirait de toi que tu remplis une pièce, cette énergie ne correspond probablement pas à ton tempérament.
+- **nombres_detail:elan:3 · Si tu ne te reconnais pas**
+  - avant : Un texte qui te plaît sans te ressembler ne t'apprend rien.
+  - après : Tu peux aussi prendre le temps de distinguer ce qui te plaît dans ce portrait de ce qui te ressemble vraiment.
+- **nombres_detail:elan:3 · Si tu ne te reconnais pas**
+  - avant : Un texte qui te plaît sans te ressembler ne t'apprend rien.
+  - après : Un texte flatteur qui ne te correspond pas peut séduire sans t'apprendre grand-chose.
