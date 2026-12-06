@@ -130,7 +130,8 @@ def _lire_retour(chemin):
     elements = {}
     courant = None
     for ligne in txt.splitlines():
-        t = re.match(r"####\s*\[([^\]]+)\]", ligne.strip())
+        # Le « #### » se perd parfois au copier-coller : on accepte « [id] » seul en début de ligne.
+        t = re.match(r"(?:#+\s*)?\[([a-z_0-9]+:[a-z_0-9]+:[0-9]+)\]", ligne.strip())
         if t:
             courant = elements.setdefault(t.group(1), {})
             continue
