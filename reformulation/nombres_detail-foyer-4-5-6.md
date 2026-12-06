@@ -1,0 +1,89 @@
+# Ta Trame — nombres_detail · foyer 4, 5, 6
+
+*Fichier `nombres_detail-foyer-4-5-6.md` : renvoie-le en entier, mêmes identifiants.*
+
+## Consignes pour l'outil de reformulation — à lire avant tout
+
+Ces textes viennent de **Ta Trame**, une app d'astrologie, de numérologie et de tarot en français québécois.
+Ils ont déjà été retravaillés une fois. Ta tâche : **la touche finale**, pour qu'ils soient très agréables à lire.
+
+**Relis CHAQUE champ avec ces critères et améliore-le. Laisse un texte tel quel seulement s'il les respecte déjà tous.**
+
+1. **Langage clair, chaleureux.** Une idée par phrase, mots de tous les jours, verbes actifs, le sujet d'abord.
+   Le lecteur comprend à la première lecture. Le ton reste celui d'un ami lucide et bienveillant.
+2. **Retire les redites, pas la chaleur.** Une idée dite deux fois : garde la meilleure. Un mot plein qui revient
+   trois fois : varie. Mais garde les scènes concrètes, les exemples et les explications. Le texte reste **aéré** :
+   jamais compact, jamais télégraphique, jamais sec. **Ne rallonge jamais un texte** : même nombre de mots ou un peu moins. Au-delà de +10 %, ta version est refusée.
+3. **Dis ce qui EST, jamais ce que ce n'est pas.** Pas de « Ce n'est pas X, c'est Y », pas de « ça ne vient pas de… »,
+   pas de « ce n'est pas un verdict / un échec ». Formule directement en positif.
+4. **Évite ces formules toutes faites** : « tu es en train d'apprendre à », « ce qu'ils ne voient pas »,
+   « ils ne voient pas non plus », « on t'a peut-être appris que », « ce qui se joue au fond, c'est »,
+   « de l'intérieur, ça se sent comme », « rien à voir avec », « c'est autre chose », « le paradoxe vaut d'être connu ».
+5. **Pas de tic d'écriture** : pas de tiret cadratin (—) pour faire une chute, peu de deux-points, pas de phrase-choc
+   à la fin de chaque paragraphe. Une seule image par texte, simple à comprendre.
+6. **Québécois d'abord**, sans joual (« pantoute », « pogner ») ni tic de France (« du coup », « un truc », « bosser »).
+   **Tutoiement** partout.
+7. **Neutre en genre** : n'accorde aucun adjectif qui décrit la personne (« seul », « prêt », « fatigué »…) quand on peut
+   l'éviter ; préfère un verbe ou une autre tournure. Surtout « seul » : écris « en solo », « sans personne »,
+   « dans ta bulle », « de ton côté ». Et « tu es posé / calme / doux » devient « le calme revient », etc.
+8. **Même fond** : ne change pas le sens, n'ajoute aucune idée, aucune prédiction, aucun conseil médical.
+   Un « piège » ou un « revers » finit toujours sur une note tournée vers l'avant.
+9. Si un champ te paraît mal posé, écris sous lui une ligne `Note : À REVOIR — pourquoi` plutôt que de deviner.
+
+**Format de retour** (c'est ce qui permet de reprendre ton travail) :
+- **Rends toute ta réponse dans UN SEUL bloc de code Markdown** (entre ```markdown et ```).
+- Garde les lignes de titre `#### [identifiant]` telles quelles, et les étiquettes (`Résumé :`, `Le mouvement :`…).
+- Réécris le texte après les deux-points, **sur une seule ligne par champ**. Tu peux omettre un champ que tu ne changes pas.
+- N'ajoute, ne fusionne et ne déplace aucun élément.
+
+## Ce lot
+
+Les textes d'un même élément s'affichent ensemble, sur le même écran : évite qu'ils se répètent entre eux.
+
+#### [nombres_detail:foyer:4] Foyer 4 — l'ordre tranquille
+
+Résumé : Ton intérieur se pose sur de l'ordre. Une maison rangée, des choses à leur place, une routine qui tient. C'est le sol stable où ton calme s'installe enfin.
+
+Le mouvement : Ton calme intérieur repose sur du solide. La maison en ordre, les choses à leur place, la journée qui suit un rythme prévisible, et tu respires. Le désordre autour de toi devient vite un désordre en toi. Ce besoin que ça tienne, tu le connais dehors. Ici, il ne construit pas une œuvre. Il construit ton repos. Tu te ressources dans la répétition, dans les repères, dans ce qui revient pareil. Le café au même endroit le matin, le rangement du dimanche, l'objet qui retrouve sa place. Un terrain ferme sous les pieds. Quand tout est stable, tu es posé, presque serein. Quand tout bouge en même temps — un plan qui change, une maison en chantier, un imprévu — une inquiétude sourde monte, et tu ne la nommes pas. Ton refuge, c'est un lieu où rien ne menace de s'écrouler. Un coin à toi, ordonné, fiable, où demain ressemble à aujourd'hui. Ça te repose comme rien d'autre.
+
+Au quotidien : Le dimanche soir, tout est à sa place. Cette demi-heure à regarder la maison rangée te repose mieux qu'une grasse matinée. Tu sors tes vêtements pour le lendemain, tu poses ce qu'il faut près de l'entrée. Le rituel calme ta tête avant le sommeil. Chez toi, chaque objet a son coin. Quand tu rentres et que tout est en ordre, quelque chose se desserre en toi. Tu aimes retrouver ta tasse, ton fauteuil, la même lumière. Une semaine qui suit son rythme te rassure mieux qu'une surprise, même bonne. Un proche bouscule un repère — un meuble poussé, un horaire chamboulé — et ça t'ennuie plus que tu ne l'avoues. Ça a l'air de rien, alors tu te tais. Le soir, tu remets d'aplomb ce qui a bougé dans la journée, sans en parler. C'est pour retrouver un sol qui tient sous toi. Personne autour ne devine à quel point cet ordre discret te répare.
+
+Avec les autres : Tes proches s'appuient sur la stabilité que tu tiens à la maison. Chez toi, c'est fiable, c'est en ordre, ça tourne, et ils organisent leur vie là-dessus sans le dire. L'ordre, eux, le prennent pour une manie. C'est ton repos. Quand ils bousculent tes repères — un meuble déplacé, un horaire changé, une surprise mal calée — tu te crispes, et ça les étonne. Pour eux, un détail. Pour toi, on vient de secouer le sol où tu te poses. Tu laisses entrer les gens chez toi, à condition qu'ils respectent un certain cadre, et ceux qui l'ignorent te fatiguent vite. En couple, ton besoin de routine passe parfois pour de la raideur. Tu n'es pas fermé au changement. Tu veux savoir que la base tient avant de te lâcher. Ceux qui comprennent ça t'offrent une chose précieuse. Un foyer où les repères ne bougent pas sans qu'on t'en parle.
+
+Les canaux : Ton repos vient d'un lieu stable et de repères qui reviennent. Une maison en ordre, une routine à toi, un coin qui ne bouge pas. Le rangement te repose vraiment, une remise à zéro plutôt qu'une corvée. Réparer, entretenir, organiser, tout ce qui rend une chose plus solide qu'avant. Les pratiques régulières te font du bien, celles qui reviennent pareil. Un chemin le dimanche, un jardin, un rendez-vous fixe, un instrument travaillé lentement. Ici, répéter construit, et ça construit ta sécurité. Garde un rythme à toi, des heures fiables, un endroit dont tu connais chaque recoin. Ton foyer se remplit dès qu'il a une base qui ne menace pas de céder. Le terrain ferme sous les pieds, c'est ce qui te laisse enfin te reposer. Tout le reste devient plus léger quand la base tient.
+
+Le piège : Quand rien autour de toi ne tient debout, ton besoin de solidité se rabat sur la maîtrise des petites choses. Le rangement cesse de servir et devient une fin en soi. Tu défends un pli, un horaire, une place d'objet devenue inutile, juste pour sentir que quelque chose t'obéit. Le moindre écart au programme, même heureux, te tombe dessus comme une menace. Une visite non prévue, une bonne nouvelle qui dérange l'agenda, et ton refuge se verrouille, toi le premier dehors. Il y a eu, quelque part autour de toi, une sécurité effondrée sans prévenir, peut-être avant ta naissance, jamais racontée. Une frayeur de survivant, passée de main en main sans notice. Et tu veilles encore, tendu, sur un seuil que plus rien ne menace.
+
+Si tu ne te reconnais pas : Alors écarte-le, franchement. Ce Foyer sort d'un calcul sur ta date, et aucun calcul ne t'a visité chez toi. Si tu te dis « mon repos est ailleurs », tu viens de faire le bon geste, et c'est exactement le bon réflexe. Peut-être que ton refuge est fait de mouvement, de silence ou de lien, pas d'ordre. C'est très bien. Garde-en une de côté si l'une t'a accroché, et laisse le reste. Rien n'oblige à se déformer pour entrer dans un texte.
+
+#### [nombres_detail:foyer:5] Foyer 5 — l'air libre
+
+Résumé : Ton intérieur respire quand aucune porte n'est verrouillée. Changer de décor, sortir, partir un jour. Ton refuge tient moins à un lieu qu'à la sortie qui reste possible.
+
+Le mouvement : Ce qui te repose, c'est de savoir que tu peux bouger. Rester bloqué trop longtemps au même endroit t'étouffe, même chez toi, même au calme. Alors tu ouvres une fenêtre, tu sors marcher, tu changes une pièce de place, tu prévois une escapade. Ce besoin de mouvement, tu le connais dehors. Ici, il n'apprend pas le monde. Il respire. Ton foyer intérieur se recharge dans le changement, pas dans l'installation. Une nouveauté, un déplacement, un air différent, et tout se remet en marche en toi. Un besoin d'espace, une horreur du couvercle. La porte ouverte, même si tu ne sors pas, tu es tranquille. Tu te sens enfermé, coincé dans une routine sans issue, et une nervosité monte dans les jambes. Une chose à savoir, parce qu'on s'y trompe. Ton refuge n'exige pas de partir tout le temps. Il exige que rien ne soit verrouillé. Des années au même endroit te conviennent, du moment que la sortie t'appartient.
+
+Au quotidien : Le soir, tu ouvres grand la fenêtre même quand il fait froid, juste pour sentir l'air passer. Un dimanche entier à rester bouclé chez toi, et une nervosité monte dans les jambes sans raison claire. Tu sors marcher sans but, une demi-heure, et tu rentres remis. Chez toi, tu changes les choses de place quand tu tournes en rond, tu manges à des heures qui bougent, tu décides ta soirée au dernier moment et tu détestes qu'elle soit calée d'avance. Une porte reste toujours ouverte quelque part, au propre comme au figuré, l'idée qu'un départ reste possible si l'envie vient. Une semaine sans la moindre nouveauté, et une lassitude sourde s'installe, sans source. Tu la chasses en cassant la routine par n'importe quel bout, un plan improvisé, une sortie de rien. Ce que personne ne devine, c'est que le repos vient de savoir qu'aucune porte ne se verrouille derrière toi.
+
+Avec les autres : Tes proches aiment ta vie mouvante, les plans qui basculent à la dernière minute. Ton besoin de bouger, eux, le prennent de temps en temps pour un départ. Il ne vise personne. Tu ne pars pas de quelqu'un, tu pars vers l'air. Chez toi, tu ouvres ta porte facilement, mais un cadre figé, un programme immuable, une vie réglée pour dix ans t'étouffent. En couple, ton besoin d'espace inquiète, l'autre y lit parfois un retrait du cœur. Tu vas respirer pour revenir vraiment présent. Celui qui te reproche de toujours vouloir filer voit juste et se trompe de cause. Le lien n'est pas ce que tu fuis. Le verrou, si. Ceux qui l'ont compris te laissent la clé, et découvrent, étonnés, que tu restes bien plus longtemps qu'ils ne l'imaginaient.
+
+Les canaux : Ton repos vient de bouger quand tu l'as décidé, jamais quand on te l'impose. Une échappée choisie te remplit, un déménagement forcé te vide, et tout est là. Un week-end ailleurs, une route inconnue, une pièce déplacée, un air neuf par la fenêtre, ton corps s'y recharge autant que ta tête. Garde un moyen de casser la routine dès qu'elle pèse, une sortie régulière, quelque chose à ouvrir quand les murs se resserrent. Et garde une seule ancre, un endroit ou une personne vers qui tu rentres toujours, un port où poser tes affaires. Loin de gêner le reste, c'est ce qui le rend possible. Sans cet endroit où revenir, partir cesse d'être un voyage et devient une cavale. Avec lui, tu peux t'aérer tant que tu veux et rentrer entier. Le grand air te repose vraiment le jour où tu sais où poser le sac.
+
+Le piège : Privé d'air, ton refuge se met à consommer au lieu de reposer. Des écrans, des sensations, des plans changés à la dernière minute, tout ce qui remue un peu. Chaque chose t'occupe une minute et aucune ne te repose. Tu combles le vide en sautant d'un truc à l'autre, et tu appelles ça souffler. Ça remplit. Et l'autre versant. Dès que ça se referme un peu, un engagement pris, une routine qui s'installe, tu casses tout et tu pars, persuadé de choisir. Une décision ? Non. Un réflexe, et il revient pile au moment où il faudrait rester. On t'a peut-être gardé trop à l'étroit, autrefois, quand tu ne pouvais rien négocier. Tu as retenu que rester revenait à te laisser enfermer. C'était juste à l'époque. Ça ne l'est plus, et pourtant le réflexe s'enclenche encore tout seul.
+
+Si tu ne te reconnais pas : Alors ce texte se trompe, et c'est prévu. Un calcul sur ta date ignore ce qui t'apaise, et l'endroit où tu te réfugies quand tout est vide. Traite ce Foyer comme un habit qu'on essaie. S'il ne va pas, il retourne à la penderie, et ton corps reste le tien. Méfie-toi surtout de l'effet inverse, un texte assez large pour qu'on y adhère par politesse. Si ça ne tient qu'en serrant, ça ne tient pas. Ton refuge est peut-être fait de stabilité ou de silence.
+
+#### [nombres_detail:foyer:6] Foyer 6 — le nid chaud
+
+Résumé : Ton intérieur se remplit quand tu veilles sur les tiens. Un repas préparé, une maison chaude, quelqu'un à protéger. Ton refuge, c'est un lieu rendu doux pour les gens que tu aimes.
+
+Le mouvement : Ton repos vient de veiller sur quelque chose. Chez toi, à l'abri, quand tu prépares un vrai repas, quand tu rends une pièce accueillante, quand tu couves un proche fatigué, tu es à ta place. Ce besoin que ce soit juste entre les gens, tu le connais dehors. Ici, il rentre à la maison et arrête de vouloir réparer le monde. Il rend un lieu doux pour les tiens. Tu portes en tête l'image d'un foyer chaud, où chacun va bien, et tu y travaille sans même y penser. Un besoin de prendre soin de quelque chose de vivant. Une plante, une bête, un enfant, un ami de passage. Quand tu as quelqu'un ou quelque chose à couver, tu es apaisé. Quand il n'y a plus personne à soigner, un creux étrange s'installe. Et un pli mérite d'être vu clair. Ce refuge te repose tant que tu choisis pour qui tu l'ouvres. Le jour où le soin devient une charge subie, le même geste t'use au lieu de te remplir.
+
+Au quotidien : Le samedi, tu passes une heure à préparer un plat pour des gens qui viennent le soir. Cette heure seule en cuisine te repose mieux qu'une sieste. Tu déplaces une lampe, tu allumes une bougie. Voir la pièce devenir accueillante te fait un bien concret. Tu as toujours quelque chose à couver, une plante qui repart, un chat sur les genoux, un vieux meuble que tu retapes. Tu ranges la chambre d'ami avant que l'ami arrive, tu penses au petit détail qui lui fera plaisir, et tu n'en dis rien. Chez toi, tu es à ta place quand tu rends un lieu doux pour ceux que tu aimes. Parfois, une fois tout le monde reparti et la maison calme, une fatigue sans nom monte. Tu regardes cette pièce que tu as rendue si chaude, en te demandant qui la rend chaude pour toi.
+
+Avec les autres : Chez toi, tu es le point chaud de la maison. Celui qui accueille, qui nourrit, dont la présence rassure. Tu l'as bâti acte après acte. Le carnet que tu tiens en dedans, eux, ne le voient pas : tout ce que tu donnes, inscrit sans jamais être dit. Le dire changerait ton geste en dette, alors ça s'accumule seul. On ignore aussi presque tout de ta vie à toi. Tu fais entrer les gens dans ton soin, rarement dans tes propres soucis. Ta porte s'ouvre pour eux et reste close sur ce que tu traverses. Ceux qui t'aiment sentent cette pièce fermée derrière la maison ouverte. Certains la respectent. D'autres la prennent pour de la distance. Et le plus beau cadeau qu'on puisse te faire, ceux qui comprennent le trouvent seuls. Prendre soin de toi sans attendre que tu le demandes, puisque tu ne le demandes jamais.
+
+Les canaux : Ton repos vient d'un soin que tu choisis et que tu bornes toi-même. T'occuper de cette personne précise, de ce coin précis, jusqu'à une limite que tu poses. Tenir une maison chaude, cuisiner pour les tiens, retaper un objet, faire pousser trois plantes sur un rebord. La beauté d'un lieu te repose aussi, une lumière basse le soir. La même envie de justesse, posée sur la matière, et la matière ne réclame rien. Deux protections ensuite, à ne jamais lâcher. Un endroit où c'est toi qu'on couve, quelqu'un près de qui tu n'as rien à préparer. Et des moments coupés, un soir sans personne à joindre, une porte fermée sans justification. Accepter qu'on s'occupe de toi te demande plus que tout le reste. C'est pourtant ce qui remet ton foyer droit.
+
+Le piège : Sans limite, ton refuge se change en charge. Tu prends soin de toute la maison, on te laisse faire, personne n'y voit mal, et le poids augmente chaque année sans que quiconque le discute. Vient ensuite l'attente. Tu ne réclames rien et tu espères quand même un retour, quelqu'un qui remarque enfin. C'est un dû. Personne ne l'a jamais dit à voix haute, alors personne ne l'honore. La déception qui suit ressemble à de l'aigreur, quand ce n'est que de l'épuisement qui cherche son mot. Il y a une bascule à voir. Tu tiens la maison chaude pour tout le monde, et le foyer prend froid en dedans sans que personne l'entende. On t'a confié petit un climat à garder léger, un proche à ménager, un calme à tenir quand toi personne ne te tenait. Tu as trouvé ça normal. Une fonction assumée avant l'âge des refus, et elle tient encore.
+
+Si tu ne te reconnais pas : Alors laisse tomber, franchement. Ce Foyer sort d'un calcul, et le calcul ignore la façon dont tu te ressources. S'il ne décrit rien de ton refuge, il ne gagne pas de vérité avec la longueur ni le style. Une question reste utile. Le texte est-il à côté, ou simplement inconfortable ? Le corps tranchera mieux que la tête. À côté, referme. Si ça gratte, laisse-le mûrir deux jours. Puis referme aussi si rien n'a germé. Ton vrai refuge est peut-être fait de silence ou de mouvement, et c'est parfait.

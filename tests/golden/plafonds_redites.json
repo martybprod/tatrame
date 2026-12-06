@@ -69,25 +69,25 @@
   "formules": 33,
   "mots": 14,
   "negatives": 29,
-  "echos": 624
+  "echos": 619
  },
  "ciel_maison_2": {
   "formules": 0,
   "mots": 24,
   "negatives": 30,
-  "echos": 283
+  "echos": 282
  },
  "ciel_maison_3": {
   "formules": 11,
   "mots": 12,
   "negatives": 35,
-  "echos": 803
+  "echos": 796
  },
  "ciel_signe_1": {
   "formules": 6,
   "mots": 6,
   "negatives": 22,
-  "echos": 341
+  "echos": 334
  },
  "ciel_signe_2": {
   "formules": 1,
@@ -99,7 +99,7 @@
   "formules": 2,
   "mots": 14,
   "negatives": 32,
-  "echos": 618
+  "echos": 616
  },
  "fil": {
   "formules": 2,
@@ -156,10 +156,10 @@
   "echos": 0
  },
  "nombres_detail": {
-  "formules": 44,
-  "mots": 30,
-  "negatives": 25,
-  "echos": 1515
+  "formules": 12,
+  "mots": 17,
+  "negatives": 7,
+  "echos": 586
  },
  "periodes": {
   "formules": 0,

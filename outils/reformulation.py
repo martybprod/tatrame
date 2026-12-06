@@ -64,7 +64,8 @@ Ils ont déjà été retravaillés une fois. Ta tâche : **la touche finale**, p
 6. **Québécois d'abord**, sans joual (« pantoute », « pogner ») ni tic de France (« du coup », « un truc », « bosser »).
    **Tutoiement** partout.
 7. **Neutre en genre** : n'accorde aucun adjectif qui décrit la personne (« seul », « prêt », « fatigué »…) quand on peut
-   l'éviter ; préfère un verbe ou une autre tournure.
+   l'éviter ; préfère un verbe ou une autre tournure. Surtout « seul » : écris « en solo », « sans personne »,
+   « dans ta bulle », « de ton côté ». Et « tu es posé / calme / doux » devient « le calme revient », etc.
 8. **Même fond** : ne change pas le sens, n'ajoute aucune idée, aucune prédiction, aucun conseil médical.
    Un « piège » ou un « revers » finit toujours sur une note tournée vers l'avant.
 9. Si un champ te paraît mal posé, écris sous lui une ligne `Note : À REVOIR — pourquoi` plutôt que de deviner.
