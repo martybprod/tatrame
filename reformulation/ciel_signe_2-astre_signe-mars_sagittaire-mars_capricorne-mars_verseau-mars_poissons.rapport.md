@@ -1,0 +1,283 @@
+# Rapport — ciel_signe_2-astre_signe-mars_sagittaire-mars_capricorne-mars_verseau-mars_poissons.reformule.md
+Appliqués : 13 · inchangés : 1 · refusés : 2
+
+
+- **ciel_signe_2:astre_signe:mars_sagittaire · Résumé** — REFUSÉ : vouvoiement
+  - proposé : Ton élan vient d'une conviction. Quand une chose a du sens, l'énergie est au rendez-vous. Quand elle en manque, aucune discipline ne suffit à te faire avancer.
+
+- **ciel_signe_2:astre_signe:mars_sagittaire · Au quotidien** — REFUSÉ : tournure négative ajoutée
+  - proposé : Le mardi, tu laisses tomber la tâche administrative pour lire trois heures sur le sujet qui te passionne depuis dimanche. Ce n'est pas un caprice : ton énergie est là. Tu dis à quelqu'un ce que tout le monde pense sans oser le dire, et le silence dans la pièce t'apprend quelque chose. Tu proposes une idée trop grande pour le budget, mais elle réveille quand même la réunion. On t'impose une règle sans explication, et ton corps refuse. Une injustice te fait décrocher le téléphone dans la minute. Quand ta conviction s'en va, le dossier reste là où il est.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_2:astre_signe:mars_sagittaire · Comment ça marche**
+  - avant : Tu as besoin d'un pourquoi pour agir.
+  - après : Tu as besoin de savoir pourquoi tu agis.
+- **ciel_signe_2:astre_signe:mars_sagittaire · Comment ça marche**
+  - avant : Le geste privé d'horizon s'éteint seul, et ta volonté n'y est pour rien.
+  - après : Un geste sans horizon perd vite son élan, même avec toute la volonté du monde.
+- **ciel_signe_2:astre_signe:mars_sagittaire · Comment ça marche**
+  - avant : Avec une cause, en revanche, la puissance est considérable, franche, entraînante.
+  - après : Avec une cause, en revanche, ta puissance devient considérable, franche et entraînante.
+- **ciel_signe_2:astre_signe:mars_sagittaire · Comment ça marche**
+  - avant : D'autres suivent sans qu'on ait eu à demander.
+  - après : Les autres suivent sans qu'on ait besoin de le leur demander.
+- **ciel_signe_2:astre_signe:mars_sagittaire · Comment ça marche**
+  - avant : Tu as besoin d'un pourquoi pour agir.
+  - après : Tu vises loin et large.
+- **ciel_signe_2:astre_signe:mars_sagittaire · Comment ça marche**
+  - avant : Tu vises loin et tu vises large ; tu préfères un grand projet mal cadré à une petite tâche parfaitement définie.
+  - après : Tu préfères un grand projet mal cadré à une petite tâche parfaitement définie.
+- **ciel_signe_2:astre_signe:mars_sagittaire · Comment ça marche**
+  - avant : On argumente, on plaide, on élargit le débat.
+  - après : Pour te défendre, tu ouvres le débat.
+- **ciel_signe_2:astre_signe:mars_sagittaire · Comment ça marche**
+  - avant : On argumente, on plaide, on élargit le débat.
+  - après : Tu argumentes, tu plaides, tu élargis la discussion.
+- **ciel_signe_2:astre_signe:mars_sagittaire · Comment ça marche**
+  - avant : Ton emportement est franc et bruyant, il dit tout, jusqu'au superflu.
+  - après : Ta colère est franche et bruyante.
+- **ciel_signe_2:astre_signe:mars_sagittaire · Comment ça marche**
+  - avant : Et tout retombe aussitôt ; la trace que ça laisse chez l'autre t'étonne sincèrement.
+  - après : Elle dit tout, parfois même ce qui dépasse ta pensée.
+- **ciel_signe_2:astre_signe:mars_sagittaire · Comment ça marche**
+  - avant : Et tout retombe aussitôt ; la trace que ça laisse chez l'autre t'étonne sincèrement.
+  - après : Puis tout retombe rapidement, et la trace laissée chez l'autre t'étonne sincèrement.
+- **ciel_signe_2:astre_signe:mars_sagittaire · Le revers**
+  - avant : Le même élan, sans cadre, s'évapore en cours de route.
+  - après : Le même élan peut s'évaporer en cours de route quand il manque de cadre.
+- **ciel_signe_2:astre_signe:mars_sagittaire · Le revers**
+  - avant : On promet grand, on démarre grand, et on découvre l'intendance trois semaines plus tard, au moment où l'enthousiasme est déjà ailleurs.
+  - après : Tu promets grand, tu démarres avec enthousiasme, puis tu découvres l'intendance trois semaines plus tard, alors que ton intérêt est déjà ailleurs.
+- **ciel_signe_2:astre_signe:mars_sagittaire · Le revers**
+  - avant : Dire vrai blesse des gens qui comptent, sans intention et avec effet.
+  - après : Dire la vérité peut blesser des gens qui comptent pour toi, même sans intention de leur faire du mal.
+- **ciel_signe_2:astre_signe:mars_sagittaire · Le revers**
+  - avant : On confond la conviction avec la certitude, alors on plaide au lieu d'écouter.
+  - après : Tu peux aussi confondre conviction et certitude, et plaider au lieu d'écouter.
+- **ciel_signe_2:astre_signe:mars_sagittaire · Le revers**
+  - avant : Ton sérieux est entier, autrement branché.
+  - après : Ton engagement est entier et suit sa propre logique.
+- **ciel_signe_2:astre_signe:mars_sagittaire · Le revers**
+  - avant : C'est une force branchée sur le sens, à qui on n'a jamais montré comment on tient quand le sens fait une pause.
+  - après : Cette force gagne à s'appuyer sur des repères qui t'aident à tenir quand le sens semble faire une pause.
+- **ciel_signe_2:astre_signe:mars_capricorne · Au quotidien**
+  - avant : Le mardi, tu fais l'heure prévue sur le projet, comme lundi, comme jeudi, et c'est cette régularité qui fera la différence en février prochain.
+  - après : Le mardi, tu consacres l'heure prévue au projet, comme lundi et jeudi.
+- **ciel_signe_2:astre_signe:mars_capricorne · Au quotidien**
+  - avant : Le mardi, tu fais l'heure prévue sur le projet, comme lundi, comme jeudi, et c'est cette régularité qui fera la différence en février prochain.
+  - après : C'est cette régularité qui fera la différence en février prochain.
+- **ciel_signe_2:astre_signe:mars_capricorne · Au quotidien**
+  - avant : Tu parles de ce que tu prépares seulement quand le solide est là.
+  - après : Tu parles de ce que tu prépares seulement quand les bases sont solides.
+- **ciel_signe_2:astre_signe:mars_capricorne · Au quotidien**
+  - avant : Malade, tu travailles quand même, sans même penser à t'arrêter.
+  - après : Même malade, tu continues de travailler sans penser à t'arrêter.
+- **ciel_signe_2:astre_signe:mars_capricorne · Au quotidien**
+  - avant : Et ta colère passe sans bruit.
+  - après : Ta colère aussi passe sans bruit.
+- **ciel_signe_2:astre_signe:mars_capricorne · Au quotidien**
+  - avant : On remarque seulement une politesse devenue exemplaire.
+  - après : On remarque seulement que ta politesse devient exemplaire.
+- **ciel_signe_2:astre_signe:mars_capricorne · Comment ça marche**
+  - avant : Tu agis par la structure.
+  - après : Tu agis avec méthode.
+- **ciel_signe_2:astre_signe:mars_capricorne · Comment ça marche**
+  - avant : On ne se justifie pas, on occupe le terrain, on rend les faits incontestables.
+  - après : Tu planifies, tu découpes le travail et tu tiens le rythme.
+- **ciel_signe_2:astre_signe:mars_capricorne · Comment ça marche**
+  - avant : On planifie, on découpe, on tient le rythme, et la montagne cède parce que rien ne s'est jamais interrompu.
+  - après : La montagne finit par céder parce que tu ne t'interromps pas.
+- **ciel_signe_2:astre_signe:mars_capricorne · Comment ça marche**
+  - avant : C'est probablement la forme d'endurance la plus efficace qui soit, et la moins spectaculaire.
+  - après : C'est une forme d'endurance très efficace et peu spectaculaire.
+- **ciel_signe_2:astre_signe:mars_capricorne · Comment ça marche**
+  - avant : Personne ne voit l'effort, tout le monde voit le résultat, cinq ans plus tard.
+  - après : Personne ne voit l'effort, mais tout le monde voit le résultat cinq ans plus tard.
+- **ciel_signe_2:astre_signe:mars_capricorne · Comment ça marche**
+  - avant : Se défendre se fait par la position.
+  - après : Pour te défendre, tu prends position.
+- **ciel_signe_2:astre_signe:mars_capricorne · Comment ça marche**
+  - avant : On ne se justifie pas, on occupe le terrain, on rend les faits incontestables.
+  - après : Tu ne te justifies pas : tu occupes le terrain et tu rends les faits incontestables.
+- **ciel_signe_2:astre_signe:mars_capricorne · Comment ça marche**
+  - avant : Ton emportement passe par le froid.
+  - après : Ta colère refroidit l'atmosphère.
+- **ciel_signe_2:astre_signe:mars_capricorne · Comment ça marche**
+  - avant : La voix baisse la température de la pièce, et le silence qui s'installe pèse plus lourd qu'un éclat.
+  - après : Ta voix fait baisser la température de la pièce, et le silence qui suit pèse plus lourd qu'un éclat.
+- **ciel_signe_2:astre_signe:mars_capricorne · Comment ça marche**
+  - avant : Le pardon, lui, vient sur le temps long.
+  - après : Le pardon, lui, prend du temps.
+- **ciel_signe_2:astre_signe:mars_capricorne · Comment ça marche**
+  - avant : Ça prend simplement note et ça réorganise.
+  - après : Tu prends simplement note et tu réorganises les choses.
+- **ciel_signe_2:astre_signe:mars_capricorne · Le revers**
+  - avant : La même endurance, sans repos autorisé, écrase celui qui la porte.
+  - après : La même endurance, sans repos, finit par t'écraser.
+- **ciel_signe_2:astre_signe:mars_capricorne · Le revers**
+  - avant : On tient, encore, alors que le but a cessé d'avoir un sens, parce que s'arrêter ressemblerait à un échec.
+  - après : Tu continues, même quand le but a perdu son sens, parce que t'arrêter ressemble à un échec.
+- **ciel_signe_2:astre_signe:mars_capricorne · Le revers**
+  - avant : La force ne s'oriente plus, elle se prouve.
+  - après : Ta force ne sert plus à avancer : elle sert à prouver ce que tu vaux.
+- **ciel_signe_2:astre_signe:mars_capricorne · Le revers**
+  - avant : Le corps envoie des signaux, on les note et on continue.
+  - après : Tu remarques les signaux de ton corps, puis tu continues.
+- **ciel_signe_2:astre_signe:mars_capricorne · Le revers**
+  - avant : Et cette rage froide, qui ne se dit jamais, refroidit des liens qu'on aurait voulu garder.
+  - après : Cette colère froide, que tu exprimes rarement, refroidit aussi des liens que tu aurais voulu garder.
+- **ciel_signe_2:astre_signe:mars_capricorne · Le revers**
+  - avant : Juste une puissance à qui on a appris que la valeur se paie d'avance.
+  - après : Cette puissance mérite de laisser une place au repos et à ta propre valeur, même quand tu ralentis.
+- **ciel_signe_2:astre_signe:mars_verseau · Résumé**
+  - avant : Ton énergie se lève surtout contre.
+  - après : Ton énergie se réveille surtout face à ce qui te contrarie.
+- **ciel_signe_2:astre_signe:mars_verseau · Résumé**
+  - avant : Et une volonté que rien n'atteignait cinq minutes plus tôt se met debout.
+  - après : Une consigne absurde, une règle injuste, un « c'est comme ça » : et une volonté que rien n'atteignait cinq minutes plus tôt se met debout.
+- **ciel_signe_2:astre_signe:mars_verseau · Au quotidien**
+  - avant : Le mardi, la nouvelle procédure arrive et tu poses la question que personne n'ose.
+  - après : Le mardi, une nouvelle procédure arrive et tu poses la question que personne n'ose poser : à quoi ça sert, exactement ?
+- **ciel_signe_2:astre_signe:mars_verseau · Au quotidien**
+  - avant : Tu fais très mal ce qui t'ennuie, et brillamment ce qui t'intéresse, dans la même journée.
+  - après : Tu fais très mal ce qui t'ennuie et brillamment ce qui t'intéresse, dans la même journée.
+- **ciel_signe_2:astre_signe:mars_verseau · Au quotidien**
+  - avant : Tu tiens six mois, puis tu démissionnes en une semaine, et l'entourage parle d'un coup de tête alors que tout était réglé dans ta tête depuis longtemps.
+  - après : Tu tiens six mois, puis tu démissionnes en une semaine.
+- **ciel_signe_2:astre_signe:mars_verseau · Au quotidien**
+  - avant : Tu tiens six mois, puis tu démissionnes en une semaine, et l'entourage parle d'un coup de tête alors que tout était réglé dans ta tête depuis longtemps.
+  - après : Ton entourage parle d'un coup de tête, alors que tout était réglé dans ta tête depuis longtemps.
+- **ciel_signe_2:astre_signe:mars_verseau · Au quotidien**
+  - avant : Un « fais-le parce que je te le demande », et une porte se ferme d'elle-même, avant toute décision.
+  - après : On te dit « fais-le parce que je te le demande », et une porte se ferme aussitôt en toi.
+- **ciel_signe_2:astre_signe:mars_verseau · Comment ça marche**
+  - avant : Rien pendant des semaines, puis un mouvement soudain qui change tout d'un coup, et souvent sans retour possible.
+  - après : Rien pendant des semaines, puis un mouvement soudain qui change tout, souvent sans retour possible.
+- **ciel_signe_2:astre_signe:mars_verseau · Comment ça marche**
+  - avant : Ta construction se fait par sauts plutôt qu'en ligne droite.
+  - après : Tu avances par sauts plutôt qu'en ligne droite.
+- **ciel_signe_2:astre_signe:mars_verseau · Comment ça marche**
+  - avant : Ce qui est juste mobilise, ce qui est simplement obligatoire n'obtient rien.
+  - après : Ce qui te semble juste te mobilise ; ce qui est simplement obligatoire ne suscite aucun élan.
+- **ciel_signe_2:astre_signe:mars_verseau · Comment ça marche**
+  - avant : Se défendre passe par le refus.
+  - après : Pour te défendre, tu refuses de participer.
+- **ciel_signe_2:astre_signe:mars_verseau · Comment ça marche**
+  - avant : Le retrait de participation, le « non » de fond, la sortie du jeu.
+  - après : Tu ne contre-attaques pas : tu te retires, tu dis non et tu sors du jeu.
+- **ciel_signe_2:astre_signe:mars_verseau · Comment ça marche**
+  - avant : Quand tu t'emportes, c'est électrique et impersonnel.
+  - après : Quand tu t'emportes, ta colère est électrique et impersonnelle.
+- **ciel_signe_2:astre_signe:mars_verseau · Comment ça marche**
+  - avant : Ça vise le système plutôt que la personne, une froideur étonnante, parfois plus déstabilisante qu'un cri.
+  - après : Elle vise le système plutôt que la personne.
+- **ciel_signe_2:astre_signe:mars_verseau · Comment ça marche**
+  - avant : Ça vise le système plutôt que la personne, une froideur étonnante, parfois plus déstabilisante qu'un cri.
+  - après : Cette froideur étonne parfois plus qu'un cri.
+- **ciel_signe_2:astre_signe:mars_verseau · Le revers**
+  - avant : La même énergie, sans cause où se poser, ne trouve plus que le refus.
+  - après : Sans cause où s'investir, la même énergie ne trouve plus que le refus.
+- **ciel_signe_2:astre_signe:mars_verseau · Le revers**
+  - avant : On dit non par réflexe, y compris à ce qui aurait aidé, et l'indépendance devient une position à défendre plutôt qu'un espace à habiter.
+  - après : Tu peux dire non par réflexe, même à ce qui t'aurait aidé.
+- **ciel_signe_2:astre_signe:mars_verseau · Le revers**
+  - avant : On dit non par réflexe, y compris à ce qui aurait aidé, et l'indépendance devient une position à défendre plutôt qu'un espace à habiter.
+  - après : Ton indépendance devient alors une position à défendre plutôt qu'un espace à habiter.
+- **ciel_signe_2:astre_signe:mars_verseau · Le revers**
+  - avant : Le principe finit par compter davantage que les gens qu'il devait protéger.
+  - après : Le principe finit parfois par compter davantage que les gens qu'il devait protéger.
+- **ciel_signe_2:astre_signe:mars_verseau · Le revers**
+  - avant : Et l'effort régulier, sans intérêt immédiat, ne trouve aucune prise.
+  - après : Quant aux efforts réguliers qui n'offrent aucun intérêt immédiat, ils ont du mal à retenir ton attention.
+- **ciel_signe_2:astre_signe:mars_verseau · Le revers**
+  - avant : L'énergie est intacte.
+  - après : Ton énergie reste intacte.
+- **ciel_signe_2:astre_signe:mars_verseau · Le revers**
+  - avant : Elle attend une raison, pas un ordre.
+  - après : Elle trouve toute sa force quand elle s'appuie sur une raison qui compte pour toi.
+- **ciel_signe_2:astre_signe:mars_poissons · Résumé**
+  - avant : Certains jours tout se fait sans effort, d'autres jours rien ne démarre.
+  - après : Certains jours, tout se fait sans effort ; d'autres jours, rien ne démarre.
+- **ciel_signe_2:astre_signe:mars_poissons · Résumé**
+  - avant : Ta volonté suit le courant, et l'excuse reste hors sujet.
+  - après : Ta volonté suit le courant, et les excuses n'y changent rien.
+- **ciel_signe_2:astre_signe:mars_poissons · Au quotidien**
+  - avant : Le mardi, tu tournes autour d'un dossier depuis 9 h ; à 16 h ça se débloque et tu fais tout d'un trait.
+  - après : Le mardi, tu tournes autour d'un dossier depuis 9 h.
+- **ciel_signe_2:astre_signe:mars_poissons · Au quotidien**
+  - avant : Le mardi, tu tournes autour d'un dossier depuis 9 h ; à 16 h ça se débloque et tu fais tout d'un trait.
+  - après : À 16 h, tout se débloque et tu fais le travail d'un trait.
+- **ciel_signe_2:astre_signe:mars_poissons · Au quotidien**
+  - avant : Un service embarrassant arrive de quelqu'un.
+  - après : Quelqu'un te demande un service embarrassant.
+- **ciel_signe_2:astre_signe:mars_poissons · Au quotidien**
+  - avant : On te blesse à midi et tu comprends seulement à 23 h que tu étais fâché.
+  - après : On te blesse à midi, mais tu comprends seulement à 23 h que tu étais en colère.
+- **ciel_signe_2:astre_signe:mars_poissons · Au quotidien**
+  - avant : Tu obtiens du chef ce que personne n'obtient, sans avoir rien réclamé frontalement.
+  - après : Tu obtiens du chef ce que personne n'obtient, sans rien réclamer directement.
+- **ciel_signe_2:astre_signe:mars_poissons · Au quotidien**
+  - avant : La musique change ta capacité à travailler du tout au tout.
+  - après : La musique transforme complètement ta capacité à travailler.
+- **ciel_signe_2:astre_signe:mars_poissons · Au quotidien**
+  - avant : Et une pièce tendue te vide en vingt minutes, alors que tu n'as rien fait.
+  - après : Une pièce tendue te vide aussi en vingt minutes, même si tu n'as rien fait.
+- **ciel_signe_2:astre_signe:mars_poissons · Comment ça marche**
+  - avant : Tu contournes.
+  - après : Tu contournes les obstacles.
+- **ciel_signe_2:astre_signe:mars_poissons · Comment ça marche**
+  - avant : Là où d'autres poussent, toi tu t'infiltres.
+  - après : Là où d'autres poussent, tu t'infiltres.
+- **ciel_signe_2:astre_signe:mars_poissons · Comment ça marche**
+  - avant : La fenêtre s'ouvre quand la porte reste close, et ça réussit plus souvent qu'on le croit.
+  - après : Une fenêtre s'ouvre quand la porte reste close, et cette approche réussit plus souvent qu'on le croit.
+- **ciel_signe_2:astre_signe:mars_poissons · Comment ça marche**
+  - avant : Ta force dépend de l'inspiration et du climat plutôt que d'un planning.
+  - après : Ta force dépend de l'inspiration et de l'ambiance plutôt que d'un planning.
+- **ciel_signe_2:astre_signe:mars_poissons · Comment ça marche**
+  - avant : C'est irrégulier, et redoutable les jours où le courant passe.
+  - après : Ton énergie est irrégulière, mais redoutable quand le courant passe.
+- **ciel_signe_2:astre_signe:mars_poissons · Comment ça marche**
+  - avant : Se défendre passe par la disparition.
+  - après : Pour te défendre, tu disparais.
+- **ciel_signe_2:astre_signe:mars_poissons · Comment ça marche**
+  - avant : La discussion s'évapore, tu t'absentes, tu brouilles les pistes.
+  - après : La discussion s'évapore, tu t'absentes et tu brouilles les pistes.
+- **ciel_signe_2:astre_signe:mars_poissons · Comment ça marche**
+  - avant : La rage est difficile d'accès.
+  - après : Ta colère est difficile à reconnaître.
+- **ciel_signe_2:astre_signe:mars_poissons · Comment ça marche**
+  - avant : Elle existe, en quête de forme, et sort en fatigue, en tristesse, en flou soudain.
+  - après : Elle existe, mais cherche sa forme.
+- **ciel_signe_2:astre_signe:mars_poissons · Comment ça marche**
+  - avant : Elle existe, en quête de forme, et sort en fatigue, en tristesse, en flou soudain.
+  - après : Elle peut sortir en fatigue, en tristesse ou en confusion soudaine.
+- **ciel_signe_2:astre_signe:mars_poissons · Comment ça marche**
+  - avant : Ou d'un coup, très fort, longtemps après, à la surprise générale.
+  - après : Parfois, elle éclate très fort, longtemps après, à la surprise générale.
+- **ciel_signe_2:astre_signe:mars_poissons · Le revers**
+  - avant : La même énergie, sans contour, se dilue.
+  - après : Sans limites claires, la même énergie se dilue.
+- **ciel_signe_2:astre_signe:mars_poissons · Le revers**
+  - avant : On évite au lieu de refuser, on promet pour ne pas décevoir, on remet.
+  - après : Tu évites au lieu de refuser, tu promets pour ne pas décevoir, puis tu remets à plus tard.
+- **ciel_signe_2:astre_signe:mars_poissons · Le revers**
+  - avant : Et le refus jamais formulé finit par blesser plus qu'un non dit tôt.
+  - après : Un refus jamais formulé finit par blesser davantage qu'un non exprimé à temps.
+- **ciel_signe_2:astre_signe:mars_poissons · Le revers**
+  - avant : Ce qu'on retient devient un brouillard, parfois une lassitude qu'on ne s'explique pas.
+  - après : Ce que tu gardes en toi devient du brouillard, parfois une lassitude que tu ne comprends pas.
+- **ciel_signe_2:astre_signe:mars_poissons · Le revers**
+  - avant : On subit une situation en attendant qu'elle change toute seule.
+  - après : Tu peux subir une situation en attendant qu'elle change d'elle-même.
+- **ciel_signe_2:astre_signe:mars_poissons · Le revers**
+  - avant : Ta force coule doucement, à peine visible, et porte loin.
+  - après : Ta force coule doucement, presque sans bruit, et porte loin.
+- **ciel_signe_2:astre_signe:mars_poissons · Le revers**
+  - avant : Il lui manque seulement une frontière où poser les pieds.
+  - après : Elle gagne à s'appuyer sur des limites claires.
+- **ciel_signe_2:astre_signe:mars_poissons · Le revers**
+  - avant : La puissance est là, entière : il lui faut un bord où s'appuyer.
+  - après : Cette puissance est bien là : elle a besoin d'un bord pour prendre appui.

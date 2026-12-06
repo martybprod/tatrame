@@ -1,0 +1,265 @@
+# Rapport — ciel_signe_2-astre_signe-venus_belier-venus_taureau-venus_gemeaux-venus_cancer.reformule.md
+Appliqués : 14 · inchangés : 1 · refusés : 1
+
+
+- **ciel_signe_2:astre_signe:venus_gemeaux · Au quotidien** — REFUSÉ : vouvoiement
+  - proposé : Le mardi, tu as trois conversations en parallèle et aucune ne t'épuise. Un article à 9 h, une blague à 11 h, une question à 15 h, et le fil de la journée se tisse tout seul. Dans une file d'attente, tu finis par savoir où travaille la personne devant toi. Un dîner avec des gens intéressants te repose mieux qu'une soirée en solo. Tu commences trois livres, tu en finis un et tu ne le vis pas comme un échec. Quand quelqu'un répond « ça va » et s'arrête là, tu sens une porte se fermer. La conversation ne prend simplement pas entre vous.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_2:astre_signe:venus_belier · Résumé**
+  - avant : Ton goût arrive avant l'analyse, franc, sans détour.
+  - après : Ton goût arrive avant l'analyse, franc et sans détour.
+- **ciel_signe_2:astre_signe:venus_belier · Résumé**
+  - avant : Une chose qui met trois semaines à devenir intéressante a rarement le temps de te trouver.
+  - après : Une chose qui met trois semaines à devenir intéressante a rarement le temps de te séduire.
+- **ciel_signe_2:astre_signe:venus_belier · Au quotidien**
+  - avant : La vitrine te retient trois pas, tu entres, tu ressors avec la chose.
+  - après : Une vitrine te retient trois pas, tu entres et tu ressors avec la chose.
+- **ciel_signe_2:astre_signe:venus_belier · Au quotidien**
+  - avant : Relire, c'est déjà refroidir.
+  - après : Le relire, c'est déjà refroidir.
+- **ciel_signe_2:astre_signe:venus_belier · Au quotidien**
+  - avant : Une personne te plaît le mardi matin dans l'ascenseur, et le mardi midi elle le sait, parce que garder ça pour toi t'aurait coûté plus cher que le dire.
+  - après : Une personne te plaît le mardi matin dans l'ascenseur et, à midi, elle le sait.
+- **ciel_signe_2:astre_signe:venus_belier · Au quotidien**
+  - avant : Une personne te plaît le mardi matin dans l'ascenseur, et le mardi midi elle le sait, parce que garder ça pour toi t'aurait coûté plus cher que le dire.
+  - après : Garder ça pour toi t'aurait coûté plus cher que le dire.
+- **ciel_signe_2:astre_signe:venus_belier · Au quotidien**
+  - avant : Les mardis où rien ne commence te fatiguent davantage que les mardis chargés.
+  - après : Les mardis où rien ne commence te fatiguent davantage que les journées chargées.
+- **ciel_signe_2:astre_signe:venus_belier · Au quotidien**
+  - avant : Et la playlist de l'automne dernier, celle que tu écoutais en boucle, tu n'arrives plus du tout à comprendre pourquoi.
+  - après : Quant à la playlist de l'automne dernier, celle que tu écoutais en boucle, tu ne comprends plus du tout ce qui te plaisait.
+- **ciel_signe_2:astre_signe:venus_belier · Comment ça marche**
+  - avant : Tu aimes par le début des choses.
+  - après : Tu aimes le début des choses.
+- **ciel_signe_2:astre_signe:venus_belier · Comment ça marche**
+  - avant : Le premier café, la première phrase, la première fois qu'on se voit.
+  - après : Le premier café, la première phrase, la première rencontre.
+- **ciel_signe_2:astre_signe:venus_belier · Comment ça marche**
+  - avant : C'est là que tout est le plus vivant, et tu le sens plus fort que la plupart des gens.
+  - après : C'est là que tout est le plus vivant, et tu le ressens plus fort que la plupart des gens.
+- **ciel_signe_2:astre_signe:venus_belier · Comment ça marche**
+  - avant : Aimer, dans ce style-là, c'est y aller en premier.
+  - après : Aimer, dans ce style, c'est faire le premier pas.
+- **ciel_signe_2:astre_signe:venus_belier · Comment ça marche**
+  - avant : Faire le pas, dire la chose, prendre le risque du refus plutôt que celui du flou.
+  - après : Dire ce que tu ressens et risquer un refus plutôt que de rester dans le flou.
+- **ciel_signe_2:astre_signe:venus_belier · Comment ça marche**
+  - avant : Il y a là une honnêteté brute qu'on gagnerait à mieux apprécier.
+  - après : Il y a là une franchise qu'on gagnerait à mieux apprécier.
+- **ciel_signe_2:astre_signe:venus_belier · Comment ça marche**
+  - avant : Les gens qui plaisent ainsi jouent cartes sur table.
+  - après : Tu joues cartes sur table.
+- **ciel_signe_2:astre_signe:venus_belier · Comment ça marche**
+  - avant : Le compliment tombe avant d'avoir été pesé.
+  - après : Le compliment arrive avant d'avoir été pesé, et il est sincère.
+- **ciel_signe_2:astre_signe:venus_belier · Le revers**
+  - avant : La même énergie, sans terrain neuf, se retourne contre le début qu'elle aime.
+  - après : Sans terrain neuf, cette même énergie finit par se retourner contre ce qu'elle aime au départ.
+- **ciel_signe_2:astre_signe:venus_belier · Le revers**
+  - avant : Ce qui est acquis cesse d'appeler ; ce qui appelle est ailleurs.
+  - après : Ce qui est acquis cesse de t'attirer.
+- **ciel_signe_2:astre_signe:venus_belier · Le revers**
+  - avant : Ce qui est acquis cesse d'appeler ; ce qui appelle est ailleurs.
+  - après : Ce qui t'appelle se trouve ailleurs.
+- **ciel_signe_2:astre_signe:venus_belier · Le revers**
+  - avant : La conquête reste passionnante et la suite paraît fade, alors on redémarre.
+  - après : La conquête reste passionnante et la suite paraît fade, alors tu recommences.
+- **ciel_signe_2:astre_signe:venus_belier · Le revers**
+  - avant : Plus court, plus vite, avec le sentiment que rien ne tient.
+  - après : Chaque fois, plus vite, avec le sentiment que rien ne dure.
+- **ciel_signe_2:astre_signe:venus_belier · Le revers**
+  - avant : Ta nature va droit au but, sans détour.
+  - après : Tu vas droit au but et tu carbures à l'enthousiasme des premiers jours.
+- **ciel_signe_2:astre_signe:venus_belier · Le revers**
+  - avant : Il attend encore la preuve qu'une dixième fois peut aussi être une première.
+  - après : Il te reste à découvrir tout ce qu'une dixième fois peut encore avoir de nouveau.
+- **ciel_signe_2:astre_signe:venus_taureau · Résumé**
+  - avant : Le plaisir passe par les mains, la bouche, la peau.
+  - après : Le plaisir passe par les mains, la bouche et la peau.
+- **ciel_signe_2:astre_signe:venus_taureau · Résumé**
+  - avant : Il faut que ce soit bon au toucher, que ça pèse un peu, que ça dure.
+  - après : Il faut que ce soit bon au toucher, que ça pèse un peu et que ça dure.
+- **ciel_signe_2:astre_signe:venus_taureau · Résumé**
+  - avant : Ce qui est joli mais fragile ne te retient pas longtemps.
+  - après : Ce qui est joli, mais fragile, ne te retient pas longtemps.
+- **ciel_signe_2:astre_signe:venus_taureau · Au quotidien**
+  - avant : Tu prends le même chemin, tu t'assieds à la même place, tu commandes ce que tu sais bon plutôt que le plat du jour intrigant.
+  - après : Tu prends le même chemin, tu t'assieds à la même place et tu commandes ce que tu sais bon plutôt que le plat du jour qui t'intrigue.
+- **ciel_signe_2:astre_signe:venus_taureau · Au quotidien**
+  - avant : Le pull est troué à l'épaule et tu le gardes : sa matière, introuvable ailleurs, vaut bien un trou.
+  - après : Le pull est troué à l'épaule et tu le gardes.
+- **ciel_signe_2:astre_signe:venus_taureau · Au quotidien**
+  - avant : Le pull est troué à l'épaule et tu le gardes : sa matière, introuvable ailleurs, vaut bien un trou.
+  - après : Sa matière, introuvable ailleurs, vaut bien un trou.
+- **ciel_signe_2:astre_signe:venus_taureau · Au quotidien**
+  - avant : Tu touches les choses avant de les acheter, et si le tissu déçoit, l'affaire est close, même à ce prix-là.
+  - après : Tu touches les choses avant de les acheter.
+- **ciel_signe_2:astre_signe:venus_taureau · Au quotidien**
+  - avant : Tu touches les choses avant de les acheter, et si le tissu déçoit, l'affaire est close, même à ce prix-là.
+  - après : Si le tissu te déçoit, l'affaire est close, même à ce prix-là.
+- **ciel_signe_2:astre_signe:venus_taureau · Au quotidien**
+  - avant : C'est le changement lui-même, dans le corps, comme un pied qui rate une marche.
+  - après : C'est le changement lui-même qui te déstabilise, comme un pied qui rate une marche.
+- **ciel_signe_2:astre_signe:venus_taureau · Comment ça marche**
+  - avant : Ton goût se vérifie physiquement.
+  - après : Ton goût passe par les sensations.
+- **ciel_signe_2:astre_signe:venus_taureau · Comment ça marche**
+  - avant : Une chose n'est belle que si elle tient dans la main sans se plaindre.
+  - après : Une chose doit être agréable à tenir en main pour te plaire.
+- **ciel_signe_2:astre_signe:venus_taureau · Comment ça marche**
+  - avant : Le tissu, le poids d'un verre, la lumière d'une pièce à 17 h, la façon dont quelqu'un sent.
+  - après : Le tissu, le poids d'un verre, la lumière d'une pièce à 17 h, l'odeur de quelqu'un.
+- **ciel_signe_2:astre_signe:venus_taureau · Comment ça marche**
+  - avant : Quelqu'un qui revient tous les jeudis dit davantage que quelqu'un qui promet tout un soir.
+  - après : Tu accordes beaucoup d'importance à ce que ton corps ressent.
+- **ciel_signe_2:astre_signe:venus_taureau · Comment ça marche**
+  - avant : Rien ne se décide en une soirée.
+  - après : Et il prend son temps pour se décider.
+- **ciel_signe_2:astre_signe:venus_taureau · Comment ça marche**
+  - avant : Aimer, dans ce style, c'est laisser le temps installer la chose.
+  - après : Aimer, dans ce style, c'est laisser le temps installer le lien.
+- **ciel_signe_2:astre_signe:venus_taureau · Comment ça marche**
+  - avant : La présence répétée compte plus que la déclaration.
+  - après : La présence régulière compte plus que les grandes déclarations.
+- **ciel_signe_2:astre_signe:venus_taureau · Comment ça marche**
+  - avant : Quelqu'un qui revient tous les jeudis dit davantage que quelqu'un qui promet tout un soir.
+  - après : Quelqu'un qui revient tous les jeudis en dit davantage que quelqu'un qui promet tout en une soirée.
+- **ciel_signe_2:astre_signe:venus_taureau · Comment ça marche**
+  - avant : Recevoir de l'affection, c'est la sentir arriver de façon régulière, prévisible, sans à-coups.
+  - après : Pour recevoir de l'affection, tu as besoin de la sentir arriver de façon régulière, prévisible, sans à-coups.
+- **ciel_signe_2:astre_signe:venus_taureau · Comment ça marche**
+  - avant : La constance ne t'ennuie pas ; c'est la preuve.
+  - après : La constance ne t'ennuie pas.
+- **ciel_signe_2:astre_signe:venus_taureau · Comment ça marche**
+  - avant : Et il vote lentement.
+  - après : Elle te rassure.
+- **ciel_signe_2:astre_signe:venus_taureau · Le revers**
+  - avant : Ce même goût, quand il n'a plus d'air, s'accroche à ce qu'il a.
+  - après : Quand ce goût du confort prend toute la place, tu t'accroches à ce que tu connais.
+- **ciel_signe_2:astre_signe:venus_taureau · Le revers**
+  - avant : Ce qui n'est plus bon reste, parce que le remplacer coûterait un arrachement.
+  - après : Ce qui ne te plaît plus reste, parce que le remplacer demanderait un grand effort.
+- **ciel_signe_2:astre_signe:venus_taureau · Le revers**
+  - avant : On garde la chose, l'habitude, parfois la relation, longtemps après que le plaisir a quitté la pièce.
+  - après : Tu gardes un objet, une habitude, parfois une relation, longtemps après que le plaisir a disparu.
+- **ciel_signe_2:astre_signe:venus_taureau · Le revers**
+  - avant : Pas par aveuglement, mais parce que le confort de ce qui est connu pèse plus lourd que l'inconfort de ce qui manque.
+  - après : Le confort de ce qui est connu pèse alors plus lourd que le manque.
+- **ciel_signe_2:astre_signe:venus_taureau · Le revers**
+  - avant : Le plaisir devient un stock à protéger au lieu d'une chose à goûter.
+  - après : Le plaisir devient quelque chose à protéger plutôt qu'à savourer.
+- **ciel_signe_2:astre_signe:venus_taureau · Le revers**
+  - avant : Pas par aveuglement, mais parce que le confort de ce qui est connu pèse plus lourd que l'inconfort de ce qui manque.
+  - après : Tu peux aussi faire de la place à ce qui te fait du bien aujourd'hui.
+- **ciel_signe_2:astre_signe:venus_gemeaux · Comment ça marche**
+  - avant : Ce qui plaît ici, c'est un esprit qui répond.
+  - après : Ce qui te plaît ici, c'est un esprit qui répond.
+- **ciel_signe_2:astre_signe:venus_gemeaux · Comment ça marche**
+  - avant : Ton goût s'allume à l'échange, à la vitesse d'une réplique, à une remarque que personne d'autre n'aurait faite.
+  - après : Ton intérêt s'éveille dans l'échange, à la vitesse d'une réplique ou devant une remarque que personne d'autre n'aurait faite.
+- **ciel_signe_2:astre_signe:venus_gemeaux · Comment ça marche**
+  - avant : La beauté sans langage s'éteint vite ; une phrase bien tournée rend quelqu'un plus attirant que n'importe quel visage.
+  - après : La beauté sans conversation perd vite son attrait.
+- **ciel_signe_2:astre_signe:venus_gemeaux · Comment ça marche**
+  - avant : La beauté sans langage s'éteint vite ; une phrase bien tournée rend quelqu'un plus attirant que n'importe quel visage.
+  - après : Une phrase bien tournée peut rendre quelqu'un plus attirant que n'importe quel visage.
+- **ciel_signe_2:astre_signe:venus_gemeaux · Comment ça marche**
+  - avant : Aimer, dans ce style, c'est parler beaucoup.
+  - après : Aimer, dans ce style, c'est beaucoup parler.
+- **ciel_signe_2:astre_signe:venus_gemeaux · Comment ça marche**
+  - avant : Raconter la journée, envoyer le lien, demander ce que la personne en pense, recommencer.
+  - après : Raconter ta journée, envoyer un lien, demander ce que la personne en pense et recommencer.
+- **ciel_signe_2:astre_signe:venus_gemeaux · Comment ça marche**
+  - avant : Le lien se tisse en mots, pas en silences.
+  - après : Le lien se tisse avec les mots.
+- **ciel_signe_2:astre_signe:venus_gemeaux · Comment ça marche**
+  - avant : Recevoir de l'affection, c'est être écouté attentivement et se voir répondre quelque chose d'imprévu.
+  - après : Pour recevoir de l'affection, tu as besoin qu'on t'écoute attentivement et qu'on te réponde avec quelque chose d'imprévu.
+- **ciel_signe_2:astre_signe:venus_gemeaux · Comment ça marche**
+  - avant : La variété tient lieu de fidélité.
+  - après : La variété entretient ton intérêt.
+- **ciel_signe_2:astre_signe:venus_gemeaux · Comment ça marche**
+  - avant : Une même personne peut suffire toute une vie, à condition qu'elle change de sujet.
+  - après : Une même personne peut te suffire toute une vie, à condition que les sujets continuent de changer.
+- **ciel_signe_2:astre_signe:venus_gemeaux · Le revers**
+  - avant : La même curiosité, sans profondeur où se poser, se disperse.
+  - après : Sans échange qui mène en profondeur, ta curiosité se disperse.
+- **ciel_signe_2:astre_signe:venus_gemeaux · Le revers**
+  - avant : On préfère la conversation à la présence, la nouvelle personne à la personne déjà connue.
+  - après : Tu peux préférer la conversation à la présence, ou la nouvelle personne à celle que tu connais déjà.
+- **ciel_signe_2:astre_signe:venus_gemeaux · Le revers**
+  - avant : Le mot devient alors un très bon abri, et c'est justement ce qui le rend difficile à quitter.
+  - après : L'inconnu garde son attrait, même quand le lien actuel te plaît.
+- **ciel_signe_2:astre_signe:venus_gemeaux · Le revers**
+  - avant : Les liens deviennent nombreux et minces.
+  - après : Les relations deviennent alors nombreuses, mais peu profondes.
+- **ciel_signe_2:astre_signe:venus_gemeaux · Le revers**
+  - avant : Et il arrive qu'on parle beaucoup pour ne pas laisser le silence dire ce qui se passe vraiment.
+  - après : Il arrive aussi que tu parles beaucoup pour éviter de laisser le silence révéler ce que tu ressens vraiment.
+- **ciel_signe_2:astre_signe:venus_gemeaux · Le revers**
+  - avant : Les liens deviennent nombreux et minces.
+  - après : Les mots deviennent un abri confortable.
+- **ciel_signe_2:astre_signe:venus_gemeaux · Le revers**
+  - avant : Et il arrive qu'on parle beaucoup pour ne pas laisser le silence dire ce qui se passe vraiment.
+  - après : Tu peux aussi leur laisser moins de place pour faire entendre ce qui compte.
+- **ciel_signe_2:astre_signe:venus_cancer · Résumé**
+  - avant : Est-ce que je peux poser mes affaires ici ?
+  - après : Tu te demandes toujours si tu peux poser tes affaires ici.
+- **ciel_signe_2:astre_signe:venus_cancer · Au quotidien**
+  - avant : Tu ne conseilles rien, tu appelles.
+  - après : Tu ne donnes aucun conseil, tu l'appelles.
+- **ciel_signe_2:astre_signe:venus_cancer · Au quotidien**
+  - avant : Une chanson à la radio te ramène à une cuisine d'il y a quinze ans, entière, heure et lumière comprises.
+  - après : Une chanson à la radio te ramène à une cuisine d'il y a quinze ans, avec son heure et sa lumière.
+- **ciel_signe_2:astre_signe:venus_cancer · Au quotidien**
+  - avant : Tu gardes les boîtes, les lettres, les tickets.
+  - après : Tu gardes les boîtes, les lettres et les billets.
+- **ciel_signe_2:astre_signe:venus_cancer · Au quotidien**
+  - avant : Le mardi soir, tu cuisines pour quelqu'un et tu regardes discrètement si ça lui plaît.
+  - après : Tu observes simplement comment ça se passe.
+- **ciel_signe_2:astre_signe:venus_cancer · Comment ça marche**
+  - avant : L'attirance ne se déclenche pas devant ce qui est impressionnant, mais devant ce qui accueille.
+  - après : L'attirance naît devant ce qui accueille.
+- **ciel_signe_2:astre_signe:venus_cancer · Comment ça marche**
+  - avant : Une pièce chaude, une odeur reconnue, quelqu'un qui demande si tu as mangé.
+  - après : Une pièce chaude, une odeur familière, quelqu'un qui demande si tu as mangé.
+- **ciel_signe_2:astre_signe:venus_cancer · Comment ça marche**
+  - avant : Ce qui porte une histoire plaît davantage que ce qui commence à zéro.
+  - après : Ce qui porte une histoire te plaît davantage que ce qui commence à zéro.
+- **ciel_signe_2:astre_signe:venus_cancer · Comment ça marche**
+  - avant : C'est pour ça que les objets sans valeur pèsent si lourd ici.
+  - après : C'est pour ça que les objets sans valeur apparente comptent autant pour toi.
+- **ciel_signe_2:astre_signe:venus_cancer · Comment ça marche**
+  - avant : Nourrir, protéger, se souvenir de la date, remarquer que la voix a changé.
+  - après : Nourrir, protéger, se souvenir d'une date, remarquer que la voix a changé.
+- **ciel_signe_2:astre_signe:venus_cancer · Comment ça marche**
+  - avant : On s'occupe de quelqu'un bien avant de lui dire quoi que ce soit.
+  - après : Tu t'occupes de quelqu'un bien avant de lui dire ce que tu ressens.
+- **ciel_signe_2:astre_signe:venus_cancer · Comment ça marche**
+  - avant : Et recevoir de l'affection demande du temps, parce qu'il faut d'abord vérifier que la personne restera.
+  - après : Recevoir de l'affection demande aussi du temps.
+- **ciel_signe_2:astre_signe:venus_cancer · Comment ça marche**
+  - avant : Et recevoir de l'affection demande du temps, parce qu'il faut d'abord vérifier que la personne restera.
+  - après : Tu as besoin de voir que la personne sera là.
+- **ciel_signe_2:astre_signe:venus_cancer · Le revers**
+  - avant : Le même soin, quand il cesse de circuler, se transforme en protection étroite.
+  - après : Quand ton besoin de prendre soin des autres ne trouve plus de réciprocité, il peut devenir une protection étroite.
+- **ciel_signe_2:astre_signe:venus_cancer · Le revers**
+  - avant : On s'occupe des autres pour ne pas avoir à demander, puis on attend en silence un retour que personne n'a compris qu'il fallait donner.
+  - après : Tu t'occupes des autres pour éviter de demander de l'aide, puis tu attends en silence un retour que personne n'a compris qu'il fallait te donner.
+- **ciel_signe_2:astre_signe:venus_cancer · Le revers**
+  - avant : La déception s'accumule sans jamais se dire.
+  - après : La déception s'accumule sans jamais être exprimée.
+- **ciel_signe_2:astre_signe:venus_cancer · Le revers**
+  - avant : Le cercle se referme sur trois personnes, puis deux, et le connu devient l'unique lieu de plaisir.
+  - après : Ton cercle se réduit à trois personnes, puis à deux, et le connu devient ton seul espace de plaisir.
+- **ciel_signe_2:astre_signe:venus_cancer · Le revers**
+  - avant : Ton affection se donne sans compter.
+  - après : Tu donnes beaucoup d'affection.
+- **ciel_signe_2:astre_signe:venus_cancer · Le revers**
+  - avant : Ton affection se donne sans compter.
+  - après : Tu peux aussi exprimer tes besoins et laisser les autres prendre soin de toi.

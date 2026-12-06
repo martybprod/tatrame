@@ -1,0 +1,247 @@
+# Rapport — ciel_signe_2-astre_signe-mars_lion-mars_vierge-mars_balance-mars_scorpion.reformule.md
+Appliqués : 15 · inchangés : 0 · refusés : 1
+
+
+- **ciel_signe_2:astre_signe:mars_scorpion · Le revers** — REFUSÉ : allongé (71 → 93 mots)
+  - proposé : Sans issue pour s'exprimer, cette même force se transforme en vigilance permanente. On surveille, on décode, on retient. Et l'énergie qui devait servir à agir sert plutôt à tout contrôler. Les non-dits s'accumulent, puis ressortent d'un coup, parfois de façon disproportionnée, ou restent enfouis. La coupure devient nette et définitive, sans explication, parce que se retirer complètement semble moins difficile que de montrer sa blessure. Ta force peut aussi s'exprimer sans passer par le contrôle ou le retrait. Elle mérite de trouver un espace sûr où tu peux la montrer à ton rythme.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_2:astre_signe:mars_lion · Résumé**
+  - avant : Tu forces facilement quand ça compte pour quelqu'un ou quand ça se voit.
+  - après : Tu déploies facilement beaucoup d'énergie quand ça compte pour quelqu'un ou quand ton action se voit.
+- **ciel_signe_2:astre_signe:mars_lion · Résumé**
+  - avant : Et tu ne peux plus rien quand la chose est invisible et sans intérêt.
+  - après : En revanche, une tâche invisible et sans enjeu t'intéresse difficilement.
+- **ciel_signe_2:astre_signe:mars_lion · Au quotidien**
+  - avant : La paperasse du même dossier, en revanche, dort depuis quinze jours.
+  - après : La paperasse du même dossier, en revanche, attend depuis quinze jours.
+- **ciel_signe_2:astre_signe:mars_lion · Au quotidien**
+  - avant : Quand quelqu'un compte sur toi, tu te lèves à 5 h sans discuter ; quand personne ne remarque rien, le même effort devient impossible.
+  - après : Quand quelqu'un compte sur toi, tu te lèves à 5 h sans discuter.
+- **ciel_signe_2:astre_signe:mars_lion · Au quotidien**
+  - avant : Quand quelqu'un compte sur toi, tu te lèves à 5 h sans discuter ; quand personne ne remarque rien, le même effort devient impossible.
+  - après : Quand personne ne remarque tes efforts, le même travail devient beaucoup plus difficile.
+- **ciel_signe_2:astre_signe:mars_lion · Au quotidien**
+  - avant : Tu hausses le ton, ça claque, et dix minutes plus tard tu proposes un café.
+  - après : Tu hausses le ton, ça claque, et dix minutes plus tard, tu proposes un café.
+- **ciel_signe_2:astre_signe:mars_lion · Au quotidien**
+  - avant : Le pire, c'est qu'on fasse comme si tu étais invisible.
+  - après : Ce qui te blesse le plus, c'est qu'on fasse comme si tu étais invisible.
+- **ciel_signe_2:astre_signe:mars_lion · Comment ça marche**
+  - avant : La tâche anonyme n'appelle rien ; la même tâche, avec un enjeu, une équipe, un regard, mobilise une puissance surprenante.
+  - après : Une tâche anonyme ne t'attire guère ; la même tâche, avec un enjeu, une équipe ou un regard, mobilise une puissance surprenante.
+- **ciel_signe_2:astre_signe:mars_lion · Comment ça marche**
+  - avant : Tu agis chaud, entier, généreux.
+  - après : Tu agis avec chaleur, générosité et engagement.
+- **ciel_signe_2:astre_signe:mars_lion · Comment ça marche**
+  - avant : Quand ça y va, ça y va complètement, sans réserve gardée pour plus tard.
+  - après : Quand tu t'y mets, tu donnes tout, sans garder de réserve pour plus tard.
+- **ciel_signe_2:astre_signe:mars_lion · Comment ça marche**
+  - avant : Se défendre est franc et frontal.
+  - après : Se défendre se fait franchement et de front.
+- **ciel_signe_2:astre_signe:mars_lion · Comment ça marche**
+  - avant : Tu affrontes en face, loin des coulisses.
+  - après : Tu affrontes les situations directement, sans passer par les coulisses.
+- **ciel_signe_2:astre_signe:mars_lion · Comment ça marche**
+  - avant : La loyauté fait partie de la force.
+  - après : La loyauté fait partie de ta force.
+- **ciel_signe_2:astre_signe:mars_lion · Comment ça marche**
+  - avant : Attaquer un proche déclenche plus de riposte qu'attaquer soi-même.
+  - après : Attaquer un proche déclenche chez toi une riposte encore plus forte que si on s'en prenait à toi.
+- **ciel_signe_2:astre_signe:mars_lion · Comment ça marche**
+  - avant : Tu t'emportes bruyamment et brièvement, comme un orage plutôt qu'un poison.
+  - après : Tu t'emportes bruyamment, mais brièvement, comme un orage qui passe.
+- **ciel_signe_2:astre_signe:mars_lion · Comment ça marche**
+  - avant : Ça vise à être entendu, pas à détruire, et ça pardonne vite si on accorde ce qui est réclamé vraiment.
+  - après : Tu veux surtout être entendu, et tu pardonnes vite quand l'autre reconnaît ce qui compte vraiment pour toi.
+- **ciel_signe_2:astre_signe:mars_lion · Comment ça marche**
+  - avant : De la considération, rarement raison.
+  - après : Tu demandes de la considération, rarement d'avoir raison.
+- **ciel_signe_2:astre_signe:mars_lion · Le revers**
+  - avant : Privée d'enjeu réel, la même chaleur part en quête de public.
+  - après : Sans enjeu réel, la même chaleur se met à chercher un public.
+- **ciel_signe_2:astre_signe:mars_lion · Le revers**
+  - avant : On agit pour l'effet, on tient une position pour ne pas perdre la face, et reculer devient plus coûteux qu'avoir tort.
+  - après : On agit pour produire un effet, on défend une position pour sauver la face, et reculer devient plus difficile qu'admettre son erreur.
+- **ciel_signe_2:astre_signe:mars_lion · Le revers**
+  - avant : L'orage sert alors moins à régler qu'à occuper la scène.
+  - après : L'emportement sert alors moins à régler le problème qu'à occuper toute la place.
+- **ciel_signe_2:astre_signe:mars_lion · Le revers**
+  - avant : Et l'effort qui ne se voit pas s'arrête net, sans aucune paresse là-dedans.
+  - après : Et l'effort qui passe inaperçu s'arrête net, même quand la motivation est bien présente.
+- **ciel_signe_2:astre_signe:mars_lion · Le revers**
+  - avant : C'est une force qu'on a branchée très tôt sur le regard des autres, et qu'on n'a jamais rebranchée ailleurs.
+  - après : Ton énergie s'est beaucoup développée à travers le regard des autres.
+- **ciel_signe_2:astre_signe:mars_lion · Le revers**
+  - avant : L'orage sert alors moins à régler qu'à occuper la scène.
+  - après : Elle peut aussi trouver aujourd'hui des raisons d'agir qui viennent de toi.
+- **ciel_signe_2:astre_signe:mars_lion · Le revers**
+  - avant : Le moteur est intact ; c'est la prise de courant qui n'a jamais été déplacée.
+  - après : Le moteur est intact ; il reste à lui donner une nouvelle direction.
+- **ciel_signe_2:astre_signe:mars_vierge · Résumé**
+  - avant : Avant d'attaquer un problème, tu l'ouvres, tu le regardes en détail, tu tries.
+  - après : Avant d'attaquer un problème, tu l'examines en détail et tu fais le tri.
+- **ciel_signe_2:astre_signe:mars_vierge · Résumé**
+  - avant : Et quand tu t'emportes, ça sort en remarques précises, jamais en cris.
+  - après : Et quand tu t'emportes, ça sort en remarques précises, rarement en cris.
+- **ciel_signe_2:astre_signe:mars_vierge · Au quotidien**
+  - avant : Quelqu'un te reproche une chose vaguement ; tu ressors le message du 12 mars où c'était écrit, précisément.
+  - après : Quelqu'un te reproche vaguement quelque chose ; tu ressors le message du 12 mars où tout était écrit précisément.
+- **ciel_signe_2:astre_signe:mars_vierge · Au quotidien**
+  - avant : Sans hausser la voix, tu fais une remarque si exacte que la personne y pense encore le lendemain.
+  - après : Sans hausser la voix, tu fais une remarque si juste que la personne y pense encore le lendemain.
+- **ciel_signe_2:astre_signe:mars_vierge · Au quotidien**
+  - avant : Tu répares le truc au lieu d'appeler quelqu'un.
+  - après : Tu répares le problème au lieu d'appeler quelqu'un.
+- **ciel_signe_2:astre_signe:mars_vierge · Au quotidien**
+  - avant : Et la tâche repoussée depuis trois semaines attend sa méthode.
+  - après : Quant à la tâche que tu repousses depuis trois semaines, elle attend toujours que tu trouves la bonne méthode.
+- **ciel_signe_2:astre_signe:mars_vierge · Comment ça marche**
+  - avant : Sa force démonte au lieu de charger.
+  - après : Elle démonte les problèmes au lieu de foncer dessus.
+- **ciel_signe_2:astre_signe:mars_vierge · Comment ça marche**
+  - avant : Un gros obstacle devient une série de petites étapes, chacune faisable, et c'est comme ça qu'il tombe.
+  - après : Un gros obstacle devient une série de petites étapes, chacune réalisable, et c'est ainsi qu'il finit par céder.
+- **ciel_signe_2:astre_signe:mars_vierge · Comment ça marche**
+  - avant : Ton énergie se dépense en gestes utiles, ajustés, sans gaspillage.
+  - après : Ton énergie passe dans des gestes utiles, précis et sans gaspillage.
+- **ciel_signe_2:astre_signe:mars_vierge · Comment ça marche**
+  - avant : Ce style fatigue moins que les autres à résultat égal.
+  - après : Tu obtiens souvent beaucoup avec des efforts mesurés.
+- **ciel_signe_2:astre_signe:mars_vierge · Comment ça marche**
+  - avant : C'est redoutable, et ça n'a jamais besoin d'élever la voix.
+  - après : C'est redoutable, et tu n'as jamais besoin d'élever la voix.
+- **ciel_signe_2:astre_signe:mars_vierge · Comment ça marche**
+  - avant : Ton emportement prend la forme de remarques plutôt que de rage.
+  - après : Ton emportement prend la forme de remarques plutôt que de cris.
+- **ciel_signe_2:astre_signe:mars_vierge · Comment ça marche**
+  - avant : Ça passe en critiques, en corrections, en soupirs, en excès de rigueur.
+  - après : Il passe par les critiques, les corrections, les soupirs et un excès de rigueur.
+- **ciel_signe_2:astre_signe:mars_vierge · Comment ça marche**
+  - avant : Et souvent ça se retourne d'abord contre toi, sous forme de fatigue ou de tension dans le ventre.
+  - après : Et souvent, il se retourne d'abord contre toi, sous forme de fatigue ou de tension dans le ventre.
+- **ciel_signe_2:astre_signe:mars_vierge · Le revers**
+  - avant : La même précision, sans chantier à sa taille, s'applique à ce qui ne le mérite pas.
+  - après : Sans chantier à sa mesure, cette même précision s'applique à des détails qui prennent trop de place.
+- **ciel_signe_2:astre_signe:mars_vierge · Le revers**
+  - avant : On règle un détail pendant que l'essentiel attend, on refait trois fois, on ne lance rien tant que la chose ne se juge pas prête, et ça n'arrive jamais.
+  - après : On règle un point secondaire pendant que l'essentiel attend, on recommence trois fois, on ne lance rien tant que tout ne semble pas prêt, et ce moment n'arrive jamais.
+- **ciel_signe_2:astre_signe:mars_vierge · Le revers**
+  - avant : Le conflit se dit alors en piques, jamais franchement, et l'entourage se sent jugé sans savoir sur quoi.
+  - après : Le désaccord s'exprime alors par des piques plutôt que franchement, et l'entourage se sent jugé sans savoir exactement pourquoi.
+- **ciel_signe_2:astre_signe:mars_vierge · Le revers**
+  - avant : Ta force reste fine, jamais dure.
+  - après : Ta force reste fine et précise.
+- **ciel_signe_2:astre_signe:mars_vierge · Le revers**
+  - avant : C'est une force qu'on a habituée à ne s'autoriser que quand elle est irréprochable.
+  - après : Elle mérite aussi de s'exprimer même quand tout n'est pas parfait.
+- **ciel_signe_2:astre_signe:mars_balance · Résumé**
+  - avant : Tu veux, et tu veux en négociant.
+  - après : Tu veux, mais tu veux aussi négocier.
+- **ciel_signe_2:astre_signe:mars_balance · Résumé**
+  - avant : Tu passes à l'acte par le chemin de l'accord.
+  - après : Tu passes à l'action en cherchant un accord.
+- **ciel_signe_2:astre_signe:mars_balance · Résumé**
+  - avant : Et t'emporter franchement te paraît une faute de goût, même quand ce serait juste.
+  - après : Et t'emporter franchement te paraît déplacé, même quand ce serait justifié.
+- **ciel_signe_2:astre_signe:mars_balance · Au quotidien**
+  - avant : Quelqu'un est désagréable au téléphone : ta courtoisie tient jusqu'au bout, puis l'appel te trotte dans la tête toute la soirée.
+  - après : Quelqu'un est désagréable au téléphone : tu restes courtois jusqu'au bout, puis l'appel te trotte dans la tête toute la soirée.
+- **ciel_signe_2:astre_signe:mars_balance · Au quotidien**
+  - avant : Ta demande d'augmentation, tu la reformules six fois dans ta tête et tu ne l'envoies pas.
+  - après : Tu reformules ta demande d'augmentation six fois dans ta tête, mais tu ne l'envoies pas.
+- **ciel_signe_2:astre_signe:mars_balance · Au quotidien**
+  - avant : On te propose deux options, tu les vois toutes les deux, et ne pas trancher te coûte plus cher que n'importe quel mauvais choix.
+  - après : On te propose deux options, tu vois les avantages de chacune, et ne pas trancher te coûte plus cher que n'importe quel mauvais choix.
+- **ciel_signe_2:astre_signe:mars_balance · Au quotidien**
+  - avant : Une dispute éclate à côté de toi et ton corps se serre.
+  - après : Une dispute éclate à côté de toi et ton corps se contracte.
+- **ciel_signe_2:astre_signe:mars_balance · Au quotidien**
+  - avant : Et la dispute évitée le lundi revient te réveiller le jeudi soir.
+  - après : La dispute que tu as évitée le lundi revient te réveiller le jeudi soir.
+- **ciel_signe_2:astre_signe:mars_balance · Comment ça marche**
+  - avant : Tu avances toujours à deux au moins.
+  - après : Tu avances toujours en tenant compte des autres.
+- **ciel_signe_2:astre_signe:mars_balance · Comment ça marche**
+  - avant : Tu vérifies d'abord l'effet sur les autres, tu cherches le terrain d'entente, tu ajustes ta demande pour qu'elle passe.
+  - après : Tu vérifies d'abord l'effet de tes décisions sur eux, tu cherches un terrain d'entente et tu ajustes ta demande pour qu'elle passe.
+- **ciel_signe_2:astre_signe:mars_balance · Comment ça marche**
+  - avant : On obtient beaucoup en donnant l'impression qu'on n'a rien pris.
+  - après : On obtient beaucoup en donnant à l'autre le sentiment qu'il a aussi son mot à dire.
+- **ciel_signe_2:astre_signe:mars_balance · Comment ça marche**
+  - avant : Se défendre se fait par le raisonnement et le charme, presque jamais par l'affrontement direct.
+  - après : Se défendre passe par le raisonnement et le charme, presque jamais par l'affrontement direct.
+- **ciel_signe_2:astre_signe:mars_balance · Comment ça marche**
+  - avant : La rage existe pourtant, entière.
+  - après : La rage existe pourtant, et elle peut être entière.
+- **ciel_signe_2:astre_signe:mars_balance · Comment ça marche**
+  - avant : Une politesse un peu trop nette, un retard, une phrase deux fois plus courte que d'habitude.
+  - après : Elle se manifeste alors par trois signes discrets : une politesse un peu trop nette, un retard, une phrase deux fois plus courte que d'habitude.
+- **ciel_signe_2:astre_signe:mars_balance · Comment ça marche**
+  - avant : Ceux qui te connaissent bien lisent l'orage à travers ça.
+  - après : Les personnes qui te connaissent bien reconnaissent les signes.
+- **ciel_signe_2:astre_signe:mars_balance · Comment ça marche**
+  - avant : Les autres ne voient rien du tout.
+  - après : Les autres ne remarquent rien.
+- **ciel_signe_2:astre_signe:mars_balance · Le revers**
+  - avant : On cède, on lisse, on reporte le désaccord à un moment idéal qui reste à venir.
+  - après : Sans place pour le désaccord, cette même énergie finit par se retourner contre toi.
+- **ciel_signe_2:astre_signe:mars_balance · Le revers**
+  - avant : On cède, on lisse, on reporte le désaccord à un moment idéal qui reste à venir.
+  - après : On cède, on arrondit les angles, on reporte la discussion à un moment idéal qui n'arrive jamais.
+- **ciel_signe_2:astre_signe:mars_balance · Le revers**
+  - avant : Et l'on attend l'accord de tout le monde, c'est-à-dire indéfiniment.
+  - après : Et l'on attend l'accord de tout le monde, ce qui peut durer indéfiniment.
+- **ciel_signe_2:astre_signe:mars_balance · Le revers**
+  - avant : Ce qu'on tait ne s'évapore pas ; ça sort de biais, en piques, en retards, en fatigue.
+  - après : Ce qu'on tait ne disparaît pas ; ça ressort de biais, par des piques, des retards ou de la fatigue.
+- **ciel_signe_2:astre_signe:mars_balance · Le revers**
+  - avant : Rien n'a jamais dit qu'un conflit était une casse.
+  - après : Un conflit peut aussi permettre de clarifier une relation.
+- **ciel_signe_2:astre_signe:mars_balance · Le revers**
+  - avant : Il lui manque seulement la permission de déranger.
+  - après : Tu as le droit de déranger parfois.
+- **ciel_signe_2:astre_signe:mars_balance · Le revers**
+  - avant : Il lui manque seulement la permission de déranger.
+  - après : Ta force est entière ; elle a simplement besoin de cette permission pour s'exprimer.
+- **ciel_signe_2:astre_signe:mars_scorpion · Résumé**
+  - avant : Ton envie ne s'annonce pas, elle avance en dessous, patiemment, jusqu'au moment où elle prend.
+  - après : Ton envie ne s'annonce pas, elle avance en silence, patiemment, jusqu'au moment où elle passe à l'action.
+- **ciel_signe_2:astre_signe:mars_scorpion · Au quotidien**
+  - avant : Tu notes, en silence.
+  - après : Tu prends note en silence.
+- **ciel_signe_2:astre_signe:mars_scorpion · Au quotidien**
+  - avant : Tu sais qui ment dans la pièce, tu le gardes pour toi.
+  - après : Tu sais qui ment dans la pièce, mais tu gardes cette information pour toi.
+- **ciel_signe_2:astre_signe:mars_scorpion · Au quotidien**
+  - avant : Quand tu décides d'apprendre quelque chose, tu y passes tes soirées, pendant des mois, sans en parler à quiconque.
+  - après : Quand tu décides d'apprendre quelque chose, tu y passes tes soirées pendant des mois, sans en parler à personne.
+- **ciel_signe_2:astre_signe:mars_scorpion · Au quotidien**
+  - avant : Et le jour où ça se sait, c'est déjà fait.
+  - après : Et le jour où ça se sait, tout est déjà fait.
+- **ciel_signe_2:astre_signe:mars_scorpion · Au quotidien**
+  - avant : La demande de ton ami à 22 h, tu la sens venir avant qu'il l'ait formulée.
+  - après : La demande de ton ami à 22 h, tu la sens venir avant même qu'il l'ait formulée.
+- **ciel_signe_2:astre_signe:mars_scorpion · Comment ça marche**
+  - avant : Là où d'autres dépensent en tentatives, toi tu concentres.
+  - après : Là où d'autres multiplient les tentatives, toi, tu concentres tes efforts.
+- **ciel_signe_2:astre_signe:mars_scorpion · Comment ça marche**
+  - avant : Tout reste concentré, en attente de certitude.
+  - après : Tu gardes ton énergie en réserve jusqu'à ce que tu sois certain de ton coup.
+- **ciel_signe_2:astre_signe:mars_scorpion · Comment ça marche**
+  - avant : Ne pas donner à l'adversaire l'information qu'il cherche.
+  - après : Tu ne donnes pas à l'autre les informations qu'il cherche.
+- **ciel_signe_2:astre_signe:mars_scorpion · Comment ça marche**
+  - avant : Ton calme apparent cache une retenue tenue à bout de bras.
+  - après : Ton calme apparent demande une grande retenue.
+- **ciel_signe_2:astre_signe:mars_scorpion · Comment ça marche**
+  - avant : Ce qui te met en rage ne s'évapore pas non plus.
+  - après : Ce qui te met en rage ne disparaît pas non plus.
+- **ciel_signe_2:astre_signe:mars_scorpion · Comment ça marche**
+  - avant : Ça se stocke, entier, et ça a une mémoire longue.
+  - après : Ça reste en mémoire, avec tous les détails, parfois pendant des années.
+- **ciel_signe_2:astre_signe:mars_scorpion · Comment ça marche**
+  - avant : Tu le veux totalement, ou tu quittes la pièce sans laisser d'adresse.
+  - après : Tu le veux entièrement, ou tu quittes la pièce sans laisser d'adresse.

@@ -1,0 +1,292 @@
+# Rapport — ciel_signe_2-astre_signe-asc_belier-asc_taureau-asc_gemeaux-asc_cancer.reformule.md
+Appliqués : 16 · inchangés : 0 · refusés : 0
+
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_2:astre_signe:asc_belier · Résumé**
+  - avant : Les gens te voient arriver avant de t'écouter.
+  - après : Les gens te remarquent avant même de t'écouter.
+- **ciel_signe_2:astre_signe:asc_belier · Résumé**
+  - avant : Direct, rapide, un peu en avance sur la conversation.
+  - après : Tu sembles direct, rapide, un peu en avance sur la conversation.
+- **ciel_signe_2:astre_signe:asc_belier · Résumé**
+  - avant : C'est l'impression première que tu produis, et elle en dit peu sur ton fond.
+  - après : C'est la première impression que tu produis, et elle en dit peu sur qui tu es vraiment.
+- **ciel_signe_2:astre_signe:asc_belier · Au quotidien**
+  - avant : Le mardi, on te demande de trancher alors que tu n'y connais rien, parce que tu as l'air décidé.
+  - après : Le mardi, on te demande de trancher alors que tu n'y connais rien, simplement parce que tu as l'air décidé.
+- **ciel_signe_2:astre_signe:asc_belier · Au quotidien**
+  - avant : Dans un groupe nouveau, on suppose que c'est toi le responsable.
+  - après : Dans un nouveau groupe, on suppose que c'est toi le responsable.
+- **ciel_signe_2:astre_signe:asc_belier · Au quotidien**
+  - avant : Tu entres dans un magasin, le vendeur vient à toi en premier.
+  - après : Tu entres dans un magasin et le vendeur vient te voir en premier.
+- **ciel_signe_2:astre_signe:asc_belier · Au quotidien**
+  - avant : Des gens te trouvent intimidant et te le disent des années plus tard, ce qui te sidère.
+  - après : Des gens te disent, des années plus tard, qu'ils t'ont trouvé intimidant.
+- **ciel_signe_2:astre_signe:asc_belier · Au quotidien**
+  - avant : De l'intérieur, tu ne sentais rien de tel.
+  - après : Ça te sidère, car tu ne sentais rien de tel.
+- **ciel_signe_2:astre_signe:asc_belier · Au quotidien**
+  - avant : On te trouve l'air pressé en plein moment de détente.
+  - après : Même en plein moment de détente, on te trouve l'air pressé.
+- **ciel_signe_2:astre_signe:asc_belier · Au quotidien**
+  - avant : Et le compliment du « droit au but » revient si souvent qu'il a cessé de résonner.
+  - après : Et le compliment « droit au but » revient si souvent qu'il ne te fait presque plus rien.
+- **ciel_signe_2:astre_signe:asc_belier · Comment ça marche**
+  - avant : Ceci décrit la porte d'entrée, pas la maison.
+  - après : Il s'agit de la porte d'entrée, pas de toute la maison.
+- **ciel_signe_2:astre_signe:asc_belier · Comment ça marche**
+  - avant : C'est l'effet que tu fais dans les dix premières secondes, avant qu'on te connaisse.
+  - après : C'est l'effet que tu produis dans les dix premières secondes, avant qu'on te connaisse.
+- **ciel_signe_2:astre_signe:asc_belier · Comment ça marche**
+  - avant : Et c'est justement la part que tu vois le moins : ton entrée dans une pièce, seuls les autres la voient.
+  - après : Cette impression t'échappe en grande partie : seuls les autres te voient entrer dans une pièce.
+- **ciel_signe_2:astre_signe:asc_belier · Comment ça marche**
+  - avant : Ce que ça donne ici, c'est quelqu'un qui arrive vite, qui parle sans détour, qui a l'air de savoir ce qu'il vient chercher.
+  - après : Ils perçoivent quelqu'un qui arrive vite, parle sans détour et semble savoir ce qu'il vient chercher.
+- **ciel_signe_2:astre_signe:asc_belier · Comment ça marche**
+  - avant : Ton allure annonce du franc, de l'impatience, une envie de foncer.
+  - après : Ton allure annonce de la franchise, de l'impatience et une envie de foncer.
+- **ciel_signe_2:astre_signe:asc_belier · Comment ça marche**
+  - avant : Ça ne concerne ni tes doutes ni ta timidité, qui existent peut-être entièrement.
+  - après : Elle ne dit rien de tes doutes ni de ta timidité, qui peuvent pourtant être bien présents.
+- **ciel_signe_2:astre_signe:asc_belier · Comment ça marche**
+  - avant : Cette allure-là a été prise tôt, comme un manteau qu'on ne remarque plus.
+  - après : Tu as adopté cette allure tôt, comme un manteau qu'on ne remarque plus.
+- **ciel_signe_2:astre_signe:asc_belier · Comment ça marche**
+  - avant : Elle ouvre certaines portes toute seule.
+  - après : Elle t'ouvre certaines portes.
+- **ciel_signe_2:astre_signe:asc_belier · Comment ça marche**
+  - avant : Elle en referme d'autres, aussi.
+  - après : Elle peut aussi en refermer d'autres.
+- **ciel_signe_2:astre_signe:asc_belier · Le revers**
+  - avant : Ce même effet, quand personne ne va plus loin, devient une étiquette.
+  - après : Quand personne ne cherche à te connaître davantage, cette première impression devient une étiquette.
+- **ciel_signe_2:astre_signe:asc_belier · Le revers**
+  - avant : On te confie les urgences et jamais les confidences.
+  - après : On te confie les urgences, rarement les confidences.
+- **ciel_signe_2:astre_signe:asc_belier · Le revers**
+  - avant : L'allure décidée sert d'écran.
+  - après : Ton allure décidée fait écran.
+- **ciel_signe_2:astre_signe:asc_belier · Le revers**
+  - avant : Quand on a l'air d'un roc, personne ne prend de nos nouvelles.
+  - après : Quand tu as l'air d'un roc, personne ne pense à prendre de tes nouvelles.
+- **ciel_signe_2:astre_signe:asc_belier · Le revers**
+  - avant : Et à force qu'on attende de toi la version rapide et franche, la version hésitante n'a plus de créneau où apparaître.
+  - après : Et à force de te voir comme la personne rapide et franche, les autres laissent peu de place à tes hésitations.
+- **ciel_signe_2:astre_signe:asc_belier · Le revers**
+  - avant : C'est une porte d'entrée qu'on a fini par prendre pour toute la maison.
+  - après : Avec le temps, les gens ont simplement pris ta porte d'entrée pour toute la maison.
+- **ciel_signe_2:astre_signe:asc_taureau · Résumé**
+  - avant : Ce que les gens perçoivent en premier, c'est du calme.
+  - après : Ce que les gens perçoivent en premier chez toi, c'est le calme.
+- **ciel_signe_2:astre_signe:asc_taureau · Résumé**
+  - avant : Une présence posée, une voix qui ne se presse pas.
+  - après : Tu dégages une présence posée et tu parles sans te presser.
+- **ciel_signe_2:astre_signe:asc_taureau · Résumé**
+  - avant : Toi, tu ne le sens pas ; eux le sentent dès la porte.
+  - après : Tu ne le sens pas forcément, mais les autres le remarquent dès ton arrivée.
+- **ciel_signe_2:astre_signe:asc_taureau · Au quotidien**
+  - avant : Au bureau, la crise éclate et trois personnes se tournent vers toi, alors que tu n'as aucune solution.
+  - après : Au bureau, une crise éclate et trois personnes se tournent vers toi, même si tu n'as aucune solution.
+- **ciel_signe_2:astre_signe:asc_taureau · Au quotidien**
+  - avant : Le jour même de ta nuit blanche, on te trouve l'air détendu.
+  - après : Le jour même où tu as passé une nuit blanche, on te trouve l'air détendu.
+- **ciel_signe_2:astre_signe:asc_taureau · Au quotidien**
+  - avant : Un « rassurant » tombe sur toi, et tu cherches d'où il vient.
+  - après : On te dit que tu es rassurant, et tu te demandes d'où vient cette impression.
+- **ciel_signe_2:astre_signe:asc_taureau · Au quotidien**
+  - avant : On te demande souvent de garder les clés, les codes, les secrets.
+  - après : On te demande souvent de garder les clés, les codes et les secrets.
+- **ciel_signe_2:astre_signe:asc_taureau · Au quotidien**
+  - avant : Et dans une salle d'attente, c'est toi qu'on interroge sur l'heure, comme si tu savais forcément.
+  - après : Dans une salle d'attente, c'est toi qu'on interroge sur l'heure, comme si tu la connaissais forcément.
+- **ciel_signe_2:astre_signe:asc_taureau · Au quotidien**
+  - avant : Et le ton plat passe pour un accord.
+  - après : Et ton ton neutre passe parfois pour un accord.
+- **ciel_signe_2:astre_signe:asc_taureau · Comment ça marche**
+  - avant : On parle ici de ce qui se voit en premier, l'allure, la façon d'entrer quelque part.
+  - après : On parle ici de ce qui se voit en premier : ton allure et ta façon d'entrer quelque part.
+- **ciel_signe_2:astre_signe:asc_taureau · Comment ça marche**
+  - avant : C'est la partie de toi que tout le monde connaît sauf toi.
+  - après : C'est la partie de toi que les autres connaissent mieux que toi.
+- **ciel_signe_2:astre_signe:asc_taureau · Comment ça marche**
+  - avant : Ce qu'on perçoit, c'est quelqu'un de stable, de solide, qui donne l'impression de savoir où il met les pieds.
+  - après : Ils perçoivent quelqu'un de stable et de solide, qui semble savoir où il met les pieds.
+- **ciel_signe_2:astre_signe:asc_taureau · Comment ça marche**
+  - avant : Le rythme est lent, la voix chaude, les gestes peu nombreux.
+  - après : Ton rythme est lent, ta voix chaleureuse et tes gestes peu nombreux.
+- **ciel_signe_2:astre_signe:asc_taureau · Comment ça marche**
+  - avant : Les gens se détendent près de toi sans savoir pourquoi.
+  - après : Les gens se détendent près de toi sans trop savoir pourquoi.
+- **ciel_signe_2:astre_signe:asc_taureau · Comment ça marche**
+  - avant : Ils te font confiance vite, ils te racontent des choses, ils te prennent pour un point fixe.
+  - après : Ils te font vite confiance, te racontent des choses et te prennent pour un point fixe.
+- **ciel_signe_2:astre_signe:asc_taureau · Comment ça marche**
+  - avant : C'est très pratique, et complètement indépendant de ce que tu ressens réellement au même moment.
+  - après : Cette impression existe indépendamment de ce que tu ressens au même moment.
+- **ciel_signe_2:astre_signe:asc_taureau · Comment ça marche**
+  - avant : Ce qui s'agite en toi ne se voit pas de dehors.
+  - après : Ce qui s'agite en toi reste invisible de l'extérieur.
+- **ciel_signe_2:astre_signe:asc_taureau · Le revers**
+  - avant : Cette même impression, jamais démentie, devient une charge.
+  - après : Cette même impression, quand elle reste toujours la même, peut devenir une charge.
+- **ciel_signe_2:astre_signe:asc_taureau · Le revers**
+  - avant : Une allure aussi paisible semble n'avoir besoin de nouvelles de personne.
+  - après : Ton allure paisible donne l'impression que tu n'as besoin de personne.
+- **ciel_signe_2:astre_signe:asc_taureau · Le revers**
+  - avant : Une allure aussi paisible semble n'avoir besoin de nouvelles de personne.
+  - après : On te confie le rôle de pilier sans te demander ton avis.
+- **ciel_signe_2:astre_signe:asc_taureau · Le revers**
+  - avant : Le rôle du pilier arrive sans qu'on l'ait accepté, et il faut ensuite un effort énorme pour dire qu'on va mal, parce que ça contredit ce que tout le monde croit voir.
+  - après : Il faut ensuite beaucoup d'efforts pour dire que tu vas mal, puisque cela contredit ce que les autres croient voir.
+- **ciel_signe_2:astre_signe:asc_taureau · Le revers**
+  - avant : On te lit aussi comme lent, ou peu réactif, alors que la décision était prise depuis un moment.
+  - après : On peut aussi te trouver lent ou peu réactif, alors que ta décision était prise depuis un moment.
+- **ciel_signe_2:astre_signe:asc_taureau · Le revers**
+  - avant : La porte d'entrée a l'air si stable que personne ne pense à frapper.
+  - après : Ta porte d'entrée semble si stable que personne ne pense à frapper.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Résumé**
+  - avant : On te trouve vif, curieux, facile à aborder.
+  - après : On te trouve vif, curieux et facile à aborder.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Résumé**
+  - avant : C'est la première impression, pas ton fond.
+  - après : C'est la première impression que tu donnes, pas ton fond.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Résumé**
+  - avant : Les gens la voient nettement ; toi, tu te crois souvent plus réservé que ça.
+  - après : Les gens la perçoivent clairement, alors que tu te crois souvent plus réservé.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Au quotidien**
+  - avant : Le mardi, tu passes vingt minutes avec le livreur à parler d'autre chose.
+  - après : Le mardi, tu passes vingt minutes à discuter d'autre chose avec le livreur.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Au quotidien**
+  - avant : Dans un groupe d'inconnus, cinq conversations t'arrivent en une heure, sans l'avoir cherché.
+  - après : Dans un groupe d'inconnus, cinq conversations viennent à toi en une heure, sans que tu les aies cherchées.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Au quotidien**
+  - avant : Un collègue te dit tout de suite un truc personnel, à toi, au deuxième jour.
+  - après : Dès son deuxième jour, un collègue te confie quelque chose de personnel.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Au quotidien**
+  - avant : Et ta simple fatigue inquiète tout le monde, parce que ton silence se remarque plus que celui des autres.
+  - après : Et ta simple fatigue inquiète tout le monde, parce que ton silence se remarque davantage que celui des autres.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Comment ça marche**
+  - avant : Il s'agit de la porte d'entrée, ce que quelqu'un capte de toi avant de te connaître.
+  - après : Il s'agit de la porte d'entrée, de ce que quelqu'un perçoit chez toi avant de te connaître.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Comment ça marche**
+  - avant : Cette partie-là est invisible depuis l'intérieur.
+  - après : Cette partie-là t'échappe de l'intérieur.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Comment ça marche**
+  - avant : Ta propre arrivée dans une pièce reste hors de ton champ.
+  - après : Tu ne peux pas voir l'effet que produit ton arrivée dans une pièce.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Comment ça marche**
+  - avant : Ce qu'on capte ici, c'est de la mobilité.
+  - après : Les autres remarquent ton aisance et ta mobilité.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Comment ça marche**
+  - avant : Un regard qui circule, des questions qui viennent vite, une conversation qui démarre sans effort.
+  - après : Ton regard circule, les questions viennent vite et la conversation démarre facilement.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Comment ça marche**
+  - avant : Tu as l'air jeune plus longtemps que la moyenne, et l'air intéressé par ce qu'on te raconte, ce qui, souvent, est vrai.
+  - après : Tu gardes une apparence jeune plus longtemps que la moyenne et tu sembles intéressé par ce qu'on te raconte, ce qui est souvent vrai.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Comment ça marche**
+  - avant : Les gens te trouvent facile, léger, agréable à croiser.
+  - après : Les gens te trouvent accessible, léger et agréable à croiser.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Comment ça marche**
+  - avant : Ils te parlent sans avoir décidé de le faire.
+  - après : Ils te parlent spontanément.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Comment ça marche**
+  - avant : Cette porte-là s'ouvre à presque tout le monde, ce qui est un avantage réel et n'indique rien de ce que tu gardes derrière.
+  - après : Cette porte s'ouvre à presque tout le monde, ce qui est un réel avantage.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Comment ça marche**
+  - avant : Cette porte-là s'ouvre à presque tout le monde, ce qui est un avantage réel et n'indique rien de ce que tu gardes derrière.
+  - après : Elle ne révèle toutefois rien de ce que tu gardes derrière.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Le revers**
+  - avant : Cette même facilité, jamais dépassée, enferme dans le léger.
+  - après : Si cette facilité reste la seule impression que les autres retiennent, elle peut t'enfermer dans les échanges légers.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Le revers**
+  - avant : Ton allure annonce du léger : on te confie le divertissement plutôt que la responsabilité, et tes sujets graves restent sans porte de sortie.
+  - après : Ton allure les invite à chercher auprès de toi du divertissement plutôt que des responsabilités.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Le revers**
+  - avant : C'est une entrée qu'on a prise pour toute la maison.
+  - après : Tes sujets graves trouvent alors peu de place.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Le revers**
+  - avant : On peut aussi te trouver dispersé, ou pas tout à fait sérieux, sur la seule foi de ton allure.
+  - après : Cette première impression peut aussi donner l'image de quelqu'un de dispersé ou de peu sérieux.
+- **ciel_signe_2:astre_signe:asc_gemeaux · Le revers**
+  - avant : C'est une entrée qu'on a prise pour toute la maison.
+  - après : Les autres ont simplement pris ton entrée pour toute la maison.
+- **ciel_signe_2:astre_signe:asc_cancer · Résumé**
+  - avant : Il y a chez toi quelque chose qui donne envie de se confier.
+  - après : Tu dégages quelque chose qui donne envie aux gens de se confier.
+- **ciel_signe_2:astre_signe:asc_cancer · Résumé**
+  - avant : C'est ce que les gens perçoivent d'abord, avant de rien savoir de toi.
+  - après : C'est ce qu'ils perçoivent d'abord, avant même de te connaître.
+- **ciel_signe_2:astre_signe:asc_cancer · Résumé**
+  - avant : Et cette impression-là, tu ne la vois pas.
+  - après : Cette impression t'échappe souvent.
+- **ciel_signe_2:astre_signe:asc_cancer · Au quotidien**
+  - avant : Le mardi, la caissière te raconte sa semaine, et derrière toi la file s'allonge.
+  - après : Le mardi, la caissière te raconte sa semaine pendant que la file s'allonge derrière toi.
+- **ciel_signe_2:astre_signe:asc_cancer · Au quotidien**
+  - avant : Le nouveau collègue s'assied à ta table le premier jour.
+  - après : Le nouveau collègue vient s'asseoir à ta table dès son premier jour.
+- **ciel_signe_2:astre_signe:asc_cancer · Au quotidien**
+  - avant : Le « tu es quelqu'un de gentil » tombe, et tu ne sais jamais où le poser.
+  - après : On te dit « tu es quelqu'un de gentil », et tu ne sais jamais trop quoi répondre.
+- **ciel_signe_2:astre_signe:asc_cancer · Au quotidien**
+  - avant : Dans un groupe qui rigole fort, on te trouve « discret », alors que tu observes tout.
+  - après : Dans un groupe qui rit fort, on te trouve discret, alors que tu observes tout.
+- **ciel_signe_2:astre_signe:asc_cancer · Au quotidien**
+  - avant : Un ami en crise t'appelle toi, et pas les quatre autres.
+  - après : Un ami en crise t'appelle, toi plutôt que les quatre autres.
+- **ciel_signe_2:astre_signe:asc_cancer · Au quotidien**
+  - avant : On oublie de te demander ton avis dans les réunions, et on vient te voir juste après, dans le couloir.
+  - après : En réunion, on oublie parfois de te demander ton avis, puis on vient te voir juste après, dans le couloir.
+- **ciel_signe_2:astre_signe:asc_cancer · Au quotidien**
+  - avant : Ton visage joue cartes sur table.
+  - après : Ton visage révèle facilement ce que tu ressens.
+- **ciel_signe_2:astre_signe:asc_cancer · Comment ça marche**
+  - avant : Ce dont il est question ici, c'est de la première impression, l'allure, la façon d'arriver quelque part.
+  - après : Il est question ici de ta première impression : ton allure et ta façon d'arriver quelque part.
+- **ciel_signe_2:astre_signe:asc_cancer · Comment ça marche**
+  - avant : Pas ton identité profonde, juste la porte d'entrée.
+  - après : Elle montre ta porte d'entrée, pas toute ton identité.
+- **ciel_signe_2:astre_signe:asc_cancer · Comment ça marche**
+  - avant : Et c'est justement ce que les autres voient en premier, et toi en dernier.
+  - après : C'est ce que les autres voient en premier, alors que toi, tu le remarques moins.
+- **ciel_signe_2:astre_signe:asc_cancer · Comment ça marche**
+  - avant : Ici, ce qu'on perçoit est doux et un peu protégé.
+  - après : Ils perçoivent une présence douce et un peu réservée.
+- **ciel_signe_2:astre_signe:asc_cancer · Comment ça marche**
+  - avant : Un abord prudent, un sourire qui arrive après quelques secondes, une place prise en douceur.
+  - après : Tu abordes les gens avec prudence, ton sourire arrive après quelques secondes et tu prends ta place en douceur.
+- **ciel_signe_2:astre_signe:asc_cancer · Comment ça marche**
+  - avant : Ça met les gens en confiance sans qu'ils sachent pourquoi.
+  - après : Cette attitude met les autres en confiance sans qu'ils sachent pourquoi.
+- **ciel_signe_2:astre_signe:asc_cancer · Comment ça marche**
+  - avant : On te trouve attentif, on se sent en sécurité, on parle.
+  - après : Ils te trouvent attentif, se sentent en sécurité et se mettent à parler.
+- **ciel_signe_2:astre_signe:asc_cancer · Comment ça marche**
+  - avant : Le paradoxe, c'est que cette allure accueillante peut couvrir une vie intérieure bien plus vaste ou bien plus tranchante que ce qu'on devine de l'extérieur.
+  - après : Ton allure accueillante peut cacher une vie intérieure bien plus vaste ou plus tranchante que ce que les autres imaginent.
+- **ciel_signe_2:astre_signe:asc_cancer · Le revers**
+  - avant : Cette même douceur, quand elle est prise pour tout le personnage, attire l'excès.
+  - après : Quand les autres prennent cette douceur pour toute ta personnalité, ils peuvent en profiter.
+- **ciel_signe_2:astre_signe:asc_cancer · Le revers**
+  - avant : Chez toi, on dépose ce qu'on retient ailleurs, ton écoute va de soi, ta disponibilité aussi.
+  - après : Ils déposent chez toi ce qu'ils retiennent ailleurs.
+- **ciel_signe_2:astre_signe:asc_cancer · Le revers**
+  - avant : Chez toi, on dépose ce qu'on retient ailleurs, ton écoute va de soi, ta disponibilité aussi.
+  - après : Ton écoute et ta disponibilité leur semblent acquises.
+- **ciel_signe_2:astre_signe:asc_cancer · Le revers**
+  - avant : Le refus surprend, alors on le formule mal ou pas du tout.
+  - après : Ton refus les surprend, et ils ont parfois du mal à l'entendre.
+- **ciel_signe_2:astre_signe:asc_cancer · Le revers**
+  - avant : Et l'allure protégée se lit comme un retrait : certains restent à distance, croyant à un refus, pendant que tu attends leur premier pas.
+  - après : Ton allure réservée peut aussi être interprétée comme un retrait.
+- **ciel_signe_2:astre_signe:asc_cancer · Le revers**
+  - avant : Et l'allure protégée se lit comme un retrait : certains restent à distance, croyant à un refus, pendant que tu attends leur premier pas.
+  - après : Certaines personnes gardent leurs distances, croyant que tu ne souhaites pas les approcher, pendant que tu attends leur premier pas.
+- **ciel_signe_2:astre_signe:asc_cancer · Le revers**
+  - avant : Le refus surprend, alors on le formule mal ou pas du tout.
+  - après : Ta douceur peut aussi laisser place à des échanges plus directs, où tes besoins ont leur place.

@@ -1,0 +1,268 @@
+# Rapport — ciel_signe_2-astre_signe-asc_sagittaire-asc_capricorne-asc_verseau-asc_poissons.reformule.md
+Appliqués : 14 · inchangés : 0 · refusés : 2
+
+
+- **ciel_signe_2:astre_signe:asc_sagittaire · Comment ça marche** — REFUSÉ : tournure négative ajoutée
+  - proposé : Il s'agit de ton allure, de ce que les gens perçoivent avant d'avoir vraiment échangé avec toi. Ton entourage connaît bien cette partie de toi, alors que tu la connais moins, puisque tu ne peux pas te voir entrer quelque part. Ce qu'on remarque, c'est ton énergie débordante. Ton rire porte, tu parles facilement à tout le monde et tu as l'air d'avoir beaucoup voyagé, même quand ce n'est pas le cas. On te croit toujours optimiste, prêt à partir à l'aventure dès le lendemain. Les gens t'abordent facilement, t'invitent et te proposent des activités. Tu sembles accessible. Cette impression ne révèle pourtant rien de ce qui se passe dans ta tête à trois heures du matin. Elle montre simplement ce que ton allure laisse paraître.
+
+- **ciel_signe_2:astre_signe:asc_capricorne · Résumé** — REFUSÉ : allongé (28 → 34 mots)
+  - proposé : Depuis longtemps, les gens te croient sérieux et te donnent souvent plus d'âge que tu en as. C'est ce que ton allure laisse voir en premier, peu importe ce que tu vis à l'intérieur.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_2:astre_signe:asc_sagittaire · Résumé**
+  - avant : Les gens te trouvent ouvert, chaleureux, franc du collier.
+  - après : Les gens te trouvent ouvert, chaleureux et franc.
+- **ciel_signe_2:astre_signe:asc_sagittaire · Résumé**
+  - avant : C'est ce qui se voit en premier, pas ton fond.
+  - après : C'est ce qu'ils remarquent d'abord, avant de connaître ton fond.
+- **ciel_signe_2:astre_signe:asc_sagittaire · Résumé**
+  - avant : Et ça t'ouvre des portes dont tu ignores souvent l'existence.
+  - après : Cette première impression t'ouvre des portes dont tu ignores souvent l'existence.
+- **ciel_signe_2:astre_signe:asc_sagittaire · Au quotidien**
+  - avant : Le mardi, on t'invite à un truc où tu ne connais personne, et c'est déjà arrivé trois fois cette année.
+  - après : Le mardi, on t'invite à une activité où tu ne connais personne.
+- **ciel_signe_2:astre_signe:asc_sagittaire · Au quotidien**
+  - avant : Le mardi, on t'invite à un truc où tu ne connais personne, et c'est déjà arrivé trois fois cette année.
+  - après : Ça t'est déjà arrivé trois fois cette année.
+- **ciel_signe_2:astre_signe:asc_sagittaire · Au quotidien**
+  - avant : Un inconnu à la terrasse engage la conversation avec toi et pas avec ton voisin.
+  - après : Un inconnu à la terrasse engage la conversation avec toi plutôt qu'avec ton voisin.
+- **ciel_signe_2:astre_signe:asc_sagittaire · Au quotidien**
+  - avant : Ton visage réagit avant ta parole, donc les gens savent ce que tu penses de leur idée avant que tu ne l'aies dit.
+  - après : Ton visage réagit avant tes paroles, alors les gens devinent ce que tu penses de leur idée avant même que tu le dises.
+- **ciel_signe_2:astre_signe:asc_sagittaire · Au quotidien**
+  - avant : On te prend pour quelqu'un de solide et d'insouciant.
+  - après : On te croit solide et insouciant.
+- **ciel_signe_2:astre_signe:asc_sagittaire · Au quotidien**
+  - avant : Et ta baisse de moral doit souvent être annoncée deux fois.
+  - après : Et quand ton moral baisse, tu dois souvent l'annoncer deux fois.
+- **ciel_signe_2:astre_signe:asc_sagittaire · Le revers**
+  - avant : Cette même ouverture, confondue avec tout le personnage, laisse le poids sans place.
+  - après : Quand les gens prennent cette ouverture pour toute ta personnalité, tes moments plus lourds trouvent peu de place.
+- **ciel_signe_2:astre_signe:asc_sagittaire · Le revers**
+  - avant : On te réserve la bonne humeur et pas les confidences, on suppose que tout glisse sur toi.
+  - après : On te réserve la bonne humeur plutôt que les confidences, en supposant que tout glisse sur toi.
+- **ciel_signe_2:astre_signe:asc_sagittaire · Le revers**
+  - avant : Ta franchise d'abord peut aussi passer pour un manque de tact, avant que quiconque ait vérifié ce que tu voulais dire.
+  - après : Ta franchise peut aussi passer pour un manque de tact, avant même qu'on cherche à comprendre ce que tu voulais dire.
+- **ciel_signe_2:astre_signe:asc_sagittaire · Le revers**
+  - avant : Et à force qu'on t'attende joyeux, les jours sombres se passent en silence.
+  - après : Et à force de t'attendre toujours joyeux, les autres remarquent peu tes jours sombres.
+- **ciel_signe_2:astre_signe:asc_sagittaire · Le revers**
+  - avant : Ta franchise d'abord peut aussi passer pour un manque de tact, avant que quiconque ait vérifié ce que tu voulais dire.
+  - après : Tu peux leur montrer aussi cette partie de toi, sans perdre ta chaleur naturelle.
+- **ciel_signe_2:astre_signe:asc_capricorne · Au quotidien**
+  - avant : Le mardi, dans la réunion, on s'adresse à toi comme au responsable.
+  - après : Le mardi, en réunion, on s'adresse à toi comme si tu étais responsable.
+- **ciel_signe_2:astre_signe:asc_capricorne · Au quotidien**
+  - avant : Tu ne l'es pas.
+  - après : Pourtant, tu ne l'es pas.
+- **ciel_signe_2:astre_signe:asc_capricorne · Au quotidien**
+  - avant : À vingt ans, on te donnait trente ; les choses s'équilibrent avec le temps.
+  - après : À vingt ans, on t'en donnait trente ; avec le temps, l'écart se réduit.
+- **ciel_signe_2:astre_signe:asc_capricorne · Au quotidien**
+  - avant : On te consulte pour des décisions graves et jamais pour choisir le bar.
+  - après : On te consulte pour les décisions graves, mais rarement pour choisir le bar.
+- **ciel_signe_2:astre_signe:asc_capricorne · Au quotidien**
+  - avant : Ta blague ne fait rire personne, parce qu'on ne l'avait pas prévue venant de toi.
+  - après : Ta blague ne fait rire personne, parce qu'on ne s'attendait pas à l'entendre de ta bouche.
+- **ciel_signe_2:astre_signe:asc_capricorne · Au quotidien**
+  - avant : Et on te dit « détends-toi » au moment précis où tu l'es déjà.
+  - après : On te dit « détends-toi » au moment précis où tu es déjà à l'aise.
+- **ciel_signe_2:astre_signe:asc_capricorne · Comment ça marche**
+  - avant : Il est question de la porte d'entrée.
+  - après : Il est question ici de ta porte d'entrée, de la première impression que tu donnes avant que les gens te connaissent.
+- **ciel_signe_2:astre_signe:asc_capricorne · Comment ça marche**
+  - avant : Ton fond, lui, reste derrière la façade.
+  - après : Ton fond reste derrière cette façade.
+- **ciel_signe_2:astre_signe:asc_capricorne · Comment ça marche**
+  - avant : Et c'est la part de toi que tu vois le moins.
+  - après : C'est aussi la partie de toi que tu perçois le moins.
+- **ciel_signe_2:astre_signe:asc_capricorne · Comment ça marche**
+  - avant : Ici, ce qui se perçoit est sobre et contenu.
+  - après : Ton allure paraît sobre et réservée.
+- **ciel_signe_2:astre_signe:asc_capricorne · Comment ça marche**
+  - avant : Un maintien droit, peu de gestes inutiles, une réserve qui ressemble à de l'autorité.
+  - après : Tu te tiens droit, tu fais peu de gestes et ta retenue ressemble à de l'autorité.
+- **ciel_signe_2:astre_signe:asc_capricorne · Comment ça marche**
+  - avant : On te prête de la fiabilité, de la compétence, un peu de distance, et des épaules pour les charges lourdes.
+  - après : Les gens te prêtent de la fiabilité, de la compétence, une certaine distance et la capacité de porter de lourdes responsabilités.
+- **ciel_signe_2:astre_signe:asc_capricorne · Comment ça marche**
+  - avant : On te vieillit, souvent depuis l'enfance.
+  - après : Ils te donnent souvent plus d'âge, parfois depuis l'enfance.
+- **ciel_signe_2:astre_signe:asc_capricorne · Comment ça marche**
+  - avant : Cette lecture ouvre des portes professionnelles très tôt, et elle a un prix.
+  - après : Cette impression t'ouvre tôt des portes professionnelles, mais elle a aussi un prix.
+- **ciel_signe_2:astre_signe:asc_capricorne · Comment ça marche**
+  - avant : Une allure si sérieuse invite rarement au jeu.
+  - après : Une allure aussi sérieuse invite rarement à la légèreté.
+- **ciel_signe_2:astre_signe:asc_capricorne · Comment ça marche**
+  - avant : La première impression, ce que les gens lisent sur toi avant de savoir quoi que ce soit.
+  - après : Les gens devinent peu ton côté joueur.
+- **ciel_signe_2:astre_signe:asc_capricorne · Le revers**
+  - avant : Cette même réserve, quand elle est prise pour toute la personne, isole.
+  - après : Quand les gens prennent cette réserve pour toute ta personnalité, elle peut t'isoler.
+- **ciel_signe_2:astre_signe:asc_capricorne · Le revers**
+  - avant : On te charge, parce que tu as l'air de tenir.
+  - après : On te confie des responsabilités parce que tu sembles capable de tout porter.
+- **ciel_signe_2:astre_signe:asc_capricorne · Le revers**
+  - avant : C'est une porte solide, qu'on a prise pour le mur.
+  - après : On pense rarement à t'inviter à sortir ou à prendre de tes nouvelles.
+- **ciel_signe_2:astre_signe:asc_capricorne · Le revers**
+  - avant : Et le sérieux qu'on a lu sur toi finit par devenir une obligation.
+  - après : Le sérieux qu'on te prête finit par devenir une obligation.
+- **ciel_signe_2:astre_signe:asc_capricorne · Le revers**
+  - avant : Montrer de la fatigue reviendrait à défaire ce que tout le monde croit savoir.
+  - après : Montrer ta fatigue semble alors contredire tout ce que les autres croient savoir de toi.
+- **ciel_signe_2:astre_signe:asc_capricorne · Le revers**
+  - avant : Montrer de la fatigue reviendrait à défaire ce que tout le monde croit savoir.
+  - après : Tu peux leur laisser découvrir aussi ton côté plus léger et tes moments de vulnérabilité.
+- **ciel_signe_2:astre_signe:asc_verseau · Résumé**
+  - avant : Les gens te trouvent un peu à part, avant même de te parler.
+  - après : Les gens te trouvent un peu à part avant même de te parler.
+- **ciel_signe_2:astre_signe:asc_verseau · Au quotidien**
+  - avant : Le mardi, tu portes exactement ce qui te semblait normal, et on te complimente sur ton « style ».
+  - après : Le mardi, tu portes exactement ce qui te semble normal, et on te complimente sur ton « style ».
+- **ciel_signe_2:astre_signe:asc_verseau · Au quotidien**
+  - avant : Dans un groupe, on te dit que tu fais bande à part, et tu cherches de quoi il retourne.
+  - après : Dans un groupe, on te dit que tu fais bande à part, et tu te demandes pourquoi.
+- **ciel_signe_2:astre_signe:asc_verseau · Au quotidien**
+  - avant : On te croit à distance, alors que la scène t'a touché.
+  - après : On te croit distant, alors que la situation t'a touché.
+- **ciel_signe_2:astre_signe:asc_verseau · Au quotidien**
+  - avant : On te demande souvent ton avis parce qu'on suppose qu'il sera inattendu, et parfois tu n'en as aucun.
+  - après : On te demande souvent ton avis parce qu'on s'attend à une réponse inattendue, même si tu n'en as parfois aucune.
+- **ciel_signe_2:astre_signe:asc_verseau · Au quotidien**
+  - avant : Ton amitié va à tout le monde, ta vraie proximité à deux personnes, et personne ne voit la différence.
+  - après : Tu es ami avec tout le monde, mais tu entretiens une vraie proximité avec deux personnes seulement, et personne ne voit la différence.
+- **ciel_signe_2:astre_signe:asc_verseau · Au quotidien**
+  - avant : Et on s'étonne qu'un simple commentaire puisse te blesser.
+  - après : On s'étonne aussi qu'un simple commentaire puisse te blesser.
+- **ciel_signe_2:astre_signe:asc_verseau · Au quotidien**
+  - avant : On te croyait au-dessus.
+  - après : On te croyait au-dessus de ça.
+- **ciel_signe_2:astre_signe:asc_verseau · Au quotidien**
+  - avant : Et on suppose que la solitude ne te coûte rien du tout.
+  - après : Et les gens supposent que la solitude ne te pèse jamais.
+- **ciel_signe_2:astre_signe:asc_verseau · Comment ça marche**
+  - avant : On parle ici de la porte d'entrée, l'allure, ce qu'on capte en dix secondes.
+  - après : On parle ici de ta porte d'entrée, de ton allure et de ce que les gens perçoivent en dix secondes.
+- **ciel_signe_2:astre_signe:asc_verseau · Comment ça marche**
+  - avant : Cette part de toi vit entièrement dans le regard des autres, jamais dans le tien.
+  - après : Cette part de toi existe surtout dans leur regard, beaucoup moins dans le tien.
+- **ciel_signe_2:astre_signe:asc_verseau · Comment ça marche**
+  - avant : Se voir arriver quelque part est impossible.
+  - après : Tu ne peux pas te voir arriver quelque part.
+- **ciel_signe_2:astre_signe:asc_verseau · Comment ça marche**
+  - avant : Ce qu'on perçoit ici, c'est quelque chose de décalé.
+  - après : Ce que les gens remarquent, c'est ton côté décalé.
+- **ciel_signe_2:astre_signe:asc_verseau · Comment ça marche**
+  - avant : Un détail décalé, une distance amicale, l'air de suivre une partition un peu différente de celle de la pièce.
+  - après : Un détail original, une distance amicale, l'impression que tu suis une autre logique que celle du groupe.
+- **ciel_signe_2:astre_signe:asc_verseau · Comment ça marche**
+  - avant : Les gens te trouvent original, indépendant, difficile à ranger dans une case.
+  - après : On te trouve original, indépendant et difficile à classer.
+- **ciel_signe_2:astre_signe:asc_verseau · Comment ça marche**
+  - avant : On te prête de l'assurance, ou de l'indifférence au regard des autres, et c'est rarement exact.
+  - après : On te prête de l'assurance ou une indifférence au regard des autres, alors que c'est rarement le cas.
+- **ciel_signe_2:astre_signe:asc_verseau · Comment ça marche**
+  - avant : On t'aborde volontiers, on ne s'approche pas beaucoup.
+  - après : Les gens viennent facilement te parler, mais s'approchent peu.
+- **ciel_signe_2:astre_signe:asc_verseau · Comment ça marche**
+  - avant : Ta chaleur réelle, ton attachement, ta peur peut-être, rien de tout ça ne passe par cette porte.
+  - après : Ta chaleur, ton attachement et même tes peurs restent cachés derrière cette première impression.
+- **ciel_signe_2:astre_signe:asc_verseau · Le revers**
+  - avant : Ce même décalage, quand rien ne le traverse, tient à distance.
+  - après : Quand rien ne vient dépasser ce décalage, il maintient les gens à distance.
+- **ciel_signe_2:astre_signe:asc_verseau · Le revers**
+  - avant : On te trouve intéressant et on ne s'attache pas, parce que ton allure annonce que tu n'as besoin de personne.
+  - après : On te trouve intéressant, mais on s'attache peu, parce que ton allure laisse croire que tu n'as besoin de personne.
+- **ciel_signe_2:astre_signe:asc_verseau · Le revers**
+  - avant : Le rôle de l'original arrive sans qu'on l'ait accepté, et en sortir déçoit.
+  - après : On te colle le rôle de la personne originale sans te demander ton avis, et les autres peuvent être déçus si tu en sors.
+- **ciel_signe_2:astre_signe:asc_verseau · Le revers**
+  - avant : À force qu'on te lise comme une personne froide, la tendresse reste sans guichet.
+  - après : À force de te croire froid, ils laissent peu de place à ta tendresse.
+- **ciel_signe_2:astre_signe:asc_verseau · Le revers**
+  - avant : À force qu'on te lise comme une personne froide, la tendresse reste sans guichet.
+  - après : Tu peux leur montrer davantage ton attachement et ta chaleur, même si ton indépendance reste importante pour toi.
+- **ciel_signe_2:astre_signe:asc_poissons · Résumé**
+  - avant : Il y a du flou dans l'impression que tu donnes, et c'est justement ce que les gens retiennent.
+  - après : L'impression que tu donnes comporte une part de flou, et c'est ce que les gens retiennent.
+- **ciel_signe_2:astre_signe:asc_poissons · Résumé**
+  - avant : (nouvelle)
+  - après : Ils ont du mal à cerner ta place.
+- **ciel_signe_2:astre_signe:asc_poissons · Résumé**
+  - avant : Toi, tu ne soupçonnes même pas l'effet.
+  - après : Toi, tu ne soupçonnes même pas cet effet.
+- **ciel_signe_2:astre_signe:asc_poissons · Au quotidien**
+  - avant : Le mardi, on te double dans la file, sans méchanceté, comme si ta place restait à moitié vide.
+  - après : Le mardi, quelqu'un te dépasse dans la file, sans méchanceté, comme si ta place était restée libre.
+- **ciel_signe_2:astre_signe:asc_poissons · Au quotidien**
+  - avant : Deux amis te décrivent à un tiers, et les portraits ne se ressemblent pas.
+  - après : Deux amis te décrivent à une autre personne, et leurs portraits ne se ressemblent pas.
+- **ciel_signe_2:astre_signe:asc_poissons · Au quotidien**
+  - avant : On te dit « tu étais dans la lune » alors que tu écoutais tout.
+  - après : On te dit « tu étais dans la lune », alors que tu écoutais tout.
+- **ciel_signe_2:astre_signe:asc_poissons · Au quotidien**
+  - avant : Un inconnu te raconte son divorce à l'arrêt de bus.
+  - après : Un inconnu te raconte son divorce à l'arrêt d'autobus.
+- **ciel_signe_2:astre_signe:asc_poissons · Au quotidien**
+  - avant : On te voit fragile, jusque dans tes jours de plus grande solidité.
+  - après : On te croit fragile, même dans tes moments de grande force.
+- **ciel_signe_2:astre_signe:asc_poissons · Au quotidien**
+  - avant : On te tutoie tout de suite.
+  - après : Les gens te tutoient tout de suite.
+- **ciel_signe_2:astre_signe:asc_poissons · Au quotidien**
+  - avant : Et quand tu poses une limite, la surprise se lit sur les visages.
+  - après : Et quand tu poses une limite, la surprise se lit sur leurs visages.
+- **ciel_signe_2:astre_signe:asc_poissons · Au quotidien**
+  - avant : Et les gens te confient des choses qu'ils n'ont dites à personne.
+  - après : Ils te confient aussi des choses qu'ils n'ont jamais dites à personne.
+- **ciel_signe_2:astre_signe:asc_poissons · Comment ça marche**
+  - avant : Ici, il s'agit de ta première impression, de ton allure ; ton fond reste ailleurs.
+  - après : Il s'agit ici de ta première impression, de ton allure.
+- **ciel_signe_2:astre_signe:asc_poissons · Comment ça marche**
+  - avant : Ta fermeté réelle, ta colère, ta lucidité : rien de tout ça n'est annoncé par cette porte-là.
+  - après : Ton fond se révèle avec le temps.
+- **ciel_signe_2:astre_signe:asc_poissons · Comment ça marche**
+  - avant : Et c'est la seule part de toi que les autres connaissent mieux que toi.
+  - après : C'est la partie de toi que les autres connaissent parfois mieux que toi-même.
+- **ciel_signe_2:astre_signe:asc_poissons · Comment ça marche**
+  - avant : Ce qu'on capte ici est doux et insaisissable.
+  - après : Ce qu'ils perçoivent est doux et difficile à cerner.
+- **ciel_signe_2:astre_signe:asc_poissons · Comment ça marche**
+  - avant : Un air qui semble ailleurs, une présence qui ne s'impose pas, quelque chose d'ouvert et de non défini.
+  - après : Tu sembles parfois ailleurs, ta présence ne s'impose pas et ton attitude reste ouverte, sans être très définie.
+- **ciel_signe_2:astre_signe:asc_poissons · Comment ça marche**
+  - avant : Les gens te trouvent gentil, rêveur, sans agressivité.
+  - après : Les gens te trouvent gentil, rêveur et peu agressif.
+- **ciel_signe_2:astre_signe:asc_poissons · Comment ça marche**
+  - avant : Et c'est la seule part de toi que les autres connaissent mieux que toi.
+  - après : Ils se détendent près de toi et chacun imagine à sa façon qui tu es.
+- **ciel_signe_2:astre_signe:asc_poissons · Comment ça marche**
+  - avant : Ils se détendent, chacun y projette son envie, et les projections varient d'une personne à l'autre.
+  - après : Ces impressions varient d'une personne à l'autre.
+- **ciel_signe_2:astre_signe:asc_poissons · Comment ça marche**
+  - avant : Ta fermeté réelle, ta colère, ta lucidité : rien de tout ça n'est annoncé par cette porte-là.
+  - après : Ta fermeté, ta colère et ta lucidité restent difficiles à deviner au premier abord.
+- **ciel_signe_2:astre_signe:asc_poissons · Le revers**
+  - avant : Ce même flou, quand rien ne vient le préciser, laisse toute la place aux autres.
+  - après : Quand rien ne vient préciser cette impression floue, les autres prennent beaucoup de place.
+- **ciel_signe_2:astre_signe:asc_poissons · Le revers**
+  - avant : On décide de ta place, on te voit disponible, ton oui va de soi.
+  - après : Ils décident de ta place, te croient disponible et tiennent ton accord pour acquis.
+- **ciel_signe_2:astre_signe:asc_poissons · Le revers**
+  - avant : Ton refus arrive comme une nouvelle, alors qu'il était là depuis longtemps.
+  - après : Ton refus les surprend, même si tu y pensais depuis longtemps.
+- **ciel_signe_2:astre_signe:asc_poissons · Le revers**
+  - avant : Et l'impression de fragilité attire parfois des gens qui cherchent quelqu'un à modeler.
+  - après : Ton apparence fragile peut aussi attirer des gens qui cherchent à te modeler.
+- **ciel_signe_2:astre_signe:asc_poissons · Le revers**
+  - avant : Ce même flou, quand rien ne vient le préciser, laisse toute la place aux autres.
+  - après : Cette impression laisse beaucoup de place aux interprétations.
+- **ciel_signe_2:astre_signe:asc_poissons · Le revers**
+  - avant : Une porte sans écriteau, et le monde y accroche volontiers ses propres mots.
+  - après : Tu peux aider les autres à mieux te connaître en exprimant plus clairement tes limites et tes intentions.

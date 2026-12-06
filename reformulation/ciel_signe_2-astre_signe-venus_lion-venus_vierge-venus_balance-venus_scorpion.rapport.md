@@ -1,0 +1,166 @@
+# Rapport — ciel_signe_2-astre_signe-venus_lion-venus_vierge-venus_balance-venus_scorpion.reformule.md
+Appliqués : 15 · inchangés : 1 · refusés : 0
+
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_2:astre_signe:venus_lion · Résumé**
+  - avant : Ce qui est beau mérite d'être vu, ce qui est bon mérite d'être partagé fort, et une belle chose gardée secrète te paraît à moitié gâchée.
+  - après : Ce qui est beau mérite d'être vu, ce qui est bon mérite d'être partagé avec éclat, et une belle chose gardée secrète te paraît à moitié gâchée.
+- **ciel_signe_2:astre_signe:venus_lion · Au quotidien**
+  - avant : Tu paies l'addition avant que la discussion commence.
+  - après : Tu paies l'addition avant même que la discussion commence.
+- **ciel_signe_2:astre_signe:venus_lion · Au quotidien**
+  - avant : Tu offres un cadeau largement au-dessus de ce qui se faisait dans le groupe, et l'idée que ça gêne ne t'effleure qu'après.
+  - après : Tu offres un cadeau largement au-dessus de ce qui se faisait dans le groupe, et l'idée que ça puisse gêner ne t'effleure qu'après.
+- **ciel_signe_2:astre_signe:venus_lion · Au quotidien**
+  - avant : Le mardi, tu envoies une photo du plat, du ciel, de la chose trouvée.
+  - après : Le mardi, tu envoies une photo du plat, du ciel ou de ta dernière trouvaille.
+- **ciel_signe_2:astre_signe:venus_lion · Au quotidien**
+  - avant : Pas pour l'effet, parce qu'il faut bien que quelqu'un la voie.
+  - après : Il faut bien que quelqu'un puisse en profiter aussi.
+- **ciel_signe_2:astre_signe:venus_lion · Comment ça marche**
+  - avant : Ton goût est chaud et large.
+  - après : Ton goût est chaud et généreux.
+- **ciel_signe_2:astre_signe:venus_lion · Comment ça marche**
+  - avant : Le luxe tel quel te laisse de glace.
+  - après : Le luxe à lui seul te laisse de glace.
+- **ciel_signe_2:astre_signe:venus_lion · Comment ça marche**
+  - avant : Une couleur franche, un geste ample, une personne qui prend de la place sans s'excuser.
+  - après : Une couleur franche, un geste ample, une personne qui prend sa place sans s'excuser.
+- **ciel_signe_2:astre_signe:venus_lion · Comment ça marche**
+  - avant : Le tiède reste inaperçu.
+  - après : Ce qui manque de relief passe inaperçu.
+- **ciel_signe_2:astre_signe:venus_lion · Comment ça marche**
+  - avant : Recevoir de l'affection, en revanche, emprunte un canal étroit.
+  - après : Recevoir de l'affection, en revanche, demande des signes clairs.
+- **ciel_signe_2:astre_signe:venus_lion · Comment ça marche**
+  - avant : L'affection silencieuse, à deviner, te parvient mal.
+  - après : L'affection silencieuse, qu'il faut deviner, te parvient mal.
+- **ciel_signe_2:astre_signe:venus_lion · Comment ça marche**
+  - avant : Le compliment prouve l'existence du lien.
+  - après : Le compliment te confirme que le lien existe.
+- **ciel_signe_2:astre_signe:venus_lion · Le revers**
+  - avant : Et à force de donner grand, il devient difficile d'avouer un besoin petit.
+  - après : Et à force de donner avec éclat, il devient difficile d'avouer un besoin tout simple.
+- **ciel_signe_2:astre_signe:venus_lion · Le revers**
+  - avant : Dire « j'ai peur » quand on tient le rôle de celui qui rayonne demande un courage dont personne ne soupçonne le prix.
+  - après : Dire « j'ai peur » quand on joue le rôle de la personne qui rayonne demande un courage dont personne ne soupçonne le prix.
+- **ciel_signe_2:astre_signe:venus_lion · Le revers**
+  - avant : La même chaleur, quand elle ne reçoit rien en retour, se met à compter.
+  - après : Il lui manque simplement un moyen de recevoir en retour.
+- **ciel_signe_2:astre_signe:venus_vierge · Résumé**
+  - avant : Le détail s'impose de lui-même.
+  - après : Le détail attire naturellement ton attention.
+- **ciel_signe_2:astre_signe:venus_vierge · Au quotidien**
+  - avant : Une grande phrase enflammée te laisse perplexe ; le bon café à la bonne heure te touche pour trois jours.
+  - après : Une grande phrase enflammée te laisse perplexe ; le bon café à la bonne heure te touche pendant trois jours.
+- **ciel_signe_2:astre_signe:venus_vierge · Au quotidien**
+  - avant : Et l'apostrophe de travers sur l'ardoise du bistrot, tu la vois avant le plat du jour.
+  - après : Et l'apostrophe de travers sur l'ardoise du bistrot, tu la vois avant même de lire le plat du jour.
+- **ciel_signe_2:astre_signe:venus_vierge · Comment ça marche**
+  - avant : Aimer, dans ce style, ne se déclare pas beaucoup.
+  - après : Aimer, dans ce style, se montre surtout dans les gestes.
+- **ciel_signe_2:astre_signe:venus_vierge · Comment ça marche**
+  - avant : C'est un langage entier, sauf qu'il est muet, et qu'il faut souvent un traducteur.
+  - après : C'est un langage entier, mais silencieux, et il faut souvent un traducteur pour le comprendre.
+- **ciel_signe_2:astre_signe:venus_vierge · Le revers**
+  - avant : Cette même finesse, quand elle n'a rien à améliorer, se retourne vers l'intérieur.
+  - après : Cette même finesse, quand elle ne trouve rien à améliorer autour d'elle, se retourne vers l'intérieur.
+- **ciel_signe_2:astre_signe:venus_vierge · Le revers**
+  - avant : On voit d'abord ce qui cloche, chez soi surtout, puis chez ce qu'on aime, et le plaisir attend une perfection qui ne vient jamais.
+  - après : On voit d'abord ce qui cloche, chez soi surtout, puis chez les personnes qu'on aime, et le plaisir attend une perfection qui ne vient jamais.
+- **ciel_signe_2:astre_signe:venus_vierge · Le revers**
+  - avant : Servir devient une manière d'être indispensable plutôt qu'aimé.
+  - après : Rendre service devient une manière de se rendre indispensable plutôt que de se sentir aimé.
+- **ciel_signe_2:astre_signe:venus_vierge · Le revers**
+  - avant : Et il y a cette idée tenace, apprise très tôt quelque part, qu'il faudrait mériter l'affection en étant utile.
+  - après : Et cette idée tenace s'installe très tôt : il faudrait mériter l'affection en étant utile.
+- **ciel_signe_2:astre_signe:venus_vierge · Le revers**
+  - avant : Aucune facture n'a jamais été émise.
+  - après : Pourtant, personne ne t'a jamais présenté une telle facture.
+- **ciel_signe_2:astre_signe:venus_vierge · Le revers**
+  - avant : L'exigence visait à bien faire, et elle finit par interdire de recevoir quoi que ce soit.
+  - après : Ton exigence visait à bien faire, mais elle finit par t'empêcher de recevoir ce qui t'est offert.
+- **ciel_signe_2:astre_signe:venus_balance · Au quotidien**
+  - avant : Parce que ton plaisir est aussi dans le fait que la personne ait ce qu'elle voulait.
+  - après : Parce que ton plaisir vient aussi du fait que l'autre ait ce qu'il souhaite.
+- **ciel_signe_2:astre_signe:venus_balance · Au quotidien**
+  - avant : Dans une réunion tendue, tu reformules ce que l'autre camp a dit, mieux qu'eux, et la température baisse.
+  - après : Dans une réunion tendue, tu reformules ce que l'autre camp a dit, mieux que ses membres eux-mêmes, et la température baisse.
+- **ciel_signe_2:astre_signe:venus_balance · Au quotidien**
+  - avant : Et le désaccord franc, tu le sens dans le ventre avant de l'entendre.
+  - après : Un désaccord franc, tu le sens dans le ventre avant même de l'entendre.
+- **ciel_signe_2:astre_signe:venus_balance · Au quotidien**
+  - avant : Et quand deux amis se fâchent, tu dors mal, sans même être concerné.
+  - après : Et quand deux amis se fâchent, tu dors mal, même si leur dispute ne te concerne pas.
+- **ciel_signe_2:astre_signe:venus_balance · Comment ça marche**
+  - avant : La laideur, dans ce style, c'est le déséquilibre.
+  - après : La laideur, dans ce style, vient du déséquilibre.
+- **ciel_signe_2:astre_signe:venus_balance · Comment ça marche**
+  - avant : Aimer signifie faire une place.
+  - après : Aimer signifie faire une place à l'autre.
+- **ciel_signe_2:astre_signe:venus_balance · Comment ça marche**
+  - avant : On demande son avis à l'autre avant d'annoncer le sien, on ajuste, on cherche le point où les deux tiennent.
+  - après : On demande son avis avant d'annoncer le sien, on ajuste, on cherche le point où les deux tiennent.
+- **ciel_signe_2:astre_signe:venus_balance · Comment ça marche**
+  - avant : Être à deux devant une chose vaut mieux qu'être en solo devant une plus belle.
+  - après : Être à deux devant une chose vaut mieux que profiter en solo d'une chose plus belle.
+- **ciel_signe_2:astre_signe:venus_balance · Le revers**
+  - avant : Ce même sens de l'équilibre, sans point d'appui, se paie en soi.
+  - après : Ce même sens de l'équilibre, sans point d'appui personnel, finit par te coûter cher.
+- **ciel_signe_2:astre_signe:venus_balance · Le revers**
+  - avant : On cède, on lisse, on garde la paix, et la préférence personnelle finit par ne plus se trouver.
+  - après : On cède, on lisse, on garde la paix, et la préférence personnelle devient de plus en plus difficile à trouver.
+- **ciel_signe_2:astre_signe:venus_balance · Le revers**
+  - avant : À force de mesurer l'envie des autres, on perd le chemin vers la sienne.
+  - après : À force de mesurer les envies des autres, on perd le chemin vers les siennes.
+- **ciel_signe_2:astre_signe:venus_balance · Le revers**
+  - avant : La relation reste harmonieuse en surface et vide dessous.
+  - après : La relation reste harmonieuse en surface, mais se vide peu à peu.
+- **ciel_signe_2:astre_signe:venus_balance · Le revers**
+  - avant : Les non-dits s'entassent du côté où personne ne regarde.
+  - après : Les non-dits s'accumulent du côté où personne ne regarde.
+- **ciel_signe_2:astre_signe:venus_scorpion · Résumé**
+  - avant : Ce qui attire, ici, c'est ce qui a une profondeur.
+  - après : Ce qui t'attire, c'est ce qui a de la profondeur.
+- **ciel_signe_2:astre_signe:venus_scorpion · Au quotidien**
+  - avant : Aux petites conversations d'ascenseur, tu réponds correctement et ça te coûte.
+  - après : Aux petites conversations d'ascenseur, tu réponds correctement, mais ça te coûte.
+- **ciel_signe_2:astre_signe:venus_scorpion · Au quotidien**
+  - avant : Tu ranges l'information.
+  - après : Tu gardes l'information en tête.
+- **ciel_signe_2:astre_signe:venus_scorpion · Au quotidien**
+  - avant : Un film qui gratte te reste dans la tête une semaine ; un film gentil s'efface avant le parking.
+  - après : Un film qui te remue te reste dans la tête une semaine ; un film gentil s'efface avant même d'arriver au stationnement.
+- **ciel_signe_2:astre_signe:venus_scorpion · Au quotidien**
+  - avant : Et quand tu offres quelque chose, c'est très précisément la chose que la personne n'avait dite qu'une fois.
+  - après : Et quand tu offres quelque chose, c'est précisément la chose que la personne n'avait mentionnée qu'une seule fois.
+- **ciel_signe_2:astre_signe:venus_scorpion · Comment ça marche**
+  - avant : Ce qui est entièrement lisible perd son intérêt ; ce qui garde une part cachée retient.
+  - après : Ce qui est entièrement lisible perd son intérêt ; ce qui garde une part cachée retient ton attention.
+- **ciel_signe_2:astre_signe:venus_scorpion · Comment ça marche**
+  - avant : Aimer, dans ce style, c'est total ou rien.
+  - après : Aimer, dans ce style, c'est tout ou rien.
+- **ciel_signe_2:astre_signe:venus_scorpion · Comment ça marche**
+  - avant : Peu de gens, mais entièrement.
+  - après : Peu de gens, mais des liens profonds.
+- **ciel_signe_2:astre_signe:venus_scorpion · Comment ça marche**
+  - avant : Recevoir de l'affection suppose un test préalable, souvent silencieux, dont la personne testée ignore l'existence.
+  - après : Avant de recevoir de l'affection, tu soumets souvent l'autre à un test silencieux, sans qu'il sache qu'il est évalué.
+- **ciel_signe_2:astre_signe:venus_scorpion · Comment ça marche**
+  - avant : La question est de savoir si elle reste.
+  - après : Tu veux savoir si cette personne va rester.
+- **ciel_signe_2:astre_signe:venus_scorpion · Le revers**
+  - avant : Cette même intensité, privée de lieu, se change en surveillance.
+  - après : Cette même intensité, quand elle ne trouve pas sa place dans l'échange, se transforme en surveillance.
+- **ciel_signe_2:astre_signe:venus_scorpion · Le revers**
+  - avant : Et tout contrôler prend la place du lien qu'on croyait protéger.
+  - après : Et tout contrôler finit par prendre la place du lien qu'on croyait protéger.
+- **ciel_signe_2:astre_signe:venus_scorpion · Le revers**
+  - avant : La rupture arrive alors sans préavis, complète, définitive, parce que se retirer d'un coup fait moins mal que d'expliquer.
+  - après : La rupture arrive alors sans préavis, complète, définitive, parce que se retirer d'un coup semble moins douloureux que de s'expliquer.
+- **ciel_signe_2:astre_signe:venus_scorpion · Le revers**
+  - avant : Personne n'a appris à cette énergie que la profondeur pouvait aussi se dire à voix haute.
+  - après : Cette énergie profonde peut aussi trouver sa place dans les mots, à condition d'oser dire ce qui se passe.

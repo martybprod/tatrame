@@ -1,0 +1,241 @@
+# Rapport — ciel_signe_2-astre_signe-venus_sagittaire-venus_capricorne-venus_verseau-venus_poissons.reformule.md
+Appliqués : 15 · inchangés : 0 · refusés : 1
+
+
+- **ciel_signe_2:astre_signe:venus_poissons · Résumé** — REFUSÉ : allongé (22 → 28 mots)
+  - proposé : Ton goût a des contours flous. Une chanson te remue sans que tu puisses mettre des mots dessus, et tu aimes souvent avant même d'avoir pris une décision.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_2:astre_signe:venus_sagittaire · Résumé**
+  - avant : Ce qui plaît a de l'espace derrière.
+  - après : Ce qui te plaît doit ouvrir un horizon.
+- **ciel_signe_2:astre_signe:venus_sagittaire · Résumé**
+  - avant : Une belle chose qui rétrécit ton horizon cesse aussitôt d'être belle.
+  - après : Une belle chose qui rétrécit ton horizon cesse aussitôt de te plaire.
+- **ciel_signe_2:astre_signe:venus_sagittaire · Au quotidien**
+  - avant : Le mardi, tu regardes des billets d'avion pour un mois à choisir plus tard.
+  - après : Le mardi, tu regardes des billets d'avion pour un mois que tu choisiras plus tard.
+- **ciel_signe_2:astre_signe:venus_sagittaire · Au quotidien**
+  - avant : Une conversation devient intéressante quand elle passe des potins à la question de fond, et là, tu t'installes pour deux heures.
+  - après : Une conversation devient intéressante quand elle passe des potins à une question de fond, et là, tu peux discuter pendant deux heures.
+- **ciel_signe_2:astre_signe:venus_sagittaire · Au quotidien**
+  - avant : Tu dis la vérité au mauvais moment, tu vois le visage en face changer, et tu comprends une seconde trop tard.
+  - après : Tu dis la vérité au mauvais moment, tu vois le visage de l'autre changer et tu comprends une seconde trop tard.
+- **ciel_signe_2:astre_signe:venus_sagittaire · Au quotidien**
+  - avant : Et quand quelqu'un demande où en est le couple, à quelle étape, avec quel plan, un truc en toi cherche la sortie.
+  - après : Et quand quelqu'un demande où en est le couple, à quelle étape, avec quel plan, quelque chose en toi cherche la sortie.
+- **ciel_signe_2:astre_signe:venus_sagittaire · Comment ça marche**
+  - avant : Ton attirance suit ce qui ouvre.
+  - après : Ton attirance suit ce qui ouvre des horizons.
+- **ciel_signe_2:astre_signe:venus_sagittaire · Comment ça marche**
+  - avant : Une personne qui raconte un pays, un métier, une conviction, ça vaut tous les charmes.
+  - après : Une personne qui raconte un pays, un métier ou une conviction, ça vaut tous les charmes.
+- **ciel_signe_2:astre_signe:venus_sagittaire · Comment ça marche**
+  - avant : Ce qui tourne sur place ennuie, même confortable.
+  - après : Ce qui tourne en rond t'ennuie, même quand c'est confortable.
+- **ciel_signe_2:astre_signe:venus_sagittaire · Comment ça marche**
+  - avant : Aimer, dans ce style, c'est emmener quelqu'un quelque part et regarder dans la même direction plutôt que face à face.
+  - après : Aimer, dans ce style, c'est emmener quelqu'un quelque part et regarder dans la même direction plutôt que de rester face à face.
+- **ciel_signe_2:astre_signe:venus_sagittaire · Comment ça marche**
+  - avant : On dit ce qu'on pense, parfois plus vite qu'on ne devrait, parce que mentir par gentillesse ressemble à une trahison.
+  - après : On dit ce qu'on pense, parfois trop vite, parce que mentir par gentillesse ressemble à une trahison.
+- **ciel_signe_2:astre_signe:venus_sagittaire · Comment ça marche**
+  - avant : Recevoir de l'affection est simple à une condition.
+  - après : Recevoir de l'affection est simple à une condition : que rien ne se referme.
+- **ciel_signe_2:astre_signe:venus_sagittaire · Comment ça marche**
+  - avant : La promesse te va, la cage étouffe, et tout se joue parfois sur trois mots.
+  - après : La promesse te plaît, la cage t'étouffe, et tout se joue parfois sur trois mots.
+- **ciel_signe_2:astre_signe:venus_sagittaire · Le revers**
+  - avant : On part avant que ça se referme, on appelle ça de la liberté, qui finit par ressembler à une fuite qui a de bons arguments.
+  - après : On part avant que la relation se resserre, on appelle ça de la liberté, mais elle finit par ressembler à une fuite bien justifiée.
+- **ciel_signe_2:astre_signe:venus_sagittaire · Le revers**
+  - avant : Le lointain reste toujours plus prometteur que ce qui est là, alors ce qui est là ne mûrit jamais.
+  - après : Le lointain reste toujours plus prometteur que ce qui est là, alors la relation présente ne mûrit jamais.
+- **ciel_signe_2:astre_signe:venus_sagittaire · Le revers**
+  - avant : Et dire vrai, sans nuance, blesse des gens précieux.
+  - après : Et dire vrai sans nuance blesse parfois des gens précieux.
+- **ciel_signe_2:astre_signe:venus_sagittaire · Le revers**
+  - avant : La liberté reste précieuse ; le lien, lui, attend encore la preuve qu'il ouvre autant qu'il tient.
+  - après : La liberté reste précieuse ; le lien attend encore de montrer qu'il peut ouvrir autant qu'il peut durer.
+- **ciel_signe_2:astre_signe:venus_capricorne · Résumé**
+  - avant : La chose sérieuse, la personne fiable, l'objet qui durera vingt ans.
+  - après : Tu aimes les choses sérieuses, les personnes fiables et les objets qui dureront vingt ans.
+- **ciel_signe_2:astre_signe:venus_capricorne · Au quotidien**
+  - avant : Ce calcul, tu l'as fait, et il te satisfait.
+  - après : Tu as fait le calcul, et il te satisfait.
+- **ciel_signe_2:astre_signe:venus_capricorne · Au quotidien**
+  - avant : Quelqu'un arrive avec un enthousiasme énorme pour un projet vieux de deux jours, et tu attends.
+  - après : Quelqu'un arrive avec un enthousiasme énorme pour un projet vieux de deux jours, et tu prends ton temps avant d'y croire.
+- **ciel_signe_2:astre_signe:venus_capricorne · Au quotidien**
+  - avant : Tu arrives à l'heure, toujours.
+  - après : Tu arrives toujours à l'heure.
+- **ciel_signe_2:astre_signe:venus_capricorne · Au quotidien**
+  - avant : On te confie des choses, parce que ta fiabilité se voit de loin.
+  - après : On te confie des choses parce que ta fiabilité se voit de loin.
+- **ciel_signe_2:astre_signe:venus_capricorne · Au quotidien**
+  - avant : Et quand une soirée est trop démonstrative, tu comptes discrètement les minutes avant de pouvoir rentrer.
+  - après : Quand une soirée devient trop démonstrative, tu comptes discrètement les minutes avant de pouvoir rentrer.
+- **ciel_signe_2:astre_signe:venus_capricorne · Au quotidien**
+  - avant : Et quand on t'offre quelque chose sans raison, tu cherches la raison.
+  - après : Et quand on t'offre quelque chose sans raison, tu cherches à comprendre pourquoi.
+- **ciel_signe_2:astre_signe:venus_capricorne · Comment ça marche**
+  - avant : Les couleurs franches, les grandes déclarations, les enthousiasmes de première semaine glissent dessus.
+  - après : Les couleurs franches, les grandes déclarations et les enthousiasmes de première semaine te laissent plutôt indifférent.
+- **ciel_signe_2:astre_signe:venus_capricorne · Comment ça marche**
+  - avant : Ce qui touche, c'est ce qui a fait ses preuves.
+  - après : Ce qui te touche, c'est ce qui a fait ses preuves.
+- **ciel_signe_2:astre_signe:venus_capricorne · Comment ça marche**
+  - avant : L'attirance a besoin d'un délai, le temps qu'une chose démontre qu'elle est réelle.
+  - après : L'attirance a besoin de temps pour qu'une chose montre qu'elle est réelle.
+- **ciel_signe_2:astre_signe:venus_capricorne · Comment ça marche**
+  - avant : C'est un engagement lourd, offert sans commentaire.
+  - après : C'est un engagement profond, offert sans commentaire.
+- **ciel_signe_2:astre_signe:venus_capricorne · Comment ça marche**
+  - avant : L'idée qu'on puisse être aimé sans rien fournir en échange paraît presque suspecte, et le compliment gratuit met mal à l'aise.
+  - après : L'idée qu'on puisse t'aimer sans rien attendre en échange paraît presque suspecte, et un compliment gratuit te met mal à l'aise.
+- **ciel_signe_2:astre_signe:venus_capricorne · Le revers**
+  - avant : Cette même solidité, sans douceur autorisée, se fait austère.
+  - après : Cette même solidité, sans place pour la douceur, finit par rendre la vie austère.
+- **ciel_signe_2:astre_signe:venus_capricorne · Le revers**
+  - avant : Le plaisir attend d'avoir été mérité, une fois le travail fait, les factures payées, tout le reste réglé.
+  - après : Le plaisir attend d'avoir été mérité, une fois le travail fait, les factures payées et tout le reste réglé.
+- **ciel_signe_2:astre_signe:venus_capricorne · Le revers**
+  - avant : Et ce moment attend encore.
+  - après : Et ce moment se fait toujours attendre.
+- **ciel_signe_2:astre_signe:venus_capricorne · Le revers**
+  - avant : L'affection se prouve par le devoir et ne se goûte plus.
+  - après : L'affection se prouve par le devoir, mais ne se savoure plus.
+- **ciel_signe_2:astre_signe:venus_capricorne · Le revers**
+  - avant : On reste dans une relation devenue une charge par respect de l'engagement, ce qui est courageux, et coûteux.
+  - après : On reste dans une relation devenue une charge par respect de l'engagement.
+- **ciel_signe_2:astre_signe:venus_capricorne · Le revers**
+  - avant : On reste dans une relation devenue une charge par respect de l'engagement, ce qui est courageux, et coûteux.
+  - après : C'est courageux, mais coûteux.
+- **ciel_signe_2:astre_signe:venus_capricorne · Le revers**
+  - avant : Rien n'oblige pourtant à payer d'avance ce qui était donné.
+  - après : Rien ne t'oblige pourtant à mériter d'avance ce qui t'est offert.
+- **ciel_signe_2:astre_signe:venus_capricorne · Le revers**
+  - avant : La tendresse existe entièrement.
+  - après : La tendresse a toute sa place.
+- **ciel_signe_2:astre_signe:venus_capricorne · Le revers**
+  - avant : Et ce moment attend encore.
+  - après : Elle attend simplement que tu lui ouvres la porte.
+- **ciel_signe_2:astre_signe:venus_verseau · Résumé**
+  - avant : Ce qui attire, c'est ce qui sort du rang.
+  - après : Ce qui t'attire, c'est ce qui sort du rang.
+- **ciel_signe_2:astre_signe:venus_verseau · Au quotidien**
+  - avant : Le mardi, tu écoutes un truc que personne autour de toi ne connaît, et le jour où la radio le passe, tu t'en détaches un peu.
+  - après : Le mardi, tu écoutes quelque chose que personne autour de toi ne connaît, et le jour où la radio le diffuse, tu t'en détaches un peu.
+- **ciel_signe_2:astre_signe:venus_verseau · Au quotidien**
+  - avant : Tu poses à quelqu'un une question trop directe au deuxième café.
+  - après : Tu poses à quelqu'un une question très directe au deuxième café.
+- **ciel_signe_2:astre_signe:venus_verseau · Au quotidien**
+  - avant : Pas pour le déranger, parce que la conversation habituelle t'ennuie.
+  - après : Tu veux aller plus loin que la conversation habituelle, qui t'ennuie.
+- **ciel_signe_2:astre_signe:venus_verseau · Au quotidien**
+  - avant : Quand une relation commence à ressembler à ce qu'on voit partout, tu ressens un malaise sans nom.
+  - après : Quand une relation commence à ressembler à celles qu'on voit partout, tu ressens un malaise sans nom.
+- **ciel_signe_2:astre_signe:venus_verseau · Au quotidien**
+  - avant : », tu voudrais répondre quelque chose de neuf, pas cocher une case.
+  - après : », tu voudrais répondre quelque chose de neuf plutôt que de cocher une case.
+- **ciel_signe_2:astre_signe:venus_verseau · Au quotidien**
+  - avant : Et les grandes déclarations, même sincères, te font reculer d'un demi-pas.
+  - après : Même les grandes déclarations, pourtant sincères, te font reculer d'un demi-pas.
+- **ciel_signe_2:astre_signe:venus_verseau · Comment ça marche**
+  - avant : Tu fonctionnes ici à contre-courant, sans le faire exprès.
+  - après : Ici, tu fonctionnes à contre-courant sans même le chercher.
+- **ciel_signe_2:astre_signe:venus_verseau · Comment ça marche**
+  - avant : Ce que tout le monde trouve beau paraît fade, précisément parce que tout le monde le trouve beau.
+  - après : Ce que tout le monde trouve beau te paraît fade, précisément parce que tout le monde l'aime.
+- **ciel_signe_2:astre_signe:venus_verseau · Comment ça marche**
+  - avant : Ce qui se passe loin de tout public, en revanche, devient fascinant.
+  - après : Ce qui se passe loin des regards, en revanche, devient fascinant.
+- **ciel_signe_2:astre_signe:venus_verseau · Comment ça marche**
+  - avant : La personne qu'on aime doit d'abord être quelqu'un avec qui on discuterait toute la nuit.
+  - après : La personne que tu aimes doit d'abord être quelqu'un avec qui tu pourrais discuter toute la nuit.
+- **ciel_signe_2:astre_signe:venus_verseau · Comment ça marche**
+  - avant : Aimer, dans ce style, c'est laisser l'autre entièrement libre, et attendre exactement la même chose.
+  - après : Aimer, dans ce style, c'est laisser l'autre entièrement libre et attendre la même chose en retour.
+- **ciel_signe_2:astre_signe:venus_verseau · Comment ça marche**
+  - avant : Posséder paraît étrange plus que romantique.
+  - après : Posséder te paraît étrange plutôt que romantique.
+- **ciel_signe_2:astre_signe:venus_verseau · Comment ça marche**
+  - avant : Le lien se pense, se discute, se réinvente à deux, sans reprendre un modèle tout fait.
+  - après : Le lien se pense, se discute et se réinvente à deux, sans reprendre un modèle tout fait.
+- **ciel_signe_2:astre_signe:venus_verseau · Comment ça marche**
+  - avant : Recevoir de l'affection va tant que ça reste léger ; quand ça colle, quelque chose en toi recule d'un pas.
+  - après : Recevoir de l'affection te convient tant que ça reste léger.
+- **ciel_signe_2:astre_signe:venus_verseau · Comment ça marche**
+  - avant : Recevoir de l'affection va tant que ça reste léger ; quand ça colle, quelque chose en toi recule d'un pas.
+  - après : Quand ça devient trop prenant, quelque chose en toi recule d'un pas.
+- **ciel_signe_2:astre_signe:venus_verseau · Le revers**
+  - avant : Ce même besoin d'air, sans socle sûr, devient distance.
+  - après : Ce même besoin d'air, sans base solide, finit par créer de la distance.
+- **ciel_signe_2:astre_signe:venus_verseau · Le revers**
+  - avant : On préfère l'idée d'une personne à la personne, la théorie du lien à sa présence, et l'attachement se regarde de loin comme un objet curieux.
+  - après : On préfère l'idée d'une personne à sa présence, la théorie du lien à la relation vécue, et on observe l'attachement de loin comme un objet curieux.
+- **ciel_signe_2:astre_signe:venus_verseau · Le revers**
+  - avant : La liberté sert alors moins à respirer qu'à ne pas être atteint.
+  - après : La liberté sert alors moins à respirer qu'à éviter d'être atteint.
+- **ciel_signe_2:astre_signe:venus_verseau · Le revers**
+  - avant : Et l'originalité, quand elle devient obligatoire, est une conformité comme une autre, juste retournée.
+  - après : Et l'originalité, quand elle devient obligatoire, finit par ressembler à une autre forme de conformité.
+- **ciel_signe_2:astre_signe:venus_verseau · Le revers**
+  - avant : Le goût du différent reste vrai.
+  - après : Ton goût du différent reste bien réel.
+- **ciel_signe_2:astre_signe:venus_verseau · Le revers**
+  - avant : C'est la crainte d'être défini par quelqu'un qui a pris les commandes, sans jamais s'annoncer.
+  - après : Reste à ne pas laisser la crainte d'être défini par quelqu'un décider de la place que tu lui accordes.
+- **ciel_signe_2:astre_signe:venus_poissons · Au quotidien**
+  - avant : Le mardi, tu entres dans un bureau et tu sais en dix secondes que quelqu'un s'est disputé, sans qu'un mot ait été dit.
+  - après : Le mardi, tu entres dans un bureau et tu devines en dix secondes que quelqu'un s'est disputé, sans qu'un mot ait été dit.
+- **ciel_signe_2:astre_signe:venus_poissons · Au quotidien**
+  - avant : Une chanson dans le tram, et tes yeux piquent, pour rien.
+  - après : Une chanson dans le tram, et tes yeux piquent sans raison apparente.
+- **ciel_signe_2:astre_signe:venus_poissons · Au quotidien**
+  - avant : Tu prêtes le livre, l'argent, et tu oublies de relancer.
+  - après : Tu prêtes un livre ou de l'argent, puis tu oublies de relancer.
+- **ciel_signe_2:astre_signe:venus_poissons · Au quotidien**
+  - avant : On te raconte des choses qu'on ne raconte à personne, y compris des inconnus, y compris dans une file d'attente.
+  - après : On te raconte des choses qu'on ne confie à personne, y compris des inconnus dans une file d'attente.
+- **ciel_signe_2:astre_signe:venus_poissons · Au quotidien**
+  - avant : Et un film triste, vu à 22 h, occupe encore ton mercredi.
+  - après : Un film triste, vu à 22 h, occupe encore tes pensées le mercredi.
+- **ciel_signe_2:astre_signe:venus_poissons · Comment ça marche**
+  - avant : Ta porosité ouvre le chemin de l'attirance.
+  - après : Ta sensibilité ouvre le chemin de l'attirance.
+- **ciel_signe_2:astre_signe:venus_poissons · Comment ça marche**
+  - avant : L'humeur d'une pièce te traverse, la peine de quelqu'un devient un peu la tienne, et la frontière entre ce que tu ressens et ce qu'il ressent reste floue longtemps.
+  - après : L'humeur d'une pièce te traverse, la peine de quelqu'un devient un peu la tienne, et la frontière entre ce que tu ressens et ce que l'autre ressent reste floue longtemps.
+- **ciel_signe_2:astre_signe:venus_poissons · Comment ça marche**
+  - avant : Tu tries peu, tu accueilles beaucoup.
+  - après : Tu accueilles beaucoup de choses et de personnes.
+- **ciel_signe_2:astre_signe:venus_poissons · Comment ça marche**
+  - avant : Aimer signifie se dissoudre un peu dans l'autre.
+  - après : Aimer signifie se fondre un peu dans l'autre.
+- **ciel_signe_2:astre_signe:venus_poissons · Comment ça marche**
+  - avant : Recevoir de l'affection est plus compliqué, parce qu'il faudrait d'abord savoir précisément ce qu'on veut.
+  - après : Recevoir de l'affection est plus compliqué, parce qu'il faudrait d'abord savoir précisément ce que tu veux.
+- **ciel_signe_2:astre_signe:venus_poissons · Comment ça marche**
+  - avant : Et cette précision-là demande un apprentissage.
+  - après : Et cette précision demande du temps.
+- **ciel_signe_2:astre_signe:venus_poissons · Le revers**
+  - avant : Cette même porosité, sans contour, se remplit de la vie des autres.
+  - après : Cette même sensibilité, sans limites claires, finit par se remplir de la vie des autres.
+- **ciel_signe_2:astre_signe:venus_poissons · Le revers**
+  - avant : On absorbe, on excuse, on comprend tellement bien que le tort finit toujours par disparaître, y compris quand il y en avait un.
+  - après : On absorbe, on excuse, on comprend tellement bien que le tort finit par disparaître, même quand il est bien réel.
+- **ciel_signe_2:astre_signe:venus_poissons · Le revers**
+  - avant : Le sauvetage prend la place de l'échange.
+  - après : Le désir de sauver l'autre prend la place de l'échange.
+- **ciel_signe_2:astre_signe:venus_poissons · Le revers**
+  - avant : Aimer quelqu'un devient le réparer.
+  - après : Aimer quelqu'un devient une façon de vouloir le réparer.
+- **ciel_signe_2:astre_signe:venus_poissons · Le revers**
+  - avant : Ton radar est réglé sur les autres, rarement sur toi.
+  - après : Ton attention se tourne vers les autres, rarement vers toi.
+- **ciel_signe_2:astre_signe:venus_poissons · Le revers**
+  - avant : La générosité est entière ; la place du « moi » reste à réserver.
+  - après : Ta générosité est entière ; il reste à faire une place à tes propres besoins.

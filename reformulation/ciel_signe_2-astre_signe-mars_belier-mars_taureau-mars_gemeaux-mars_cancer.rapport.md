@@ -1,0 +1,238 @@
+# Rapport — ciel_signe_2-astre_signe-mars_belier-mars_taureau-mars_gemeaux-mars_cancer.reformule.md
+Appliqués : 16 · inchangés : 0 · refusés : 0
+
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_2:astre_signe:mars_belier · Résumé**
+  - avant : Le temps que les autres pèsent le pour et le contre, c'est déjà commencé.
+  - après : Le temps que les autres pèsent le pour et le contre, tu as déjà commencé.
+- **ciel_signe_2:astre_signe:mars_belier · Au quotidien**
+  - avant : Le mardi, la réunion traîne sur un point depuis vingt minutes, et c'est toi qui dis « on fait quoi, alors ?
+  - après : Le mardi, la réunion traîne sur un point depuis vingt minutes, et c'est toi qui demandes « on fait quoi, alors ?
+- **ciel_signe_2:astre_signe:mars_belier · Au quotidien**
+  - avant : Quelqu'un te coupe la parole, tu la reprends, sans y avoir pensé.
+  - après : Quelqu'un te coupe la parole, tu la reprends sans même y penser.
+- **ciel_signe_2:astre_signe:mars_belier · Au quotidien**
+  - avant : Un problème surgit à 10 h, tu es dessus à 10 h 02, méthode imparfaite peut-être, mais dessus.
+  - après : Un problème surgit à 10 h, tu t'en occupes dès 10 h 02.
+- **ciel_signe_2:astre_signe:mars_belier · Au quotidien**
+  - avant : Un problème surgit à 10 h, tu es dessus à 10 h 02, méthode imparfaite peut-être, mais dessus.
+  - après : La méthode est peut-être imparfaite, mais tu avances.
+- **ciel_signe_2:astre_signe:mars_belier · Au quotidien**
+  - avant : Et l'ami à qui tu as parlé sec ce matin te paraît bizarre à midi.
+  - après : Et l'ami à qui tu as parlé sèchement le matin te paraît bizarre à midi.
+- **ciel_signe_2:astre_signe:mars_belier · Comment ça marche**
+  - avant : Il n'y a presque pas d'intervalle entre l'idée et le premier mouvement, et cet intervalle, c'est justement là que la plupart des gens abandonnent.
+  - après : Il y a presque aucun délai entre l'idée et le premier mouvement, et c'est justement pendant ce délai que beaucoup de gens abandonnent.
+- **ciel_signe_2:astre_signe:mars_belier · Comment ça marche**
+  - avant : Tu démarres à froid, sans échauffement, le plan se dessine en route.
+  - après : Tu démarres à froid, sans échauffement, et le plan se dessine en route.
+- **ciel_signe_2:astre_signe:mars_belier · Comment ça marche**
+  - avant : Moins de préparation, plus de réalité.
+  - après : Moins de préparation, plus de concret.
+- **ciel_signe_2:astre_signe:mars_belier · Comment ça marche**
+  - avant : Se défendre, dans ce registre, est direct.
+  - après : Se défendre, dans ce registre, se fait directement.
+- **ciel_signe_2:astre_signe:mars_belier · Comment ça marche**
+  - avant : L'attaque frontale, le ton qui monte, la phrase qui règle l'affaire dans la minute.
+  - après : L'attaque frontale, le ton qui monte, la phrase qui règle l'affaire en une minute.
+- **ciel_signe_2:astre_signe:mars_belier · Comment ça marche**
+  - avant : Tu ne gardes aucune rancune, tu t'emportes sur le coup.
+  - après : Tu ne gardes aucune rancune.
+- **ciel_signe_2:astre_signe:mars_belier · Comment ça marche**
+  - avant : Ça éclate, ça se vide, et cinq minutes après ça n'existe plus.
+  - après : Tu t'emportes sur le coup, ça éclate, ça se vide et cinq minutes après, c'est terminé pour toi.
+- **ciel_signe_2:astre_signe:mars_belier · Comment ça marche**
+  - avant : Ce qui laisse souvent l'autre camp, lui, en train de digérer pendant trois jours ce qui pour toi était clos.
+  - après : L'autre, en revanche, peut passer trois jours à digérer ce qui était déjà réglé de ton côté.
+- **ciel_signe_2:astre_signe:mars_belier · Le revers**
+  - avant : La même impulsion, sans cible qui tienne, brûle à vide.
+  - après : La même impulsion, sans cible précise, brûle à vide.
+- **ciel_signe_2:astre_signe:mars_belier · Le revers**
+  - avant : On part au quart de tour sur des broutilles, on se cogne, on démarre dix choses en trois semaines et il n'en reste aucune.
+  - après : On part au quart de tour pour des broutilles, on se cogne, on démarre dix choses en trois semaines et aucune n'arrive à terme.
+- **ciel_signe_2:astre_signe:mars_belier · Le revers**
+  - avant : L'énergie sert alors à démarrer, pas à finir, parce que finir demande une patience que personne n'a jamais eu l'occasion de lui apprendre.
+  - après : L'énergie sert alors à commencer plutôt qu'à finir, parce que terminer demande une patience que personne n'a jamais eu l'occasion de lui apprendre.
+- **ciel_signe_2:astre_signe:mars_belier · Le revers**
+  - avant : Et le vrai dit à pleine vitesse laisse des dégâts invisibles depuis le siège du conducteur.
+  - après : Et la vérité lancée à pleine vitesse laisse des blessures que tu ne vois pas depuis ta place.
+- **ciel_signe_2:astre_signe:mars_belier · Le revers**
+  - avant : Le combat était terminé de ton côté avant d'avoir commencé de l'autre.
+  - après : Le combat était terminé de ton côté avant même que l'autre ait pu réagir.
+- **ciel_signe_2:astre_signe:mars_taureau · Résumé**
+  - avant : Il faut du temps pour te mettre en route, et une fois lancé, tu tiens là où d'autres ont déjà changé trois fois de sujet.
+  - après : Il te faut du temps pour te mettre en route, mais une fois lancé, tu tiens bon là où d'autres ont déjà changé trois fois de sujet.
+- **ciel_signe_2:astre_signe:mars_taureau · Au quotidien**
+  - avant : Tu repousses la tâche pendant quatre jours, tu la fais en une fois, et bien.
+  - après : Tu repousses la tâche pendant quatre jours, puis tu la fais d'un coup, et bien.
+- **ciel_signe_2:astre_signe:mars_taureau · Au quotidien**
+  - avant : Quelqu'un te presse et l'effet exact est l'inverse.
+  - après : Quelqu'un te presse et l'effet est exactement inverse.
+- **ciel_signe_2:astre_signe:mars_taureau · Au quotidien**
+  - avant : Tu fais la même séance de sport depuis trois ans, le même trajet, la même heure, et c'est justement pour ça que ça marche.
+  - après : Tu fais la même séance de sport depuis trois ans, le même trajet, à la même heure, et c'est justement pour ça que ça marche.
+- **ciel_signe_2:astre_signe:mars_taureau · Au quotidien**
+  - avant : Tu tiens bon également, et l'affaire s'enlise jusqu'à ce qu'on vienne de ton côté.
+  - après : Tu tiens ta position, et l'affaire s'enlise jusqu'à ce que les autres viennent de ton côté.
+- **ciel_signe_2:astre_signe:mars_taureau · Au quotidien**
+  - avant : Le soir, la fatigue te tombe dessus comme après un déménagement, alors que tu as seulement tenu bon.
+  - après : Le soir, la fatigue te tombe dessus comme après un déménagement, alors que tu as simplement tenu bon.
+- **ciel_signe_2:astre_signe:mars_taureau · Comment ça marche**
+  - avant : Il y a un temps de chauffe, parfois des semaines, pendant lequel rien ne bouge de l'extérieur et où pourtant la décision se prend lentement.
+  - après : Il y a un temps de chauffe, parfois de plusieurs semaines, pendant lequel rien ne bouge de l'extérieur, même si la décision se prend lentement.
+- **ciel_signe_2:astre_signe:mars_taureau · Comment ça marche**
+  - avant : Puis ça part, et ça ne s'arrête plus.
+  - après : Puis tu démarres, et tu ne t'arrêtes plus.
+- **ciel_signe_2:astre_signe:mars_taureau · Comment ça marche**
+  - avant : Ce style de force est fait pour la durée.
+  - après : Cette force est faite pour durer.
+- **ciel_signe_2:astre_signe:mars_taureau · Comment ça marche**
+  - avant : C'est le contraire d'un sprint et ça vaut sur la distance.
+  - après : C'est le contraire d'un sprint, et c'est sur la distance qu'elle donne ses résultats.
+- **ciel_signe_2:astre_signe:mars_taureau · Comment ça marche**
+  - avant : Se défendre, dans ce registre, c'est ne pas bouger.
+  - après : Se défendre, dans ce registre, c'est tenir sa position.
+- **ciel_signe_2:astre_signe:mars_taureau · Comment ça marche**
+  - avant : Quant à la rage, elle met des mois à monter, et pendant tout ce temps rien ne se voit.
+  - après : Quant à la rage, elle met des mois à monter, et pendant tout ce temps, rien ne paraît.
+- **ciel_signe_2:astre_signe:mars_taureau · Le revers**
+  - avant : La même endurance, sans point de sortie, se change en immobilité.
+  - après : La même endurance, sans moyen de s'exprimer, finit par se changer en immobilité.
+- **ciel_signe_2:astre_signe:mars_taureau · Le revers**
+  - avant : On tient une position qui n'a plus d'intérêt, uniquement parce que la lâcher reviendrait à bouger.
+  - après : On tient une position qui n'a plus d'intérêt, simplement parce que la lâcher obligerait à bouger.
+- **ciel_signe_2:astre_signe:mars_taureau · Le revers**
+  - avant : Ce qui aurait dû se dire en mars sort en octobre, entier, disproportionné, et surprend tout le monde, y compris soi.
+  - après : Ce qui aurait dû se dire en mars sort en octobre, entier, disproportionné, et surprend tout le monde, y compris soi-même.
+- **ciel_signe_2:astre_signe:mars_taureau · Le revers**
+  - avant : C'est une force conçue pour durer, à qui personne n'a proposé de terrain où durer utilement.
+  - après : C'est une force conçue pour durer, qui cherche encore un terrain où s'exercer utilement.
+- **ciel_signe_2:astre_signe:mars_taureau · Le revers**
+  - avant : Ta lenteur ne freine rien.
+  - après : Ta lenteur fait partie de cette endurance.
+- **ciel_signe_2:astre_signe:mars_taureau · Le revers**
+  - avant : C'est le prix d'une force qui ne s'épuise jamais.
+  - après : Elle accompagne une force qui ne s'épuise pas facilement.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Résumé**
+  - avant : Et ton énergie se disperse volontiers sur quatre chantiers menés en même temps, aucun terminé.
+  - après : Et ton énergie se disperse volontiers sur quatre chantiers à la fois, sans en terminer aucun.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Au quotidien**
+  - avant : Tu as quatre onglets de projets ouverts et tu circules entre eux toute la journée.
+  - après : Tu as quatre projets ouverts et tu circules entre eux toute la journée.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Au quotidien**
+  - avant : Brillants, et un peu trop nombreux.
+  - après : Ils sont brillants, et un peu trop nombreux.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Au quotidien**
+  - avant : Tu commences le rangement, tu tombes sur une vieille lettre, tu la lis, l'après-midi part ailleurs.
+  - après : Tu commences le rangement, tu tombes sur une vieille lettre, tu la lis et l'après-midi part dans une autre direction.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Au quotidien**
+  - avant : Et le soir, la chaise n'a pas bougé que l'énergie est déjà partie.
+  - après : Et le soir, tu n'as presque pas quitté ta chaise que ton énergie est déjà partie.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Au quotidien**
+  - avant : Et la tâche répétitive, tu la remets depuis mardi dernier, sans culpabilité particulière.
+  - après : Quant à la tâche répétitive, tu la repousses depuis mardi dernier, sans culpabilité particulière.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Comment ça marche**
+  - avant : On explique, on convainc, on argumente, on trouve l'angle.
+  - après : On explique, on convainc, on argumente, on trouve le bon angle.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Comment ça marche**
+  - avant : Une situation bloquée se débloque souvent par une phrase, pas par un effort.
+  - après : Une situation bloquée se débloque souvent par une phrase plutôt que par un effort.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Comment ça marche**
+  - avant : C'est une force réelle, discrète, qui ne transpire pas.
+  - après : C'est une force réelle, discrète, qui ne demande pas de grands efforts physiques.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Comment ça marche**
+  - avant : Trois tâches ouvertes ennuient moins qu'une seule, même si le rendement en souffre.
+  - après : Trois tâches ouvertes t'ennuient moins qu'une seule, même si le rendement en souffre.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Comment ça marche**
+  - avant : Se défendre se fait au verbe.
+  - après : Se défendre passe par les mots.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Comment ça marche**
+  - avant : La répartie, la question qui déplace le problème, l'ironie qui désarme sans blesser trop.
+  - après : La répartie, la question qui déplace le problème, l'ironie qui désarme sans trop blesser.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Comment ça marche**
+  - avant : Tu t'emportes vite et beaucoup.
+  - après : Tu t'emportes vite et avec intensité.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Comment ça marche**
+  - avant : Ça passe par un flot de mots précis, parfois trop précis, et ça retombe presque aussitôt.
+  - après : Ça sort dans un flot de mots précis, parfois trop précis, puis ça retombe presque aussitôt.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Comment ça marche**
+  - avant : Et l'autre relit encore la conversation.
+  - après : L'autre, lui, relit encore la conversation.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Le revers**
+  - avant : On parle d'agir au lieu d'agir, on planifie, on discute, on trouve un meilleur angle à chaque fois, et la chose reste sur la ligne de départ.
+  - après : On parle d'agir au lieu de passer à l'action, on planifie, on discute, on trouve chaque fois un meilleur angle, et la chose reste au point de départ.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Le revers**
+  - avant : Dans le conflit, la répartie sert à ne pas rester dans l'inconfort.
+  - après : Dans un conflit, la répartie sert parfois à éviter de rester dans l'inconfort.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Le revers**
+  - avant : Elle gagne l'échange et laisse le problème intact.
+  - après : Elle permet de gagner l'échange, mais laisse le problème intact.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Le revers**
+  - avant : C'est une force qui a appris à s'en sortir vite, sans jamais avoir à insister.
+  - après : C'est une force qui a appris à s'en sortir vite, sans avoir à insister longtemps.
+- **ciel_signe_2:astre_signe:mars_gemeaux · Le revers**
+  - avant : Rien n'oblige pourtant à trouver le mot juste avant de bouger.
+  - après : Rien ne t'oblige pourtant à trouver le mot juste avant de faire le premier pas.
+- **ciel_signe_2:astre_signe:mars_cancer · Résumé**
+  - avant : Ton envie d'agir passe par le côté, jamais frontalement.
+  - après : Ton envie d'agir passe par le côté, rarement de front.
+- **ciel_signe_2:astre_signe:mars_cancer · Résumé**
+  - avant : Ce qui te met en mouvement, c'est protéger quelqu'un.
+  - après : Ce qui te met en mouvement, c'est de protéger quelqu'un.
+- **ciel_signe_2:astre_signe:mars_cancer · Résumé**
+  - avant : Et là, tu cesses d'un coup d'être timide.
+  - après : Et là, tu cesses d'un coup d'hésiter.
+- **ciel_signe_2:astre_signe:mars_cancer · Au quotidien**
+  - avant : Quand la journée commence mal, tout est lourd ; quand un message gentil arrive à 11 h, tu abats trois heures de travail d'un coup.
+  - après : Quand la journée commence mal, tout devient lourd ; quand un message gentil arrive à 11 h, tu abats trois heures de travail d'un coup.
+- **ciel_signe_2:astre_signe:mars_cancer · Au quotidien**
+  - avant : Un ami te blesse, tu ne dis rien, tu réponds simplement un peu plus court pendant deux jours.
+  - après : Un ami te blesse, tu ne dis rien, mais tu réponds simplement un peu plus brièvement pendant deux jours.
+- **ciel_signe_2:astre_signe:mars_cancer · Au quotidien**
+  - avant : Et la question « qu'est-ce que tu as ?
+  - après : Et à la question « qu'est-ce que tu as ?
+- **ciel_signe_2:astre_signe:mars_cancer · Au quotidien**
+  - avant : » reçoit « rien », alors que quelque chose de très précis est là depuis mercredi dernier.
+  - après : », tu réponds « rien », alors qu'une chose bien précise te tracasse depuis mercredi dernier.
+- **ciel_signe_2:astre_signe:mars_cancer · Comment ça marche**
+  - avant : Tu agis selon l'humeur et selon le lien.
+  - après : Tu agis selon ton humeur et tes liens avec les autres.
+- **ciel_signe_2:astre_signe:mars_cancer · Comment ça marche**
+  - avant : Quand le climat est bon, ça avance ; quand il est mauvais, le corps refuse tout, et ta volonté n'y peut rien.
+  - après : Quand le climat est bon, ça avance ; quand il est mauvais, ton corps refuse tout et ta volonté n'y peut rien.
+- **ciel_signe_2:astre_signe:mars_cancer · Comment ça marche**
+  - avant : La force se réveille pour autrui.
+  - après : Ta force se réveille surtout pour les autres.
+- **ciel_signe_2:astre_signe:mars_cancer · Comment ça marche**
+  - avant : Difficile de réclamer pour soi, immédiat de défendre un proche.
+  - après : Tu as du mal à réclamer pour toi, mais tu défends immédiatement un proche.
+- **ciel_signe_2:astre_signe:mars_cancer · Comment ça marche**
+  - avant : Elle sécurise un périmètre plutôt que d'en gagner un nouveau.
+  - après : Elle sert à protéger ton espace plutôt qu'à en gagner un nouveau.
+- **ciel_signe_2:astre_signe:mars_cancer · Comment ça marche**
+  - avant : Quant à la rage, elle ne sort presque jamais telle quelle.
+  - après : Quant à la rage, elle sort rarement directement.
+- **ciel_signe_2:astre_signe:mars_cancer · Comment ça marche**
+  - avant : Elle prend la forme d'une bouderie, d'un ton, d'une porte fermée un peu fort.
+  - après : Elle prend la forme d'une bouderie, d'un ton ou d'une porte fermée un peu fort.
+- **ciel_signe_2:astre_signe:mars_cancer · Comment ça marche**
+  - avant : Et personne, souvent, ne sait exactement ce qui s'est passé.
+  - après : Et souvent, personne ne sait exactement ce qui s'est passé.
+- **ciel_signe_2:astre_signe:mars_cancer · Le revers**
+  - avant : La même énergie, sans issue directe, se replie.
+  - après : La même énergie, sans moyen de s'exprimer directement, finit par se replier sur elle-même.
+- **ciel_signe_2:astre_signe:mars_cancer · Le revers**
+  - avant : Ce qui fâche se fait sentir, et l'entourage doit deviner un message jamais formulé.
+  - après : Ton mécontentement se fait sentir, et l'entourage doit deviner un message que tu n'as jamais formulé.
+- **ciel_signe_2:astre_signe:mars_cancer · Le revers**
+  - avant : On protège les autres et on ne réclame jamais pour soi, jusqu'à ce que l'accumulation déborde en une fois, sur un détail.
+  - après : On protège les autres et on ne réclame jamais pour soi, jusqu'à ce que tout déborde d'un coup, parfois pour un simple détail.
+- **ciel_signe_2:astre_signe:mars_cancer · Le revers**
+  - avant : Quand on a grandi en veillant sur les besoins des autres, demander reste un apprentissage.
+  - après : Quand on a grandi en veillant sur les besoins des autres, demander pour soi reste difficile.
+- **ciel_signe_2:astre_signe:mars_cancer · Le revers**
+  - avant : Rien ne rentre, rien ne sort.
+  - après : Il reste à trouver les mots pour le dire.

@@ -1,0 +1,307 @@
+# Rapport — ciel_signe_2-astre_signe-asc_lion-asc_vierge-asc_balance-asc_scorpion.reformule.md
+Appliqués : 16 · inchangés : 0 · refusés : 0
+
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_2:astre_signe:asc_lion · Résumé**
+  - avant : On te remarque avant que tu aies dit un mot.
+  - après : On te remarque avant même que tu aies dit un mot.
+- **ciel_signe_2:astre_signe:asc_lion · Résumé**
+  - avant : Ta présence entre dans la pièce à ta place.
+  - après : Ta présence se fait sentir dès que tu entres dans une pièce.
+- **ciel_signe_2:astre_signe:asc_lion · Résumé**
+  - avant : Et l'idée que tu produises cet effet-là te paraît souvent exagérée.
+  - après : Et tu trouves souvent exagérée l'idée que tu produises cet effet.
+- **ciel_signe_2:astre_signe:asc_lion · Au quotidien**
+  - avant : Le mardi, tu entres dans la salle en retard et six personnes lèvent la tête.
+  - après : Le mardi, tu entres en retard dans la salle et six personnes lèvent la tête.
+- **ciel_signe_2:astre_signe:asc_lion · Au quotidien**
+  - avant : Au pot de départ d'une personne que tu connais à peine, c'est à toi qu'on demande un mot.
+  - après : Au pot de départ d'une personne que tu connais à peine, on te demande de dire quelques mots.
+- **ciel_signe_2:astre_signe:asc_lion · Au quotidien**
+  - avant : Sur les photos de groupe, le regard va vers toi et tu n'y peux rien.
+  - après : Sur les photos de groupe, les regards se tournent vers toi et tu n'y peux rien.
+- **ciel_signe_2:astre_signe:asc_lion · Au quotidien**
+  - avant : Tu essaies de passer discrètement, tu croises trois personnes.
+  - après : Tu essaies de passer discrètement, mais tu croises trois personnes.
+- **ciel_signe_2:astre_signe:asc_lion · Au quotidien**
+  - avant : En réunion, on répète tes phrases, même les moins bonnes.
+  - après : En réunion, on reprend tes phrases, même les moins bonnes.
+- **ciel_signe_2:astre_signe:asc_lion · Au quotidien**
+  - avant : Et l'idée qu'on puisse te trouver impressionnant te fait sincèrement rire.
+  - après : L'idée qu'on puisse te trouver impressionnant te fait sincèrement rire.
+- **ciel_signe_2:astre_signe:asc_lion · Au quotidien**
+  - avant : Et quand tu te tais toute une réunion, quelqu'un finit par demander si ça va.
+  - après : Et si tu gardes le silence pendant toute une réunion, quelqu'un finit par te demander si ça va.
+- **ciel_signe_2:astre_signe:asc_lion · Comment ça marche**
+  - avant : Ce dont on parle ici, c'est de la première impression, ce que les gens captent en dix secondes.
+  - après : Il est question ici de la première impression, de ce que les gens perçoivent en dix secondes.
+- **ciel_signe_2:astre_signe:asc_lion · Comment ça marche**
+  - avant : Ton fond, lui, reste hors cadre.
+  - après : Ton fond reste encore à découvrir.
+- **ciel_signe_2:astre_signe:asc_lion · Comment ça marche**
+  - avant : Cette allure, tu es la dernière personne à la voir.
+  - après : Cette allure, tu es la dernière personne à la remarquer chez toi.
+- **ciel_signe_2:astre_signe:asc_lion · Comment ça marche**
+  - avant : Ici, elle a de la présence.
+  - après : Elle dégage une forte présence.
+- **ciel_signe_2:astre_signe:asc_lion · Comment ça marche**
+  - avant : Le port de tête, la voix, la façon d'occuper l'espace, quelque chose fait qu'on se retourne.
+  - après : Ton port de tête, ta voix et ta façon d'occuper l'espace attirent les regards.
+- **ciel_signe_2:astre_signe:asc_lion · Comment ça marche**
+  - avant : Les gens supposent une certitude installée, une place d'écoute, une habitude de la scène.
+  - après : Les gens te prêtent une assurance naturelle et supposent que tu as l'habitude d'être écouté et de prendre ta place.
+- **ciel_signe_2:astre_signe:asc_lion · Comment ça marche**
+  - avant : Ils te donnent le premier rôle sans en avoir discuté.
+  - après : Ils te donnent le premier rôle sans même en discuter.
+- **ciel_signe_2:astre_signe:asc_lion · Comment ça marche**
+  - avant : C'est une porte qui s'ouvre grand et vite, et c'est aussi une porte qui ne se ferme pas quand tu voudrais passer sous le radar.
+  - après : Cette présence t'ouvre facilement des portes, mais elle attire aussi les regards quand tu voudrais passer inaperçu.
+- **ciel_signe_2:astre_signe:asc_lion · Comment ça marche**
+  - avant : De ta timidité réelle, ça ne dit rien du tout.
+  - après : Elle ne révèle rien de ta timidité, qui peut pourtant être bien réelle.
+- **ciel_signe_2:astre_signe:asc_lion · Le revers**
+  - avant : Ce même éclat, sans ombre pour se reposer, finit par t'épuiser.
+  - après : Cet éclat, quand il ne laisse aucune place au repos, finit par t'épuiser.
+- **ciel_signe_2:astre_signe:asc_lion · Le revers**
+  - avant : On attend de toi une forme constante.
+  - après : Les gens attendent de toi que tu gardes toujours la même assurance.
+- **ciel_signe_2:astre_signe:asc_lion · Le revers**
+  - avant : La fatigue déçoit, le doute inquiète.
+  - après : Ta fatigue les déçoit et tes doutes les inquiètent.
+- **ciel_signe_2:astre_signe:asc_lion · Le revers**
+  - avant : Le rôle du fort arrive sans casting, et le refuser passe pour de la fausse modestie.
+  - après : On te donne le rôle de la personne forte sans même te consulter, et si tu le refuses, on croit parfois à de la fausse modestie.
+- **ciel_signe_2:astre_signe:asc_lion · Le revers**
+  - avant : Certains gardent leurs distances, croyant que tu n'as besoin de personne.
+  - après : Certains gardent leurs distances, convaincus que tu n'as besoin de personne.
+- **ciel_signe_2:astre_signe:asc_lion · Le revers**
+  - avant : C'est une porte d'entrée si visible que peu de gens pensent à regarder ce qu'il y a derrière.
+  - après : Cette présence très visible peut faire oublier aux autres de regarder ce qui se passe derrière.
+- **ciel_signe_2:astre_signe:asc_lion · Le revers**
+  - avant : C'est une entrée qui éclaire tellement qu'on oublie de regarder derrière.
+  - après : Tu peux leur montrer aussi tes moments de doute et de fatigue.
+- **ciel_signe_2:astre_signe:asc_vierge · Résumé**
+  - avant : On te trouve posé, propre, précis.
+  - après : On te trouve posé, soigné et précis.
+- **ciel_signe_2:astre_signe:asc_vierge · Résumé**
+  - avant : Et cette réputation de sérieux, tu la trouves souvent imméritée.
+  - après : Et cette réputation de sérieux te semble souvent exagérée.
+- **ciel_signe_2:astre_signe:asc_vierge · Au quotidien**
+  - avant : Le mardi, on te demande de relire le document important, encore, parce que « toi tu vois les erreurs ».
+  - après : Le mardi, on te demande encore de relire le document important parce que « toi, tu vois les erreurs ».
+- **ciel_signe_2:astre_signe:asc_vierge · Au quotidien**
+  - avant : Un inconnu te prend pour un médecin, un enseignant, quelqu'un qui sait.
+  - après : Un inconnu te prend pour un médecin, un enseignant ou quelqu'un qui sait.
+- **ciel_signe_2:astre_signe:asc_vierge · Au quotidien**
+  - avant : On te trouve « réservé » à la soirée, alors que tu t'amusais beaucoup, intérieurement.
+  - après : À une soirée, on te trouve réservé, alors que tu t'amusais beaucoup intérieurement.
+- **ciel_signe_2:astre_signe:asc_vierge · Au quotidien**
+  - avant : On s'excuse du désordre en te faisant entrer, et tu n'avais rien remarqué.
+  - après : On s'excuse du désordre en te faisant entrer, même si tu n'avais rien remarqué.
+- **ciel_signe_2:astre_signe:asc_vierge · Au quotidien**
+  - avant : Ta façon d'interroger laisse croire à un problème, même quand seule la curiosité te pousse.
+  - après : Ta façon de poser des questions laisse croire qu'il y a un problème, alors que seule la curiosité te pousse.
+- **ciel_signe_2:astre_signe:asc_vierge · Au quotidien**
+  - avant : On te confie les clés, les comptes, les mots de passe.
+  - après : On te confie les clés, les comptes et les mots de passe.
+- **ciel_signe_2:astre_signe:asc_vierge · Au quotidien**
+  - avant : Et l'expression « tu as l'air de quelqu'un de très organisé » te fait doucement sourire, parce que ton salon dit autre chose.
+  - après : Et l'expression « tu as l'air de quelqu'un de très organisé » te fait doucement sourire, parce que ton salon raconte une autre histoire.
+- **ciel_signe_2:astre_signe:asc_vierge · Comment ça marche**
+  - avant : Ici, c'est de ton porche qu'il est question, en laissant ton fond hors champ.
+  - après : Il est question ici de ton entrée, tandis que ton fond reste hors du cadre.
+- **ciel_signe_2:astre_signe:asc_vierge · Comment ça marche**
+  - avant : La première impression, l'allure, ce qu'on capte avant le premier vrai échange.
+  - après : C'est la première impression, ton allure, ce que les gens perçoivent avant le premier véritable échange.
+- **ciel_signe_2:astre_signe:asc_vierge · Comment ça marche**
+  - avant : C'est la partie de toi que les autres connaissent mieux que toi, parce que personne ne se voit arriver quelque part.
+  - après : Les autres connaissent mieux cette partie de toi que toi-même, puisque personne ne se voit arriver quelque part.
+- **ciel_signe_2:astre_signe:asc_vierge · Comment ça marche**
+  - avant : Ce qu'on perçoit ici, c'est de la netteté.
+  - après : Ce qu'ils remarquent, c'est ton côté soigné.
+- **ciel_signe_2:astre_signe:asc_vierge · Comment ça marche**
+  - avant : Quelqu'un de mesuré, qui n'en fait pas trop, dont on suppose qu'il a lu le document.
+  - après : Tu sembles mesuré, sans en faire trop, et on suppose que tu as bien lu le document.
+- **ciel_signe_2:astre_signe:asc_vierge · Comment ça marche**
+  - avant : Le geste est contenu, la parole vérifiée, le vêtement sans faute.
+  - après : Tes gestes sont retenus, tes paroles réfléchies et tes vêtements soignés, même si tu n'as rien calculé.
+- **ciel_signe_2:astre_signe:asc_vierge · Comment ça marche**
+  - avant : Les gens y lisent de la fiabilité, de la compétence, du calme.
+  - après : Les gens y voient de la fiabilité, de la compétence et du calme.
+- **ciel_signe_2:astre_signe:asc_vierge · Comment ça marche**
+  - avant : Et cette lecture-là ne dit rien du désordre, de la fantaisie ou de l'inquiétude qui vivent peut-être juste derrière.
+  - après : Cette impression ne révèle pourtant rien du désordre, de la fantaisie ou de l'inquiétude qui peuvent se cacher derrière.
+- **ciel_signe_2:astre_signe:asc_vierge · Le revers**
+  - avant : Cette même netteté, prise pour tout le personnage, attire le sérieux et repousse le reste.
+  - après : Quand les gens prennent cette apparence soignée pour toute ta personnalité, ils te réservent surtout les choses sérieuses.
+- **ciel_signe_2:astre_signe:asc_vierge · Le revers**
+  - avant : On te confie le travail et pas la fête, la vérification et pas l'idée.
+  - après : On te confie le travail plutôt que l'organisation de la fête, la vérification plutôt que la recherche d'idées.
+- **ciel_signe_2:astre_signe:asc_vierge · Le revers**
+  - avant : On te suppose critique, alors on se justifie devant toi sans que tu aies rien demandé.
+  - après : On te croit critique, alors certaines personnes se justifient devant toi sans que tu aies rien demandé.
+- **ciel_signe_2:astre_signe:asc_vierge · Le revers**
+  - avant : Et cette distance-là s'installe sans que personne l'ait voulue.
+  - après : Une distance s'installe ainsi sans que personne l'ait voulue.
+- **ciel_signe_2:astre_signe:asc_vierge · Le revers**
+  - avant : À force qu'on attende de toi la version irréprochable, la version fatiguée ou approximative n'a plus d'endroit où se montrer.
+  - après : À force d'attendre de toi une image irréprochable, les autres laissent peu de place à tes moments de fatigue ou d'improvisation.
+- **ciel_signe_2:astre_signe:asc_vierge · Le revers**
+  - avant : Et cette distance-là s'installe sans que personne l'ait voulue.
+  - après : Tu peux aussi leur montrer les côtés plus spontanés de ta personnalité.
+- **ciel_signe_2:astre_signe:asc_balance · Résumé**
+  - avant : On te trouve agréable, avant même de savoir ce que tu penses.
+  - après : On te trouve agréable avant même de savoir ce que tu penses.
+- **ciel_signe_2:astre_signe:asc_balance · Résumé**
+  - avant : C'est la première impression que tu produis.
+  - après : C'est la première impression que tu produis, et elle se forme sans que tu t'en rendes compte.
+- **ciel_signe_2:astre_signe:asc_balance · Au quotidien**
+  - avant : Tu obtiens une faveur au guichet, et la personne derrière toi non.
+  - après : Tu obtiens une faveur au guichet, contrairement à la personne derrière toi.
+- **ciel_signe_2:astre_signe:asc_balance · Au quotidien**
+  - avant : Le « tu es toujours de bonne humeur » tombe le jour précis où le moral flanche.
+  - après : On te dit « tu es toujours de bonne humeur » le jour même où ton moral flanche.
+- **ciel_signe_2:astre_signe:asc_balance · Au quotidien**
+  - avant : On te place à côté de l'invité difficile au dîner, systématiquement.
+  - après : Au dîner, on te place systématiquement à côté de l'invité difficile.
+- **ciel_signe_2:astre_signe:asc_balance · Au quotidien**
+  - avant : Tu as l'air d'écouter avec bienveillance quelqu'un dont tu penses beaucoup de mal, et ça se retourne parfois contre toi.
+  - après : Tu as l'air d'écouter avec bienveillance une personne dont tu penses beaucoup de mal, et cette impression peut parfois se retourner contre toi.
+- **ciel_signe_2:astre_signe:asc_balance · Au quotidien**
+  - avant : Et l'idée que tu puisses être fâché surprend sincèrement les gens.
+  - après : L'idée que tu puisses être en colère surprend sincèrement les gens.
+- **ciel_signe_2:astre_signe:asc_balance · Au quotidien**
+  - avant : Et quand tu dis franchement non, on croit d'abord à une plaisanterie.
+  - après : Et quand tu dis franchement non, ils croient d'abord à une plaisanterie.
+- **ciel_signe_2:astre_signe:asc_balance · Comment ça marche**
+  - avant : Et ça ne dit strictement rien de ce que tu penses derrière.
+  - après : Il est question ici de ce que les gens perçoivent en premier.
+- **ciel_signe_2:astre_signe:asc_balance · Comment ça marche**
+  - avant : Ici, on parle de ce qu'on perçoit de toi d'abord ; ton fond vient plus tard.
+  - après : Ton fond se révèle plus tard.
+- **ciel_signe_2:astre_signe:asc_balance · Comment ça marche**
+  - avant : Cette impression est la seule part de toi connue de tous, toi excepté.
+  - après : Cette impression est la seule partie de toi que tout le monde connaît mieux que toi-même.
+- **ciel_signe_2:astre_signe:asc_balance · Comment ça marche**
+  - avant : Ta propre entrée dans une pièce demeure invisible pour toi.
+  - après : Tu ne peux pas voir l'effet que produit ton arrivée dans une pièce.
+- **ciel_signe_2:astre_signe:asc_balance · Comment ça marche**
+  - avant : Ce qu'on capte, c'est de la courtoisie et de la mesure.
+  - après : Les autres remarquent ta courtoisie et ton sens de la mesure.
+- **ciel_signe_2:astre_signe:asc_balance · Comment ça marche**
+  - avant : Une façon de sourire au bon moment, de laisser passer, de ne froisser personne.
+  - après : Tu souris au bon moment, tu laisses passer et tu évites de froisser les gens.
+- **ciel_signe_2:astre_signe:asc_balance · Comment ça marche**
+  - avant : On te trouve charmant, souvent élégant, facile à fréquenter.
+  - après : On te trouve charmant, souvent élégant et facile à fréquenter.
+- **ciel_signe_2:astre_signe:asc_balance · Comment ça marche**
+  - avant : Les gens se sentent bien accueillis, et beaucoup te croient d'accord avec eux parce que tu as écouté sans contredire.
+  - après : Les gens se sentent bien accueillis.
+- **ciel_signe_2:astre_signe:asc_balance · Comment ça marche**
+  - avant : Les gens se sentent bien accueillis, et beaucoup te croient d'accord avec eux parce que tu as écouté sans contredire.
+  - après : Plusieurs te croient d'accord avec eux parce que tu les as écoutés sans les contredire.
+- **ciel_signe_2:astre_signe:asc_balance · Comment ça marche**
+  - avant : Ce qu'on capte, c'est de la courtoisie et de la mesure.
+  - après : Cette facilité de contact t'ouvre bien des portes.
+- **ciel_signe_2:astre_signe:asc_balance · Comment ça marche**
+  - avant : Et ça ne dit strictement rien de ce que tu penses derrière.
+  - après : Elle ne révèle pourtant rien de ce que tu penses réellement.
+- **ciel_signe_2:astre_signe:asc_balance · Le revers**
+  - avant : Cette même douceur d'abord, quand elle passe pour tout le personnage, coûte.
+  - après : Quand les gens prennent cette douceur pour toute ta personnalité, cela peut te coûter cher.
+- **ciel_signe_2:astre_signe:asc_balance · Le revers**
+  - avant : On te croit d'accord d'avance, alors on oublie de te demander ton avis.
+  - après : Ils te croient d'accord d'avance et oublient de te demander ton avis.
+- **ciel_signe_2:astre_signe:asc_balance · Le revers**
+  - avant : Ton désaccord surprend davantage que celui d'un autre, comme s'il sortait du programme.
+  - après : Ton désaccord les surprend davantage que celui des autres, comme s'il sortait de nulle part.
+- **ciel_signe_2:astre_signe:asc_balance · Le revers**
+  - avant : On peut aussi te croire lisse, ou vaguement insincère, sur la seule foi de ton amabilité.
+  - après : On peut aussi te trouver lisse ou peu sincère simplement parce que tu es aimable.
+- **ciel_signe_2:astre_signe:asc_balance · Le revers**
+  - avant : Ton désaccord surprend davantage que celui d'un autre, comme s'il sortait du programme.
+  - après : Ton amabilité ne résume pourtant pas ce que tu es.
+- **ciel_signe_2:astre_signe:asc_balance · Le revers**
+  - avant : On peut aussi te croire lisse, ou vaguement insincère, sur la seule foi de ton amabilité.
+  - après : Elle peut aussi laisser place à des échanges où tes opinions prennent toute leur place.
+- **ciel_signe_2:astre_signe:asc_scorpion · Résumé**
+  - avant : Quelque chose en toi intrigue et tient à distance en même temps.
+  - après : Tu intrigues les gens et tu les tiens à distance en même temps.
+- **ciel_signe_2:astre_signe:asc_scorpion · Résumé**
+  - avant : Les gens le sentent dès la première minute.
+  - après : Ils le sentent dès la première minute.
+- **ciel_signe_2:astre_signe:asc_scorpion · Résumé**
+  - avant : Toi, tu te trouves simplement normal.
+  - après : Toi, tu te trouves tout à fait ordinaire.
+- **ciel_signe_2:astre_signe:asc_scorpion · Résumé**
+  - avant : Toi, tu te trouves simplement normal.
+  - après : L'écart entre les deux impressions est grand.
+- **ciel_signe_2:astre_signe:asc_scorpion · Au quotidien**
+  - avant : Le mardi, tu ne dis rien pendant la réunion et quelqu'un finit par demander ce que tu en penses, parce que ton silence a fini par s'entendre.
+  - après : Le mardi, tu ne dis rien pendant la réunion.
+- **ciel_signe_2:astre_signe:asc_scorpion · Au quotidien**
+  - avant : Le mardi, tu ne dis rien pendant la réunion et quelqu'un finit par demander ce que tu en penses, parce que ton silence a fini par s'entendre.
+  - après : Quelqu'un finit par te demander ton avis, tant ton silence est remarqué.
+- **ciel_signe_2:astre_signe:asc_scorpion · Au quotidien**
+  - avant : On te dit « au début, tu me faisais peur » après six mois d'amitié, et ça te stupéfie.
+  - après : Après six mois d'amitié, on te dit « au début, tu me faisais peur », et ça te stupéfie.
+- **ciel_signe_2:astre_signe:asc_scorpion · Au quotidien**
+  - avant : Dans un groupe, les gens te tutoient plus tard qu'ils ne tutoient les autres.
+  - après : Dans un groupe, les gens commencent à te tutoyer plus tard que les autres.
+- **ciel_signe_2:astre_signe:asc_scorpion · Au quotidien**
+  - avant : Un inconnu livre son plus gros secret après vingt minutes, et tu cherches ce qui l'a poussé.
+  - après : Un inconnu te confie son plus grand secret après vingt minutes, et tu te demandes ce qui l'a poussé à le faire.
+- **ciel_signe_2:astre_signe:asc_scorpion · Au quotidien**
+  - avant : Ton visage au repos passe pour contrarié.
+  - après : Ton visage au repos donne l'impression que tu es contrarié.
+- **ciel_signe_2:astre_signe:asc_scorpion · Au quotidien**
+  - avant : Et le « mystérieux » te suit depuis l'adolescence, alors que tu crois tout dire.
+  - après : Et on te trouve mystérieux depuis l'adolescence, alors que tu crois tout dire.
+- **ciel_signe_2:astre_signe:asc_scorpion · Comment ça marche**
+  - avant : On décrit ici la porte d'entrée, pas la maison.
+  - après : Il est question ici de la porte d'entrée, pas de toute la maison.
+- **ciel_signe_2:astre_signe:asc_scorpion · Comment ça marche**
+  - avant : La toute première impression, l'allure.
+  - après : C'est la toute première impression, celle que donne ton allure.
+- **ciel_signe_2:astre_signe:asc_scorpion · Comment ça marche**
+  - avant : C'est la seule part de toi que tu vois mal, puisque tu assistes rarement à ta propre arrivée.
+  - après : Tu la perçois difficilement, puisque tu assistes rarement à ta propre arrivée.
+- **ciel_signe_2:astre_signe:asc_scorpion · Comment ça marche**
+  - avant : Ce que les gens captent ici, c'est une intensité.
+  - après : Les gens remarquent chez toi une certaine intensité.
+- **ciel_signe_2:astre_signe:asc_scorpion · Comment ça marche**
+  - avant : Un regard tenace, un silence qui a du poids, une présence difficile à situer.
+  - après : Ton regard est tenace, ton silence a du poids et ta présence est difficile à cerner.
+- **ciel_signe_2:astre_signe:asc_scorpion · Comment ça marche**
+  - avant : Certains sont attirés immédiatement, d'autres reculent.
+  - après : Certaines personnes sont attirées immédiatement, tandis que d'autres prennent leurs distances.
+- **ciel_signe_2:astre_signe:asc_scorpion · Comment ça marche**
+  - avant : Rarement de l'indifférence.
+  - après : Tu laisses rarement indifférent.
+- **ciel_signe_2:astre_signe:asc_scorpion · Comment ça marche**
+  - avant : On te croit difficile à approcher, plus sérieux qu'il ne faudrait, peut-être un peu dangereux.
+  - après : On te croit difficile à approcher, plus sérieux qu'il ne faudrait, parfois même un peu dangereux.
+- **ciel_signe_2:astre_signe:asc_scorpion · Comment ça marche**
+  - avant : Tu n'as rien choisi de tout ça, et ta douceur intérieure peut très bien se cacher derrière.
+  - après : Tu peux pourtant avoir une grande douceur intérieure, que ton allure ne laisse pas deviner.
+- **ciel_signe_2:astre_signe:asc_scorpion · Le revers**
+  - avant : Cette même intensité, quand personne ne la traverse, isole.
+  - après : Quand personne ne cherche à dépasser cette première impression, ton intensité peut t'isoler.
+- **ciel_signe_2:astre_signe:asc_scorpion · Le revers**
+  - avant : On te prête des intentions imaginaires, ton silence se commente, la prudence tient les gens à distance.
+  - après : Les gens t'attribuent des intentions que tu n'as pas, commentent ton silence et gardent leurs distances par prudence.
+- **ciel_signe_2:astre_signe:asc_scorpion · Le revers**
+  - avant : Et à force qu'on te croie fort et impénétrable, plus personne ne demande comment tu vas.
+  - après : À force de te croire fort et impénétrable, ils finissent par oublier de te demander comment tu vas.
+- **ciel_signe_2:astre_signe:asc_scorpion · Le revers**
+  - avant : L'allure devient un filtre trop sévère.
+  - après : Ton allure devient alors un filtre trop sévère.
+- **ciel_signe_2:astre_signe:asc_scorpion · Le revers**
+  - avant : Elle écarte des gens que tu aurais aimé garder.
+  - après : Elle éloigne parfois des personnes que tu aurais aimé garder près de toi.
+- **ciel_signe_2:astre_signe:asc_scorpion · Le revers**
+  - avant : Elle écarte des gens que tu aurais aimé garder.
+  - après : Tu peux leur laisser découvrir ce qui se trouve derrière cette première impression.
