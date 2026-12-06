@@ -1,0 +1,88 @@
+# Ta Trame — nombres_detail · voix 1, 2, 3
+
+*Fichier `nombres_detail-voix-1-2-3.md` : renvoie-le en entier, mêmes identifiants.*
+
+## Consignes pour l'outil de reformulation — à lire avant tout
+
+Ces textes viennent de **Ta Trame**, une app d'astrologie, de numérologie et de tarot en français québécois.
+Ils ont déjà été retravaillés une fois. Ta tâche : **la touche finale**, pour qu'ils soient très agréables à lire.
+
+**Relis CHAQUE champ avec ces critères et améliore-le. Laisse un texte tel quel seulement s'il les respecte déjà tous.**
+
+1. **Langage clair, chaleureux.** Une idée par phrase, mots de tous les jours, verbes actifs, le sujet d'abord.
+   Le lecteur comprend à la première lecture. Le ton reste celui d'un ami lucide et bienveillant.
+2. **Retire les redites, pas la chaleur.** Une idée dite deux fois : garde la meilleure. Un mot plein qui revient
+   trois fois : varie. Mais garde les scènes concrètes, les exemples et les explications. Le texte reste **aéré** :
+   jamais compact, jamais télégraphique, jamais sec. **Ne rallonge jamais un texte** : même nombre de mots ou un peu moins. Au-delà de +10 %, ta version est refusée.
+3. **Dis ce qui EST, jamais ce que ce n'est pas.** Pas de « Ce n'est pas X, c'est Y », pas de « ça ne vient pas de… »,
+   pas de « ce n'est pas un verdict / un échec ». Formule directement en positif.
+4. **Évite ces formules toutes faites** : « tu es en train d'apprendre à », « ce qu'ils ne voient pas »,
+   « ils ne voient pas non plus », « on t'a peut-être appris que », « ce qui se joue au fond, c'est »,
+   « de l'intérieur, ça se sent comme », « rien à voir avec », « c'est autre chose », « le paradoxe vaut d'être connu ».
+5. **Pas de tic d'écriture** : pas de tiret cadratin (—) pour faire une chute, peu de deux-points, pas de phrase-choc
+   à la fin de chaque paragraphe. Une seule image par texte, simple à comprendre.
+6. **Québécois d'abord**, sans joual (« pantoute », « pogner ») ni tic de France (« du coup », « un truc », « bosser »).
+   **Tutoiement** partout.
+7. **Neutre en genre** : n'accorde aucun adjectif qui décrit la personne (« seul », « prêt », « fatigué »…) quand on peut
+   l'éviter ; préfère un verbe ou une autre tournure.
+8. **Même fond** : ne change pas le sens, n'ajoute aucune idée, aucune prédiction, aucun conseil médical.
+   Un « piège » ou un « revers » finit toujours sur une note tournée vers l'avant.
+9. Si un champ te paraît mal posé, écris sous lui une ligne `Note : À REVOIR — pourquoi` plutôt que de deviner.
+
+**Format de retour** (c'est ce qui permet de reprendre ton travail) :
+- **Rends toute ta réponse dans UN SEUL bloc de code Markdown** (entre ```markdown et ```).
+- Garde les lignes de titre `#### [identifiant]` telles quelles, et les étiquettes (`Résumé :`, `Le mouvement :`…).
+- Réécris le texte après les deux-points, **sur une seule ligne par champ**. Tu peux omettre un champ que tu ne changes pas.
+- N'ajoute, ne fusionne et ne déplace aucun élément.
+
+## Ce lot
+
+Les textes d'un même élément s'affichent ensemble, sur le même écran : évite qu'ils se répètent entre eux.
+
+#### [nombres_detail:voix:1] Voix 1 — le franc-parler
+
+Résumé : Tu sors franc. On sait tout de suite ce que tu penses, où tu vas, ce que tu veux. Ta parole avance sans détour, et ça s'entend d'entrée.
+
+Le mouvement : Quand tu ouvres la bouche, ça tranche. Les autres tournent autour d'une idée, prennent trois précautions avant de la dire. Toi, tu poses la chose directement, et la phrase est courte. Une idée entourée de mille précautions te paraît à moitié dite. Tu la dégages, tu enlèves le superflu, tu vas au point. Sous ça, il y a une envie que ce soit clair. Un flou dans la conversation te démange, et tu le nommes le premier. Dehors, ça prend pour de la certitude, parfois plus que tu n'en as. Ta voix porte l'assurance même quand ton dedans hésite, et les gens y croient. Et une vitesse. Tu dis avant d'avoir tout pesé, et souvent tu vises juste, parce que ta première réaction est déjà un tri. Cette franchise ouvre des portes et en claque quelques-unes. Elle fait de toi celui qu'on écoute et celui qu'on trouve un peu trop direct, dans la même minute.
+
+Au quotidien : À table, quelqu'un raconte une histoire qui traîne, et c'est toi qui dis « bon, et alors ? ». Pas méchamment. Tu veux juste le cœur du sujet. En réunion, tu parles tôt, tu poses ta position en une phrase, et la salle se cale dessus. Tu écris des messages courts. Trois lignes, pas de formule, on sait ce que tu demandes. Quand un serveur se trompe de commande, tu le dis tout de suite, sans attendre l'avis de la table. Tu ne cries pas. Tu nommes. Dans un groupe qui hésite entre deux options pendant vingt minutes, tu finis par lâcher « on prend celle-là » et tout le monde respire. Et il t'arrive de te reprendre, convaincu que tu aurais pu tourner ça plus doucement. Le lendemain, tu recommences pareil, parce que l'autre façon te demande un effort que tu ne tiens pas longtemps.
+
+Avec les autres : On te trouve carré. Reposant, souvent, parce qu'avec toi on ne cherche pas le sous-texte, il n'y en a pas. Ce que tu dis est ce que tu penses, et beaucoup de gens ignorent à quel point c'est rare. Ta franchise, eux, la prennent pour de la dureté. Tu tranches pour clarifier, et les deux se ressemblent assez pour qu'on les confonde toujours. Certains prennent ta phrase directe pour un jugement. Tu donnais une info, ils entendent une attaque, et tu tombes des nues quand on te dit que tu as blessé. D'autres se taisent devant toi, tu crois qu'ils sont d'accord, et ils accumulent en silence ce qu'ils n'osent pas t'opposer. Le jour où ça sort, tu ne sais plus d'où ça vient. Tu croyais que le franc-parler laissait tout sur la table. Chez toi, oui. Pas chez tout le monde.
+
+Les canaux : Cette voix s'ouvre partout où la clarté rend service. Défendre un dossier, présenter une décision, dire à un groupe où on va. Tout ce qui demande qu'une position soit posée nettement te met à ta place. Les formats courts te vont. Une prise de parole brève, un message clair, un face-à-face franc où chacun sait à quoi s'en tenir en cinq minutes. Le long discours enrobé t'ennuie, et ça s'entend. Le mauvais endroit, c'est celui où il faut ménager tout le monde en permanence, peser chaque mot, ne froisser personne. Tu peux le faire, ça te demande beaucoup, et la fatigue finit par se voir. Garde aussi un lieu où ta franchise est connue et attendue. Une amitié rugueuse, un vrai qui te répond du tac au tac. C'est là que tu parles à plein poumon, sans t'excuser d'être direct.
+
+Le piège : Quand la franchise s'emballe, elle arrête d'informer et se met à cogner. Tu dis le vrai, oui, au mauvais moment, à qui ne peut pas l'entendre. Le vrai mal placé fait plus de dégâts qu'un mensonge poli. Tu appelles ça de l'honnêteté. Parfois c'en est. Parfois c'est une impatience qui a trouvé une bonne excuse. Et il existe une version à l'envers. À force de s'entendre reprocher d'être trop direct, ta parole se coupe. Tu ravales, tu lisses, tu dis « comme tu veux ». Cette version-là te ronge plus que l'autre. On t'a fait comprendre tôt que dire les choses cash dérangeait, qu'un enfant bien élevé arrondissait les angles. C'était une consigne de politesse, pas une leçon de tact, et elle t'a appris à te méfier de ta propre parole. Elle tourne encore, chaque fois que tu te retiens.
+
+Si tu ne te reconnais pas : Alors ce portrait rate ta façon de sortir, et le noter est déjà utile. Un nombre tiré de ton nom ne t'a pas entendu parler. C'est une hypothèse sur ta manière de te faire comprendre, et une hypothèse à côté se pose sans regret. Peut-être que tu es tout l'inverse, prudent, feutré, du genre à peser longtemps avant un mot. Peut-être aussi que tu étais direct autrefois et que la vie t'a adouci. Dans les deux cas, tu en sais plus sur toi que ce calcul, et c'est comme ça que ça doit être.
+
+#### [nombres_detail:voix:2] Voix 2 — la voix feutrée
+
+Résumé : Tu sors en douceur. Ta parole cherche l'accord avant de convaincre, s'ajuste à qui est en face, avance sans bousculer. On te reçoit facilement, rarement en mesurant le soin.
+
+Le mouvement : Ta parole s'adapte avant de sortir. Tu regardes qui est en face, dans quel état, et tu ajustes ton ton, sans même y penser. La même chose se dit de dix façons, et tu choisis la bonne pour cette personne, à cette minute. Beaucoup foncent avec un seul registre pour tout le monde. Toi, tu accordes. Sous ça, le besoin que ça passe bien, que l'autre se sente rejoint, qu'il n'y ait pas de heurt inutile. Une chose qui blesse pour rien te paraît ratée, même vraie. Alors tu adoucis, tu enrobes, tu attends le moment où ça sera reçu au lieu d'être encaissé. Dehors, ça fait quelqu'un d'agréable, avec qui la conversation coule. Le travail derrière chaque phrase, lui, reste inaudible. Ta voix ne sort jamais brute. Elle passe par un réglage si rapide que personne ne le voit, et ce réglage te prend une énergie que ta douceur cache complètement.
+
+Au quotidien : Tu relis ton message avant de l'envoyer, et ce que tu vérifies, c'est le ton. Est-ce que ça pourrait être mal pris. Tu ajoutes un mot pour arrondir, tu enlèves une phrase trop nette. En réunion, quand deux personnes se braquent, tu reformules ce que l'une voulait dire, pour que l'autre l'entende enfin. Personne ne retient que c'est toi. Rarement un non frontal. Plutôt « je comprends, et en même temps », et tu emmènes doucement ailleurs. Quelqu'un annonce une nouvelle brutale devant le groupe, tu regardes tout de suite celui qui va mal la prendre. Au téléphone, ta voix baisse d'un ton quand la personne d'en face est fragile. Tu ne décides pas de le faire, ça se fait. Après une journée pleine de conversations à ménager, tu rentres vidé sans rien de fatigant à montrer. Juste beaucoup d'ajustements, d'arrondis, de petits équilibres tenus que personne n'a remarqués.
+
+Avec les autres : On te dit facile, agréable, de bonne compagnie, et ces compliments passent à côté de l'essentiel. Ce qu'on reçoit de toi, c'est le confort. Autour de toi, on se sent écouté, ménagé, jamais bousculé. Ta douceur cache des avis fermes, nombreux, qui restent dedans parce que les sortir demanderait de heurter, et heurter reste presque au-dessus de tes forces. Alors on te croit sans opinion, et on décide à ta place en pensant te faire plaisir. Autre malentendu, classique. On prend ta voix qui s'accorde pour de la flatterie, comme si tu disais aux gens ce qu'ils veulent entendre. Tu ne mens pas. Tu choisis l'angle qui passe, ce qui n'est pas pareil. Et le jour où tu poses quelque chose de net, la surprise est totale, et parfois ça vire au reproche. « On aurait aimé le savoir plus tôt. » Tu l'avais dit. Trop doucement pour qu'on t'entende.
+
+Les canaux : Cette voix s'ouvre en tête-à-tête. Un vrai échange à deux, où tu ajustes en direct, en sentant l'autre et son rythme. Là tu es à ton meilleur, bien plus que devant une salle. Tout ce qui demande d'écouter avant d'agir te va. Accompagner quelqu'un, négocier sans casser, faire le lien entre deux camps qui ne se parlent plus, faire passer un message délicat. La médiation sans le titre, la manière. Les échanges lents aussi, la correspondance, tout ce qui laisse ta finesse travailler. Là où ça se complique, c'est le rapport de force frontal, l'endroit où il faut hausser le ton et tenir bon sans reculer. Tu peux, ça te draine. Garde surtout un lien où ton désaccord est bienvenu. Quelqu'un qui te dit « vas-y, sois franc, ça ne casse rien ». C'est là que la vraie voix, celle que tu adoucis toujours, sort enfin telle quelle.
+
+Le piège : Quand l'ajustement s'emballe, ta voix disparaît dans celle des autres. Tu épouses tellement bien ce que chacun attend que tu ne sais plus ce que toi tu dirais. On t'interroge sur le restaurant du soir, et le silence s'installe. La personne qui devait répondre est partie sonder tout le monde d'abord. Ça s'accumule sans bruit. Des petits oui donnés à contrecœur, pendant des mois. Puis un jour, ça sort d'un coup sur un détail ridicule, et personne ne comprend. On t'a entraîné jeune à sentir l'humeur de la maison, à parler pour ne pas déranger. Personne ne t'a signalé que ta voix avait droit à sa place, elle aussi. Une habitude de survie, pas une politesse. Elle a pris le pli de faire taire ce que tu penses, avant même que tu l'aies formulé.
+
+Si tu ne te reconnais pas : Alors laisse ce texte de côté, il n'a rien saisi de ta manière de sortir. Un calcul sur ton nom n'a jamais assisté à une de tes conversations. Il propose une façon de te faire comprendre, et si cette manière n'est pas la tienne, elle ne le devient pas parce que c'est écrit. Tu es peut-être direct, tranchant, du genre à dire les choses cash. Tant mieux, c'est une info claire. Garde éventuellement la ligne qui t'a fait tiquer, au cas où. Rien n'oblige à se plier en quatre pour ressembler à un portrait.
+
+#### [nombres_detail:voix:3] Voix 3 — le charme du verbe
+
+Résumé : Tu sors en couleur. Ta parole séduit, amuse, réchauffe une pièce. On te retient pour ta présence avant ton propos, et parfois ça t'arrange.
+
+Le mouvement : Tu rends les choses vivantes en les disant. La même info, dans ta bouche, devient une histoire, une image, une blague qui fait mouche. Tu ne récites pas, tu mets en scène, et la pièce s'allume. Le mot d'esprit arrive plus vite que la réponse plate, et tu prends celui-là. Sous ça, une soif. Une chose dite platement te semble à moitié perdue. Tu cherches l'angle, le ton, la formule qui fera rire ou briller les yeux d'en face. Tu lis la salle en parlant, tu ajustes ton effet, tu insistes quand ça prend. Dehors, ça fait quelqu'un de charmant, de solaire, qu'on est content de voir arriver. Ce qui reste inaudible, c'est la soif. Ta parole ne cherche pas seulement à plaire, elle cherche un écho, quelqu'un qui la reçoive vraiment. Sans personne en face, ta voix la plus vive s'éteint d'un coup, et le silence te pèse plus qu'à d'autres.
+
+Au quotidien : Tu commandes un café et tu en fais une petite scène, le serveur sourit, la file derrière toi tend l'oreille. Quand tu racontes ta semaine à un ami, ta version est plus vive que ce que tu as vécu. Ça part tout seul, sans décision d'enjoliver. En réunion, on te confie le point que personne n'écoute et tu le rends écoutable, tu trouves l'image, la salle se réveille. Par écrit, tu ne laisses jamais la phrase nue, tu ajoutes un clin d'œil, une exagération, une tournure qui fait sourire l'écran d'en face. Tu sens en direct quand ça prend, et tu appuies là où ça rit. Parfois, en pleine pièce que tu tiens, tu t'entends parler. Tu te demandes si on t'écouterait encore sans les effets. Tu chasses la question en relançant une histoire.
+
+Avec les autres : On te dit vivant, on aime t'entendre arriver, et ce compliment te colle une étiquette autant qu'il te fait plaisir. Les gens reçoivent l'aisance, la présence, le fait qu'une conversation démarre dès que tu ouvres la bouche. Ils n'entendent pas que ton entrain sert parfois à fermer une porte plutôt qu'à l'ouvrir. Tant que ta voix éclaire la pièce, on néglige de te demander comment tu tiens, et il t'arrive de viser cet oubli. Autre chose leur échappe. Tu écoutes bien mieux qu'on le croit. On te range parmi ceux qui parlent. Le compliment rare qui t'atteint vraiment, c'est « tu m'as entendu ». Il y a aussi ceux qui prennent ta couleur pour de la légèreté. Ils pensent que tu ne dis rien de sérieux, parce que tu le dis avec plaisir. Ils se trompent souvent. Tes phrases les plus vraies sortent au moment où tu as l'air de plaisanter.
+
+Les canaux : Cette voix a besoin de sortir et d'un public, même minuscule. Un public d'une personne suffit. Raconter, écrire, animer, présenter, tenir une table, monter sur une petite scène. Le format pèse moins que la régularité de la sortie. Devant quelqu'un, avec quelque chose à faire passer, tu es à ta place. Une contrainte t'aide, même si tu la fuis d'abord. Un temps donné, un cadre, un sujet imposé. Sans forme, ta parole file partout et brille sans se poser. Avec une forme, elle devient nette et elle porte. Le long travail muet, seul, sans retour ni personne à qui montrer, voilà ce qui te va moins. Ta voix s'y éteint. Garde aussi un endroit où tu parles sans faire d'effet, où tu dis les choses sans les rendre drôles. Un ami devant qui tu n'as pas à briller. C'est là que sort la parole qui ne joue pas, et souvent c'est la plus belle des deux.
+
+Le piège : Quand ça s'emballe, ta voix ne cherche plus à rejoindre quelqu'un, elle cherche la réaction. Tu parles pour le rire, pour le silence admiratif d'après. Cette attention ne tient pas au chaud longtemps. Elle remplit l'instant et laisse plus creux quand la pièce se vide. Tu fais ton effet devant vingt personnes et tu repars sans avoir rien dit de vrai à aucune. Le charme tient alors les gens à distance. On ne s'approche pas de quelqu'un toujours en train de jouer. Souvent, une histoire simple là-dessous. On t'a applaudi d'être léger, agréable, jamais pesant, et on t'a rarement demandé comment tu allais pour de bon. Un enfant qui sent que sa gaieté soulage l'air apprend tôt à la donner à la demande. Il continue longtemps après que plus personne ne la réclame.
+
+Si tu ne te reconnais pas : Alors barre tout, franchement. Ce portrait décrit une façon de sortir qui n'est peut-être pas la tienne. Un nombre tiré d'un nom ne t'a jamais entendu prendre la parole. Tu es peut-être sobre, mesuré, du genre à peser ses mots, et l'info reste bonne. Il arrive aussi qu'une parole vive ait été rangée très tôt, au point de ne plus se reconnaître. Personne ne peut trancher depuis ici, et le choix t'appartient. Le seul examen qui vaille, est-ce que ça t'éclaire sur ta semaine. Sinon, passe.

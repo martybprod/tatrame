@@ -1,0 +1,88 @@
+# Ta Trame — nombres_detail · cap 11, 22, 33
+
+*Fichier `nombres_detail-cap-11-22-33.md` : renvoie-le en entier, mêmes identifiants.*
+
+## Consignes pour l'outil de reformulation — à lire avant tout
+
+Ces textes viennent de **Ta Trame**, une app d'astrologie, de numérologie et de tarot en français québécois.
+Ils ont déjà été retravaillés une fois. Ta tâche : **la touche finale**, pour qu'ils soient très agréables à lire.
+
+**Relis CHAQUE champ avec ces critères et améliore-le. Laisse un texte tel quel seulement s'il les respecte déjà tous.**
+
+1. **Langage clair, chaleureux.** Une idée par phrase, mots de tous les jours, verbes actifs, le sujet d'abord.
+   Le lecteur comprend à la première lecture. Le ton reste celui d'un ami lucide et bienveillant.
+2. **Retire les redites, pas la chaleur.** Une idée dite deux fois : garde la meilleure. Un mot plein qui revient
+   trois fois : varie. Mais garde les scènes concrètes, les exemples et les explications. Le texte reste **aéré** :
+   jamais compact, jamais télégraphique, jamais sec. Vise environ le même nombre de mots, ou un peu moins.
+3. **Dis ce qui EST, jamais ce que ce n'est pas.** Pas de « Ce n'est pas X, c'est Y », pas de « ça ne vient pas de… »,
+   pas de « ce n'est pas un verdict / un échec ». Formule directement en positif.
+4. **Évite ces formules toutes faites** : « tu es en train d'apprendre à », « ce qu'ils ne voient pas »,
+   « ils ne voient pas non plus », « on t'a peut-être appris que », « ce qui se joue au fond, c'est »,
+   « de l'intérieur, ça se sent comme », « rien à voir avec », « c'est autre chose », « le paradoxe vaut d'être connu ».
+5. **Pas de tic d'écriture** : pas de tiret cadratin (—) pour faire une chute, peu de deux-points, pas de phrase-choc
+   à la fin de chaque paragraphe. Une seule image par texte, simple à comprendre.
+6. **Québécois d'abord**, sans joual (« pantoute », « pogner ») ni tic de France (« du coup », « un truc », « bosser »).
+   **Tutoiement** partout.
+7. **Neutre en genre** : n'accorde aucun adjectif qui décrit la personne (« seul », « prêt », « fatigué »…) quand on peut
+   l'éviter ; préfère un verbe ou une autre tournure.
+8. **Même fond** : ne change pas le sens, n'ajoute aucune idée, aucune prédiction, aucun conseil médical.
+   Un « piège » ou un « revers » finit toujours sur une note tournée vers l'avant.
+9. Si un champ te paraît mal posé, écris sous lui une ligne `Note : À REVOIR — pourquoi` plutôt que de deviner.
+
+**Format de retour** (c'est ce qui permet de reprendre ton travail) :
+- **Rends toute ta réponse dans UN SEUL bloc de code Markdown** (entre ```markdown et ```).
+- Garde les lignes de titre `#### [identifiant]` telles quelles, et les étiquettes (`Résumé :`, `Le mouvement :`…).
+- Réécris le texte après les deux-points, **sur une seule ligne par champ**. Tu peux omettre un champ que tu ne changes pas.
+- N'ajoute, ne fusionne et ne déplace aucun élément.
+
+## Ce lot
+
+Les textes d'un même élément s'affichent ensemble, sur le même écran : évite qu'ils se répètent entre eux.
+
+#### [nombres_detail:cap:11] Cap 11 — l'antenne
+
+Résumé : Ce Cap capte ce qui n'est pas dit. La colère d'une inconnue dans le train, le problème caché derrière un message neutre, il le sait sans savoir pourquoi. Ça entre plus fort que chez les autres, en permanence, sans qu'il l'ait demandé.
+
+Le mouvement : C'est le Cap 2, sans le bouton de volume. Le 2 mesure les écarts et sait les réduire. Il a un filtre, il choisit quand il écoute. Toi, non. Ça entre en permanence, à plein régime, sans que tu l'aies demandé. Une personne dans le train est en colère et tu le sais avant qu'elle bouge. Quelqu'un t'écrit un message neutre et tu sens le problème, et tu as raison, sans pouvoir dire pourquoi. La recherche d'accord est la même que chez le 2. Elle arrive avec une intensité qui dépasse ce qu'une journée ordinaire peut absorber. D'où une confusion permanente. Est-ce que cette angoisse est la mienne ? Bien souvent, elle appartient à quelqu'un de la pièce, et tu l'as ramassée en passant, comme une odeur sur tes vêtements. Une chose doit être dite sans détour, parce que bien des gens racontent l'inverse. C'est un volume, et ça se paie. Une antenne sans mise à la terre grille. C'est de la physique, pas une morale.
+
+Au quotidien : Tu te réveilles sans force, sans avoir rien fait. À la sortie de l'ascenseur, tu sais que quelque chose s'est passé avant ton arrivée. Tu ne demandes pas. Tu le sauras jeudi, tu auras eu raison, et ça n'aura servi qu'à la porter deux jours de plus. Le samedi, le supermarché te met dans un état inavouable. Trop de gens, trop d'humeurs, une envie de sortir qui monte dans la poitrine. Tu prends une allée vide et tu respires. La soirée réussie te lessive pour deux jours. Après un conflit auquel tu n'as même pas participé, tu as mal au ventre. Tu dors mal, souvent. Tu comprends les gens avant la fin de leur phrase et tu finis les leurs, ce qui les agace. Et ces moments existent, où tu dis une chose très juste que personne n'attendait, où la table te regarde bizarrement, et où tu regrettes de l'avoir dite.
+
+Avec les autres : On te trouve intense. Parfois « à côté », parfois d'une justesse qui gêne. Les gens ne savent jamais très bien où te ranger, et ça se sent dans la manière dont ils te parlent. Ils te croient observateur. Tu ne devines rien. Tu reçois. La différence est totale. Et le tri reste invisible. Une bonne partie de ton énergie passe à séparer tes émotions de celles des autres, un travail jamais reconnu, donc jamais allégé. En couple, ça donne quelque chose de difficile à tenir. Tu sais avant l'autre ce qui cloche chez lui, tu le dis, il n'est pas prêt, et tu passes pour quelqu'un qui accuse. Tu ne l'accusais pas. Tu avais entendu quelque chose qu'il n'avait pas encore entendu lui-même, et c'est une position invivable pour tout le monde.
+
+Les canaux : Il faut un canal étroit par où faire passer la charge. Écrire, soigner, transmettre, jouer, accompagner. Quelque chose qui prenne ce que tu captes et le transforme en objet. Sans contenant, ça reste dedans et ça tourne. Avec un contenant, ça sort et ça sert. Et il faut le corps, qui n'a rien d'un conseil de magazine ici. Marcher, dormir vraiment, manger à des heures, sentir ses pieds sur le sol. C'est la mise à la terre, et sans elle rien d'autre ne fonctionne. Une pratique de tri, aussi. La question « est-ce que ça, c'est à moi ? », posée à voix haute, plusieurs fois par jour. C'est de l'hygiène. Enfin, du volume bas. Des lieux sans foule, des matins sans écran, des gens peu nombreux et vrais. Ce Cap ne demande pas beaucoup de monde. Il demande que ce monde-là soit sans façade.
+
+Le piège : Sans contenant, ça devient du bruit, de l'anxiété sans cause identifiable. Tu cherches quoi et tu ne trouves rien, parce que c'était à quelqu'un d'autre. Une réactivité aux humeurs qui rend les journées imprévisibles. Des éclats, puis des effondrements, puis la honte des deux. Et une fatigue de fond que le repos ne répare pas, une fatigue sans travail derrière. Le mot « maître » traîne autour de ce nombre. Il ne veut rien dire ici, et il fait des dégâts. On se croit tenu à une hauteur qu'on n'a pas demandée, et on empile une exigence sur une charge déjà lourde. Les étiquettes de don refusé ou de privilège passent toutes les deux à côté. C'est une intensité sans emploi, et une intensité sans emploi fait du bruit. Dans n'importe quel appareil. Le 2 a un filtre. Toi, non. C'est tout ce que ça veut dire, et c'est déjà beaucoup.
+
+Si tu ne te reconnais pas : Alors écarte-le, et méfie-toi surtout de l'inverse. Ce nombre attire. Il flatte, il fait sentir spécial, il donne un nom à une fatigue. Sois dur avec lui. Si ce texte rate ce que tu vis, il est faux pour toi, réputation ou pas. Un calcul ne perçoit rien. C'est une addition, elle ne t'a jamais vu. Referme. Et si tu hésites parce que ce serait flatteur, la réponse est probablement non, et personne ici ne t'en tiendra rigueur.
+
+#### [nombres_detail:cap:22] Cap 22 — la grande échelle
+
+Résumé : Ce Cap voit si une chose tient, et en même temps ce qu'elle pourrait devenir si on la reprenait à fond, à dix ans, pour beaucoup de monde. Il repère ce qui manque, puis calcule ce qu'il faudrait pour le poser. La vision arrive toujours avec sa facture.
+
+Le mouvement : C'est le Cap 4, à une échelle qui n'a demandé la permission à personne. Le 4 regarde une chose et voit si elle tient. Toi aussi. Mais en même temps, tu vois la version refaite à fond, pensée pour durer et pour tout le monde. Et tu calcules déjà ce qu'il faudrait pour la poser. Les étapes, les gens, les moyens, le temps. Le besoin, au fond, reste celui du 4, mais l'objet a changé de taille. Le 4 est content d'un mur droit. Toi, tu compares le mur à ce que tu vois dans ta tête, et ça ne fait jamais le poids. Ça se vit comme un décalage permanent. Une clarté sur ce qu'il faudrait faire, et un réel qui a l'air minable à côté. Une précision, tout de suite, parce que ce nombre traîne une légende. Il égale le 4, avec un sac plus lourd à porter. Rien de plus, rien de flatteur.
+
+Au quotidien : On te demande de réorganiser un placard et tu reviens avec un plan pour la maison entière. On rit. Tu ne comprends pas ce qui est drôle. Au bureau, une petite mission arrive, et tu passes la matinée à refaire le mécanisme autour, mal fait, vu tout de suite. La mission attend. Le mécanisme est meilleur. Ton chef n'est pas content. Chez toi, il y a un projet énorme, écrit, détaillé, réaliste, commencé il y a quatre ans. Il en est à la page douze, et tu n'y as pas touché depuis huit mois. Tu y penses tous les jours. Tu ne commences que quand une chose peut être faite correctement, donc tu commences rarement. Quelqu'un fait une version bâclée de ce que tu voulais faire parfait. Ça marche. Ça a du succès. Et tu restes là, perplexe, ton plan de quarante pages sur les genoux, avec un mélange de mépris et de jalousie que tu n'avoueras à personne.
+
+Avec les autres : On te trouve exigeant. Compétent, solide, et un peu écrasant, ce que personne ne dit et que tu sens quand même. Les gens t'écoutent quand tu expliques comment ça devrait marcher, ils hochent la tête, et ensuite ils font autrement. Tu ne les juges pas. Tu compares tout le monde, toi le premier et surtout toi, à un étalon qui n'existe nulle part. Ils prennent pour du mépris une insatisfaction sans destinataire. Et tu as besoin d'eux. Physiquement, concrètement. Ce que tu vois ne se pose pas à une paire de mains, jamais, et cette énergie passe des années à essayer quand même. En famille, ça donne quelqu'un qui semble ne jamais être content. La maison y est pour rien, les gens aussi. C'est l'écart entre le réel et l'image. Et l'image ne fait de cadeau à personne. Surtout pas à celui qui la porte.
+
+Les canaux : Il faut du très concret et des mains autres que les tiennes. Une équipe, des étapes, des dates, quelqu'un qui te dise « on livre celle-ci d'abord ». La vision seule ne pose aucune pierre. Les projets longs, collectifs, qui structurent quelque chose pour des gens qu'on ne connaîtra jamais, voilà ce qui te va. Bâtir une institution, des règles qui durent, un lieu qui servira après toi. Travailler seul sur du grand, en revanche, te noie à chaque fois, et tu recommences. Et il faut une pratique presque banale. Finir des petites choses. Une, puis une autre. Comptées honnêtement, pas dévaluées parce que petites. Ce Cap ne s'apaise ni par la vision ni par la promesse. Il s'apaise par un objet réel, terminé, qui tient quand on s'appuie dessus. Et la première pierre est toujours plus petite que ce que tu avais prévu. Toujours.
+
+Le piège : Quand l'écart écrase, on ne commence pas. Le raisonnement est impeccable. Ce que je ferais serait indigne de ce que je vois, alors je ne le fais pas, rien n'existe, et j'avais raison de trouver ça insuffisant. La boucle est parfaitement logique et complètement fausse. Dehors, ça s'appelle de la paresse. C'est une démesure sans plan, presque le contraire. L'autre version est plus dure. Tu démarres, tu portes tout seul, tu tiens deux ans, et tu t'écroules. La taille du projet supposait vingt personnes et tu en avais une. Puis tu conclus que le problème, c'était toi. Ce nombre n'ouvre aucune porte de plus que le 4. Il rend le contentement plus difficile. Un travail supplémentaire, bien loin d'un privilège. Personne ne t'a proposé cette charge. Elle est là, et ça n'en fait pas une distinction.
+
+Si tu ne te reconnais pas : Alors jette-le, et surtout ne lui invente pas une grandeur. Ce nombre a une réputation flatteuse qui pousse à s'y reconnaître par orgueil plutôt que par vécu, et ce serait gâcher Ta Trame. Une addition ne mesure aucune envergure. Ce que tu portes et ce que tu vaux lui restent invisibles. Si ce texte ne raconte rien de ta vie, il ne dit rien, point. Et ton soulagement de ne pas t'y reconnaître est légitime. Peu de gens envieraient cette charge.
+
+#### [nombres_detail:cap:33] Cap 33 — le soin élargi
+
+Résumé : Ce Cap tend vers la justesse d'un ensemble, et cet ensemble n'a pas de bord. Le même soin, la même attention aux gens, la même envie que ça aille bien, à un débit qui ne s'arrête à aucune porte. L'inconnu compte autant que le voisin.
+
+Le mouvement : C'est le Cap 6, mais sans les murs. Chez le 6, cet ensemble a une taille, foyer, équipe ou couple. Il y a un dedans et un dehors, et cette frontière rend la chose tenable. Ici, la frontière n'a jamais été posée. Le même mouvement s'étend à un cercle sans bord. L'inconnu dans la rue, le collègue d'un autre service, l'ami d'un ami vu une fois. Le moteur reste celui du 6, à un débit que rien ne régule. Et il faut le dire, parce que la légende raconte le contraire. Rien ici ne fait un 6 supérieur, ni un rang, ni une vocation. C'est le même mouvement, sans les murs qui le rendaient vivable. Ça se vit en disponibilité permanente, avec une fatigue qui ne se rattache à aucun travail identifiable. Tu réponds à des gens qui ne t'ont rien demandé, et tu ne sais pas comment tu as commencé.
+
+Au quotidien : Tu t'arrêtes pour quelqu'un dans la rue. Tu es en retard, tu t'arrêtes quand même. À la machine à café, un collègue que tu connais à peine te raconte son divorce pendant vingt-cinq minutes. Tu écoutes jusqu'au bout, sans trouver étrange que ce soit à toi qu'il le dise. Ton téléphone porte des conversations que tu n'as jamais choisies. Tu leur réponds quand même, tard, sur les dents. Tu as prêté une somme que tu savais perdue. Tu as donné ton samedi à une cause. À la fin, quelqu'un t'a demandé si tu pouvais aussi faire le dimanche, et tu as dit oui. Chez toi, personne ne sait ce qui se passe dans ta vie, parce que tu ne le racontes à personne. Chaque semaine, à peu près au même moment, une lassitude énorme arrive, sans objet. Elle n'a droit à aucun public.
+
+Avec les autres : On te trouve bon. C'est le mot qui revient, et c'est un piège plus qu'un compliment. Les gens s'appuient sur toi sans se demander ce que ça te prend, parce que l'usure ne paraît jamais chez toi. Il y a en toi une fatigue qui n'apparaît sur aucun agenda. Et ta générosité tient les gens à distance. Devant quelqu'un qui écoute toujours, on ne se confie pas. Aider quelqu'un qui ne demande jamais, c'est aider à distance. Alors on prend, sincèrement, avec gratitude, et le déséquilibre s'installe sans que personne l'ait voulu. Les proches, eux, ont un reproche particulier, à peine formulé. « Tu ne partages pas. » Tout ce que tu donnes dehors reste dehors. C'est terrible à entendre, et c'est juste. La générosité sans bord ne trahit personne. Elle installe l'absence.
+
+Les canaux : Il faut un cadre, exactement ce que cette énergie déteste entendre. Des horaires. Une porte qu'on ferme. Un jour sans appel. Un nombre de personnes maximum. Ça garde le soin entier, et ça le rend durable. Un canal sans berges n'arrose rien, il inonde. Accompagner, soigner, enseigner, tenir un lieu, faire une chose précise pour des gens précis, avec un début et une fin. La différence avec le débordement est dans le bord. La beauté aussi, comme pour le 6. Une matière, une pièce, un repas, quelque chose de juste qui n'a besoin de personne pour aller mieux. Ça repose, parce que ça ne réclame rien en retour. Et une condition, la plus difficile de toutes. Quelqu'un qui s'occupe de toi. Pas symboliquement. Vraiment. Le soin sans cadre reste généreux. Il est seulement plus long à s'effondrer.
+
+Le piège : Sans bord, ça devient un sacrifice que personne n'a réclamé. Et il n'y a pas de coupable. Personne n'a demandé, personne ne doit rien, personne ne sait même qu'il y a un compte. Alors l'amertume vient, seule, incompréhensible pour l'entourage. « Il a changé. » Tu n'as pas changé. Le puits est à sec. La suite se joue toujours pareil. Tu donnes encore un peu plus, en espérant un rééquilibrage tout seul. Ça ne vient jamais. Puis le corps parle, parce qu'il est le dernier à pouvoir dire non. On t'a très tôt confié plus que ton âge. Un parent fragile, un ton à surveiller, quelqu'un à consoler quand personne ne te consolait. Tu as trouvé ça normal, et c'était une place occupée avant l'âge du refus. Ce Cap reste le 6 sans murs, et les murs étaient précisément ce qui le tenait debout.
+
+Si tu ne te reconnais pas : Alors ferme, sans culpabilité. Et note l'ironie. Tu cherches peut-être comment ne pas décevoir un texte. Ce texte ne ressent absolument rien. C'est une hypothèse née d'une addition sur ta date, et elle ne t'a jamais vu vivre. Si elle ne décrit rien de toi, elle est fausse pour toi, et l'écarter, c'est de la rigueur. Sa réputation de grandeur d'âme est une raison de plus de le refuser proprement quand il ne colle pas. Aimer ne demande pas d'endosser une charge.

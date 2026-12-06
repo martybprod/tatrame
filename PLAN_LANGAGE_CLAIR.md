@@ -82,3 +82,14 @@ Les 6 vagues sont cochées. Tout le corpus utilisateur (~244 000 mots, 35 fichie
 désormais le registre langage clair : phrases courtes, concret, verbes actifs, une image max,
 québécois d'abord, gender-safe. Le cliquet `PASSES_AU_CLAIR` dans `tests/test_style.py` protège
 ce travail contre toute régression future.
+
+## Passe « anti-redites » (ouverte le 2026-12-04)
+Constat : le cliquet ne mesurait que la longueur des phrases. Plusieurs fichiers « déjà conformes »
+restaient longs et répétitifs (formules-tampons, mêmes scènes sur un même écran, tournures négatives).
+- Outil : `outils/redites.py` + cliquet `tests/test_redites.py` (plafonds dans `tests/golden/plafonds_redites.json`).
+- Brief : `RETONE_REDITES_BRIEF.md` — rédaction dans OpenChamber, relecture Claude Code.
+- [x] Pilotes validés par Martin : `cap.1` (nombres_detail), `soleil_belier` (ciel_signe_1)
+- [ ] Portrait : nombres_detail → ciel_signe_1/2/3 → ciel_maison_1/2/3
+- [ ] Le Ciel : ciel_global, ciel, aspects_1-4
+- [ ] Cycles : noeuds, annees_detail, mois_detail, ages_detail, periodes, arcanes…
+- [ ] mineurs, puis petits fichiers et textes en dur (app.py, moteur/temps.py, templates/index.html)
