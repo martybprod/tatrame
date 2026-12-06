@@ -3,7 +3,7 @@
   "numero": {
     "annee": {
       "miroir": "Un nouveau numéro personnel s'ouvre aujourd'hui : l'année tourne et change de couleur. Ce qui comptait depuis des mois laisse la place à un autre thème, et les premiers jours donnent le ton de l'ensemble. Tu n'as rien à décider d'un coup, tu poses juste un regard sur le chapitre qui commence.",
-      "geste": "Note en un mot ce que tu aimerais que cette année fasse de toi. Un seul mot suffit pour commencer."
+      "geste": "Note en un mot ce que tu aimerais que cette année fasse grandir en toi. Ce mot te servira de boussole pour les mois à venir."
     },
     "annee_numeros": {
       "_note_annee_numeros": "Le jour où l'ANNÉE personnelle bascule, l'amorce dit SA couleur : le conseil écrit pour le numéro qui commence (demande de Martin, 2026-10-16, même logique que mois_numeros). Amorce seule : le miroir et le geste restent ceux du générique « annee », l'app fusionne (repli complet si la variante manque).",
@@ -42,14 +42,14 @@
     "mois_numeros": {
       "_note_mois_numeros": "Le jour où le mois personnel bascule, le titre dit SA couleur : la variante du numéro qui commence (demande de Martin, 2026-10-01). Sympa, rapide, ce qui est favorisé. Signature commune « Ton nouveau mois commence aujourd'hui » ; chaque texte validé charte + doublons (validateur). Repli sur la variante générique « mois » si le numéro manque.",
       "1": {
-        "amorce": "Choisis une seule chose que tu aimerais mettre en route ce mois-ci et fais un premier pas concret. Inutile de tout prévoir : commencer, c'est déjà le principal.",
+        "amorce": "Pense à une chose que tu aimerais mettre en route ce mois-ci et fais un premier pas concret. Commencer te permet déjà de faire avancer ton projet, même si tout n'est pas encore prévu.",
         "miroir": "Ton nouveau mois commence aujourd'hui, et il pousse doucement vers le départ. Le mois favorise les premiers pas. Une chose entamée cette semaine avance plus facilement qu'à l'accoutumée, même en tout petit.",
-        "geste": "Choisis une seule chose à lancer, et fais aujourd'hui son premier geste."
+        "geste": "Pense à une chose que tu aimerais lancer et fais aujourd'hui le premier geste pour la mettre en route."
       },
       "2": {
         "amorce": "Reprends doucement une chose que tu avais laissée de côté et vois ce que tu peux ajuster. Tu as le droit de faire les choses à ton rythme.",
         "miroir": "Ton nouveau mois commence aujourd'hui, plus lent et plus doux. Le mois te facilite l'ajustement et l'entraide. Une aide peut se présenter sans que tu la demandes, et l'accepter est une vraie force ce mois-ci.",
-        "geste": "Reprends une chose en pause et corrige un seul détail."
+        "geste": "Reprends une chose mise en pause et modifie un petit détail pour lui donner un nouvel élan."
       },
       "3": {
         "amorce": "Dis à une personne ce que tu aimerais lui partager depuis quelque temps. Pas besoin de mots parfaits pour te faire comprendre.",
@@ -64,7 +64,7 @@
       "5": {
         "amorce": "Modifie un détail de ta routine, comme ton trajet ou ta façon d'organiser ta journée. Tu as le droit de sortir un peu de tes habitudes.",
         "miroir": "Ton nouveau mois commence aujourd'hui, et il demande de l'air. Le mouvement est à l'honneur. Un changement de décor, de trajet ou de rythme fait plus de bien que prévu. Les imprévus se réglent souvent à ton avantage.",
-        "geste": "Modifie une seule chose dans ton quotidien, et regarde ce qui bouge."
+        "geste": "Modifie un détail de ton quotidien et observe ce que ce changement fait bouger."
       },
       "6": {
         "amorce": "Demande à un proche comment tu peux l'aider, puis choisis ce que tu peux réellement faire. Être présent pour quelqu'un ne demande pas de se donner en entier.",
@@ -92,7 +92,7 @@
     "nouvelle": {
       "amorce": "Donne une chance à une idée qui te tient à cœur en faisant quelque chose de concret pour la commencer. Tu peux te lancer sans savoir encore où cela te mènera.",
       "miroir": "La Lune devient invisible ce soir : la Nouvelle Lune ouvre un point de départ dans le ciel. Les intentions posées maintenant ont un terrain vierge sous elles, sans preuve à fournir tout de suite.",
-      "geste": "Choisis une seule chose à commencer en petit, et fais son premier geste aujourd'hui, même minuscule."
+      "geste": "Fais aujourd'hui un premier geste, même minuscule, vers le projet auquel tu penses en ce moment."
     },
     "pleine": {
       "amorce": "Prends cinq minutes pour regarder ce que tu as accompli ces dernières semaines et nomme ce qui te réjouit le plus. Reconnaître le chemin parcouru compte autant que la suite.",

@@ -105,6 +105,30 @@ Les jours avec « une seule chose » qui restent viennent du fil, des transits e
 (Lots 2 et 3). Il reste aussi un point : deux conseils de la même famille apparaissent
 encore sur le même écran 46 à 53 jours sur 60.
 
+## Fin du chantier (2026-12-06, Lots 1 à 5 intégrés)
+
+La recette « une seule chose » a disparu de toutes les tables : `outils/sources.py`
+compte 0 texte, et les plafonds sont à 0.
+
+| Mesure (7 profils, 60 jours) | Avant le chantier | Après les couches lentes | **Fin du chantier** |
+|---|---|---|---|
+| Jours avec « une seule chose » | 22 à 59 | 14 à 17 | **0** |
+| Conseil le plus revu | 34 jours | 8 à 10 | **8 à 10** |
+| Conseils distincts par profil | — | — | **236 à 253** |
+| Livres croisés par profil | — | 18 à 22 | **22 à 26** |
+| Savourer | 0,9 % | 5,4 % | **5,8 %** |
+| Gratitude | 0,5 % | 2,6 % | **2,6 %** |
+| Douceur | 0,6 % | 2,0 % | **2,0 %** |
+| Corps | 5,1 % | 10,2 % | **10,5 %** |
+| Jours avec deux conseils de la même famille sur un écran | 46 à 53 | 46 à 53 | **48 à 55** |
+
+**Ce qui reste à faire.** Les doublons de famille sur un même écran n'ont pas bougé.
+Supprimer la recette ne les règle pas : il faut que l'écran du jour évite de montrer deux
+conseils de la même famille. On peut le faire comme pour la carte du matin
+(`moteur/familles.py`), mais pour toutes les cases. C'est un chantier d'affichage, pas de
+corpus. Note aussi que le classement en familles est approximatif : 29 % des conseils
+tombent dans « autre ».
+
 ## Refaire la mesure
 
 ```bash
