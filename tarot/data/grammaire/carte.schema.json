@@ -209,6 +209,15 @@
       "type": "string",
       "description": "une action minuscule et faisable en 24 h, dérivée de la carte"
     },
+    "source_livre": {
+      "type": "string",
+      "description": "INTERNE, jamais affiché : l'ouvrage de ../_distillation/cartes_de_concepts.md qui nourrit l'issue et le micro-geste (chantier variété des conseils, 2026-12-06)"
+    },
+    "source_idee": {
+      "type": "string",
+      "pattern": "^§[0-9]+\\.[0-9]+(, ?§[0-9]+\\.[0-9]+)*$",
+      "description": "INTERNE : la ou les idées précises (« §26.12 » = livre 26, idée 12). Une idée sert au plus 3 fois dans toute l'app."
+    },
     "positions": {
       "type": "object",
       "description": "table A — un texte par position de chaque tirage actif. Phase 1 : jour, amene, se_joue, essayer.",

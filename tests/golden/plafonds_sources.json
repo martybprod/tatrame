@@ -1,0 +1,35 @@
+{
+  "arcanes": {
+    "focalisation": 2
+  },
+  "chinois_detail": {
+    "focalisation": 5
+  },
+  "ciel": {
+    "focalisation": 2
+  },
+  "fil": {
+    "focalisation": 21
+  },
+  "heritages_detail": {
+    "focalisation": 0
+  },
+  "mineurs": {
+    "focalisation": 5
+  },
+  "mois_detail": {
+    "focalisation": 0
+  },
+  "nombres": {
+    "focalisation": 1
+  },
+  "tarot_cartes": {
+    "focalisation": 27
+  },
+  "titres_voix": {
+    "focalisation": 3
+  },
+  "transits": {
+    "focalisation": 16
+  }
+}
