@@ -129,6 +129,74 @@ conseils de la même famille. On peut le faire comme pour la carte du matin
 corpus. Note aussi que le classement en familles est approximatif : 29 % des conseils
 tombent dans « autre ».
 
+## Doublons d'écran (2026-12-06, chantier d'affichage)
+
+*BRIEF_doublons_famille_ecran.md. Aucun texte du corpus n'a été réécrit : le pas
+existant tourne en évitant, quand c'est possible, une famille déjà présente à
+l'écran.*
+
+La règle vit dans `app.py` (`_jour_pour_calcule`, voir `_choisir_geste` et
+`_debut_periode` ; tests : `tests/test_doublons_ecran.py`) :
+
+1. Le décor est posé d'office : les familles des conseils SANS variantes — le
+   pas du fil, celui du transit, les invitations des trois cartes.
+2. Puis les couches à variantes prennent leur pas l'une après l'autre (l'année
+   et le mois d'abord, la phase et la Lune en maison ensuite : les lentes
+   restent à l'écran, les rapides s'ajustent autour). Le pas de la date reste
+   par défaut ; s'il tombe dans une famille déjà prise, on prend un pas de
+   famille neuve. La famille « autre » ne compte jamais : elle ne bloque pas,
+   et on ne fuit pas vers elle.
+3. Le pas de l'année et du mois, qui parle « cette semaine », est choisi au
+   PREMIER jour de la période (semaine × entrée), puis figé : il ne change
+   jamais en cours de semaine. Les jours suivants relisent le pas du jour
+   d'ancrage, recalculé de la même façon (mémoïsé) — le calcul reste une
+   fonction pure de (naissance, date), la thèse déterministe tient.
+4. Deux garde-fous empêchent l'esquive de recréer du refrain : les pas des
+   tours VOISINS de la rotation (hier et demain, ou la semaine dernière et la
+   semaine prochaine) sont écartés — l'un vient d'être servi, l'autre le sera
+   de toute façon. Une couche quotidienne garde le tour suivant en dernier
+   recours ; l'année et le mois n'ont aucun repli de ce genre (deux semaines
+   de suite, c'est le refrain qu'on vient d'éteindre) : s'il ne reste rien, le
+   pas de la date est gardé, doublon compris. Et quand plusieurs pas de
+   familles neuves restent, celui qui est pris tourne avec la date.
+
+| Mesure (7 profils × 60 j.) | Avant | Après |
+|---|---:|---:|
+| Jours avec deux conseils de la même famille (par profil) | 48 à 55 | **36 à 44** |
+| Total sur 420 jours | 357 | **284 (−20 %)** |
+| Part de « lien » (la famille la plus chargée) | 14,1 % | **11,1 %** |
+| Savourer | 5,8 % | **6,7 %** |
+| Gratitude | 2,6 % | **4,0 %** |
+| Douceur | 2,0 % | **2,4 %** |
+| Jours « une seule chose » | 0 | **0** |
+| Conseil le plus revu | 8 à 10 j. | **8 à 16 j.** |
+
+**Ce qui reste, et pourquoi.** Près de la moitié des paires en collision
+(174 sur 408) n'implique AUCUNE couche à variantes : fil × transit (45 paires)
+en tête, puis les cartes entre elles — il n'y a rien à actionner, la parade
+serait des variantes sur les couches fixes elles-mêmes. Le reste se heurte aux
+entrées dont les pas couvrent trop peu de familles : quand deux familles sur
+trois sont déjà à l'écran, la troisième est la seule issue et elle revient une
+autre semaine. Le transit, sans variantes, participe encore à 157 paires sur
+408.
+
+Les « plus revus » à 14-16 jours (contre 8-10 avant) restent étalés : le même
+pas ne tient jamais plus d'une semaine d'affilée — sauf un chevauchement de
+9 jours sur un profil, deux esquives voisines qui convergent. C'est le prix de
+l'évitement ; le lot de rédaction ci-dessous le fait reculer.
+
+**Le prochain lot de rédaction** (par ordre de rendement — écrire des pas dans
+des familles rares : gratitude, douceur, savourer, pause, limite) :
+
+- **la Lune en maison** (`ciel.json`) : 9 entrées sur 12 n'ont que deux
+  familles réelles parmi leurs pas ; la maison 9 n'en a qu'une (écriture) ;
+- **le mois personnel 7 et 9** (`mois_detail.json`) : deux familles
+  (corps/douceur ; concret/lien) ;
+- **l'année 2** (`nombres.json`) : six pas pour trois familles, dont cinq en
+  corps ou lien — les familles les plus souvent déjà prises à l'écran ;
+- à terme, des variantes sur les couches fixes (fil, transit, invitations des
+  cartes) : elles portent l'autre moitié des doublons.
+
 ## Refaire la mesure
 
 ```bash

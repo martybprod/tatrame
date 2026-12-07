@@ -2450,17 +2450,33 @@ def _texte_cause(carte_perso):
 _RYTHME_VARIANTES = {"annee_perso": 7, "mois_perso": 7, "phase": 1, "lune_maison": 1}
 
 
-def _choisir_geste(entree, date, rythme):
-    """Le pas du jour parmi `geste` + `gestes_variantes` — une fonction de la date seule.
+def _debut_periode(genre, date):
+    """Le premier jour de la période d'un pas HEBDOMADAIRE (année, mois).
 
-    Sans variantes, l'entrée est rendue telle quelle. Le choix ne dépend que de la
-    date : une note du journal retrouve donc son miroir en recalculant le même jour.
+    La semaine de rotation (`toordinal() // 7`) peut tomber à cheval sur un
+    changement d'entrée — le 1er janvier pour l'année personnelle, le 1er du
+    mois pour le mois personnel : la période commence alors à ce changement,
+    sinon au début de la semaine. Un pas choisi pour l'écran reste donc stable
+    tant que l'entrée ne change pas.
     """
+    debut = dt.date.fromordinal((date.toordinal() // 7) * 7)
+    borne = (dt.date(date.year, 1, 1) if genre == "annee_perso"
+             else dt.date(date.year, date.month, 1))
+    return max(debut, borne)
+
+
+def _pas_variants(entree):
+    """Les pas d'une entrée, dans l'ordre de rotation : `geste` d'abord, puis
+    `gestes_variantes`. Vide si l'entrée n'a pas de variantes."""
     variantes = [g for g in (entree.get("gestes_variantes") or []) if isinstance(g, str) and g.strip()]
     if not variantes:
-        return entree
-    pas = [entree.get("geste")] + variantes if entree.get("geste") else variantes
-    choisi = pas[(date.toordinal() // rythme) % len(pas)]
+        return []
+    return [entree.get("geste")] + variantes if entree.get("geste") else variantes
+
+
+def _poser_geste(entree, choisi):
+    """L'entrée prête à l'affichage : `geste` = le pas choisi, variantes
+    retirées (le miroir reste celui de l'entrée ; le détail suit le pas)."""
     sortie = {k: v for k, v in entree.items() if k != "gestes_variantes"}
     sortie["geste"] = choisi
     if isinstance(sortie.get("detail"), dict):
@@ -2468,6 +2484,58 @@ def _choisir_geste(entree, date, rythme):
         if "geste" in sortie["detail"]:
             sortie["detail"]["geste"] = choisi
     return sortie
+
+
+def _choisir_geste(entree, date, rythme, familles_ecran=None):
+    """Le pas du jour parmi `geste` + `gestes_variantes` — la date d'abord,
+    l'écran ensuite.
+
+    Sans variantes, l'entrée est rendue telle quelle. Le pas de DÉPART ne dépend
+    que de la date : une note du journal retrouve donc son miroir en recalculant
+    le même jour. Quand `familles_ecran` est donnée et que ce pas tombe dans une
+    famille déjà présente à l'écran (chantier « doublons d'écran »), on prend un
+    pas de famille neuve, avec deux garde-fous contre la répétition :
+      - les pas des tours VOISINS de la rotation (hier et demain, ou la
+        semaine dernière et la semaine prochaine) sont écartés : l'un vient
+        d'être servi, l'autre le sera de toute façon — les prendre, c'est se
+        répéter. Une couche quotidienne garde le tour suivant en dernier
+        recours (deux jours de suite, c'est peu) ; une hebdomadaire n'a AUCUN
+        repli : deux SEMAINES de suite, c'est le refrain qu'on vient d'éteindre
+        — on garde alors le pas de la date, doublon compris ;
+      - parmi ceux qui restent, celui qui est pris tourne avec la date : des
+        semaines qui se suivent ne fuient pas toutes vers le même pas.
+    La famille « autre » ne compte jamais : elle ne bloque pas (un pas non
+    classé reste celui de la date) et ne débloque pas (on ne fuit pas vers
+    l'inclassable). Si aucune famille neuve n'existe, le pas de la date reste :
+    l'écran ne doit pas casser le rythme pour rien.
+    """
+    pas = _pas_variants(entree)
+    if not pas:
+        return entree
+    i = (date.toordinal() // rythme) % len(pas)
+    choisi = pas[i]
+    if familles_ecran:
+        f = FAMILLES.famille(choisi)
+        if f != "autre" and f in familles_ecran:
+            precedent = pas[i - 1]
+            suivant = pas[(i + 1) % len(pas)]
+            cands = [c for c in pas[i + 1:] + pas[:i]
+                     if FAMILLES.famille(c) != "autre"
+                     and FAMILLES.famille(c) not in familles_ecran]
+            # Le pas du tour PRÉCÉDENT vient d'être servi par la rotation, celui
+            # du tour SUIVANT le sera de toute façon : les prendre, c'est se
+            # répéter. Pour une couche quotidienne, seul le tour suivant compte
+            # (et il reste un dernier recours : deux jours de suite, c'est peu).
+            # Pour une hebdomadaire, les DEUX voisins sont écartés, sans
+            # repli : deux SEMAINES de suite, c'est le refrain qu'on vient
+            # d'éteindre — on garde alors le pas de la date, doublon compris.
+            if rythme > 1:
+                larges = [c for c in cands if c not in (precedent, suivant)]
+            else:
+                larges = [c for c in cands if c != suivant] or cands
+            if larges:
+                choisi = larges[(date.toordinal() // rythme) % len(larges)]
+    return _poser_geste(entree, choisi)
 
 
 def _jour_pour(profil, date):
@@ -2682,9 +2750,48 @@ def _jour_pour_calcule(profil, date):
     # jours ou des semaines : un seul pas y devient un refrain (simulation du
     # 2026-12-06, SIMULATION_CONSEILS.md). Une entrée peut donc porter des
     # `gestes_variantes` : le pas affiché tourne avec la date — déterministe.
+    #
+    # Chantier « doublons d'écran » : deux conseils de la même famille sur un même
+    # écran s'affaiblissent l'un l'autre. Le pas tourne donc AUSSI en évitant,
+    # quand c'est possible, une famille déjà prise. Le décor — les conseils SANS
+    # variantes : le pas du fil, celui du transit, les invitations des trois
+    # cartes — est posé d'office ; puis les couches à variantes prennent leur
+    # pas l'une après l'autre (les lentes d'abord : elles restent à l'écran des
+    # semaines, les rapides s'ajustent autour, chaque jour).
+    familles = {FAMILLES.famille(t) for t in (
+        (textes.get("fil") or {}).get("geste"),
+        (textes.get("transit") or {}).get("geste"),
+        carte_jr.get("invitation"), carte_min.get("invitation"),
+        carte_perso.get("invitation")) if t}
+    familles.discard("autre")
+    pas_semaine = {}
     for genre, rythme in _RYTHME_VARIANTES.items():
-        if isinstance(textes.get(genre), dict):
-            textes[genre] = _choisir_geste(textes[genre], date, rythme)
+        if not isinstance(textes.get(genre), dict):
+            continue
+        choisi = None
+        if rythme > 1:
+            # L'année et le mois parlent « cette semaine » : leur pas ne doit pas
+            # changer en cours de semaine. Le choix tenant compte de l'écran est
+            # donc fait au PREMIER jour de la période (semaine × entrée — voir
+            # `_debut_periode`), contre l'écran de ce jour-là, puis figé : les
+            # jours suivants relisent le pas du jour d'ancrage, recalculé de la
+            # même façon (mémoïsé par `_jour_brut` : fonction pure de la
+            # naissance et de la date, la thèse déterministe tient).
+            debut = _debut_periode(genre, date)
+            if debut < date:
+                anc = _jour_brut(profil, debut).get("pas_semaine") or {}
+                choisi = anc.get(genre)
+                if choisi:
+                    pas_semaine[genre] = choisi
+        if choisi:
+            textes[genre] = _poser_geste(textes[genre], choisi)
+        else:
+            textes[genre] = _choisir_geste(textes[genre], date, rythme, familles)
+            if rythme > 1 and textes[genre].get("geste"):
+                pas_semaine[genre] = textes[genre]["geste"]
+        f = FAMILLES.famille((textes[genre] or {}).get("geste") or "")
+        if f != "autre":
+            familles.add(f)
 
     # Deux gestes qui s'ouvrent pareil le même matin s'annulent l'un l'autre.
     # Les tables sont écrites séparément mais lues ensemble : c'est ici, et
@@ -2718,6 +2825,10 @@ def _jour_pour_calcule(profil, date):
         "carte_jour": carte_jr,
         "carte_perso": carte_perso,
         "carte_min": carte_min,
+        # Le pas de la semaine (année, mois), figé au premier jour de la
+        # période : les jours suivants le relisent — voir le chantier
+        # « doublons d'écran » plus haut.
+        "pas_semaine": pas_semaine,
         # La couche la plus lente : la traversée de la vie, universelle.
         "vie": _bloc_vie(n["jour"], n["mois"], n["annee"], date),
     }
