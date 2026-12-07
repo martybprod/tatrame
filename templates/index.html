@@ -540,6 +540,11 @@ nav button.actif::after{content:'';position:absolute;left:0;right:0;bottom:0;hei
 .miroir{font-family:var(--serif);font-size:21px;line-height:1.5;margin-bottom:18px}
 .geste{position:relative;border-left:2px solid var(--accent-doux);padding-left:16px;color:var(--encre2);font-size:15px}
 .geste strong{color:var(--encre);font-weight:600}
+/* Le plein écran « Aujourd'hui » (2026-12-07) : le pas du jour en tête, puis
+   deux sous-rubriques discrètes au ton du chapo. */
+.pas-du-jour{font-family:var(--serif);font-size:19px;line-height:1.5;color:var(--encre);margin:0 0 18px}
+.sous-rubrique{font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--encre3);margin:18px 0 8px}
+details.geste-plie .geste{margin-top:10px}
 /* Le crayon du journal — pastille sombre à contour, crayon doré, en bas à
    droite du bloc « En action » (Martin, 2026-08-30 : l'ancien crayon inline de
    14px était trop discret ; la version dorée pleine, trop voyante). Elle est
@@ -3011,6 +3016,23 @@ const ICONE_CRAYON = `<path d="M4 20l0.9-4.1L15.6 5.5a1.8 1.8 0 0 1 2.5 0l0.5 0.
    Aujourd'hui, Ce qui domine, la Lune, la phase, un domaine, le mois, l'année,
    la carte d'accueil). Un seul endroit pour ajouter le crayon du journal —
    discret, à côté du texte, jamais un bouton séparé qui surchargerait. */
+/* Le pas du jour, dit en une phrase : l'amorce (le conseil court) ; à défaut,
+   le geste lui-même. Le même texte sur la carte du matin, la carte
+   « Aujourd'hui » et le haut de son plein écran (2026-12-07). */
+function conseilAujourdhui(titre) {
+  return (titre && (titre.amorce || titre.geste)) || '';
+}
+
+/* Un seul pas du jour (Martin, 2026-12-07) : seul « Aujourd'hui » montre son
+   conseil d'office. Les autres messages gardent leur miroir et replient le leur
+   dans « Une idée pour aller plus loin », fermé par défaut — le crayon du
+   journal reste dedans. */
+function blocGestePlie(texte, nomOrigine, miroirOrigine) {
+  if (!texte) return '';
+  return `<details class="aide geste-plie"><summary>Une idée pour aller plus loin</summary>
+    ${blocGeste(texte, nomOrigine, miroirOrigine)}</details>`;
+}
+
 function blocGeste(texte, nomOrigine, miroirOrigine) {
   if (!texte) return '';
   // nomOrigine + texte + miroir partent en data-attributs (échappés via T())
@@ -3245,7 +3267,7 @@ async function ouvrirDomainePlein(domaine, label) {
     const c = r.texte;
     _cacheDomaines[domaine] = c
       ? `<div class="miroir" style="font-size:16px;margin-bottom:8px">${T(c.miroir)}</div>
-         ${blocGeste(c.geste, label, c.miroir)}
+         ${blocGestePlie(c.geste, label, c.miroir)}
          ${aide("D'où vient ce conseil ?", "Une strate de coaching distillée de nombreux ouvrages de développement personnel, réécrite dans la voix de Ta Trame. Tu choisis le domaine ; le transit dominant du jour et la phase ou la tonalité choisissent l'entrée à l'intérieur. C'est le ciel qui décide — reviens demain, ce ne sera pas la même.")}`
       : `<p class="quoi">Le corpus n'a pas encore d'entrée pour cette configuration du ciel, ${T(label).toLowerCase()}.</p>`;
   }
@@ -3394,7 +3416,7 @@ async function chargerJour(donnees) {
   const corpsPhase = (ph && ph.miroir) ? `
       <div class="miroir" style="font-size:16px">${T(ph.miroir)}</div>
       <p class="quoi" style="margin:4px 0 10px">${nomPhase(phase)} — ${quoiPhase(phase)}</p>
-      ${blocGeste(ph.geste, 'Le moment du cycle', ph.miroir)}
+      ${blocGestePlie(ph.geste, 'Le moment du cycle', ph.miroir)}
       ${aide("D'où vient la phase ?", "L'écart entre la Lune et le Soleil dans le ciel du jour, divisé en huit parts égales — un calcul purement astronomique, le même pour tout le monde, qui donne les huit phases classiques (nouvelle, premier quartier, pleine…).")}` : '';
   const idEntete = 'jour-entete-clic';
   if (corpsPhase) {
@@ -3503,7 +3525,13 @@ async function chargerJour(donnees) {
         <p style="font-size:15px;color:var(--encre2);margin:8px 0 4px">${domPhrase}</p>
         <p class="quoi" style="margin:4px 0 12px">${domTempo}</p></details>` : ''}
       ${cielMene ? noteRepTransit : ''}
+      ${/* Une seule phrase, trois profondeurs (2026-12-07) : le pas du jour en
+         tête — la même phrase que la carte du matin et la carte « Aujourd'hui »
+         —, puis pourquoi, puis comment faire. */''}
+      ${titre.amorce ? `<p class="pas-du-jour">${T(titre.amorce)}</p>` : ''}
+      <p class="sous-rubrique">Pourquoi aujourd'hui</p>
       <div class="miroir">${T(titre.miroir)}</div>
+      ${titre.geste ? `<p class="sous-rubrique">Comment faire</p>` : ''}
       ${blocGeste(titre.geste, "Aujourd'hui", titre.miroir)}
       ${cielMene && dom ? domCalc : aide("D'où vient ce message ?", "Chaque jour, plusieurs voix se disputent la place : le ciel du jour (une planète qui touche ton thème de naissance), ta numérologie (le changement d'année ou de mois personnel), la Lune (Nouvelle ou Pleine) et ton signe chinois (la relation entre l'animal du jour et le tien). Ta Trame calcule laquelle est la plus marquante aujourd'hui et retient son message, différent pour chacun selon ton thème.")}
       ${cielMene ? domRetourAide : ''}`;
@@ -3518,7 +3546,9 @@ async function chargerJour(donnees) {
     // puisqu'elle est désormais lue seule ici (voir LOG_AJUSTEMENTS.md, 2026-09-23).
     // 2026-10-16 : l'aperçu lit l'amorce (le conseil court) — repli miroir tant
     // que l'entrée n'a pas la sienne.
-    const apercuAujourdhui = premierePhrase(titre.amorce || titre.miroir);
+    // 2026-12-07 : la phrase ENTIÈRE du pas du jour, la même que la carte du
+    // matin — on la reconnaît, et toucher l'approfondit.
+    const apercuAujourdhui = conseilAujourdhui(titre) || premierePhrase(titre.miroir);
     html += `<div class="carte carte-jour-hero carte-jour-hero--entree" id="${idAuj}" title="Toucher pour lire">
       <div class="chapo">Aujourd'hui</div>
       ${titre.sous_titre ? `<p class="quoi" style="margin:-4px 0 0">${T(titre.sous_titre)}</p>` : ''}
@@ -3548,7 +3578,7 @@ async function chargerJour(donnees) {
       corpsHTML: `<details class="aide"><summary>Dans le ciel</summary><p>${domPhrase}</p></details>
         <p class="quoi">${domTempo}</p>
         ${noteRepTransit}
-        ${blocGeste(t.transit?.geste, "Ce qui domine aujourd'hui", t.transit?.miroir)}
+        ${blocGestePlie(t.transit?.geste, "Ce qui domine aujourd'hui", t.transit?.miroir)}
         ${domCalc}${domRetourAide}`
     })}</div>`;
   }
@@ -3566,7 +3596,7 @@ async function chargerJour(donnees) {
       corpsHTML: `
         <details class="aide"><summary>Dans le ciel</summary><p>La Lune traverse ta maison ${lune.maison} aujourd'hui.</p></details>
         <p class="quoi" style="margin:4px 0 12px">${nomMaison(lune.maison)} — ${quoiMaison(lune.maison)}</p>
-        ${blocGeste(lm.geste, 'La Lune aujourd\'hui', lm.miroir)}
+        ${blocGestePlie(lm.geste, 'La Lune aujourd\'hui', lm.miroir)}
         ${aide("D'où vient ce calcul ?", "La Lune du jour traverse une maison de ton thème de naissance — précise à ta carte, elle seule dit sur quel terrain de ta vie ça se joue aujourd'hui. Elle change de maison environ tous les deux jours et demi.")}`
     })}</div>`;
   }
@@ -3635,7 +3665,7 @@ async function chargerJour(donnees) {
       nom: nomMois,
       resume: T(m.miroir || ''),
       ico: icono(ICONES_JOUR.cycle),
-      corps: `${blocGeste(m.geste, nomMois, m.miroir)}
+      corps: `${blocGestePlie(m.geste, nomMois, m.miroir)}
         <span class="tout-lire" data-cible="mois">tout lire →</span>
         ${aide("C'est quoi, « ton mois » ?", terme('mois_personnel').quoi, terme('mois_personnel').quand)}`
     });
@@ -3649,7 +3679,7 @@ async function chargerJour(donnees) {
       nom: nomAnnee,
       resume: T(t.annee_perso.miroir || ''),
       ico: icono(ICONES_JOUR.cycle),
-      corps: `${blocGeste(t.annee_perso.geste, nomAnnee, t.annee_perso.miroir)}
+      corps: `${blocGestePlie(t.annee_perso.geste, nomAnnee, t.annee_perso.miroir)}
         ${t.annee_perso.univers ? `<div class="pont" style="margin-top:14px">
           <span>Le monde, lui, est en année <span class="cible">${t.annee_perso.univers.universelle}</span>${t.annee_perso.univers.titre ? ` — ${T(t.annee_perso.univers.titre.toLowerCase())}` : ''}.</span></div>` : ''}
         <div class="pont carte-annee" style="margin-top:14px;display:flex;align-items:center;gap:14px">
@@ -3776,19 +3806,17 @@ async function chargerJour(donnees) {
     } else if (titre && titre.miroir) {
       carteAccueil.dataset.jour = j.date;   // clé « une fois par moment »
       carteAccueil.dataset.periode = 'jour';
-      /* Le conseil du matin (chantier variété, 2026-12-06) : l'amorce du message
-         du jour par défaut ; quand sa famille vient d'être servie les jours
-         précédents, le moteur prend le pas d'une autre couche (la Lune, la
-         phase, le mois, l'année) et le chapô dit d'où il vient. */
-      const cm = j.conseil_matin;
-      const viaCouche = cm && cm.texte && cm.origine !== "Aujourd'hui";
+      /* Un seul message « Aujourd'hui », du matin au plein écran (Martin,
+         2026-12-07, option A) : la carte du matin montre TOUJOURS l'amorce du
+         message du jour — la même phrase que la carte « Aujourd'hui » et que le
+         haut de son plein écran. (La rotation vers d'autres couches, essayée le
+         2026-12-06, montrait un conseil introuvable ensuite dans le Jour.) */
       carteAccueil.innerHTML = `<div class="carte">
-        <div class="chapo">${viaCouche ? T(cm.origine) : "Aujourd'hui"}</div>
-        ${!viaCouche && titre.sous_titre ? `<p class="quoi" style="margin:-4px 0 12px">${T(titre.sous_titre)}</p>` : ''}
+        <div class="chapo">Aujourd'hui</div>
+        ${titre.sous_titre ? `<p class="quoi" style="margin:-4px 0 12px">${T(titre.sous_titre)}</p>` : ''}
         ${/* L'amorce du matin : le cœur du message, rien d'autre — ni date ni
-           geste (demande de Martin, 2026-10-17). Le geste reste dans le
-           plein écran. */''}
-        <div class="miroir">${T(viaCouche ? cm.texte : titre.amorce)}</div>
+           geste (demande de Martin, 2026-10-17). */''}
+        <div class="miroir">${T(conseilAujourdhui(titre))}</div>
       </div>`;
     } else {
       delete carteAccueil.dataset.jour;   // rien à montrer, ni jour ni soir

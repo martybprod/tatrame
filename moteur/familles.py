@@ -1,9 +1,9 @@
-"""Les familles de conseils — et le conseil du matin qui tourne entre elles.
+"""Les familles de conseils (partagées par le moteur et les outils de mesure).
 
 Chantier « variété des conseils » (2026-12-06, voir SIMULATION_CONSEILS.md).
 Le classement se fait par mots-clés : il est approximatif, mais il suffit pour
-comparer des textes et éviter que la carte du matin répète la même famille
-plusieurs jours de suite. Aucun LLM, aucun tirage : tout dépend de la date.
+comparer des textes et éviter deux conseils de la même famille sur l'écran
+du jour (app.py). Aucun LLM, aucun tirage : tout dépend de la date.
 """
 import re
 
@@ -38,41 +38,8 @@ FAMILLES = [
 ]
 _FAM_RE = [(n, re.compile(p, re.I)) for n, p in FAMILLES]
 
-# L'ordre de rotation de la carte du matin : les familles les plus nourrissantes
-# d'abord, la focalisation jamais.
-ORDRE_ROTATION = ["savourer", "corps", "lien", "gratitude", "dehors", "ecriture",
-                  "douceur", "observation", "parole", "pause", "acceptation",
-                  "concret", "limite", "autre"]
-
-
 def famille(texte):
     for n, p in _FAM_RE:
         if p.search(texte or ""):
             return n
     return "autre"
-
-
-def conseil_du_matin(date, message, couches, familles_veille):
-    """Le conseil de la carte du matin.
-
-    message          : (origine, texte) — l'amorce du message du jour, le choix par défaut ;
-    couches          : [(origine, texte), …] — les pas du jour des autres couches ;
-    familles_veille  : familles du message du jour les deux jours précédents.
-
-    Le message du jour garde la carte, sauf si sa famille vient d'être servie (ou
-    s'il suit la recette « une seule chose ») : on prend alors le pas d'une autre
-    couche, dans une famille neuve, selon une rotation qui ne dépend que de la date.
-    """
-    origine, texte = message
-    f = famille(texte)
-    if texte and f not in familles_veille and f != "focalisation":
-        return {"origine": origine, "texte": texte, "famille": f}
-    exclues = set(familles_veille) | {"focalisation", f}
-    cands = [(o, t, famille(t)) for o, t in couches if t]
-    cands = [c for c in cands if c[2] not in exclues]
-    k = date.toordinal() % len(ORDRE_ROTATION)
-    for fam in ORDRE_ROTATION[k:] + ORDRE_ROTATION[:k]:
-        for o, t, ff in cands:
-            if ff == fam:
-                return {"origine": o, "texte": t, "famille": ff}
-    return {"origine": origine, "texte": texte, "famille": f} if texte else None
