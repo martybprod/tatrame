@@ -1,0 +1,256 @@
+# Rapport — ciel_signe_3-astre_signe-neptune_sagittaire-neptune_capricorne-neptune_verseau-neptune_poissons-pluton_belier-pluton_taureau-pluton_gemeaux-pluton_cancer.reformule.md
+Appliqués : 16 · inchangés : 0 · refusés : 0
+
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_3:astre_signe:neptune_sagittaire · Résumé**
+  - avant : On rêve d'un ailleurs qui sauve, d'une sagesse trouvée sur une autre carte que la sienne.
+  - après : On rêve d'un ailleurs qui sauve, d'une sagesse à découvrir dans un autre pays.
+- **ciel_signe_3:astre_signe:neptune_sagittaire · Résumé**
+  - avant : Et le flou vient s'installer dans la croyance elle-même.
+  - après : Le flou s'installe dans les croyances elles-mêmes.
+- **ciel_signe_3:astre_signe:neptune_sagittaire · Comment ça marche**
+  - avant : Ce qui est idéalisé, ici, c'est le sens.
+  - après : Ici, c'est le sens qui est idéalisé.
+- **ciel_signe_3:astre_signe:neptune_sagittaire · Comment ça marche**
+  - avant : Une doctrine, un maître, un pays, une spiritualité prennent une charge qui dépasse ce qu'ils peuvent tenir.
+  - après : Une doctrine, un maître, un pays ou une spiritualité prennent une importance qui dépasse ce qu'ils peuvent offrir.
+- **ciel_signe_3:astre_signe:neptune_sagittaire · Comment ça marche**
+  - avant : Ça produit une soif réelle et une ouverture véritable.
+  - après : Ça nourrit une vraie soif de comprendre et une grande ouverture sur le monde.
+- **ciel_signe_3:astre_signe:neptune_sagittaire · Comment ça marche**
+  - avant : L'idée que la vérité pourrait être ailleurs que là où on est né a fait plus de bien que de mal.
+  - après : L'idée que la vérité puisse se trouver ailleurs que là où on est né a fait beaucoup de bien.
+- **ciel_signe_3:astre_signe:neptune_sagittaire · Comment ça marche**
+  - avant : Le flou est dans l'objet.
+  - après : Le flou se trouve dans ce qu'on cherche.
+- **ciel_signe_3:astre_signe:neptune_sagittaire · Comment ça marche**
+  - avant : Ce qu'on cherche au loin est presque toujours un manque qu'on a apporté avec soi.
+  - après : Ce qu'on espère trouver au loin correspond souvent à un manque qu'on porte déjà en soi.
+- **ciel_signe_3:astre_signe:neptune_sagittaire · Comment ça marche**
+  - avant : Ce qui se dissout, c'est la différence entre chercher et fuir.
+  - après : La frontière s'efface entre chercher et fuir.
+- **ciel_signe_3:astre_signe:neptune_sagittaire · Comment ça marche**
+  - avant : Les deux voyagent dans le même avion, avec les mêmes bagages, et ne se distinguent qu'au retour.
+  - après : Les deux peuvent nous faire voyager de la même façon, et la différence apparaît parfois seulement au retour.
+- **ciel_signe_3:astre_signe:neptune_capricorne · Résumé**
+  - avant : On rêve d'une structure qui tienne, d'une place gagnée.
+  - après : On rêve d'une structure solide et d'une place qu'on a gagnée.
+- **ciel_signe_3:astre_signe:neptune_capricorne · Résumé**
+  - avant : Et le flou s'installe dans ce que la réussite est censée régler.
+  - après : Le flou s'installe dans ce que la réussite est censée apporter.
+- **ciel_signe_3:astre_signe:neptune_capricorne · Comment ça marche**
+  - avant : Ce qui est idéalisé, ici, c'est la solidité.
+  - après : Ici, c'est la solidité qui est idéalisée.
+- **ciel_signe_3:astre_signe:neptune_capricorne · Comment ça marche**
+  - avant : Le travail, le statut, la maîtrise prennent une valeur qui dépasse leur fonction.
+  - après : Le travail, le statut et la maîtrise prennent une valeur qui dépasse leur fonction.
+- **ciel_signe_3:astre_signe:neptune_capricorne · Comment ça marche**
+  - avant : Réussir cesse d'être un moyen et devient une promesse de sens.
+  - après : Réussir devient une promesse de sens.
+- **ciel_signe_3:astre_signe:neptune_capricorne · Comment ça marche**
+  - avant : Ça produit un sérieux authentique et une capacité à bâtir des choses durables au service d'une idée plus grande que soi.
+  - après : Ça donne un sérieux authentique et une capacité à bâtir des choses durables au service d'une idée plus grande que soi.
+- **ciel_signe_3:astre_signe:neptune_capricorne · Comment ça marche**
+  - avant : Le flou est dans la cible.
+  - après : Le flou se trouve dans l'objectif.
+- **ciel_signe_3:astre_signe:neptune_capricorne · Comment ça marche**
+  - avant : Quand la structure porte le rêve, aucun palier atteint ne délivre ce qu'il annonçait, et on grimpe encore.
+  - après : Quand la structure porte le rêve, aucun palier atteint ne procure ce qu'on espérait.
+- **ciel_signe_3:astre_signe:neptune_capricorne · Comment ça marche**
+  - avant : Elle se découvre au sommet.
+  - après : Alors on continue de grimper.
+- **ciel_signe_3:astre_signe:neptune_capricorne · Comment ça marche**
+  - avant : Ce qui se dissout, c'est la différence entre construire sa vie et se prouver quelque chose.
+  - après : La différence s'efface entre construire sa vie et chercher à se prouver quelque chose.
+- **ciel_signe_3:astre_signe:neptune_capricorne · Comment ça marche**
+  - avant : Elle se découvre au sommet.
+  - après : Elle apparaît parfois seulement au sommet.
+- **ciel_signe_3:astre_signe:neptune_verseau · Résumé**
+  - avant : On rêve d'un monde relié, sans frontière, sans chef.
+  - après : On rêve d'un monde relié, sans frontières ni chefs.
+- **ciel_signe_3:astre_signe:neptune_verseau · Résumé**
+  - avant : Et le flou s'installe dans la promesse du réseau.
+  - après : Le flou s'installe dans les promesses du réseau.
+- **ciel_signe_3:astre_signe:neptune_verseau · Comment ça marche**
+  - avant : Ce qui est idéalisé, ici, c'est le lien à distance.
+  - après : Ici, c'est le lien à distance qui est idéalisé.
+- **ciel_signe_3:astre_signe:neptune_verseau · Comment ça marche**
+  - avant : L'humanité entière devient une communauté possible, l'information devient une force de libération, le groupe sans hiérarchie devient une utopie tangible.
+  - après : L'humanité entière devient une communauté possible, l'information une force de libération et les groupes sans hiérarchie une utopie concrète.
+- **ciel_signe_3:astre_signe:neptune_verseau · Comment ça marche**
+  - avant : Ça produit une générosité d'un genre nouveau.
+  - après : Ça fait naître une nouvelle forme de générosité.
+- **ciel_signe_3:astre_signe:neptune_verseau · Comment ça marche**
+  - avant : Le flou est dans l'échelle.
+  - après : Le flou se trouve dans l'échelle.
+- **ciel_signe_3:astre_signe:neptune_verseau · Comment ça marche**
+  - avant : Quand tout le monde est un prochain, plus personne n'est un voisin.
+  - après : Quand tout le monde devient un proche, plus personne n'est un voisin.
+- **ciel_signe_3:astre_signe:neptune_verseau · Comment ça marche**
+  - avant : Ce qui se dissout, c'est la différence entre être relié et être ensemble.
+  - après : La différence s'efface entre être relié et être ensemble.
+- **ciel_signe_3:astre_signe:neptune_verseau · Comment ça marche**
+  - avant : Et l'idéal, très sincère, n'a pas prévu que le même réseau puisse servir à isoler aussi efficacement qu'à réunir.
+  - après : Cet idéal, pourtant sincère, oublie qu'un même réseau peut isoler autant qu'il rassemble.
+- **ciel_signe_3:astre_signe:neptune_poissons · Résumé**
+  - avant : L'imaginaire est chez lui, sans mur ni contour.
+  - après : L'imaginaire est chez lui, sans murs ni contours.
+- **ciel_signe_3:astre_signe:neptune_poissons · Résumé**
+  - avant : Il colore tout, et c'est justement ce qui le rend impossible à situer.
+  - après : Il colore tout, ce qui le rend justement difficile à situer.
+- **ciel_signe_3:astre_signe:neptune_poissons · Comment ça marche**
+  - avant : Il n'y a pas d'objet, ici.
+  - après : Ici, il n'y a pas d'objet précis, mais un climat général.
+- **ciel_signe_3:astre_signe:neptune_poissons · Comment ça marche**
+  - avant : La compassion, la musique, le sentiment d'être traversé par quelque chose de plus grand deviennent des évidences plutôt que des idées.
+  - après : La compassion, la musique et le sentiment d'être traversé par quelque chose de plus grand deviennent des évidences.
+- **ciel_signe_3:astre_signe:neptune_poissons · Comment ça marche**
+  - avant : Ça produit une sensibilité collective très fine.
+  - après : Ça donne une sensibilité collective très fine.
+- **ciel_signe_3:astre_signe:neptune_poissons · Comment ça marche**
+  - avant : Une capacité à percevoir la souffrance des autres à grande échelle, et à en être réellement affecté.
+  - après : On perçoit la souffrance des autres à grande échelle et on en est profondément touché.
+- **ciel_signe_3:astre_signe:neptune_poissons · Comment ça marche**
+  - avant : Il n'y a pas d'objet, ici.
+  - après : Le flou fait partie de cette influence.
+- **ciel_signe_3:astre_signe:neptune_poissons · Comment ça marche**
+  - avant : Entre soi et les autres, entre l'image et le fait, entre ce qui est ressenti et ce qui est vrai.
+  - après : Les contours s'effacent entre soi et les autres, entre l'image et les faits, entre ce qu'on ressent et ce qui est vrai.
+- **ciel_signe_3:astre_signe:neptune_poissons · Comment ça marche**
+  - avant : La beauté et la confusion sortent du même robinet.
+  - après : La beauté et la confusion peuvent alors se côtoyer.
+- **ciel_signe_3:astre_signe:pluton_belier · Résumé**
+  - avant : Ce qui transforme passe par la force nue.
+  - après : Les transformations passent par la force brute.
+- **ciel_signe_3:astre_signe:pluton_belier · Résumé**
+  - avant : La volonté, la conquête, le droit du premier arrivé.
+  - après : La volonté, la conquête et le droit du premier arrivé prennent toute la place.
+- **ciel_signe_3:astre_signe:pluton_belier · Résumé**
+  - avant : Cet élan-là est-il légitime ?
+  - après : Une question domine alors : cet élan est-il légitime ?
+- **ciel_signe_3:astre_signe:pluton_belier · Comment ça marche**
+  - avant : Ici, une seule voix décide, et tout s'organise autour.
+  - après : Ici, une seule voix décide et tout s'organise autour d'elle.
+- **ciel_signe_3:astre_signe:pluton_belier · Comment ça marche**
+  - avant : C'est l'affirmation brute, sans détour.
+  - après : C'est l'affirmation directe de sa volonté, sans détour.
+- **ciel_signe_3:astre_signe:pluton_belier · Comment ça marche**
+  - avant : Ça produit des pionniers et des tyrans, souvent avec le même moteur.
+  - après : Ça produit des pionniers et des tyrans, souvent animés par la même conviction : l'audace donne des droits.
+- **ciel_signe_3:astre_signe:pluton_belier · Comment ça marche**
+  - avant : En profondeur c'est une question de survie.
+  - après : En profondeur, la question touche à la survie.
+- **ciel_signe_3:astre_signe:pluton_belier · Comment ça marche**
+  - avant : Qui a le droit d'exister par sa seule force.
+  - après : Qui peut s'imposer par sa seule force ?
+- **ciel_signe_3:astre_signe:pluton_belier · Comment ça marche**
+  - avant : Le mouvement défriche des territoires et laisse en héritage une question restée sans réponse.
+  - après : Ce mouvement ouvre de nouveaux territoires et laisse derrière lui une question sans réponse : de quel droit ?
+- **ciel_signe_3:astre_signe:pluton_belier · Comment ça marche**
+  - avant : C'est une saison où le monde est refait par ceux qui n'attendent pas qu'on les autorise.
+  - après : C'est une période où le monde se transforme sous l'impulsion de ceux qui n'attendent aucune permission.
+- **ciel_signe_3:astre_signe:pluton_taureau · Résumé**
+  - avant : Ce qui transforme s'attaque à la propriété.
+  - après : Les transformations touchent à la propriété.
+- **ciel_signe_3:astre_signe:pluton_taureau · Résumé**
+  - avant : Ce qu'on possède, ce qui vaut, à qui appartient la terre.
+  - après : Ce qu'on possède, ce qui a de la valeur et à qui appartient la terre.
+- **ciel_signe_3:astre_signe:pluton_taureau · Résumé**
+  - avant : Les réponses se refont là-dessus, lentement et sans retour possible.
+  - après : Les réponses changent lentement, mais pour longtemps.
+- **ciel_signe_3:astre_signe:pluton_taureau · Comment ça marche**
+  - avant : Ce qui bouge ici, c'est le socle matériel.
+  - après : Ici, c'est le socle matériel qui se transforme.
+- **ciel_signe_3:astre_signe:pluton_taureau · Comment ça marche**
+  - avant : Le sujet tient dans la valeur.
+  - après : Tout tourne autour de la valeur.
+- **ciel_signe_3:astre_signe:pluton_taureau · Comment ça marche**
+  - avant : Ce qui change de valeur emporte le reste.
+  - après : Quand elle change, le reste suit.
+- **ciel_signe_3:astre_signe:pluton_taureau · Comment ça marche**
+  - avant : Ça produit une redistribution profonde.
+  - après : Ça entraîne une redistribution profonde.
+- **ciel_signe_3:astre_signe:pluton_taureau · Comment ça marche**
+  - avant : Qui possède quoi, ce qu'on peut extraire d'un sol, ce qu'un objet coûte réellement.
+  - après : Qui possède quoi, ce qu'on peut extraire de la terre et ce qu'un objet coûte réellement.
+- **ciel_signe_3:astre_signe:pluton_taureau · Comment ça marche**
+  - avant : Le mouvement est lent, presque géologique, et il se voit surtout après.
+  - après : Le mouvement est lent, presque géologique, et ses effets se voient surtout après coup.
+- **ciel_signe_3:astre_signe:pluton_taureau · Comment ça marche**
+  - avant : En profondeur, on parle d'un rapport de force sur la matière.
+  - après : En profondeur, il s'agit d'un rapport de force autour des ressources matérielles.
+- **ciel_signe_3:astre_signe:pluton_taureau · Comment ça marche**
+  - avant : La richesse concentrée finit toujours par créer sa propre crise.
+  - après : La richesse concentrée finit par provoquer sa propre crise.
+- **ciel_signe_3:astre_signe:pluton_taureau · Comment ça marche**
+  - avant : Ce qui a fini de servir se défait, et une autre définition de la valeur s'installe à la place.
+  - après : Les anciennes structures se défont quand elles ont fait leur temps, et une autre définition de la valeur prend leur place.
+- **ciel_signe_3:astre_signe:pluton_gemeaux · Résumé**
+  - avant : Ce qui transforme touche la parole.
+  - après : Les transformations touchent à la parole.
+- **ciel_signe_3:astre_signe:pluton_gemeaux · Résumé**
+  - avant : Qui a le droit de dire, ce qu'un mot peut faire, à qui appartient l'information.
+  - après : Qui a le droit de parler, ce qu'un mot peut provoquer et à qui appartient l'information.
+- **ciel_signe_3:astre_signe:pluton_gemeaux · Résumé**
+  - avant : Tout ça devient une affaire de pouvoir.
+  - après : Tout devient une question de pouvoir.
+- **ciel_signe_3:astre_signe:pluton_gemeaux · Comment ça marche**
+  - avant : Tout passe ici par les circuits d'échange.
+  - après : Ici, tout passe par les réseaux d'échange.
+- **ciel_signe_3:astre_signe:pluton_gemeaux · Comment ça marche**
+  - avant : Le jeu tient dans le contrôle de la circulation des idées.
+  - après : Le pouvoir repose sur le contrôle de la circulation des idées.
+- **ciel_signe_3:astre_signe:pluton_gemeaux · Comment ça marche**
+  - avant : Qui imprime, qui enseigne, qui décide de ce qui est su.
+  - après : Qui imprime, qui enseigne et qui décide de ce qu'on sait.
+- **ciel_signe_3:astre_signe:pluton_gemeaux · Comment ça marche**
+  - avant : Ça produit une puissance nouvelle.
+  - après : Ça donne une nouvelle forme de puissance.
+- **ciel_signe_3:astre_signe:pluton_gemeaux · Comment ça marche**
+  - avant : On peut déplacer des foules par des mots, à grande distance, sans jamais les rencontrer.
+  - après : Des mots peuvent influencer des foules à distance, sans même rencontrer les personnes concernées.
+- **ciel_signe_3:astre_signe:pluton_gemeaux · Comment ça marche**
+  - avant : Le mouvement défait le monopole du savoir et le remplace par un autre, moins visible.
+  - après : Le mouvement brise le monopole du savoir, mais en fait apparaître un autre, plus discret.
+- **ciel_signe_3:astre_signe:pluton_gemeaux · Comment ça marche**
+  - avant : L'information sert d'arme.
+  - après : En profondeur, une réalité s'impose : l'information peut servir d'arme.
+- **ciel_signe_3:astre_signe:pluton_gemeaux · Comment ça marche**
+  - avant : Sa fabrication tient quelque chose de plus solide qu'une armée.
+  - après : Celui qui la fabrique détient un pouvoir parfois plus solide qu'une armée.
+- **ciel_signe_3:astre_signe:pluton_cancer · Résumé**
+  - avant : Ce qui transforme frappe le foyer.
+  - après : Les transformations frappent le foyer.
+- **ciel_signe_3:astre_signe:pluton_cancer · Résumé**
+  - avant : La famille, la nation, le sentiment d'appartenir.
+  - après : La famille, la nation et le sentiment d'appartenance.
+- **ciel_signe_3:astre_signe:pluton_cancer · Résumé**
+  - avant : Ce qui semblait le plus sûr devient justement le terrain du bouleversement.
+  - après : Ce qui semblait le plus sûr devient le terrain même des bouleversements.
+- **ciel_signe_3:astre_signe:pluton_cancer · Comment ça marche**
+  - avant : Ici, c'est ce qui protège qui est visé.
+  - après : Ici, ce sont les liens qui protègent qui sont touchés.
+- **ciel_signe_3:astre_signe:pluton_cancer · Comment ça marche**
+  - avant : Le lien du sang, la maison, la terre natale cessent d'être des refuges et deviennent des enjeux.
+  - après : La famille, la maison et la terre natale cessent d'être de simples refuges et deviennent des enjeux majeurs.
+- **ciel_signe_3:astre_signe:pluton_cancer · Comment ça marche**
+  - avant : On tue pour eux, on les perd, on les reconstruit ailleurs.
+  - après : On se bat pour eux, on les perd, puis on les reconstruit ailleurs.
+- **ciel_signe_3:astre_signe:pluton_cancer · Comment ça marche**
+  - avant : Ça produit un attachement d'une intensité rare, et une capacité de survie collective qui se transmet sans mots.
+  - après : Ça développe un attachement d'une intensité rare et une capacité de survie collective qui se transmet sans mots.
+- **ciel_signe_3:astre_signe:pluton_cancer · Comment ça marche**
+  - avant : En profondeur, on parle d'une attache arrachée.
+  - après : En profondeur, il s'agit d'un lien arraché.
+- **ciel_signe_3:astre_signe:pluton_cancer · Comment ça marche**
+  - avant : Quand le foyer perd son toit, quelque chose de très ancien se réorganise.
+  - après : Quand le foyer perd son toit, quelque chose de très ancien doit se réorganiser.
+- **ciel_signe_3:astre_signe:pluton_cancer · Comment ça marche**
+  - avant : Ce qui sort de là va au-delà de la nostalgie.
+  - après : Ce qui en ressort dépasse la nostalgie.
+- **ciel_signe_3:astre_signe:pluton_cancer · Comment ça marche**
+  - avant : C'est une force qui se souvient, et qui ne se raconte jamais complètement.
+  - après : C'est une force qui garde la mémoire et dont l'histoire ne se raconte jamais complètement.

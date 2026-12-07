@@ -1,0 +1,253 @@
+# Rapport — ciel_signe_3-astre_signe-uranus_lion-uranus_vierge-uranus_balance-uranus_scorpion-uranus_sagittaire-uranus_capricorne-uranus_verseau-uranus_poissons.reformule.md
+Appliqués : 16 · inchangés : 0 · refusés : 0
+
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_3:astre_signe:uranus_lion · Résumé**
+  - avant : Ce qui secoue vise le pouvoir personnel et le droit de se montrer.
+  - après : Les bouleversements touchent le pouvoir personnel et le droit de se montrer.
+- **ciel_signe_3:astre_signe:uranus_lion · Résumé**
+  - avant : Qui a le droit de prendre la parole, de créer, d'être vu.
+  - après : Qui peut prendre la parole, créer et être vu ?
+- **ciel_signe_3:astre_signe:uranus_lion · Comment ça marche**
+  - avant : Le neuf s'exprime ici comme une revendication d'existence individuelle.
+  - après : Le changement prend ici la forme d'une affirmation individuelle.
+- **ciel_signe_3:astre_signe:uranus_lion · Comment ça marche**
+  - avant : Le droit à ne ressembler à personne, et à le montrer, voilà l'enjeu.
+  - après : L'enjeu est le droit d'être différent et de le montrer.
+- **ciel_signe_3:astre_signe:uranus_lion · Comment ça marche**
+  - avant : Ça produit une créativité sans autorisation préalable, un rapport électrique au regard des autres, une allergie franche aux figures d'autorité imposées.
+  - après : Ça donne une créativité qui n'attend aucune permission, un rapport électrique au regard des autres et une forte résistance aux figures d'autorité imposées.
+- **ciel_signe_3:astre_signe:uranus_lion · Comment ça marche**
+  - avant : La tension est nette.
+  - après : La tension est claire.
+- **ciel_signe_3:astre_signe:uranus_lion · Comment ça marche**
+  - avant : Un besoin d'être reconnu, et un refus des règles par lesquelles la reconnaissance s'obtient d'habitude.
+  - après : Tu veux être reconnu, mais tu refuses les règles habituelles pour obtenir cette reconnaissance.
+- **ciel_signe_3:astre_signe:uranus_lion · Comment ça marche**
+  - avant : Ce qui en sort tient rarement dans les formes existantes.
+  - après : Ce qui en ressort trouve rarement sa place dans les formes existantes.
+- **ciel_signe_3:astre_signe:uranus_lion · Comment ça marche**
+  - avant : Ce qui en sort tient rarement dans les formes existantes.
+  - après : Alors de nouvelles formes apparaissent.
+- **ciel_signe_3:astre_signe:uranus_vierge · Résumé**
+  - avant : Ce qui secoue s'attaque au quotidien.
+  - après : Les bouleversements touchent le quotidien.
+- **ciel_signe_3:astre_signe:uranus_vierge · Résumé**
+  - avant : Une refonte méthodique de la façon dont les journées sont faites.
+  - après : Ici, tout change par une refonte méthodique de la façon dont les journées sont organisées.
+- **ciel_signe_3:astre_signe:uranus_vierge · Comment ça marche**
+  - avant : Le neuf prend ici une forme technique, démontant, analysant, remontant autrement.
+  - après : Le changement prend une forme technique.
+- **ciel_signe_3:astre_signe:uranus_vierge · Comment ça marche**
+  - avant : Le neuf prend ici une forme technique, démontant, analysant, remontant autrement.
+  - après : On démonte, on analyse, puis on remonte autrement.
+- **ciel_signe_3:astre_signe:uranus_vierge · Comment ça marche**
+  - avant : Ta capacité à voir ce qui cloche dans un système s'accompagne d'un correctif précis.
+  - après : Tu repères facilement ce qui cloche dans un système et tu proposes des corrections précises.
+- **ciel_signe_3:astre_signe:uranus_vierge · Comment ça marche**
+  - avant : Une envie de perfectionner le monde face à un monde qui n'avait rien demandé.
+  - après : Ton approche peut toutefois irriter les personnes attachées à leurs méthodes.
+- **ciel_signe_3:astre_signe:uranus_vierge · Comment ça marche**
+  - avant : Le corps est un terrain central.
+  - après : Le corps occupe aussi une place centrale.
+- **ciel_signe_3:astre_signe:uranus_vierge · Comment ça marche**
+  - avant : Ce qu'on mange, comment on soigne, ce qu'on appelle être en bonne santé.
+  - après : Ce qu'on mange, la façon de se soigner et ce qu'on considère comme une bonne santé.
+- **ciel_signe_3:astre_signe:uranus_vierge · Comment ça marche**
+  - avant : Une nervosité de fond accompagne le tout, avec son exigence infatigable.
+  - après : Une nervosité de fond accompagne cette recherche constante d'amélioration.
+- **ciel_signe_3:astre_signe:uranus_vierge · Comment ça marche**
+  - avant : Une envie de perfectionner le monde face à un monde qui n'avait rien demandé.
+  - après : La difficulté vient de l'envie de perfectionner le monde, même quand personne ne l'a demandé.
+- **ciel_signe_3:astre_signe:uranus_balance · Résumé**
+  - avant : Ce qui secoue traverse les couples et les contrats.
+  - après : Les bouleversements touchent les couples et les contrats.
+- **ciel_signe_3:astre_signe:uranus_balance · Résumé**
+  - avant : Ce qu'on s'engage à faire, avec qui, jusqu'à quand.
+  - après : Les engagements, les personnes avec qui on les prend et leur durée.
+- **ciel_signe_3:astre_signe:uranus_balance · Résumé**
+  - avant : Les règles se réécrivent en écriture ouverte.
+  - après : Les règles sont réécrites au fil des discussions.
+- **ciel_signe_3:astre_signe:uranus_balance · Comment ça marche**
+  - avant : Le neuf s'installe dans le lien à deux.
+  - après : Le changement s'installe dans les relations à deux.
+- **ciel_signe_3:astre_signe:uranus_balance · Comment ça marche**
+  - avant : L'engagement exige un sens vérifiable, sans quoi il saute.
+  - après : Il impose une exigence : chaque engagement doit avoir un sens clair, sinon il ne tient plus.
+- **ciel_signe_3:astre_signe:uranus_balance · Comment ça marche**
+  - avant : Ça donne des relations où la liberté de chacun est posée sur la table dès le début, et une intolérance nette aux rôles distribués d'avance.
+  - après : Ça donne des relations où la liberté de chacun se discute dès le départ et une forte résistance aux rôles attribués d'avance.
+- **ciel_signe_3:astre_signe:uranus_balance · Comment ça marche**
+  - avant : Ce qui est équitable cesse d'être une évidence héritée et devient une question qu'on pose à voix haute.
+  - après : L'équité cesse d'être une évidence héritée et devient une question qu'on pose ouvertement.
+- **ciel_signe_3:astre_signe:uranus_balance · Comment ça marche**
+  - avant : Un vrai besoin d'harmonie, et un refus des compromis qui le produisaient jusque-là.
+  - après : Tu as besoin d'harmonie, mais tu refuses les compromis qui permettaient jusque-là de la préserver.
+- **ciel_signe_3:astre_signe:uranus_scorpion · Résumé**
+  - avant : Ce qui secoue descend dans les zones que tout le monde épargne.
+  - après : Les bouleversements touchent les sujets que tout le monde préfère éviter.
+- **ciel_signe_3:astre_signe:uranus_scorpion · Résumé**
+  - avant : Le sexe, l'argent des autres, la mort, ce qui se cache.
+  - après : Le sexe, l'argent des autres, la mort et les secrets.
+- **ciel_signe_3:astre_signe:uranus_scorpion · Résumé**
+  - avant : Les secrets cessent d'être une option.
+  - après : Ce qui était caché finit par être révélé.
+- **ciel_signe_3:astre_signe:uranus_scorpion · Comment ça marche**
+  - avant : Le neuf s'exerce ici sur le tabou.
+  - après : Le changement s'attaque ici aux tabous.
+- **ciel_signe_3:astre_signe:uranus_scorpion · Comment ça marche**
+  - avant : Les règles visibles passent en revue rapide.
+  - après : Les règles visibles sont rapidement remises en question.
+- **ciel_signe_3:astre_signe:uranus_scorpion · Comment ça marche**
+  - avant : Il va chercher ce qui se passe en dessous et le met sur la table, souvent brutalement.
+  - après : Tu cherches ce qui se passe en dessous et tu le mets au jour, parfois avec brutalité.
+- **ciel_signe_3:astre_signe:uranus_scorpion · Comment ça marche**
+  - avant : Ça donne une lucidité sans complaisance sur les rapports de pouvoir, une méfiance envers les façades, et un rapport au changement qui passe par la crise plutôt que par la réforme.
+  - après : Ça donne une grande lucidité sur les rapports de pouvoir, une méfiance envers les apparences et une façon de changer qui passe par la crise plutôt que par la réforme.
+- **ciel_signe_3:astre_signe:uranus_scorpion · Comment ça marche**
+  - avant : Les règles visibles passent en revue rapide.
+  - après : Les anciennes structures prennent fin pour laisser place à de nouvelles.
+- **ciel_signe_3:astre_signe:uranus_scorpion · Comment ça marche**
+  - avant : La tension est nette.
+  - après : La tension est claire.
+- **ciel_signe_3:astre_signe:uranus_scorpion · Comment ça marche**
+  - avant : Une envie de tout démasquer, et une pratique du secret pour soi.
+  - après : Tu veux tout dévoiler, tout en gardant tes propres secrets.
+- **ciel_signe_3:astre_signe:uranus_scorpion · Comment ça marche**
+  - avant : Ce qui se transforme là ne se transforme jamais à moitié.
+  - après : Les transformations qui en résultent vont rarement à moitié.
+- **ciel_signe_3:astre_signe:uranus_sagittaire · Résumé**
+  - avant : Ce qui secoue vise les croyances.
+  - après : Les bouleversements touchent les croyances.
+- **ciel_signe_3:astre_signe:uranus_sagittaire · Résumé**
+  - avant : Ce qu'on tenait pour vrai, les frontières, les grands récits, tout est réexaminé.
+  - après : Ce qu'on tenait pour vrai, les frontières et les grands récits passent au crible.
+- **ciel_signe_3:astre_signe:uranus_sagittaire · Résumé**
+  - avant : Et les réponses reçues ne suffisent plus.
+  - après : Les réponses reçues ne suffisent plus.
+- **ciel_signe_3:astre_signe:uranus_sagittaire · Comment ça marche**
+  - avant : Le neuf porte ici sur le sens.
+  - après : Le changement porte ici sur la quête de sens.
+- **ciel_signe_3:astre_signe:uranus_sagittaire · Comment ça marche**
+  - avant : Il s'attaque aux systèmes d'explication du monde, religions, idéologies, nations, doctrines.
+  - après : Il remet en question les façons d'expliquer le monde : les religions, les idéologies, les nations et les doctrines.
+- **ciel_signe_3:astre_signe:uranus_sagittaire · Comment ça marche**
+  - avant : Par une exigence de vérifier soi-même.
+  - après : Cette démarche repose sur le besoin de vérifier par soi-même.
+- **ciel_signe_3:astre_signe:uranus_sagittaire · Comment ça marche**
+  - avant : Ça donne une soif de terrain.
+  - après : Ça donne une envie de découvrir le monde sur le terrain.
+- **ciel_signe_3:astre_signe:uranus_sagittaire · Comment ça marche**
+  - avant : Partir, voir, comparer, plutôt que croire ce qui a été transmis.
+  - après : Partir, observer et comparer plutôt que croire ce qui a été transmis.
+- **ciel_signe_3:astre_signe:uranus_sagittaire · Comment ça marche**
+  - avant : Le rapport au savoir devient horizontal, on cherche des sources et pas des autorités.
+  - après : Le savoir se partage davantage entre personnes, et les autorités perdent leur place privilégiée.
+- **ciel_signe_3:astre_signe:uranus_sagittaire · Comment ça marche**
+  - avant : Et une impatience s'installe envers ceux qui n'ont pas questionné.
+  - après : Une impatience s'installe envers ceux qui ne remettent rien en question.
+- **ciel_signe_3:astre_signe:uranus_sagittaire · Comment ça marche**
+  - avant : Un besoin réel de croire à quelque chose, et une machine intérieure qui démonte tout ce qui se présente.
+  - après : La tension vient d'un besoin profond de croire en quelque chose, alors que ton esprit remet sans cesse les idées en doute.
+- **ciel_signe_3:astre_signe:uranus_capricorne · Résumé**
+  - avant : Ce qui secoue vise les institutions elles-mêmes.
+  - après : Les bouleversements touchent les institutions elles-mêmes.
+- **ciel_signe_3:astre_signe:uranus_capricorne · Résumé**
+  - avant : Les structures, les hiérarchies, les États.
+  - après : Les structures, les hiérarchies et les États.
+- **ciel_signe_3:astre_signe:uranus_capricorne · Résumé**
+  - avant : Ce qui paraissait éternel se met à ressembler à une construction datée.
+  - après : Ce qui semblait éternel révèle son caractère historique.
+- **ciel_signe_3:astre_signe:uranus_capricorne · Comment ça marche**
+  - avant : Aux structures qui les tiennent.
+  - après : Le changement s'attaque ici aux structures qui soutiennent les idées et les habitudes.
+- **ciel_signe_3:astre_signe:uranus_capricorne · Comment ça marche**
+  - avant : Ça donne une lecture froide du pouvoir.
+  - après : Tu observes le pouvoir avec recul.
+- **ciel_signe_3:astre_signe:uranus_capricorne · Comment ça marche**
+  - avant : Un respect réel pour ce qui dure, et une conviction que ce qui dure est en train de mentir.
+  - après : Tu cherches comment il est organisé, ce qui le maintient en place et ce qui pourrait le faire tomber.
+- **ciel_signe_3:astre_signe:uranus_capricorne · Comment ça marche**
+  - avant : Et un pragmatisme particulier.
+  - après : Ta révolte prend une forme pragmatique.
+- **ciel_signe_3:astre_signe:uranus_capricorne · Comment ça marche**
+  - avant : La révolte ne s'exprime pas en slogans, elle s'exprime en construisant une structure concurrente.
+  - après : Plutôt que de lancer des slogans, tu construis une structure capable de remplacer celle qui existe.
+- **ciel_signe_3:astre_signe:uranus_capricorne · Comment ça marche**
+  - avant : La tension est lisible.
+  - après : La tension est claire.
+- **ciel_signe_3:astre_signe:uranus_capricorne · Comment ça marche**
+  - avant : Un respect réel pour ce qui dure, et une conviction que ce qui dure est en train de mentir.
+  - après : Tu respectes ce qui dure, tout en étant convaincu que certaines structures ont perdu leur raison d'être.
+- **ciel_signe_3:astre_signe:uranus_capricorne · Comment ça marche**
+  - avant : Ça remplace, méthodiquement, et souvent depuis l'intérieur.
+  - après : Ce qui en ressort remplace les anciennes façons de faire, souvent de manière méthodique et depuis l'intérieur.
+- **ciel_signe_3:astre_signe:uranus_verseau · Résumé**
+  - avant : Ce qui secoue devient la norme.
+  - après : Les bouleversements deviennent la norme.
+- **ciel_signe_3:astre_signe:uranus_verseau · Résumé**
+  - avant : Et c'est justement ce qui le rend difficile à voir.
+  - après : Le changement fait partie du quotidien et c'est justement ce qui le rend difficile à remarquer.
+- **ciel_signe_3:astre_signe:uranus_verseau · Comment ça marche**
+  - avant : Le neuf tourne ici à plein régime et sans accroc.
+  - après : Ici, le changement avance librement et à plein régime.
+- **ciel_signe_3:astre_signe:uranus_verseau · Comment ça marche**
+  - avant : Et un angle mort.
+  - après : Tout peut être réinventé.
+- **ciel_signe_3:astre_signe:uranus_verseau · Comment ça marche**
+  - avant : Tout peut être réinventé, les réseaux valent mieux que les hiérarchies, l'accès à l'information change les rapports de force.
+  - après : Les réseaux prennent de l'importance face aux hiérarchies, et l'accès à l'information transforme les rapports de force.
+- **ciel_signe_3:astre_signe:uranus_verseau · Comment ça marche**
+  - avant : Tout ça devient une évidence de fond plutôt qu'une revendication.
+  - après : Ces changements deviennent une évidence plutôt qu'une revendication.
+- **ciel_signe_3:astre_signe:uranus_verseau · Comment ça marche**
+  - avant : Ça donne une aisance réelle avec le collectif, l'entraide entre pairs, les groupes sans chef.
+  - après : Ça donne une aisance avec le collectif, l'entraide entre pairs et les groupes sans chef.
+- **ciel_signe_3:astre_signe:uranus_verseau · Comment ça marche**
+  - avant : Et un angle mort.
+  - après : Mais un angle mort apparaît.
+- **ciel_signe_3:astre_signe:uranus_verseau · Comment ça marche**
+  - avant : Quand la nouveauté est le décor, elle cesse d'être interrogée.
+  - après : Quand la nouveauté fait partie du décor, on cesse de la remettre en question.
+- **ciel_signe_3:astre_signe:uranus_verseau · Comment ça marche**
+  - avant : Elle joue contre le corps, l'attachement, contre ce qui est lent et charnel et qui ne se met pas à jour.
+  - après : La tension se déplace vers le corps, l'attachement et tout ce qui avance lentement, suit son propre rythme et résiste aux mises à jour.
+- **ciel_signe_3:astre_signe:uranus_poissons · Résumé**
+  - avant : Ce qui secoue est difficile à saisir.
+  - après : Les bouleversements sont difficiles à saisir.
+- **ciel_signe_3:astre_signe:uranus_poissons · Résumé**
+  - avant : La rupture ne fait pas de bruit ici, elle dissout.
+  - après : Ici, le changement ne fait pas de bruit : il dissout.
+- **ciel_signe_3:astre_signe:uranus_poissons · Résumé**
+  - avant : Ce qui tenait s'efface, et personne n'arrive à dater le moment.
+  - après : Ce qui tenait s'efface, sans qu'on puisse vraiment dater le moment.
+- **ciel_signe_3:astre_signe:uranus_poissons · Comment ça marche**
+  - avant : Le neuf s'exerce sans point d'appui.
+  - après : Le changement s'exerce ici sans point d'appui.
+- **ciel_signe_3:astre_signe:uranus_poissons · Comment ça marche**
+  - avant : Il ne s'attaque pas à un adversaire précis.
+  - après : Il ne vise aucun adversaire précis.
+- **ciel_signe_3:astre_signe:uranus_poissons · Comment ça marche**
+  - avant : Il rend poreux ce qui était fermé, il mélange ce qui était séparé, il brouille les catégories que tout le monde tenait pour naturelles.
+  - après : Il rend poreux ce qui était fermé, mélange ce qui était séparé et brouille les catégories que tout le monde croyait naturelles.
+- **ciel_signe_3:astre_signe:uranus_poissons · Comment ça marche**
+  - avant : Ça donne une sensibilité aux courants collectifs avant qu'ils soient nommés.
+  - après : Ça donne une sensibilité aux courants collectifs avant même qu'ils soient nommés.
+- **ciel_signe_3:astre_signe:uranus_poissons · Comment ça marche**
+  - avant : On sait qu'une chose change bien avant de pouvoir la décrire.
+  - après : Tu perçois qu'une chose change bien avant de pouvoir la décrire.
+- **ciel_signe_3:astre_signe:uranus_poissons · Comment ça marche**
+  - avant : Et un rapport indifférent aux frontières, qu'elles soient géographiques, identitaires ou mentales.
+  - après : Les frontières géographiques, identitaires ou mentales perdent aussi leur importance.
+- **ciel_signe_3:astre_signe:uranus_poissons · Comment ça marche**
+  - avant : La tension tient en deux morceaux.
+  - après : La tension tient en deux éléments.
+- **ciel_signe_3:astre_signe:uranus_poissons · Comment ça marche**
+  - avant : Une intuition très fine, et aucune structure pour en faire quelque chose.
+  - après : Ton intuition est très fine, mais tu manques parfois de structure pour lui donner une forme concrète.
+- **ciel_signe_3:astre_signe:uranus_poissons · Comment ça marche**
+  - avant : Elle ne trouve pas toujours de fil.
+  - après : L'énergie circule, sans toujours trouver où s'ancrer.

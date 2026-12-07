@@ -1,0 +1,265 @@
+# Rapport — ciel_signe_3-astre_signe-jupiter_belier-jupiter_taureau-jupiter_gemeaux-jupiter_cancer.reformule.md
+Appliqués : 16 · inchangés : 0 · refusés : 0
+
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_3:astre_signe:jupiter_belier · Résumé**
+  - avant : L'horizon s'ouvre du côté du démarrage.
+  - après : L'horizon s'ouvre quand tu passes à l'action.
+- **ciel_signe_3:astre_signe:jupiter_belier · Résumé**
+  - avant : Ça dit oui avant d'avoir lu le dossier.
+  - après : Tu dis oui avant d'avoir tout étudié.
+- **ciel_signe_3:astre_signe:jupiter_belier · Résumé**
+  - avant : C'est souvent la bonne réponse.
+  - après : Souvent, c'est la bonne réponse.
+- **ciel_signe_3:astre_signe:jupiter_belier · Au quotidien**
+  - avant : Dans les réunions, c'est toi qui parles le premier, et ça débloque la salle.
+  - après : Dans les réunions, c'est toi qui prends la parole en premier, et ça débloque la salle.
+- **ciel_signe_3:astre_signe:jupiter_belier · Au quotidien**
+  - avant : Ton idée apporte autre chose : le départ.
+  - après : Ton idée apporte quelque chose de nouveau : le départ.
+- **ciel_signe_3:astre_signe:jupiter_belier · Au quotidien**
+  - avant : Quelqu'un devait ouvrir.
+  - après : Quelqu'un devait ouvrir la voie.
+- **ciel_signe_3:astre_signe:jupiter_belier · Au quotidien**
+  - avant : Tu achètes le matériel avant de savoir si tu tiendras le loisir.
+  - après : Tu achètes le matériel avant de savoir si tu vas garder ce loisir.
+- **ciel_signe_3:astre_signe:jupiter_belier · Au quotidien**
+  - avant : Et pourtant, deux ou trois de ces départs-là ont vraiment tenu, et ils ont changé ta vie beaucoup plus qu'un plan sur cinq ans ne l'aurait fait.
+  - après : Pourtant, deux ou trois de ces départs ont vraiment tenu.
+- **ciel_signe_3:astre_signe:jupiter_belier · Au quotidien**
+  - avant : Et pourtant, deux ou trois de ces départs-là ont vraiment tenu, et ils ont changé ta vie beaucoup plus qu'un plan sur cinq ans ne l'aurait fait.
+  - après : Ils ont changé ta vie bien plus qu'un plan sur cinq ans aurait pu le faire.
+- **ciel_signe_3:astre_signe:jupiter_belier · Comment ça marche**
+  - avant : Il y a des gens à qui la confiance vient en réfléchissant.
+  - après : Certaines personnes trouvent leur confiance en réfléchissant.
+- **ciel_signe_3:astre_signe:jupiter_belier · Comment ça marche**
+  - avant : Ici, elle vient en bougeant.
+  - après : Toi, tu la trouves en bougeant.
+- **ciel_signe_3:astre_signe:jupiter_belier · Comment ça marche**
+  - avant : Le premier pas allume la décision.
+  - après : Le premier pas déclenche la décision.
+- **ciel_signe_3:astre_signe:jupiter_belier · Comment ça marche**
+  - avant : Tu t'engages, et l'envie arrive ensuite pour justifier l'engagement.
+  - après : Tu t'engages, puis l'envie arrive pour soutenir ton engagement.
+- **ciel_signe_3:astre_signe:jupiter_belier · Comment ça marche**
+  - avant : Dehors, ça paraît léger.
+  - après : De l'extérieur, ça paraît léger.
+- **ciel_signe_3:astre_signe:jupiter_belier · Comment ça marche**
+  - avant : En vrai, c'est une manière de penser à part entière.
+  - après : Pourtant, c'est une façon de penser à part entière.
+- **ciel_signe_3:astre_signe:jupiter_belier · Comment ça marche**
+  - avant : Ceux qui regardent voient la chance te suivre.
+  - après : Les autres ont l'impression que la chance te suit.
+- **ciel_signe_3:astre_signe:jupiter_belier · Comment ça marche**
+  - avant : Ici, elle vient en bougeant.
+  - après : En réalité, elle tient à ton rythme.
+- **ciel_signe_3:astre_signe:jupiter_belier · Comment ça marche**
+  - avant : Ton arrivée a coïncidé avec le pesage des autres, et une place restait libre.
+  - après : Tu arrives au moment où les autres hésitent encore, et une place reste libre.
+- **ciel_signe_3:astre_signe:jupiter_belier · Le revers**
+  - avant : On t'a appris que l'élan valait mieux que l'hésitation.
+  - après : Tu as appris à privilégier l'élan plutôt que l'hésitation.
+- **ciel_signe_3:astre_signe:jupiter_belier · Le revers**
+  - avant : C'est vrai, et la suite reste entière à écrire.
+  - après : C'est une force, mais la suite reste à écrire.
+- **ciel_signe_3:astre_signe:jupiter_belier · Le revers**
+  - avant : Alors les chantiers ouverts s'empilent, et l'enthousiasme du prochain sert d'anesthésie à l'abandon du précédent.
+  - après : Les chantiers ouverts s'empilent alors, et l'enthousiasme du prochain projet t'aide à oublier le précédent.
+- **ciel_signe_3:astre_signe:jupiter_belier · Le revers**
+  - avant : Le point délicat se situe après le départ.
+  - après : Le point délicat vient après le départ.
+- **ciel_signe_3:astre_signe:jupiter_belier · Le revers**
+  - avant : Finir demande une autre énergie, plus grise, moins nourrissante, à aller chercher soi-même.
+  - après : Finir demande une autre énergie, plus grise et moins nourrissante, qu'il faut trouver en toi.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Résumé**
+  - avant : Ce qui se touche, se goûte, se garde.
+  - après : Ce qui se touche, se goûte et se garde.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Résumé**
+  - avant : La confiance a besoin d'un objet, d'un compte, d'une matière.
+  - après : La confiance a besoin d'un objet, d'un compte ou d'une matière.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Résumé**
+  - avant : Rien d'abstrait ne rassure ici.
+  - après : L'abstrait rassure peu.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Au quotidien**
+  - avant : Un ami passe, la table se remplit sans que ça ait été prévu, et tu en tires une satisfaction pleine, physique, sans arrière-pensée.
+  - après : Un ami passe, la table se remplit sans que rien ait été prévu, et tu en tires une satisfaction profonde, très concrète.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Au quotidien**
+  - avant : Au travail, les choses immobiles arrivent chez toi.
+  - après : Au travail, les choses stables viennent à toi.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Au quotidien**
+  - avant : Tu as gardé le même fournisseur depuis dix ans parce qu'il est bien, et il l'est.
+  - après : Tu gardes le même fournisseur depuis dix ans parce qu'il est fiable.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Au quotidien**
+  - avant : Tu achètes cher pour acheter une fois.
+  - après : Tu achètes cher pour acheter une seule fois.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Au quotidien**
+  - avant : Ton confort relève du savoir-faire.
+  - après : Ton confort repose sur le savoir-faire.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Au quotidien**
+  - avant : Tu sais faire durer une chaise, une amitié, un manteau, et très peu de gens savent encore.
+  - après : Tu sais faire durer une chaise, une amitié, un manteau, et très peu de gens savent encore le faire.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Comment ça marche**
+  - avant : L'ampleur, ici, se mesure.
+  - après : Ici, l'ampleur se mesure.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Comment ça marche**
+  - avant : Une bonne nouvelle se voit sur un relevé, dans une assiette, sur une étagère.
+  - après : Une bonne nouvelle se voit sur un relevé, dans une assiette ou sur une étagère.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Comment ça marche**
+  - avant : Ça donne un rapport très calme aux occasions.
+  - après : Ça te donne un rapport très calme aux occasions.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Comment ça marche**
+  - avant : Et cette exigence fait le tri toute seule.
+  - après : Cette exigence fait le tri toute seule.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Comment ça marche**
+  - avant : Les promesses en l'air glissent, tu veux des faits.
+  - après : Les promesses en l'air glissent sur toi, tu veux des faits.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Comment ça marche**
+  - avant : D'où une chance qui a l'air lente et qui, en vrai, est solide.
+  - après : Ta chance semble lente, mais elle est solide.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Comment ça marche**
+  - avant : Ce qui t'arrive t'arrive rarement et ne repart presque jamais.
+  - après : Ce qui t'arrive arrive rarement et repart presque jamais.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Le revers**
+  - avant : Le trop-plein reste invisible et s'empile.
+  - après : Le trop-plein passe inaperçu et s'accumule.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Le revers**
+  - avant : La sécurité s'est associée à la possession, et le calcul tient.
+  - après : Tu associes la sécurité à la possession, et cette logique se tient.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Le revers**
+  - avant : Sauf qu'un moment vient où les choses te gardent.
+  - après : Mais vient un moment où les choses finissent par te retenir.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Le revers**
+  - avant : Le placard déborde, la maison réclame, et le confort devient une charge à entretenir.
+  - après : Le placard déborde, la maison réclame de l'entretien et le confort devient une charge.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Le revers**
+  - avant : Il y a aussi ce que la lenteur laisse passer.
+  - après : La lenteur a aussi son prix.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Le revers**
+  - avant : Certaines occasions passent pendant la vérification.
+  - après : Certaines occasions passent pendant que tu vérifies.
+- **ciel_signe_3:astre_signe:jupiter_taureau · Le revers**
+  - avant : Le prudent subit simplement un autre genre de retard.
+  - après : La prudence entraîne simplement un autre genre de retard.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Résumé**
+  - avant : L'horizon s'élargit par les gens et par les mots.
+  - après : L'horizon s'élargit grâce aux gens et aux mots.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Au quotidien**
+  - avant : Un problème de plomberie, un contact dans l'édition, une personne qui a fait la même formation.
+  - après : Un problème de plomberie, un contact dans l'édition, une personne qui a suivi la même formation.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Au quotidien**
+  - avant : Ces contacts se sont accumulés plutôt que collectionnés.
+  - après : Ces contacts se sont accumulés avec le temps plutôt que collectionnés.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Au quotidien**
+  - avant : Dans un dîner, tu passes d'un sujet à l'autre et la table suit.
+  - après : À un dîner, tu passes d'un sujet à l'autre et la table te suit.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Au quotidien**
+  - avant : Tu as commencé trois livres cette semaine et fini un article passionnant sur un sujet qui ne te servira jamais.
+  - après : Tu as commencé trois livres cette semaine et terminé un article passionnant sur un sujet qui ne te servira jamais.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Au quotidien**
+  - avant : Les gens livrent chez toi ce qu'ils gardent ailleurs, tes questions ayant l'air d'un jeu.
+  - après : Les gens te racontent ce qu'ils gardent pour eux ailleurs, parce que tes questions ont l'air d'un jeu.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Au quotidien**
+  - avant : Ton meilleur travail est arrivé par une conversation où tu allais à reculons.
+  - après : Ton meilleur travail est arrivé grâce à une conversation à laquelle tu allais à reculons.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Comment ça marche**
+  - avant : Chaque chose apprise en ouvre trois, chaque personne rencontrée en présente deux.
+  - après : Chaque chose que tu apprends en ouvre trois autres, chaque personne rencontrée t'en présente deux.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Comment ça marche**
+  - avant : Tu tisses un terrain où les occasions se croisent, et leur croisement te surprend ensuite.
+  - après : Tu crées un terrain où les occasions se croisent, et leur rencontre te surprend ensuite.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Comment ça marche**
+  - avant : La confiance vient du fait de comprendre.
+  - après : Ta confiance vient de ta capacité à comprendre.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Comment ça marche**
+  - avant : Dès que tu as saisi comment une chose marche, elle cesse de te faire peur.
+  - après : Dès que tu saisis comment une chose fonctionne, elle cesse de te faire peur.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Comment ça marche**
+  - avant : Et comme tu comprends vite, très peu de choses te font peur longtemps.
+  - après : Comme tu comprends vite, très peu de choses t'effraient longtemps.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Comment ça marche**
+  - avant : Le même mécanisme a son revers.
+  - après : Mais ce mécanisme a aussi son revers.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Comment ça marche**
+  - avant : Ce que tu as compris cesse aussi de t'intéresser.
+  - après : Ce que tu as compris cesse parfois de t'intéresser.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Comment ça marche**
+  - avant : L'ouverture est réelle, immense même, mais elle se renouvelle par le déplacement, jamais par l'approfondissement.
+  - après : Ton ouverture est réelle, immense même, mais elle se renouvelle par le changement plutôt que par l'approfondissement.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Comment ça marche**
+  - avant : Ton horizon est large et il est plat.
+  - après : Ton horizon est large, mais il reste plat.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Le revers**
+  - avant : Tout savoir un peu se paie de ne rien savoir assez.
+  - après : Tout savoir un peu peut t'empêcher de savoir quelque chose en profondeur.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Le revers**
+  - avant : On a valorisé chez toi la vivacité, la répartie, le fait de suivre partout, et personne n'a signalé que la profondeur exige de s'ennuyer un peu.
+  - après : On a valorisé ta vivacité, ta répartie et ta capacité à suivre partout.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Le revers**
+  - avant : On a valorisé chez toi la vivacité, la répartie, le fait de suivre partout, et personne n'a signalé que la profondeur exige de s'ennuyer un peu.
+  - après : Personne ne t'a dit que la profondeur exige parfois de s'ennuyer un peu.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Le revers**
+  - avant : Alors tu changes de sujet juste avant l'endroit difficile, et tu appelles ça de la curiosité.
+  - après : Alors tu changes de sujet juste avant d'aborder la difficulté, et tu appelles ça de la curiosité.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Le revers**
+  - avant : Il y a aussi la promesse facile.
+  - après : Il y a aussi les promesses faciles.
+- **ciel_signe_3:astre_signe:jupiter_gemeaux · Le revers**
+  - avant : Dire oui coûte un mot, tenir coûte un mois.
+  - après : Dire oui coûte un mot, tenir parole coûte un mois.
+- **ciel_signe_3:astre_signe:jupiter_cancer · Résumé**
+  - avant : On te fait entrer là où d'autres restent dehors, parce qu'avec toi les gens se détendent.
+  - après : On t'accueille là où d'autres restent dehors, parce que les gens se détendent en ta présence.
+- **ciel_signe_3:astre_signe:jupiter_cancer · Résumé**
+  - avant : C'est une porte, et elle est immense.
+  - après : C'est une porte immense.
+- **ciel_signe_3:astre_signe:jupiter_cancer · Au quotidien**
+  - avant : Les gens finissent la soirée dans la cuisine, à raconter l'imprévu de leur vie.
+  - après : Les gens finissent la soirée dans la cuisine, à raconter les imprévus de leur vie.
+- **ciel_signe_3:astre_signe:jupiter_cancer · Au quotidien**
+  - avant : Un ami en mauvaise passe dort chez toi trois semaines, sans discussion.
+  - après : Un ami qui traverse une mauvaise passe dort chez toi trois semaines, sans discussion.
+- **ciel_signe_3:astre_signe:jupiter_cancer · Au quotidien**
+  - avant : Au travail, tout le monde vient vers toi quand ça va mal, et tu sais des choses sur tout le monde.
+  - après : Au travail, tout le monde vient vers toi quand ça va mal, et tu connais beaucoup de choses sur chacun.
+- **ciel_signe_3:astre_signe:jupiter_cancer · Au quotidien**
+  - avant : Et régulièrement, quelqu'un que tu avais aidé sans y penser revient dix ans plus tard avec une occasion sous le bras.
+  - après : Et régulièrement, quelqu'un que tu avais aidé sans y penser revient dix ans plus tard avec une occasion à te proposer.
+- **ciel_signe_3:astre_signe:jupiter_cancer · Comment ça marche**
+  - avant : Tu donnes une place plutôt que des choses.
+  - après : Tu offres une place plutôt que des choses.
+- **ciel_signe_3:astre_signe:jupiter_cancer · Comment ça marche**
+  - avant : Et ce que ça rapporte reste dur à mesurer, tant c'est loin du gain.
+  - après : Ce que tu reçois en retour reste difficile à mesurer, tant ça dépasse les gains habituels.
+- **ciel_signe_3:astre_signe:jupiter_cancer · Comment ça marche**
+  - avant : Ce sont des gens qui reviennent, des dettes affectives que personne ne comptabilise, une réputation de fiabilité tendre qui circule sans toi.
+  - après : Des gens reviennent, des dettes affectives que personne ne compte se créent, et une réputation de fiabilité et de chaleur circule sans toi.
+- **ciel_signe_3:astre_signe:jupiter_cancer · Comment ça marche**
+  - avant : La confiance, ici, se nourrit d'appartenance.
+  - après : Ta confiance se nourrit du sentiment d'appartenance.
+- **ciel_signe_3:astre_signe:jupiter_cancer · Comment ça marche**
+  - avant : Enlève ça, et l'audace tombe d'un coup, sans prévenir.
+  - après : Quand ce lien disparaît, ton audace tombe d'un coup, sans prévenir.
+- **ciel_signe_3:astre_signe:jupiter_cancer · Comment ça marche**
+  - avant : Ton horizon vit autour de toi.
+  - après : Ton horizon se construit autour de toi.
+- **ciel_signe_3:astre_signe:jupiter_cancer · Le revers**
+  - avant : Nourrir peut devenir une manière de tenir.
+  - après : Nourrir les autres peut devenir une façon de les garder près de toi.
+- **ciel_signe_3:astre_signe:jupiter_cancer · Le revers**
+  - avant : On t'a appris que s'occuper des autres était la façon honorable d'exister.
+  - après : Tu as appris que prendre soin des autres était une façon honorable d'exister.
+- **ciel_signe_3:astre_signe:jupiter_cancer · Le revers**
+  - avant : Alors tu t'occupes, beaucoup, avec une dette silencieuse qui s'inscrit quelque part.
+  - après : Alors tu t'occupes beaucoup, avec une dette silencieuse qui s'accumule quelque part.
+- **ciel_signe_3:astre_signe:jupiter_cancer · Le revers**
+  - avant : Tu proposes avant qu'on demande, tu répares avant qu'on ait le temps d'essayer, et les gens autour finissent par manquer d'air sans savoir pourquoi.
+  - après : Tu proposes avant qu'on te le demande, tu répares avant que les autres aient le temps d'essayer, et les gens autour finissent par manquer d'air sans savoir pourquoi.
+- **ciel_signe_3:astre_signe:jupiter_cancer · Le revers**
+  - avant : Et puis il y a la porte inverse.
+  - après : Il y a aussi le mouvement inverse.
+- **ciel_signe_3:astre_signe:jupiter_cancer · Le revers**
+  - avant : Quand le besoin vient, il reste sans voix.
+  - après : Quand tu as besoin d'aide, tu as du mal à le dire.

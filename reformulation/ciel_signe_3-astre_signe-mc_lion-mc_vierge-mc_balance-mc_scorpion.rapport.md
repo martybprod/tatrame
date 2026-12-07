@@ -1,0 +1,301 @@
+# Rapport — ciel_signe_3-astre_signe-mc_lion-mc_vierge-mc_balance-mc_scorpion.reformule.md
+Appliqués : 15 · inchangés : 0 · refusés : 1
+
+
+- **ciel_signe_3:astre_signe:mc_balance · Le revers** — REFUSÉ : allongé (83 → 102 mots)
+  - proposé : Savoir plaire est une compétence, mais cela peut aussi devenir une prison. On a valorisé chez toi l'harmonie, sans t'aider à composer avec les rapports de force. Alors, quand ils se présentent, tu peux te sentir désarmé. Pourtant, ils finissent toujours par arriver. Le coût se mesure aux décisions importantes que tu abandonnes pour préserver une bonne ambiance. Il y a aussi ta dépendance à l'approbation des autres. Un désaccord avec un supérieur peut peser plus lourd que la qualité réelle de ton travail. Et une réputation fondée sur ta capacité à plaire peut être mise à l'épreuve dès qu'il faut déplaire.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_3:astre_signe:mc_lion · Résumé**
+  - avant : Le monde te voit, que tu le veuilles ou non.
+  - après : Le monde te remarque, que tu le veuilles ou non.
+- **ciel_signe_3:astre_signe:mc_lion · Résumé**
+  - avant : Ta vie publique tend vers un endroit où il y a un regard.
+  - après : Ta vie publique t'amène sous les projecteurs.
+- **ciel_signe_3:astre_signe:mc_lion · Résumé**
+  - avant : Et ta réputation te précède, souvent en avance sur les faits.
+  - après : Et ta réputation te précède souvent, avant même que les faits la confirment.
+- **ciel_signe_3:astre_signe:mc_lion · Au quotidien**
+  - avant : On te confie la présentation, la vitrine, le discours.
+  - après : On te confie les présentations, la vitrine et les discours.
+- **ciel_signe_3:astre_signe:mc_lion · Au quotidien**
+  - avant : Ton nom circule dans des salles que tu ne connais pas.
+  - après : Ton nom circule dans des salles que tu ne connais même pas.
+- **ciel_signe_3:astre_signe:mc_lion · Au quotidien**
+  - avant : Tu mets ta personne dans ton travail, ce qui le rend meilleur et te rend impossible à remplacer, au sens propre.
+  - après : Tu mets beaucoup de toi dans ton travail, ce qui le rend meilleur et te rend difficile à remplacer.
+- **ciel_signe_3:astre_signe:mc_lion · Au quotidien**
+  - avant : Une critique publique te coûte un mois, et tu ne le dis à personne.
+  - après : Une critique publique peut te peser pendant un mois, sans que tu en parles à personne.
+- **ciel_signe_3:astre_signe:mc_lion · Au quotidien**
+  - avant : Tu portes ton équipe et tu la défends devant, avec panache.
+  - après : Tu portes ton équipe et tu la défends ouvertement, avec panache.
+- **ciel_signe_3:astre_signe:mc_lion · Au quotidien**
+  - avant : Tu tiens à ce que ce soit beau autant que fonctionnel, et ça se voit.
+  - après : Tu tiens à ce que le résultat soit aussi beau que fonctionnel, et ça se voit.
+- **ciel_signe_3:astre_signe:mc_lion · Au quotidien**
+  - avant : Et ton entrée dans une pièce se voit de loin, y compris les fois où tu aurais préféré te fondre dans le décor.
+  - après : Quand tu entres dans une pièce, ta présence se remarque, même les jours où tu aurais préféré passer inaperçu.
+- **ciel_signe_3:astre_signe:mc_lion · Comment ça marche**
+  - avant : Moteur puissant, et exposition.
+  - après : Commençons par une explication.
+- **ciel_signe_3:astre_signe:mc_lion · Comment ça marche**
+  - avant : Le Milieu du Ciel est le sommet du ciel à l'instant de ta naissance.
+  - après : Le Milieu du Ciel est le sommet du ciel au moment de ta naissance.
+- **ciel_signe_3:astre_signe:mc_lion · Comment ça marche**
+  - avant : On le lit comme ce qui est visible de loin, ton métier, ta réputation, la direction que ta vie extérieure prend sans avoir été décidée.
+  - après : Il représente ce qui est visible de loin : ton métier, ta réputation et la direction que prend ta vie extérieure.
+- **ciel_signe_3:astre_signe:mc_lion · Comment ça marche**
+  - avant : Ici, cette direction est le visible.
+  - après : Ici, cette direction passe par la visibilité.
+- **ciel_signe_3:astre_signe:mc_lion · Comment ça marche**
+  - avant : On dit ton nom plutôt que celui du service.
+  - après : On cite ton nom plutôt que celui du service.
+- **ciel_signe_3:astre_signe:mc_lion · Comment ça marche**
+  - avant : Ça te rend responsable de tout et ça te rapporte tout, dans les deux sens.
+  - après : Tu deviens ainsi responsable de tout ce qui porte ta signature, et tu en récoltes aussi les bénéfices.
+- **ciel_signe_3:astre_signe:mc_lion · Comment ça marche**
+  - avant : Ton travail devient une signature.
+  - après : Ton travail devient une marque personnelle.
+- **ciel_signe_3:astre_signe:mc_lion · Comment ça marche**
+  - avant : Moteur puissant, et exposition.
+  - après : C'est une grande force, mais aussi une exposition constante.
+- **ciel_signe_3:astre_signe:mc_lion · Comment ça marche**
+  - avant : Les deux viennent ensemble, sans possibilité d'en choisir un côté.
+  - après : Les deux vont ensemble.
+- **ciel_signe_3:astre_signe:mc_lion · Le revers**
+  - avant : Le regard nourrit, et ce qui nourrit rend dépendant.
+  - après : Le regard des autres te nourrit, et tu peux finir par en dépendre.
+- **ciel_signe_3:astre_signe:mc_lion · Le revers**
+  - avant : Chez toi, la valeur s'est associée à la reconnaissance, et le monde du travail repose dessus.
+  - après : Ta valeur s'est liée à la reconnaissance, et le monde du travail renforce ce lien.
+- **ciel_signe_3:astre_signe:mc_lion · Le revers**
+  - avant : Alors une période sans applaudissements ressemble à une chute, même quand rien n'a bougé.
+  - après : Alors une période sans applaudissements peut ressembler à une chute, même quand ta situation n'a pas changé.
+- **ciel_signe_3:astre_signe:mc_lion · Le revers**
+  - avant : Le coût est de choisir des postes visibles plutôt que des postes justes.
+  - après : Le risque est de choisir des postes visibles plutôt que des postes qui te conviennent vraiment.
+- **ciel_signe_3:astre_signe:mc_lion · Le revers**
+  - avant : Et de ne jamais pouvoir montrer la fatigue.
+  - après : Et de ne jamais montrer ta fatigue.
+- **ciel_signe_3:astre_signe:mc_lion · Le revers**
+  - avant : Le personnage tient une salle entière, et prévoit mal une scène où l'on s'assoit.
+  - après : Tu sais tenir une salle entière, mais tu as parfois du mal à t'accorder une pause.
+- **ciel_signe_3:astre_signe:mc_vierge · Résumé**
+  - avant : Ce qu'on retient de toi, c'est que c'est bien fait.
+  - après : Ce qu'on retient de toi, c'est la qualité de ton travail.
+- **ciel_signe_3:astre_signe:mc_vierge · Résumé**
+  - avant : Elle se vérifie, dossier après dossier, jusqu'à devenir indiscutable.
+  - après : Ta réputation se construit dans les faits, dossier après dossier, jusqu'à devenir difficile à contester.
+- **ciel_signe_3:astre_signe:mc_vierge · Au quotidien**
+  - avant : Le service tourne parce que tu es là, et l'organigramme ne le dit nulle part.
+  - après : Le service fonctionne parce que tu es là, même si l'organigramme ne le mentionne nulle part.
+- **ciel_signe_3:astre_signe:mc_vierge · Au quotidien**
+  - avant : On te met sur le dossier sensible sans t'en donner le titre.
+  - après : On te confie les dossiers sensibles sans te donner le titre qui va avec.
+- **ciel_signe_3:astre_signe:mc_vierge · Au quotidien**
+  - avant : Tu formes les nouveaux, tu écris les procédures, tu répares ce que d'autres ont cassé.
+  - après : Tu formes les nouveaux, tu rédiges les procédures et tu répares ce que d'autres ont brisé.
+- **ciel_signe_3:astre_signe:mc_vierge · Au quotidien**
+  - avant : Ton travail est cité en exemple et ton nom est absent de la citation.
+  - après : Ton travail sert d'exemple, mais ton nom disparaît des remerciements.
+- **ciel_signe_3:astre_signe:mc_vierge · Au quotidien**
+  - avant : Tu remarques l'erreur dans le tableau de la direction, et tu hésites trois jours avant de le signaler.
+  - après : Tu remarques une erreur dans le tableau de la direction et tu hésites trois jours avant de la signaler.
+- **ciel_signe_3:astre_signe:mc_vierge · Au quotidien**
+  - avant : Tu es incapable de rendre quelque chose de médiocre, même quand la médiocrité serait largement suffisante.
+  - après : Tu as du mal à remettre un travail médiocre, même quand il serait largement suffisant.
+- **ciel_signe_3:astre_signe:mc_vierge · Au quotidien**
+  - avant : Et le jour du départ d'un autre, tout a tenu grâce à ta part.
+  - après : Et quand quelqu'un quitte son poste, tout continue de fonctionner grâce à ce que tu as mis en place.
+- **ciel_signe_3:astre_signe:mc_vierge · Au quotidien**
+  - avant : Là, tout le monde a compris d'un coup.
+  - après : C'est souvent à ce moment-là que tout le monde comprend ton importance.
+- **ciel_signe_3:astre_signe:mc_vierge · Comment ça marche**
+  - avant : C'est le point au sommet du ciel à l'heure de ta naissance, donc visible de partout.
+  - après : En termes simples, le Milieu du Ciel est le point au sommet du ciel à l'heure de ta naissance, donc visible de partout.
+- **ciel_signe_3:astre_signe:mc_vierge · Comment ça marche**
+  - avant : Il sert à dire ce que le monde voit de toi, le métier, la réputation, la pente de ta vie extérieure.
+  - après : Il représente ce que le monde voit de toi : ton métier, ta réputation et la direction que prend ta vie extérieure.
+- **ciel_signe_3:astre_signe:mc_vierge · Comment ça marche**
+  - avant : Ici, la pente est la compétence.
+  - après : Ici, cette direction repose sur la compétence.
+- **ciel_signe_3:astre_signe:mc_vierge · Comment ça marche**
+  - avant : Ton ascension ne passe ni par le charme ni par le réseau.
+  - après : Tu avances grâce à ce que tu sais vraiment faire.
+- **ciel_signe_3:astre_signe:mc_vierge · Comment ça marche**
+  - avant : Ton ascension ne passe ni par le charme ni par le réseau.
+  - après : Quand une situation exige une personne qui maîtrise son sujet, on pense à toi.
+- **ciel_signe_3:astre_signe:mc_vierge · Comment ça marche**
+  - avant : L'ascension est sans bruit ni à-coups.
+  - après : Ton parcours se construit sans bruit ni grands changements.
+- **ciel_signe_3:astre_signe:mc_vierge · Comment ça marche**
+  - avant : C'est le point au sommet du ciel à l'heure de ta naissance, donc visible de partout.
+  - après : Mais ton travail reste souvent dans l'ombre, et parler de tes propres réalisations te demande un effort.
+- **ciel_signe_3:astre_signe:mc_vierge · Le revers**
+  - avant : L'excellence discrète reste sous-payée, sans faute de ta part.
+  - après : Le travail bien fait, quand il reste discret, est souvent sous-payé.
+- **ciel_signe_3:astre_signe:mc_vierge · Le revers**
+  - avant : Le système récompense ce qu'il voit.
+  - après : Le système récompense surtout ce qu'il voit.
+- **ciel_signe_3:astre_signe:mc_vierge · Le revers**
+  - avant : On t'a appris à faire plutôt qu'à montrer, et « se vendre » garde un goût de tricherie.
+  - après : Tu as appris à faire le travail plutôt qu'à le mettre en valeur, et l'idée de te vendre garde pour toi un goût de tricherie.
+- **ciel_signe_3:astre_signe:mc_vierge · Le revers**
+  - avant : Alors d'autres racontent ton travail et on les croit.
+  - après : Alors d'autres parlent de tes réalisations et récoltent la reconnaissance.
+- **ciel_signe_3:astre_signe:mc_vierge · Le revers**
+  - avant : Le coût est l'amertume, qui s'installe lentement, injuste envers des collègues qui n'ont fait que dire tout haut.
+  - après : Une amertume peut s'installer avec le temps, même envers des collègues qui ont simplement su faire connaître leur contribution.
+- **ciel_signe_3:astre_signe:mc_vierge · Le revers**
+  - avant : Il y a aussi le rôle d'indispensable, très valorisant, très solitaire, et qui empêche exactement la promotion qu'il devrait produire.
+  - après : Il y a aussi le rôle de personne indispensable, très valorisant, mais qui peut t'isoler et bloquer précisément la promotion qu'il devrait favoriser.
+- **ciel_signe_3:astre_signe:mc_balance · Résumé**
+  - avant : Ce qu'on voit de toi tient à ta manière d'être avec les gens.
+  - après : Ce qu'on voit de toi passe par ta façon d'être avec les gens.
+- **ciel_signe_3:astre_signe:mc_balance · Résumé**
+  - avant : Ta vie publique tend vers les endroits où il faut mettre deux parties d'accord.
+  - après : Ta vie publique t'amène là où il faut rapprocher deux parties et trouver un terrain d'entente.
+- **ciel_signe_3:astre_signe:mc_balance · Résumé**
+  - avant : Et tu y arrives.
+  - après : Et tu sais le faire.
+- **ciel_signe_3:astre_signe:mc_balance · Au quotidien**
+  - avant : On t'envoie voir le client qui a menacé de partir, et il reste.
+  - après : On t'envoie rencontrer le client qui a menacé de partir, et il reste.
+- **ciel_signe_3:astre_signe:mc_balance · Au quotidien**
+  - avant : Le duo te réussit, tes meilleures années portant la signature du bon associé.
+  - après : Le travail en duo te réussit.
+- **ciel_signe_3:astre_signe:mc_balance · Au quotidien**
+  - avant : Le duo te réussit, tes meilleures années portant la signature du bon associé.
+  - après : Tes meilleures années portent souvent la signature d'un bon associé.
+- **ciel_signe_3:astre_signe:mc_balance · Au quotidien**
+  - avant : Ton bureau est agréable, et les gens s'y sentent bien sans savoir pourquoi.
+  - après : Ton bureau est agréable, et les gens s'y sentent bien sans trop savoir pourquoi.
+- **ciel_signe_3:astre_signe:mc_balance · Au quotidien**
+  - avant : Deux services qui se parlent peu, et le lien passe par toi.
+  - après : Deux services communiquent difficilement, et c'est souvent par toi que le lien se crée.
+- **ciel_signe_3:astre_signe:mc_balance · Au quotidien**
+  - avant : Tu détestes annoncer une mauvaise nouvelle et tu la prépares trois jours.
+  - après : Tu détestes annoncer une mauvaise nouvelle et tu prends trois jours pour préparer la conversation.
+- **ciel_signe_3:astre_signe:mc_balance · Au quotidien**
+  - avant : Tu as changé la culture d'une équipe simplement en y étant présent.
+  - après : Tu as changé l'ambiance d'une équipe simplement par ta présence.
+- **ciel_signe_3:astre_signe:mc_balance · Au quotidien**
+  - avant : Et ta réputation est excellente auprès de gens que tu n'as vus qu'une fois.
+  - après : Et ta réputation est excellente auprès de gens que tu n'as rencontrés qu'une fois.
+- **ciel_signe_3:astre_signe:mc_balance · Comment ça marche**
+  - avant : Un mot d'abord.
+  - après : Une explication d'abord.
+- **ciel_signe_3:astre_signe:mc_balance · Comment ça marche**
+  - avant : Le Milieu du Ciel est le sommet du ciel à l'instant de ta naissance, vu de loin.
+  - après : Le Milieu du Ciel est le sommet du ciel au moment de ta naissance, visible de loin.
+- **ciel_signe_3:astre_signe:mc_balance · Comment ça marche**
+  - avant : Il sert d'image à la vie extérieure, ce que tu montres, ton métier, ce qu'on dit de toi.
+  - après : Il représente ta vie extérieure, ce que tu montres, ton métier et ce qu'on dit de toi.
+- **ciel_signe_3:astre_signe:mc_balance · Comment ça marche**
+  - avant : Ici, ça tend vers le lien.
+  - après : Ici, tout passe par les relations.
+- **ciel_signe_3:astre_signe:mc_balance · Comment ça marche**
+  - avant : Ta carrière se bâtit en alliance avec les gens.
+  - après : Ta carrière se construit grâce aux alliances avec les autres.
+- **ciel_signe_3:astre_signe:mc_balance · Comment ça marche**
+  - avant : Associations, partenariats, binômes.
+  - après : Associations, partenariats, travail en duo.
+- **ciel_signe_3:astre_signe:mc_balance · Comment ça marche**
+  - avant : Ta compétence principale ne figure sur aucun diplôme, c'est de rendre une pièce respirable.
+  - après : Ta principale compétence ne figure sur aucun diplôme : tu sais créer un climat où les gens se sentent à l'aise.
+- **ciel_signe_3:astre_signe:mc_balance · Comment ça marche**
+  - avant : On te confie ce qui demande du tact.
+  - après : On te confie les situations qui demandent du tact.
+- **ciel_signe_3:astre_signe:mc_balance · Comment ça marche**
+  - avant : Ce que tu apportes est réel, dur à mesurer, et irremplaçable dès que ça manque.
+  - après : Ce que tu apportes est bien réel, même si c'est difficile à mesurer.
+- **ciel_signe_3:astre_signe:mc_balance · Comment ça marche**
+  - avant : Ta carrière se bâtit en alliance avec les gens.
+  - après : Et son absence se fait vite sentir.
+- **ciel_signe_3:astre_signe:mc_scorpion · Résumé**
+  - avant : Ce qu'on voit de toi est peu de chose, et c'est délibéré.
+  - après : Ce qu'on voit de toi reste discret, et ce choix a ses raisons.
+- **ciel_signe_3:astre_signe:mc_scorpion · Résumé**
+  - avant : Ta vie publique attire la gestion de ce que d'autres préfèrent fuir.
+  - après : Ta vie publique t'amène à gérer ce que d'autres préfèrent éviter.
+- **ciel_signe_3:astre_signe:mc_scorpion · Résumé**
+  - avant : Et là, ton pouvoir est réel.
+  - après : Dans ces situations, ton pouvoir est bien réel.
+- **ciel_signe_3:astre_signe:mc_scorpion · Au quotidien**
+  - avant : On fait appel à toi pour les situations graves, et seulement elles.
+  - après : On fait appel à toi dans les situations graves, et presque uniquement dans celles-là.
+- **ciel_signe_3:astre_signe:mc_scorpion · Au quotidien**
+  - avant : Ton intitulé de poste ignore ta part réelle.
+  - après : Ton titre de poste ne reflète pas toujours ton rôle réel.
+- **ciel_signe_3:astre_signe:mc_scorpion · Au quotidien**
+  - avant : Tu sais des choses sur l'organisation que la direction ignore.
+  - après : Tu connais des aspects de l'organisation que la direction ignore.
+- **ciel_signe_3:astre_signe:mc_scorpion · Au quotidien**
+  - avant : Ton travail reste dans le travail, hors des autres conversations.
+  - après : Tu gardes ta vie professionnelle à l'écart des autres conversations.
+- **ciel_signe_3:astre_signe:mc_scorpion · Au quotidien**
+  - avant : Une restructuration passe, et ta sérénité contraste avec la panique.
+  - après : Lors d'une restructuration, ton calme contraste avec la panique générale.
+- **ciel_signe_3:astre_signe:mc_scorpion · Au quotidien**
+  - avant : Tu tiens dans des situations où l'on brûle les gens, et tu y trouves même un intérêt.
+  - après : Tu sais tenir dans des situations qui épuisent les autres, et tu y trouves même un certain intérêt.
+- **ciel_signe_3:astre_signe:mc_scorpion · Au quotidien**
+  - avant : On te fait confiance avec ce qu'on ne confie à personne.
+  - après : On te confie ce qu'on ne confie à personne d'autre.
+- **ciel_signe_3:astre_signe:mc_scorpion · Au quotidien**
+  - avant : Tu as vu au moins une carrière se briser de près, et tu n'en as rien dit.
+  - après : Tu as vu de près au moins une carrière s'effondrer, sans en parler autour de toi.
+- **ciel_signe_3:astre_signe:mc_scorpion · Au quotidien**
+  - avant : Et tes départs de poste se font sans laisser d'adresse.
+  - après : Et quand tu quittes un poste, tu pars sans laisser d'adresse.
+- **ciel_signe_3:astre_signe:mc_scorpion · Comment ça marche**
+  - avant : D'abord le terme.
+  - après : Commençons par le terme.
+- **ciel_signe_3:astre_signe:mc_scorpion · Comment ça marche**
+  - avant : Le Milieu du Ciel est le point culminant du ciel à ta naissance, visible de partout.
+  - après : Le Milieu du Ciel est le point culminant du ciel au moment de ta naissance, visible de partout.
+- **ciel_signe_3:astre_signe:mc_scorpion · Comment ça marche**
+  - avant : Il sert à dire ce que le monde perçoit de toi, le métier, la réputation, la pente de la vie extérieure.
+  - après : Il représente ce que le monde perçoit de toi : ton métier, ta réputation et la direction que prend ta vie extérieure.
+- **ciel_signe_3:astre_signe:mc_scorpion · Comment ça marche**
+  - avant : Ici, la pente va vers ce qui est caché.
+  - après : Ici, cette direction mène vers ce qui reste caché.
+- **ciel_signe_3:astre_signe:mc_scorpion · Comment ça marche**
+  - avant : Tu te retrouves aux endroits où l'on gère la crise, l'argent des autres, les secrets, ce qui finit et ce qui recommence.
+  - après : Tu te retrouves là où l'on gère les crises, l'argent des autres, les secrets, les fins et les nouveaux départs.
+- **ciel_signe_3:astre_signe:mc_scorpion · Comment ça marche**
+  - avant : Ta réputation reste étrange.
+  - après : Ta réputation est particulière.
+- **ciel_signe_3:astre_signe:mc_scorpion · Comment ça marche**
+  - avant : Peu de gens connaissent ton travail exact, et beaucoup savent qu'il vaut mieux te garder de leur côté.
+  - après : Peu de gens connaissent exactement ton travail, mais beaucoup savent qu'il vaut mieux t'avoir de leur côté.
+- **ciel_signe_3:astre_signe:mc_scorpion · Comment ça marche**
+  - avant : La discrétion a produit du poids, toute seule.
+  - après : Cette position s'est construite avec le temps, sans que tu aies eu à la rechercher.
+- **ciel_signe_3:astre_signe:mc_scorpion · Comment ça marche**
+  - avant : La discrétion a produit du poids, toute seule.
+  - après : Ta discrétion lui a donné du poids.
+- **ciel_signe_3:astre_signe:mc_scorpion · Le revers**
+  - avant : Le pouvoir discret a sa dette.
+  - après : Le pouvoir discret a aussi son prix.
+- **ciel_signe_3:astre_signe:mc_scorpion · Le revers**
+  - avant : On a appris tôt que se montrer expose, et c'était juste, dans le contexte où c'est apparu.
+  - après : Tu as appris tôt que te montrer pouvait t'exposer, et cette prudence avait ses raisons à l'époque.
+- **ciel_signe_3:astre_signe:mc_scorpion · Le revers**
+  - avant : Le réflexe demeure, et il pèse.
+  - après : Mais le réflexe est resté et continue de peser.
+- **ciel_signe_3:astre_signe:mc_scorpion · Le revers**
+  - avant : L'invisible reste sans reconnaissance ni valorisation.
+  - après : Ton travail invisible reçoit peu de reconnaissance et de valorisation.
+- **ciel_signe_3:astre_signe:mc_scorpion · Le revers**
+  - avant : Il y a aussi la lutte souterraine.
+  - après : Il y a aussi les conflits souterrains.
+- **ciel_signe_3:astre_signe:mc_scorpion · Le revers**
+  - avant : Le conflit ouvert descend d'un étage et dure des années, toujours là.
+  - après : Les désaccords ouverts se transforment parfois en tensions qui durent des années.
+- **ciel_signe_3:astre_signe:mc_scorpion · Le revers**
+  - avant : Et à force de tout garder, on finit par porter des choses qui appartenaient à d'autres.
+  - après : Et à force de tout garder pour toi, tu risques de porter des problèmes qui appartiennent aux autres.

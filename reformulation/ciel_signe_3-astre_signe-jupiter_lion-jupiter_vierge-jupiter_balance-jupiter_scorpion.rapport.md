@@ -1,0 +1,262 @@
+# Rapport — ciel_signe_3-astre_signe-jupiter_lion-jupiter_vierge-jupiter_balance-jupiter_scorpion.reformule.md
+Appliqués : 14 · inchangés : 0 · refusés : 2
+
+
+- **ciel_signe_3:astre_signe:jupiter_vierge · Le revers** — REFUSÉ : allongé (80 → 106 mots)
+  - proposé : L'amélioration peut se poursuivre sans fin, et c'est là que le mécanisme se retourne. Tu as appris à prouver ta valeur par ce que tu apportes aux autres. Alors tu donnes sans arrêt, et le seuil du suffisant recule à mesure que tu avances. Le trop-plein prend la forme de retouches constantes. Ce qui était bon devient une version provisoire. Et vouloir être indispensable peut devenir une façon de chercher l'amour, sans jamais le dire. Le jour où tu t'arrêtes, le monde continue de tourner, mais le rôle que tu t'étais donné s'écroule. Tu peux alors découvrir ta valeur au-delà de tout ce que tu accomplis.
+
+- **ciel_signe_3:astre_signe:jupiter_scorpion · Au quotidien** — REFUSÉ : allongé (77 → 94 mots)
+  - proposé : Les gens te confient en dix minutes des choses qu'ils racontent rarement ailleurs. Tu poses la question que tout le monde évitait depuis une heure, et la réunion devient enfin utile. Tu accompagnes les gens dans le deuil et les séparations difficiles, sans prendre la fuite quand tes amis ont du mal à y faire face. Tu lis vite les gens, y compris ce qu'ils cherchent à cacher, et tu gardes leurs secrets. Les conversations superficielles t'ennuient profondément. Tu as déjà vécu au moins un recommencement complet, sans catastrophe. Ça a été une libération.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_3:astre_signe:jupiter_lion · Résumé**
+  - avant : Ça se donne fort, beau, devant témoins, et l'élan est contagieux.
+  - après : Tu donnes avec éclat, devant témoins, et ton élan entraîne les autres.
+- **ciel_signe_3:astre_signe:jupiter_lion · Résumé**
+  - avant : Les endroits où tu brilles s'ouvrent plus vite que les autres.
+  - après : Les occasions arrivent plus vite dans les domaines où tu brilles.
+- **ciel_signe_3:astre_signe:jupiter_lion · Au quotidien**
+  - avant : Tu offres le restaurant en pleine période serrée, en connaissance de cause.
+  - après : Tu offres le restaurant même quand ton budget est serré, en connaissance de cause.
+- **ciel_signe_3:astre_signe:jupiter_lion · Au quotidien**
+  - avant : Au bureau, une présentation morne se réveille dès que tu prends la parole, et personne ne saurait dire ce que tu as changé.
+  - après : Au bureau, une présentation morne s'anime dès que tu prends la parole, et personne ne saurait dire ce que tu as changé.
+- **ciel_signe_3:astre_signe:jupiter_lion · Au quotidien**
+  - avant : Tu pousses en avant un stagiaire, un ami timide, avec une chaleur totale et sans calcul.
+  - après : Tu mets en valeur un stagiaire ou un ami timide, avec une chaleur sincère et sans calcul.
+- **ciel_signe_3:astre_signe:jupiter_lion · Au quotidien**
+  - avant : Et tu tiens les promesses spectaculaires, même quand elles t'ont coûté trois fois plus cher que prévu.
+  - après : Et tu tiens tes promesses spectaculaires, même quand elles t'ont coûté trois fois plus cher que prévu.
+- **ciel_signe_3:astre_signe:jupiter_lion · Comment ça marche**
+  - avant : Il y a une conviction, ici, qui précède les preuves.
+  - après : Ici, la conviction arrive avant les preuves.
+- **ciel_signe_3:astre_signe:jupiter_lion · Comment ça marche**
+  - avant : Ça va marcher parce que c'est toi qui le fais.
+  - après : Tu crois que ça va marcher parce que c'est toi qui t'en charges.
+- **ciel_signe_3:astre_signe:jupiter_lion · Comment ça marche**
+  - avant : L'arrogance n'y est pour rien, c'est un moteur.
+  - après : Cette assurance devient un moteur.
+- **ciel_signe_3:astre_signe:jupiter_lion · Comment ça marche**
+  - avant : Et le mécanisme est plus intelligent qu'il n'en a l'air.
+  - après : Le mécanisme est plus efficace qu'il n'en a l'air.
+- **ciel_signe_3:astre_signe:jupiter_lion · Comment ça marche**
+  - avant : La confiance affichée rassure les autres, les autres suivent, et le fait qu'ils suivent finit par rendre la confiance justifiée.
+  - après : Ta confiance rassure les autres, ils te suivent, et leur présence finit par confirmer ta confiance.
+- **ciel_signe_3:astre_signe:jupiter_lion · Comment ça marche**
+  - avant : La chance ici est presque une prophétie mécanique.
+  - après : La chance prend presque la forme d'une prophétie qui se réalise.
+- **ciel_signe_3:astre_signe:jupiter_lion · Comment ça marche**
+  - avant : Son carburant est le regard.
+  - après : Son carburant, c'est le regard des autres.
+- **ciel_signe_3:astre_signe:jupiter_lion · Comment ça marche**
+  - avant : Quand on te voit, tu deviens meilleur, plus drôle, plus généreux.
+  - après : Quand on te voit, tu deviens meilleur, plus drôle et plus généreux.
+- **ciel_signe_3:astre_signe:jupiter_lion · Comment ça marche**
+  - avant : Dès que le regard se détourne, l'énergie baisse d'un cran, sans que tu l'aies décidé.
+  - après : Dès que l'attention se détourne, ton énergie baisse d'un cran, sans que tu l'aies décidé.
+- **ciel_signe_3:astre_signe:jupiter_lion · Comment ça marche**
+  - avant : Un mode d'emploi à connaître plutôt qu'une faiblesse à corriger.
+  - après : Tu peux apprendre à composer avec ce fonctionnement plutôt que chercher à le corriger.
+- **ciel_signe_3:astre_signe:jupiter_lion · Le revers**
+  - avant : Le geste large finit par un coût, au-delà du financier.
+  - après : Les grands gestes finissent par coûter cher, bien au-delà de l'argent.
+- **ciel_signe_3:astre_signe:jupiter_lion · Le revers**
+  - avant : On a récompensé chez toi le panache, jamais la mesure.
+  - après : On a récompensé ton panache, jamais la mesure.
+- **ciel_signe_3:astre_signe:jupiter_lion · Le revers**
+  - avant : Alors la mesure a l'air d'une petitesse.
+  - après : Alors la mesure peut te sembler petite.
+- **ciel_signe_3:astre_signe:jupiter_lion · Le revers**
+  - avant : L'aisance se surjoue aux heures creuses, admettre la fatigue devant décevoir.
+  - après : Tu affiches ton aisance même quand l'énergie baisse, parce qu'admettre la fatigue risque de décevoir.
+- **ciel_signe_3:astre_signe:jupiter_lion · Le revers**
+  - avant : Le trop-plein se voit là.
+  - après : Le trop-plein apparaît là.
+- **ciel_signe_3:astre_signe:jupiter_lion · Le revers**
+  - avant : Donner devient une manière de tenir sa place, et le jour où le regard se déplace, il reste la dépense sans le plaisir.
+  - après : Donner devient une façon de garder ta place, et quand l'attention se déplace, il reste la dépense sans le plaisir.
+- **ciel_signe_3:astre_signe:jupiter_lion · Le revers**
+  - avant : Il y a aussi ce que la générosité impose.
+  - après : Ta générosité peut aussi peser sur les autres.
+- **ciel_signe_3:astre_signe:jupiter_lion · Le revers**
+  - avant : Un cadeau trop grand met l'autre en dette.
+  - après : Un cadeau trop grand peut leur donner l'impression d'avoir une dette envers toi.
+- **ciel_signe_3:astre_signe:jupiter_vierge · Résumé**
+  - avant : L'horizon s'ouvre par l'utile.
+  - après : L'horizon s'ouvre grâce à ce qui est utile.
+- **ciel_signe_3:astre_signe:jupiter_vierge · Résumé**
+  - avant : Bien faire une petite chose, la faire encore, la faire mieux.
+  - après : Tu fais bien une petite chose, tu la répètes et tu l'améliores.
+- **ciel_signe_3:astre_signe:jupiter_vierge · Résumé**
+  - avant : C'est une expansion silencieuse.
+  - après : C'est une progression discrète.
+- **ciel_signe_3:astre_signe:jupiter_vierge · Au quotidien**
+  - avant : C'est vers toi qu'est revenu le contrat relu, ligne trouvée.
+  - après : C'est à toi qu'on a confié le contrat à relire, et tu as trouvé la ligne qui posait problème.
+- **ciel_signe_3:astre_signe:jupiter_vierge · Au quotidien**
+  - avant : Une amie déménage, tu arrives avec le carton étiqueté et le plan de la camionnette.
+  - après : Une amie déménage, tu arrives avec les boîtes étiquetées et le plan de la camionnette.
+- **ciel_signe_3:astre_signe:jupiter_vierge · Au quotidien**
+  - avant : Au travail, les chiffres justes tombent dans ton dossier, référence muette de tous.
+  - après : Au travail, les chiffres exacts se retrouvent dans ton dossier, qui devient la référence de tout le monde.
+- **ciel_signe_3:astre_signe:jupiter_vierge · Au quotidien**
+  - avant : Ta liste fonctionne, et sa coche sincère te réjouit.
+  - après : Ta liste fonctionne, et chaque tâche cochée te réjouit sincèrement.
+- **ciel_signe_3:astre_signe:jupiter_vierge · Au quotidien**
+  - avant : Et la formation que tu as prise « juste pour comprendre » t'a ouvert plus de portes que dix ans d'ambition affichée.
+  - après : Et la formation que tu as suivie « juste pour comprendre » t'a ouvert plus de portes que dix ans d'ambition affichée.
+- **ciel_signe_3:astre_signe:jupiter_vierge · Comment ça marche**
+  - avant : Ici, la confiance s'appuie sur la compétence.
+  - après : Ici, la confiance repose sur la compétence.
+- **ciel_signe_3:astre_signe:jupiter_vierge · Comment ça marche**
+  - avant : Ta capacité égale ta maîtrise au millimètre près.
+  - après : Tu avances à mesure que tu maîtrises les détails.
+- **ciel_signe_3:astre_signe:jupiter_vierge · Comment ça marche**
+  - avant : En pratique, c'est une machine à croissance très efficace.
+  - après : Ça peut sembler modeste, mais c'est une façon très efficace de progresser.
+- **ciel_signe_3:astre_signe:jupiter_vierge · Comment ça marche**
+  - avant : Tu apprends le détail que les autres sautent, et le détail finit par faire toute la différence.
+  - après : Tu apprends ce que les autres négligent, et ce détail finit par faire toute la différence.
+- **ciel_signe_3:astre_signe:jupiter_vierge · Comment ça marche**
+  - avant : Ton ampleur passe par le service.
+  - après : Ton expansion passe par le service.
+- **ciel_signe_3:astre_signe:jupiter_vierge · Comment ça marche**
+  - avant : Plus tu rends les choses fonctionnelles pour les gens, plus ton terrain s'étend, et il s'étend sans bruit.
+  - après : Plus tu rends les choses fonctionnelles pour les autres, plus ton terrain s'élargit, discrètement.
+- **ciel_signe_3:astre_signe:jupiter_vierge · Comment ça marche**
+  - avant : Le plaisir est réel, aussi.
+  - après : Tu y trouves aussi un plaisir réel.
+- **ciel_signe_3:astre_signe:jupiter_vierge · Comment ça marche**
+  - avant : Réparer, ranger, améliorer, comprendre le mécanisme, rien de tout ça n'est du devoir, c'est ta manière de respirer, et personne autour ne le comprend vraiment.
+  - après : Réparer, ranger, améliorer, comprendre le fonctionnement : tout ça fait partie de ta façon de vivre, et les gens autour ne le comprennent pas toujours.
+- **ciel_signe_3:astre_signe:jupiter_balance · Résumé**
+  - avant : Ce qui s'ouvre passe par l'autre.
+  - après : Ce qui s'ouvre passe par les autres.
+- **ciel_signe_3:astre_signe:jupiter_balance · Résumé**
+  - avant : Une association, une rencontre, une main tendue au bon moment, et la porte cède.
+  - après : Une association, une rencontre, une main tendue au bon moment, et la porte s'ouvre.
+- **ciel_signe_3:astre_signe:jupiter_balance · Résumé**
+  - avant : En solo, ça avance.
+  - après : En solo, tu avances.
+- **ciel_signe_3:astre_signe:jupiter_balance · Résumé**
+  - avant : À deux, ça décolle.
+  - après : À deux, tu décolles.
+- **ciel_signe_3:astre_signe:jupiter_balance · Au quotidien**
+  - avant : C'est vers toi qu'on tourne pour le client difficile, et ça se règle sans que tu cèdes.
+  - après : On se tourne vers toi pour régler les situations avec les clients difficiles, et tu y arrives sans céder.
+- **ciel_signe_3:astre_signe:jupiter_balance · Au quotidien**
+  - avant : Tu retiens les prénoms, les goûts, l'anecdote qui fera plaisir.
+  - après : Tu retiens les prénoms, les goûts et l'anecdote qui fera plaisir.
+- **ciel_signe_3:astre_signe:jupiter_balance · Au quotidien**
+  - avant : Un repas mal parti se rattrape par la bonne question offerte à la bonne personne.
+  - après : Un repas qui commence mal reprend grâce à la bonne question posée à la bonne personne.
+- **ciel_signe_3:astre_signe:jupiter_balance · Au quotidien**
+  - avant : Tu présentes les gens entre eux, et trois de ces présentations ont produit des projets, un mariage, une boîte.
+  - après : Tu présentes les gens entre eux, et trois de ces rencontres ont donné naissance à des projets, un mariage et une entreprise.
+- **ciel_signe_3:astre_signe:jupiter_balance · Au quotidien**
+  - avant : Tu soignes l'endroit où tu vis.
+  - après : Tu prends soin de ton milieu de vie.
+- **ciel_signe_3:astre_signe:jupiter_balance · Au quotidien**
+  - avant : Et le meilleur de ce que tu as fait est né à côté de quelqu'un.
+  - après : Et tes meilleures réalisations sont nées auprès de quelqu'un.
+- **ciel_signe_3:astre_signe:jupiter_balance · Comment ça marche**
+  - avant : Il y a ici un talent qui ne se présente jamais comme un talent.
+  - après : Tu as un talent que tu présentes rarement comme tel : mettre les gens à l'aise.
+- **ciel_signe_3:astre_signe:jupiter_balance · Comment ça marche**
+  - avant : Tu ajustes ton registre sans y penser, tu trouves le mot qui désamorce, tu sens la seconde exacte où une négociation peut basculer.
+  - après : Tu adaptes ton langage sans y penser, tu trouves le mot qui désamorce une tension et tu sens le moment exact où une négociation peut basculer.
+- **ciel_signe_3:astre_signe:jupiter_balance · Comment ça marche**
+  - avant : Les portes s'ouvrent parce que quelqu'un, dans la pièce, a envie que tu sois là.
+  - après : Les portes s'ouvrent parce que quelqu'un dans la pièce souhaite ta présence.
+- **ciel_signe_3:astre_signe:jupiter_balance · Comment ça marche**
+  - avant : C'est une chance réelle, et elle est fabriquée.
+  - après : C'est une chance réelle, que tu contribues à créer.
+- **ciel_signe_3:astre_signe:jupiter_balance · Comment ça marche**
+  - avant : Sauf que ce travail reste invisible pour toi, donc le mérite reste sans destinataire.
+  - après : Pourtant, ce travail reste invisible à tes yeux, et tu as du mal à reconnaître ton propre mérite.
+- **ciel_signe_3:astre_signe:jupiter_balance · Comment ça marche**
+  - avant : La confiance vient du lien.
+  - après : Ta confiance vient des liens.
+- **ciel_signe_3:astre_signe:jupiter_balance · Comment ça marche**
+  - avant : Validé, tu oses beaucoup.
+  - après : Quand tu te sens soutenu, tu oses beaucoup.
+- **ciel_signe_3:astre_signe:jupiter_balance · Comment ça marche**
+  - avant : Un froid avec quelqu'un grippe tout, jusqu'aux éléments indépendants.
+  - après : Un froid avec quelqu'un peut tout bloquer, même les aspects qui en sont indépendants.
+- **ciel_signe_3:astre_signe:jupiter_balance · Le revers**
+  - avant : Dire oui coûte moins cher, sur le moment.
+  - après : Dire oui coûte moins cher sur le moment.
+- **ciel_signe_3:astre_signe:jupiter_balance · Le revers**
+  - avant : On t'a appris que le désaccord abîme, que la tension se paie, et tu as très tôt su lire l'humeur d'une pièce.
+  - après : Tu as appris que le désaccord abîme les relations et que la tension se paie.
+- **ciel_signe_3:astre_signe:jupiter_balance · Le revers**
+  - avant : On t'a appris que le désaccord abîme, que la tension se paie, et tu as très tôt su lire l'humeur d'une pièce.
+  - après : Très tôt, tu as su lire l'humeur d'une pièce.
+- **ciel_signe_3:astre_signe:jupiter_balance · Le revers**
+  - avant : C'est une compétence de survie avant d'être une élégance.
+  - après : C'est d'abord une façon de te protéger, devenue ensuite une habileté sociale.
+- **ciel_signe_3:astre_signe:jupiter_balance · Le revers**
+  - avant : Alors les engagements s'accumulent parce que refuser aurait créé une gêne, et le calendrier finit par appartenir à tout le monde sauf à toi.
+  - après : Alors les engagements s'accumulent parce que refuser aurait créé un malaise, et ton calendrier finit par appartenir à tout le monde sauf à toi.
+- **ciel_signe_3:astre_signe:jupiter_balance · Le revers**
+  - avant : Le ressentiment se tait ici.
+  - après : Tu gardes ton ressentiment pour toi.
+- **ciel_signe_3:astre_signe:jupiter_balance · Le revers**
+  - avant : Il s'accumule poliment, puis il sort une fois par an, de travers, sur quelqu'un qui n'y était pour rien.
+  - après : Il s'accumule poliment, puis ressort une fois par année, de travers, contre quelqu'un qui n'y était pour rien.
+- **ciel_signe_3:astre_signe:jupiter_balance · Le revers**
+  - avant : On t'a appris que le désaccord abîme, que la tension se paie, et tu as très tôt su lire l'humeur d'une pièce.
+  - après : Tu peux apprendre à exprimer tes limites avant que la frustration déborde.
+- **ciel_signe_3:astre_signe:jupiter_scorpion · Résumé**
+  - avant : Ce qui est tabou, dérangeant, trop profond pour un dîner, c'est ton terrain.
+  - après : Les sujets tabous, dérangeants ou trop profonds pour un dîner sont ton terrain.
+- **ciel_signe_3:astre_signe:jupiter_scorpion · Résumé**
+  - avant : Et il est presque toujours vide.
+  - après : Et il est presque toujours libre.
+- **ciel_signe_3:astre_signe:jupiter_scorpion · Comment ça marche**
+  - avant : Tu supportes de regarder.
+  - après : Tu acceptes de regarder les réalités difficiles.
+- **ciel_signe_3:astre_signe:jupiter_scorpion · Comment ça marche**
+  - avant : Là où la plupart des gens détournent les yeux, devant la dette, la maladie, le conflit, ce qui reste en coulisses, toi tu restes.
+  - après : Là où la plupart des gens détournent les yeux, devant les dettes, la maladie, les conflits ou ce qui se passe en coulisses, tu restes présent.
+- **ciel_signe_3:astre_signe:jupiter_scorpion · Comment ça marche**
+  - avant : Et rester suffit à te donner un avantage énorme.
+  - après : Ça te donne un avantage énorme.
+- **ciel_signe_3:astre_signe:jupiter_scorpion · Comment ça marche**
+  - avant : Tu vois le vrai enjeu d'une situation pendant que la conversation officielle parle d'autre chose.
+  - après : Tu vois le véritable enjeu d'une situation pendant que la conversation officielle porte sur autre chose.
+- **ciel_signe_3:astre_signe:jupiter_scorpion · Comment ça marche**
+  - avant : Ici, la confiance s'appuie sur une traversée.
+  - après : Ici, la confiance vient de ce que tu as traversé.
+- **ciel_signe_3:astre_signe:jupiter_scorpion · Comment ça marche**
+  - avant : Elle vient d'avoir traversé quelque chose de dur et d'en être ressorti.
+  - après : Elle s'appuie sur l'expérience d'une épreuve difficile dont tu es ressorti.
+- **ciel_signe_3:astre_signe:jupiter_scorpion · Comment ça marche**
+  - avant : Une fois que tu sais que tu survis, tu peux miser gros.
+  - après : Quand tu sais que tu peux survivre aux moments durs, tu oses miser gros.
+- **ciel_signe_3:astre_signe:jupiter_scorpion · Comment ça marche**
+  - avant : Elle s'est payée, sans emprunt.
+  - après : Elle s'est construite avec l'expérience.
+- **ciel_signe_3:astre_signe:jupiter_scorpion · Le revers**
+  - avant : Le tout-ou-rien passe pour de l'intensité, et c'est un piège.
+  - après : Le tout-ou-rien peut passer pour de l'intensité, mais il comporte un piège.
+- **ciel_signe_3:astre_signe:jupiter_scorpion · Le revers**
+  - avant : On a appris quelque part que la demi-mesure ne protège de rien.
+  - après : Tu as appris quelque part que la demi-mesure ne protège de rien.
+- **ciel_signe_3:astre_signe:jupiter_scorpion · Le revers**
+  - avant : C'est souvent vrai, et ça devient un réflexe qui coûte cher.
+  - après : C'est parfois vrai, mais cette idée peut devenir un réflexe coûteux.
+- **ciel_signe_3:astre_signe:jupiter_scorpion · Le revers**
+  - avant : Alors tu mises entier là où il aurait suffi de mettre un pied, et quand ça se retourne, ça se retourne en entier aussi.
+  - après : Alors tu t'engages entièrement là où un premier pas aurait suffi.
+- **ciel_signe_3:astre_signe:jupiter_scorpion · Le revers**
+  - avant : C'est souvent vrai, et ça devient un réflexe qui coûte cher.
+  - après : Et quand les choses tournent mal, les conséquences prennent toute la place.
+- **ciel_signe_3:astre_signe:jupiter_scorpion · Le revers**
+  - avant : Le creusement devient une fin, des mois de tunnel après une première semaine épuisée d'enseignement.
+  - après : Tu peux creuser un sujet sans fin, même après que l'essentiel a été compris.
+- **ciel_signe_3:astre_signe:jupiter_scorpion · Le revers**
+  - avant : Le creusement devient une fin, des mois de tunnel après une première semaine épuisée d'enseignement.
+  - après : Des mois de réflexion peuvent suivre une première semaine où tu as déjà tout appris.

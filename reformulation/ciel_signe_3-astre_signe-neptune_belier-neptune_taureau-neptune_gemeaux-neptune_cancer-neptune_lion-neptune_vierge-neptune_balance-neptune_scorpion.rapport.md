@@ -1,0 +1,256 @@
+# Rapport — ciel_signe_3-astre_signe-neptune_belier-neptune_taureau-neptune_gemeaux-neptune_cancer-neptune_lion-neptune_vierge-neptune_balance-neptune_scorpion.reformule.md
+Appliqués : 16 · inchangés : 0 · refusés : 0
+
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_3:astre_signe:neptune_belier · Résumé**
+  - avant : L'imaginaire prend la forme de l'action pure.
+  - après : L'imaginaire prend la forme de l'action.
+- **ciel_signe_3:astre_signe:neptune_belier · Résumé**
+  - avant : Et le flou se cache dans la certitude d'avoir raison.
+  - après : Le flou se cache dans la certitude d'avoir raison.
+- **ciel_signe_3:astre_signe:neptune_belier · Comment ça marche**
+  - avant : Ici, le rêve court plutôt qu'il ne s'assoit.
+  - après : Ici, le rêve pousse à agir.
+- **ciel_signe_3:astre_signe:neptune_belier · Comment ça marche**
+  - avant : Quelqu'un qui se lève, qui tranche, qui inaugure.
+  - après : L'idéal prend une forme héroïque : quelqu'un qui se lève, qui tranche et qui inaugure quelque chose.
+- **ciel_signe_3:astre_signe:neptune_belier · Comment ça marche**
+  - avant : Ça produit une énergie mobilisatrice réelle, capable d'entraîner des foules, parce qu'un récit de départ est le plus contagieux qui soit.
+  - après : Cette énergie peut réellement mobiliser les foules, car un récit de départ est particulièrement contagieux.
+- **ciel_signe_3:astre_signe:neptune_belier · Comment ça marche**
+  - avant : Il est dans la conviction.
+  - après : Le flou se trouve dans la conviction.
+- **ciel_signe_3:astre_signe:neptune_belier · Comment ça marche**
+  - avant : Quand le rêve porte sur l'action, l'élan juste et l'emballement deviennent impossibles à distinguer.
+  - après : Quand le rêve porte sur l'action, l'élan juste et l'emballement deviennent difficiles à distinguer.
+- **ciel_signe_3:astre_signe:neptune_belier · Comment ça marche**
+  - avant : Les deux ont la même température.
+  - après : Les deux ont la même intensité.
+- **ciel_signe_3:astre_signe:neptune_belier · Comment ça marche**
+  - avant : Ce qui se dissout, c'est la capacité de vérifier si ce qu'on est en train de faire correspond encore à ce qu'on voulait.
+  - après : La volonté reste forte, mais la capacité de vérifier si les gestes posés correspondent encore à l'objectif initial peut se perdre.
+- **ciel_signe_3:astre_signe:neptune_taureau · Résumé**
+  - avant : Le rêve prend une forme concrète, celle de la terre, de l'abondance, du beau qui dure.
+  - après : Le rêve prend une forme concrète : la terre, l'abondance et la beauté qui dure.
+- **ciel_signe_3:astre_signe:neptune_taureau · Résumé**
+  - avant : Et le flou s'installe dans le rapport à la valeur.
+  - après : Le flou s'installe dans le rapport à la valeur.
+- **ciel_signe_3:astre_signe:neptune_taureau · Comment ça marche**
+  - avant : Ce qui est idéalisé, ici, c'est le solide.
+  - après : Ici, c'est la stabilité matérielle qui est idéalisée.
+- **ciel_signe_3:astre_signe:neptune_taureau · Comment ça marche**
+  - avant : La possession devient un rêve plutôt qu'un fait.
+  - après : La possession devient un rêve plutôt qu'un simple fait.
+- **ciel_signe_3:astre_signe:neptune_taureau · Comment ça marche**
+  - avant : Posséder sert à ressentir quelque chose plutôt qu'à utiliser.
+  - après : Posséder sert à ressentir quelque chose plutôt qu'à utiliser un objet.
+- **ciel_signe_3:astre_signe:neptune_taureau · Comment ça marche**
+  - avant : Ça produit un sens esthétique lent et profond.
+  - après : Ça développe un sens esthétique lent et profond.
+- **ciel_signe_3:astre_signe:neptune_taureau · Comment ça marche**
+  - avant : Le beau se juge à la texture plutôt qu'à l'idée.
+  - après : Le beau se reconnaît à sa texture plutôt qu'à son idée.
+- **ciel_signe_3:astre_signe:neptune_taureau · Comment ça marche**
+  - avant : Ça produit aussi une piété tranquille envers ce qui pousse et ce qui se fabrique à la main.
+  - après : Ça nourrit aussi un attachement tranquille à ce qui pousse et à ce qui se fabrique à la main.
+- **ciel_signe_3:astre_signe:neptune_taureau · Comment ça marche**
+  - avant : Le prix se met à parler d'autre chose.
+  - après : Le flou apparaît dans la valeur des choses.
+- **ciel_signe_3:astre_signe:neptune_taureau · Comment ça marche**
+  - avant : Quand la matière porte le sentiment, il devient très difficile de savoir combien vaut quoi que ce soit.
+  - après : Quand la matière porte les sentiments, il devient difficile de savoir combien vaut réellement quelque chose.
+- **ciel_signe_3:astre_signe:neptune_taureau · Comment ça marche**
+  - avant : Le prix se met à parler d'autre chose.
+  - après : Le prix finit par représenter autre chose.
+- **ciel_signe_3:astre_signe:neptune_taureau · Comment ça marche**
+  - avant : Et ce qui se dissout, sans qu'on le voie, c'est la différence entre avoir assez et avoir la sensation d'aller bien.
+  - après : La différence entre avoir assez et se sentir bien se brouille peu à peu.
+- **ciel_signe_3:astre_signe:neptune_gemeaux · Résumé**
+  - avant : Le rêve se fait phrase, récit, rumeur.
+  - après : Le rêve devient phrase, récit ou rumeur.
+- **ciel_signe_3:astre_signe:neptune_gemeaux · Résumé**
+  - avant : Et le flou vient s'installer pile à l'endroit où l'on croyait s'informer.
+  - après : Le flou s'installe justement là où l'on croit s'informer.
+- **ciel_signe_3:astre_signe:neptune_gemeaux · Résumé**
+  - avant : C'est le meilleur endroit possible pour lui.
+  - après : C'est un terrain idéal pour lui.
+- **ciel_signe_3:astre_signe:neptune_gemeaux · Comment ça marche**
+  - avant : Ce qui est idéalisé, ici, c'est le fait de savoir.
+  - après : Ici, c'est le savoir qui est idéalisé.
+- **ciel_signe_3:astre_signe:neptune_gemeaux · Comment ça marche**
+  - avant : La parole prend un pouvoir enchanteur.
+  - après : Les mots prennent un pouvoir enchanteur.
+- **ciel_signe_3:astre_signe:neptune_gemeaux · Comment ça marche**
+  - avant : Une belle formule paraît vraie, un récit bien construit se substitue à la vérification.
+  - après : Une belle formule semble vraie et un récit bien construit peut remplacer la vérification.
+- **ciel_signe_3:astre_signe:neptune_gemeaux · Comment ça marche**
+  - avant : Ça produit un talent pour raconter et une porosité aux idées ambiantes.
+  - après : Ça donne un talent pour raconter et une grande réceptivité aux idées ambiantes.
+- **ciel_signe_3:astre_signe:neptune_gemeaux · Comment ça marche**
+  - avant : On absorbe ce qui circule sans avoir remarqué qu'on l'absorbait.
+  - après : On absorbe ce qui circule sans même s'en rendre compte.
+- **ciel_signe_3:astre_signe:neptune_gemeaux · Comment ça marche**
+  - avant : Le flou est donc dans la source.
+  - après : Le flou se trouve dans la source de l'information.
+- **ciel_signe_3:astre_signe:neptune_gemeaux · Comment ça marche**
+  - avant : Impossible de savoir d'où vient ce qu'on pense.
+  - après : Il devient difficile de savoir d'où viennent nos propres idées.
+- **ciel_signe_3:astre_signe:neptune_gemeaux · Comment ça marche**
+  - avant : Ce qui se dissout, c'est la frontière entre ce qu'on a constaté soi-même et ce qu'on a entendu dire.
+  - après : La frontière s'efface entre ce qu'on a constaté soi-même et ce qu'on a entendu dire.
+- **ciel_signe_3:astre_signe:neptune_gemeaux · Comment ça marche**
+  - avant : Et la fluidité mentale, très réelle, sert autant à comprendre qu'à se convaincre.
+  - après : Cette grande fluidité mentale aide autant à comprendre qu'à se convaincre.
+- **ciel_signe_3:astre_signe:neptune_cancer · Résumé**
+  - avant : On rêve d'une maison, d'une mère, d'un pays qui protège.
+  - après : On rêve d'une maison, d'une mère ou d'un pays qui protège.
+- **ciel_signe_3:astre_signe:neptune_cancer · Résumé**
+  - avant : Et le flou se glisse dans les souvenirs, qui ne se vérifient plus.
+  - après : Le flou se glisse dans les souvenirs, qui deviennent difficiles à vérifier.
+- **ciel_signe_3:astre_signe:neptune_cancer · Comment ça marche**
+  - avant : Ce qui est idéalisé, ici, c'est l'origine.
+  - après : Ici, c'est le lieu d'origine qui est idéalisé.
+- **ciel_signe_3:astre_signe:neptune_cancer · Comment ça marche**
+  - avant : La famille, l'enfance, la terre natale se recouvrent d'une lumière qui les rend plus belles qu'elles ne l'étaient.
+  - après : La famille, l'enfance et la terre natale prennent une lumière qui les rend plus belles qu'elles ne l'étaient.
+- **ciel_signe_3:astre_signe:neptune_cancer · Comment ça marche**
+  - avant : Ça produit une tendresse collective réelle, une capacité à créer de l'appartenance et à consoler.
+  - après : Ça développe une réelle tendresse collective, une capacité à créer un sentiment d'appartenance et à consoler.
+- **ciel_signe_3:astre_signe:neptune_cancer · Comment ça marche**
+  - avant : Et une nostalgie de fond, qui pleure des choses qui n'ont peut-être jamais existé sous cette forme.
+  - après : Une nostalgie profonde accompagne aussi cette influence.
+- **ciel_signe_3:astre_signe:neptune_cancer · Comment ça marche**
+  - avant : Et une nostalgie de fond, qui pleure des choses qui n'ont peut-être jamais existé sous cette forme.
+  - après : Elle fait parfois regretter des choses qui n'ont peut-être jamais existé sous cette forme.
+- **ciel_signe_3:astre_signe:neptune_cancer · Comment ça marche**
+  - avant : Le flou est dans la mémoire.
+  - après : Le flou se trouve dans la mémoire.
+- **ciel_signe_3:astre_signe:neptune_cancer · Comment ça marche**
+  - avant : Les souvenirs se réécrivent en douceur, sans mensonge, jusqu'à devenir des images.
+  - après : Les souvenirs se transforment doucement, sans qu'on cherche à mentir, jusqu'à devenir des images.
+- **ciel_signe_3:astre_signe:neptune_cancer · Comment ça marche**
+  - avant : Ce qui se dissout, c'est la limite entre ce dont on se souvient et ce qu'on a eu besoin de se raconter pour tenir.
+  - après : La frontière s'efface entre ce dont on se souvient et ce qu'on a eu besoin de se raconter pour tenir.
+- **ciel_signe_3:astre_signe:neptune_lion · Résumé**
+  - avant : L'imaginaire prend le visage d'une star.
+  - après : L'imaginaire prend le visage d'une vedette.
+- **ciel_signe_3:astre_signe:neptune_lion · Résumé**
+  - avant : Le rêve devient spectacle, image, romance.
+  - après : Le rêve devient spectacle, image et romance.
+- **ciel_signe_3:astre_signe:neptune_lion · Résumé**
+  - avant : Et le flou s'installe entre la personne et le personnage qu'on aime.
+  - après : Le flou s'installe entre la personne et le personnage qu'on aime.
+- **ciel_signe_3:astre_signe:neptune_lion · Comment ça marche**
+  - avant : Ce qui est idéalisé ici, c'est l'éclat.
+  - après : Ici, c'est l'éclat qui est idéalisé.
+- **ciel_signe_3:astre_signe:neptune_lion · Comment ça marche**
+  - avant : L'amour prend la forme d'un grand récit, la création prend la forme d'une scène, et la vie mérite d'être vécue à la hauteur d'un film.
+  - après : L'amour devient un grand récit, la création prend la forme d'une scène et la vie mérite d'être vécue comme dans un film.
+- **ciel_signe_3:astre_signe:neptune_lion · Comment ça marche**
+  - avant : Ça produit une générosité imaginative réelle et une capacité à faire rêver les autres.
+  - après : Ça donne une grande générosité dans l'imaginaire et une capacité à faire rêver les autres.
+- **ciel_signe_3:astre_signe:neptune_lion · Comment ça marche**
+  - avant : Par conviction plutôt que par manipulation.
+  - après : Cette influence agit par conviction plutôt que par manipulation.
+- **ciel_signe_3:astre_signe:neptune_lion · Comment ça marche**
+  - avant : Le flou est dans le miroir.
+  - après : Le flou se trouve dans le regard qu'on pose sur soi.
+- **ciel_signe_3:astre_signe:neptune_lion · Comment ça marche**
+  - avant : Quand l'image est le véhicule du sentiment, on perd la trace de qui est là quand l'image tombe.
+  - après : Quand l'image porte les sentiments, on finit par perdre de vue qui reste quand elle disparaît.
+- **ciel_signe_3:astre_signe:neptune_lion · Comment ça marche**
+  - avant : Ce qui se dissout, c'est la différence entre être aimé et être regardé.
+  - après : La différence entre être aimé et être regardé s'efface.
+- **ciel_signe_3:astre_signe:neptune_lion · Comment ça marche**
+  - avant : Les deux se ressemblent beaucoup, de très près, et pendant longtemps.
+  - après : Les deux peuvent longtemps sembler identiques.
+- **ciel_signe_3:astre_signe:neptune_vierge · Résumé**
+  - avant : On rêve d'un corps sain, d'un système parfait, d'une pureté atteignable.
+  - après : On rêve d'un corps sain, d'un système parfait et d'une pureté qu'on pourrait atteindre.
+- **ciel_signe_3:astre_signe:neptune_vierge · Résumé**
+  - avant : Et le flou se cache dans l'idée même de propreté.
+  - après : Le flou se cache dans l'idée même de propreté.
+- **ciel_signe_3:astre_signe:neptune_vierge · Comment ça marche**
+  - avant : Ce qui est idéalisé, ici, c'est le détail juste.
+  - après : Ici, c'est le souci du détail qui est idéalisé.
+- **ciel_signe_3:astre_signe:neptune_vierge · Comment ça marche**
+  - avant : La santé, la méthode, l'hygiène, l'exactitude prennent une valeur qui dépasse leur utilité.
+  - après : La santé, la méthode, l'hygiène et l'exactitude prennent une valeur qui dépasse leur utilité.
+- **ciel_signe_3:astre_signe:neptune_vierge · Comment ça marche**
+  - avant : Ça produit une conscience réelle du soin et un dévouement discret qui tient des sociétés entières debout.
+  - après : Ça développe une réelle attention aux soins et un dévouement discret qui aide des sociétés entières à tenir.
+- **ciel_signe_3:astre_signe:neptune_vierge · Comment ça marche**
+  - avant : Le flou est paradoxal, puisqu'il s'installe dans ce qui se voulait précis.
+  - après : Le flou s'installe pourtant dans cette recherche de précision.
+- **ciel_signe_3:astre_signe:neptune_vierge · Comment ça marche**
+  - avant : La mesure devient un rite, la propreté devient une morale, et l'idéal de perfection cesse d'être vérifiable.
+  - après : La mesure devient un rituel, la propreté devient une morale et l'idéal de perfection échappe à toute vérification.
+- **ciel_signe_3:astre_signe:neptune_vierge · Comment ça marche**
+  - avant : Ce qui se dissout, c'est la frontière entre prendre soin et se purifier.
+  - après : La frontière s'efface entre prendre soin de soi et chercher à se purifier.
+- **ciel_signe_3:astre_signe:neptune_vierge · Comment ça marche**
+  - avant : La seconde court sans fin.
+  - après : Cette deuxième quête peut se poursuivre sans fin.
+- **ciel_signe_3:astre_signe:neptune_balance · Résumé**
+  - avant : On rêve d'une entente parfaite, d'une justice sans reste.
+  - après : On rêve d'une entente parfaite et d'une justice sans compromis.
+- **ciel_signe_3:astre_signe:neptune_balance · Résumé**
+  - avant : Et le flou s'installe dans l'idée qu'aimer devrait suffire.
+  - après : Le flou s'installe dans l'idée que l'amour devrait suffire.
+- **ciel_signe_3:astre_signe:neptune_balance · Comment ça marche**
+  - avant : Ce qui est idéalisé, ici, c'est le lien.
+  - après : Ici, c'est le lien qui est idéalisé.
+- **ciel_signe_3:astre_signe:neptune_balance · Comment ça marche**
+  - avant : Quelqu'un existe quelque part qui rendra les choses entières.
+  - après : On imagine qu'une personne existe quelque part pour rendre les choses entières.
+- **ciel_signe_3:astre_signe:neptune_balance · Comment ça marche**
+  - avant : Ça produit une sensibilité fine à l'harmonie, un sens du beau partagé, et une exigence de justice qui refuse le compromis sale.
+  - après : Ça développe une grande sensibilité à l'harmonie, un sens du beau partagé et une exigence de justice qui refuse les compromis douteux.
+- **ciel_signe_3:astre_signe:neptune_balance · Comment ça marche**
+  - avant : Le flou est dans l'attente.
+  - après : Le flou se trouve dans les attentes.
+- **ciel_signe_3:astre_signe:neptune_balance · Comment ça marche**
+  - avant : Quand l'autre porte l'idéal, l'autre réel devient une version dégradée de lui-même, sans avoir rien fait.
+  - après : Quand l'autre porte l'idéal, la personne réelle semble forcément décevante, même sans avoir rien fait.
+- **ciel_signe_3:astre_signe:neptune_balance · Comment ça marche**
+  - avant : Ce qui se dissout, c'est la différence entre la personne en face et l'image qu'on a posée dessus.
+  - après : La différence s'efface entre la personne devant soi et l'image qu'on a projetée sur elle.
+- **ciel_signe_3:astre_signe:neptune_balance · Comment ça marche**
+  - avant : Et l'insatisfaction qui suit cherche son objet en vain.
+  - après : L'insatisfaction qui en découle cherche alors sa véritable cause sans la trouver.
+- **ciel_signe_3:astre_signe:neptune_scorpion · Résumé**
+  - avant : L'imaginaire descend dans le fond.
+  - après : L'imaginaire plonge dans les profondeurs.
+- **ciel_signe_3:astre_signe:neptune_scorpion · Résumé**
+  - avant : On rêve d'intensité, de fusion, de ce qui est interdit.
+  - après : On rêve d'intensité, de fusion et de ce qui est interdit.
+- **ciel_signe_3:astre_signe:neptune_scorpion · Résumé**
+  - avant : Et le flou s'installe dans tout ce qui promet de faire tomber les murs.
+  - après : Le flou s'installe dans tout ce qui promet de faire tomber les barrières.
+- **ciel_signe_3:astre_signe:neptune_scorpion · Comment ça marche**
+  - avant : Ce qui est idéalisé, ici, c'est la profondeur.
+  - après : Ici, c'est la profondeur qui est idéalisée.
+- **ciel_signe_3:astre_signe:neptune_scorpion · Comment ça marche**
+  - avant : L'expérience limite prend une valeur de vérité.
+  - après : Les expériences extrêmes prennent une valeur de vérité.
+- **ciel_signe_3:astre_signe:neptune_scorpion · Comment ça marche**
+  - avant : Ce qui bouleverse paraît plus vrai que ce qui rassure.
+  - après : Ce qui bouleverse semble plus vrai que ce qui rassure.
+- **ciel_signe_3:astre_signe:neptune_scorpion · Comment ça marche**
+  - avant : Ça produit une lucidité psychologique remarquable et une attirance pour ce qui se passe sous la surface.
+  - après : Ça développe une remarquable lucidité psychologique et une attirance pour ce qui se passe sous la surface.
+- **ciel_signe_3:astre_signe:neptune_scorpion · Comment ça marche**
+  - avant : Le flou est dans le prix.
+  - après : Le flou se trouve dans le prix à payer.
+- **ciel_signe_3:astre_signe:neptune_scorpion · Comment ça marche**
+  - avant : Quand l'intensité devient le critère du réel, tout ce qui l'amplifie devient sacré, y compris ce qui détruit.
+  - après : Quand l'intensité devient le critère du réel, tout ce qui l'amplifie peut sembler précieux, même ce qui détruit.
+- **ciel_signe_3:astre_signe:neptune_scorpion · Comment ça marche**
+  - avant : Ce qui se dissout, c'est la limite entre l'exploration et la dépendance.
+  - après : La frontière s'efface entre l'exploration et la dépendance.
+- **ciel_signe_3:astre_signe:neptune_scorpion · Comment ça marche**
+  - avant : L'expérience limite prend une valeur de vérité.
+  - après : Pendant longtemps, ces deux expériences peuvent sembler identiques.

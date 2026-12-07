@@ -1,0 +1,253 @@
+# Rapport — ciel_signe_3-astre_signe-pluton_lion-pluton_vierge-pluton_balance-pluton_scorpion-pluton_sagittaire-pluton_capricorne-pluton_verseau-pluton_poissons.reformule.md
+Appliqués : 16 · inchangés : 0 · refusés : 0
+
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_3:astre_signe:pluton_lion · Résumé**
+  - avant : Ce qui transforme vise le pouvoir personnel.
+  - après : Ce qui transforme touche au pouvoir personnel.
+- **ciel_signe_3:astre_signe:pluton_lion · Résumé**
+  - avant : Le droit à exister pour soi, à créer, à ne ressembler à personne.
+  - après : Le droit d'exister pour soi, de créer et de ne ressembler à personne.
+- **ciel_signe_3:astre_signe:pluton_lion · Résumé**
+  - avant : Et la question se pose à l'échelle des masses.
+  - après : La question prend une ampleur collective.
+- **ciel_signe_3:astre_signe:pluton_lion · Comment ça marche**
+  - avant : Ce qui se défait, c'est l'idée que la place est distribuée par la naissance, l'institution ou l'ordre établi.
+  - après : L'idée que la naissance, les institutions ou l'ordre établi déterminent la place de chacun perd du terrain.
+- **ciel_signe_3:astre_signe:pluton_lion · Comment ça marche**
+  - avant : Ce qui se lève à la place, c'est une revendication d'existence personnelle.
+  - après : À la place, s'affirme le droit de chacun à exister selon sa propre volonté.
+- **ciel_signe_3:astre_signe:pluton_lion · Comment ça marche**
+  - avant : Elle a sa part de génie et sa part d'égocentrisme, et les deux sont inséparables.
+  - après : Cette affirmation porte à la fois du génie et de l'égocentrisme.
+- **ciel_signe_3:astre_signe:pluton_lion · Comment ça marche**
+  - avant : En profondeur, la question est brutale.
+  - après : Les deux avancent ensemble.
+- **ciel_signe_3:astre_signe:pluton_lion · Comment ça marche**
+  - avant : Ça produit une créativité massive et une nouvelle religion, celle de la volonté individuelle.
+  - après : Elle entraîne une créativité massive et fait émerger une nouvelle croyance, celle du pouvoir de la volonté individuelle.
+- **ciel_signe_3:astre_signe:pluton_lion · Comment ça marche**
+  - avant : En profondeur, la question est brutale.
+  - après : En profondeur, une question s'impose.
+- **ciel_signe_3:astre_signe:pluton_lion · Comment ça marche**
+  - avant : Si chacun a le droit d'être unique, sur quoi tient ce qui nous relie ?
+  - après : Si chacun a le droit d'être unique, qu'est-ce qui nous relie encore ?
+- **ciel_signe_3:astre_signe:pluton_lion · Comment ça marche**
+  - avant : La réponse se cherche encore.
+  - après : La réponse reste à trouver.
+- **ciel_signe_3:astre_signe:pluton_lion · Comment ça marche**
+  - avant : La réponse se cherche encore.
+  - après : La question continue d'occuper les esprits.
+- **ciel_signe_3:astre_signe:pluton_vierge · Résumé**
+  - avant : Ce qui transforme s'attaque au quotidien et au corps.
+  - après : Ce qui transforme touche au quotidien et au corps.
+- **ciel_signe_3:astre_signe:pluton_vierge · Résumé**
+  - avant : Le travail, la santé, la façon dont les journées sont organisées.
+  - après : Le travail, la santé, l'organisation des journées.
+- **ciel_signe_3:astre_signe:pluton_vierge · Résumé**
+  - avant : Tout est démonté, puis remonté autrement.
+  - après : Tout est démonté, puis reconstruit autrement.
+- **ciel_signe_3:astre_signe:pluton_vierge · Comment ça marche**
+  - avant : Ça prend ici une forme méthodique.
+  - après : Ici, le changement prend une forme méthodique.
+- **ciel_signe_3:astre_signe:pluton_vierge · Comment ça marche**
+  - avant : C'est décomposé, pièce par pièce.
+  - après : Tout se décompose, pièce par pièce.
+- **ciel_signe_3:astre_signe:pluton_vierge · Comment ça marche**
+  - avant : Le travail devient un objet d'analyse, le corps devient une mécanique qu'on peut réparer, le vivant devient un code qu'on peut lire.
+  - après : Le travail devient un objet d'analyse, le corps, une mécanique qu'on peut réparer, et le vivant, un code qu'on peut lire.
+- **ciel_signe_3:astre_signe:pluton_vierge · Comment ça marche**
+  - avant : Ça produit une puissance technique inédite, et un désenchantement dans le même mouvement.
+  - après : Cette approche donne naissance à une puissance technique inédite, mais entraîne aussi un désenchantement.
+- **ciel_signe_3:astre_signe:pluton_vierge · Comment ça marche**
+  - avant : Ce qui est démonté cesse d'être sacré.
+  - après : Ce qui est démonté perd son caractère sacré.
+- **ciel_signe_3:astre_signe:pluton_vierge · Comment ça marche**
+  - avant : En profondeur, la question porte sur le prix de l'efficacité.
+  - après : En profondeur, une question se pose sur le prix de l'efficacité.
+- **ciel_signe_3:astre_signe:pluton_vierge · Comment ça marche**
+  - avant : À quel moment optimiser une vie revient à la vider.
+  - après : À quel moment chercher à optimiser une vie finit-il par la vider de son sens ?
+- **ciel_signe_3:astre_signe:pluton_vierge · Comment ça marche**
+  - avant : Ce qui se défait, c'est l'idée qu'un ordre naturel présidait au quotidien.
+  - après : L'idée d'un ordre naturel qui organisait le quotidien perd sa place.
+- **ciel_signe_3:astre_signe:pluton_vierge · Comment ça marche**
+  - avant : La place attendait d'être prise.
+  - après : Un nouvel ordre attend de prendre forme.
+- **ciel_signe_3:astre_signe:pluton_balance · Résumé**
+  - avant : Ce qui transforme passe par le couple et par la loi.
+  - après : La tradition ne suffit plus à maintenir les anciens modèles.
+- **ciel_signe_3:astre_signe:pluton_balance · Comment ça marche**
+  - avant : Ce qui se défait, c'est l'évidence des rôles.
+  - après : Ici, tout se joue dans les liens encadrés par des règles.
+- **ciel_signe_3:astre_signe:pluton_balance · Comment ça marche**
+  - avant : Ici, le terrain c'est le lien codifié.
+  - après : Les rôles établis perdent leur évidence.
+- **ciel_signe_3:astre_signe:pluton_balance · Comment ça marche**
+  - avant : Dans le couple, dans le droit, dans ce qu'on doit à l'autre.
+  - après : Dans le couple, dans le droit et dans les obligations envers l'autre.
+- **ciel_signe_3:astre_signe:pluton_balance · Comment ça marche**
+  - avant : Ce qui monte à la place, c'est une exigence.
+  - après : À la place, une nouvelle exigence s'impose.
+- **ciel_signe_3:astre_signe:pluton_balance · Comment ça marche**
+  - avant : L'égalité réelle seule fait tenir, et elle se négocie dans la douleur.
+  - après : Seule une égalité réelle peut faire tenir ces relations, et elle demande des négociations difficiles.
+- **ciel_signe_3:astre_signe:pluton_balance · Comment ça marche**
+  - avant : Ça produit une génération de contrats renégociés, de séparations, et de tentatives sincères pour inventer autre chose.
+  - après : Cela entraîne une génération de contrats renégociés, de séparations et de tentatives sincères pour inventer d'autres façons de vivre ensemble.
+- **ciel_signe_3:astre_signe:pluton_balance · Comment ça marche**
+  - avant : Beaucoup d'harmonies cachaient un rapport de force sans nom.
+  - après : Bien des apparences d'harmonie dissimulaient un rapport de force.
+- **ciel_signe_3:astre_signe:pluton_scorpion · Résumé**
+  - avant : Ce qui transforme est chez lui.
+  - après : Ce qui transforme va droit au cœur des choses.
+- **ciel_signe_3:astre_signe:pluton_scorpion · Résumé**
+  - avant : Les choses finissent, et puis elles recommencent.
+  - après : Les choses arrivent à leur terme, puis recommencent autrement.
+- **ciel_signe_3:astre_signe:pluton_scorpion · Comment ça marche**
+  - avant : Ça va directement à ce qui est enfoui et le fait remonter, sans ménagement et sans calendrier.
+  - après : Ici, tout va directement à ce qui est enfoui et le fait remonter, sans ménagement et sans calendrier.
+- **ciel_signe_3:astre_signe:pluton_scorpion · Comment ça marche**
+  - avant : Ceux des familles, des institutions, des puissances financières.
+  - après : Les secrets qui structuraient les familles, les institutions et les puissances financières remontent à la surface.
+- **ciel_signe_3:astre_signe:pluton_scorpion · Comment ça marche**
+  - avant : Ce qui monte, c'est une lucidité sans illusion sur les motivations humaines.
+  - après : À leur place s'installe une lucidité sans illusion sur les motivations humaines.
+- **ciel_signe_3:astre_signe:pluton_scorpion · Comment ça marche**
+  - avant : En profondeur, la question porte sur le pouvoir des choses qu'on refuse de regarder.
+  - après : Les apparences perdent leur pouvoir de convaincre.
+- **ciel_signe_3:astre_signe:pluton_scorpion · Comment ça marche**
+  - avant : Ça produit une force réelle, et une difficulté à faire confiance qui tient de l'apprentissage plus que de la paranoïa.
+  - après : Cela donne une force réelle, mais rend aussi la confiance plus difficile.
+- **ciel_signe_3:astre_signe:pluton_scorpion · Comment ça marche**
+  - avant : Ça va directement à ce qui est enfoui et le fait remonter, sans ménagement et sans calendrier.
+  - après : Il faut du temps pour apprendre à voir clair dans les intentions des autres.
+- **ciel_signe_3:astre_signe:pluton_scorpion · Comment ça marche**
+  - avant : En profondeur, la question porte sur le pouvoir des choses qu'on refuse de regarder.
+  - après : En profondeur, la question porte sur le pouvoir de ce qu'on refuse de regarder.
+- **ciel_signe_3:astre_signe:pluton_scorpion · Comment ça marche**
+  - avant : Il est toujours plus grand que prévu.
+  - après : Il dépasse toujours ce qu'on imagine.
+- **ciel_signe_3:astre_signe:pluton_sagittaire · Résumé**
+  - avant : Ce qui transforme vise les croyances.
+  - après : Ce qui transforme touche aux croyances.
+- **ciel_signe_3:astre_signe:pluton_sagittaire · Résumé**
+  - avant : Ce qui donnait le sens devient l'endroit même où le pouvoir se dispute.
+  - après : Le sens qu'on donnait au monde devient lui-même un lieu de lutte pour le pouvoir.
+- **ciel_signe_3:astre_signe:pluton_sagittaire · Comment ça marche**
+  - avant : Ici, les systèmes de vérité y passent.
+  - après : Ici, les systèmes de vérité sont directement touchés.
+- **ciel_signe_3:astre_signe:pluton_sagittaire · Comment ça marche**
+  - avant : Ce qui se défait, c'est le monopole des institutions sur le sens.
+  - après : Le monopole des institutions sur le sens perd sa force.
+- **ciel_signe_3:astre_signe:pluton_sagittaire · Comment ça marche**
+  - avant : Qui a le droit de dire ce qui est vrai, ce qui est bien, ce qu'on est censé croire.
+  - après : Qui peut dire ce qui est vrai, ce qui est bien et ce qu'on doit croire ?
+- **ciel_signe_3:astre_signe:pluton_sagittaire · Comment ça marche**
+  - avant : Mille récits concurrents, sans arbitre.
+  - après : À la place apparaît une multitude de récits concurrents, sans arbitre pour les départager.
+- **ciel_signe_3:astre_signe:pluton_sagittaire · Comment ça marche**
+  - avant : Ça produit une liberté réelle et un vertige proportionnel.
+  - après : Cela ouvre une vraie liberté, mais crée aussi un grand vertige.
+- **ciel_signe_3:astre_signe:pluton_sagittaire · Comment ça marche**
+  - avant : Quand le sens devient une propriété, on tue pour lui.
+  - après : Quand le sens devient une propriété à défendre, on peut aller jusqu'à tuer pour lui.
+- **ciel_signe_3:astre_signe:pluton_sagittaire · Comment ça marche**
+  - avant : Le mouvement ouvre les frontières et durcit les convictions dans le même geste.
+  - après : Le mouvement ouvre les frontières tout en renforçant les convictions.
+- **ciel_signe_3:astre_signe:pluton_sagittaire · Comment ça marche**
+  - avant : Mille récits concurrents, sans arbitre.
+  - après : Ces deux tendances avancent ensemble.
+- **ciel_signe_3:astre_signe:pluton_capricorne · Résumé**
+  - avant : Leur solidité n'a été qu'une réputation bien entretenue.
+  - après : Leur solidité reposait surtout sur leur réputation.
+- **ciel_signe_3:astre_signe:pluton_capricorne · Résumé**
+  - avant : Ça finit par se voir.
+  - après : Avec le temps, cette fragilité devient visible.
+- **ciel_signe_3:astre_signe:pluton_capricorne · Comment ça marche**
+  - avant : Ça travaille ici sur l'ossature du monde.
+  - après : Ici, le changement touche à l'ossature du monde.
+- **ciel_signe_3:astre_signe:pluton_capricorne · Comment ça marche**
+  - avant : Les idées restent debout, les structures perdent leur légitimité, et la façade tient encore un moment avant de tomber.
+  - après : Les idées restent debout, mais les structures perdent leur légitimité.
+- **ciel_signe_3:astre_signe:pluton_capricorne · Comment ça marche**
+  - avant : Les idées restent debout, les structures perdent leur légitimité, et la façade tient encore un moment avant de tomber.
+  - après : Leur façade tient encore un moment avant de tomber.
+- **ciel_signe_3:astre_signe:pluton_capricorne · Comment ça marche**
+  - avant : Ce qui se défait, c'est l'autorité par la position.
+  - après : L'autorité fondée sur la position perd de sa force.
+- **ciel_signe_3:astre_signe:pluton_capricorne · Comment ça marche**
+  - avant : Le siège occupé ne suffit plus à faire obéir.
+  - après : Occuper un poste ne suffit plus pour obtenir l'obéissance.
+- **ciel_signe_3:astre_signe:pluton_capricorne · Comment ça marche**
+  - avant : Ce qui monte, c'est une exigence de comptes.
+  - après : À la place monte une exigence de rendre des comptes.
+- **ciel_signe_3:astre_signe:pluton_capricorne · Comment ça marche**
+  - avant : Ça produit un réalisme dur, et une méfiance de fond envers tout ce qui se présente comme solide.
+  - après : Cela fait émerger un réalisme dur et une méfiance profonde envers tout ce qui se présente comme solide.
+- **ciel_signe_3:astre_signe:pluton_capricorne · Comment ça marche**
+  - avant : Les structures vivent par les gens qui les composent, et les gens décident.
+  - après : Les structures vivent grâce aux gens qui les composent.
+- **ciel_signe_3:astre_signe:pluton_capricorne · Comment ça marche**
+  - avant : Les structures vivent par les gens qui les composent, et les gens décident.
+  - après : Ce sont aussi ces gens qui décident de leur avenir.
+- **ciel_signe_3:astre_signe:pluton_verseau · Résumé**
+  - avant : Ce qu'on appelle un groupe, un lien, une intelligence.
+  - après : Ce qu'on appelle un groupe, un lien ou une intelligence.
+- **ciel_signe_3:astre_signe:pluton_verseau · Résumé**
+  - avant : Les définitions changent de fond en comble, en même temps.
+  - après : Toutes ces notions changent de fond en comble, en même temps.
+- **ciel_signe_3:astre_signe:pluton_verseau · Comment ça marche**
+  - avant : Il n'y a plus de palais à prendre.
+  - après : Ici, le changement touche à notre façon de faire société.
+- **ciel_signe_3:astre_signe:pluton_verseau · Comment ça marche**
+  - avant : Ce qui se défait, c'est l'idée que les communautés sont données par la naissance ou la géographie.
+  - après : L'idée que les communautés sont définies par la naissance ou la géographie perd sa force.
+- **ciel_signe_3:astre_signe:pluton_verseau · Comment ça marche**
+  - avant : Ça produit une capacité d'action collective inédite, et une concentration de pouvoir difficile à localiser.
+  - après : À la place apparaît un nouveau type de pouvoir.
+- **ciel_signe_3:astre_signe:pluton_verseau · Comment ça marche**
+  - avant : Celui des réseaux, des masses coordonnées, et des systèmes techniques qui pensent à la place des gens.
+  - après : Celui des réseaux, des masses coordonnées et des systèmes techniques qui pensent à la place des gens.
+- **ciel_signe_3:astre_signe:pluton_verseau · Comment ça marche**
+  - avant : Ça produit une capacité d'action collective inédite, et une concentration de pouvoir difficile à localiser.
+  - après : Cela donne une capacité d'action collective inédite, mais concentre aussi le pouvoir d'une façon difficile à repérer.
+- **ciel_signe_3:astre_signe:pluton_verseau · Comment ça marche**
+  - avant : En profondeur, la question devient celle de l'humain lui-même.
+  - après : En profondeur, la question touche à l'humain lui-même.
+- **ciel_signe_3:astre_signe:pluton_verseau · Comment ça marche**
+  - avant : Ce qui nous distingue de ce que nous fabriquons, et pour combien de temps encore.
+  - après : Qu'est-ce qui nous distingue de ce que nous fabriquons ?
+- **ciel_signe_3:astre_signe:pluton_verseau · Comment ça marche**
+  - avant : Ce qui nous distingue de ce que nous fabriquons, et pour combien de temps encore.
+  - après : Et pour combien de temps encore ?
+- **ciel_signe_3:astre_signe:pluton_poissons · Résumé**
+  - avant : Les frontières entre les choses, le réel et l'image, soi et les autres.
+  - après : Ce qui transforme touche aux frontières entre les choses, entre le réel et l'image, entre soi et les autres.
+- **ciel_signe_3:astre_signe:pluton_poissons · Résumé**
+  - avant : Tout ce qui séparait cesse de séparer.
+  - après : Tout ce qui séparait commence à se dissoudre.
+- **ciel_signe_3:astre_signe:pluton_poissons · Comment ça marche**
+  - avant : Ce qui tenait les catégories en place se dissout, tout simplement.
+  - après : Ici, les repères se dissolvent.
+- **ciel_signe_3:astre_signe:pluton_poissons · Comment ça marche**
+  - avant : Ce qui tenait les catégories en place se dissout, tout simplement.
+  - après : Les catégories qui permettaient de distinguer les choses perdent leur consistance.
+- **ciel_signe_3:astre_signe:pluton_poissons · Comment ça marche**
+  - avant : Entre les nations, entre les identités, entre ce qui est vrai et ce qui est fabriqué.
+  - après : Les séparations entre les nations, les identités, le vrai et le fabriqué deviennent de plus en plus floues.
+- **ciel_signe_3:astre_signe:pluton_poissons · Comment ça marche**
+  - avant : Ce qui monte, c'est une conscience commune, sensible, difficile à diriger et impossible à ignorer.
+  - après : À la place émerge une conscience commune, sensible, difficile à diriger et impossible à ignorer.
+- **ciel_signe_3:astre_signe:pluton_poissons · Comment ça marche**
+  - avant : Ça produit une compassion d'échelle mondiale, et une confusion de la même échelle.
+  - après : Cela fait naître une compassion à l'échelle mondiale, mais aussi une confusion de la même ampleur.
+- **ciel_signe_3:astre_signe:pluton_poissons · Comment ça marche**
+  - avant : Quand plus rien n'a de bord, ce qui reste debout devient une expérience.
+  - après : Quand toutes les frontières s'effacent, le sacré se vit comme une expérience.
+- **ciel_signe_3:astre_signe:pluton_poissons · Comment ça marche**
+  - avant : C'est une expérience.
+  - après : C'est dans cette expérience qu'il prend forme.

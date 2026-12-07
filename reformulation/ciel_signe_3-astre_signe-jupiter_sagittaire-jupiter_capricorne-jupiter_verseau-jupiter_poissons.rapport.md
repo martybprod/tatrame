@@ -1,0 +1,181 @@
+# Rapport — ciel_signe_3-astre_signe-jupiter_sagittaire-jupiter_capricorne-jupiter_verseau-jupiter_poissons.reformule.md
+Appliqués : 9 · inchangés : 0 · refusés : 7
+
+
+- **ciel_signe_3:astre_signe:jupiter_sagittaire · Résumé** — REFUSÉ : allongé (23 → 29 mots)
+  - proposé : Ce qui s'ouvre est toujours plus loin. Un pays, une idée, un projet ambitieux, et l'appel se fait sentir jusque dans ton corps. Ta chance se trouve dans l'inexploré.
+
+- **ciel_signe_3:astre_signe:jupiter_sagittaire · Au quotidien** — REFUSÉ : vouvoiement
+  - proposé : Tu as une carte au mur, avec les endroits déjà visités et ceux qui t'attendent. Tu apprends une langue qui ne te servira à rien, juste pour le plaisir. Un inconnu dans un train te raconte sa vie et tu te souviens encore de son prénom dix ans plus tard. Au travail, tu vois l'ensemble avant les détails. Tu as sauvé plus d'un projet en demandant tout haut : « Mais on fait ça pour quoi ? » Tu donnes des conseils avec une conviction totale, même sur des sujets que tu viens de découvrir. Tu changes de métier sans drame. Et un ami sur trois continents reçoit rarement de tes nouvelles, sans que votre lien en souffre.
+
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Le revers** — REFUSÉ : allongé (76 → 107 mots)
+  - proposé : Tu peux parfois confondre austérité et lucidité. Tu as appris tôt à te méfier de ce qu'on t'offre, comme si chaque cadeau cachait un piège. Alors tu refuses par réflexe, même quand l'offre est sincère. Le trop-plein prend ici la forme des responsabilités. Tu prends tout en charge parce que tu crois être la seule personne capable de le faire. Cette conviction contient une part de vérité, ce qui la rend difficile à remettre en question. Le plaisir passe toujours après le devoir. Et ce « plus tard » finit par durer cinquante ans. Tu as une carrière solide, mais personne avec qui partager le chemin parcouru.
+
+- **ciel_signe_3:astre_signe:jupiter_verseau · Comment ça marche** — REFUSÉ : allongé (97 → 118 mots)
+  - proposé : Ta confiance vient de ta façon de penser autrement. Avec le temps, tu découvres régulièrement que tes idées différentes avaient du bon. Tu as peu besoin de l'approbation générale. Tes choix peuvent te coûter à court terme, mais ils rapportent souvent beaucoup à long terme. Pendant que tout le monde cherche un accord, tu explores déjà une autre piste. Ton potentiel grandit grâce au collectif. Une idée qui ne sert qu'à toi t'intéresse peu. Une idée qui peut changer quelque chose pour tout un groupe t'électrise. Ton réseau est aussi une grande source d'occasions. Il rassemble des personnes curieuses et dispersées, qui ne se connaissent pas forcément entre elles. C'est souvent par elles que de nouvelles portes s'ouvrent.
+
+- **ciel_signe_3:astre_signe:jupiter_verseau · Le revers** — REFUSÉ : allongé (99 → 121 mots)
+  - proposé : Le principe peut parfois passer avant la personne. On a souvent célébré ta capacité à prendre du recul, au point que tu peux finir par rester à distance. Cette façon de voir les choses est très utile, mais elle peut aussi t'empêcher de prendre part à ce qui se passe autour de toi. Tu aimes l'humanité, mais la personne assise devant toi demande parfois plus d'efforts. Le trop-plein prend ici la forme d'une ouverture sans limites. Les projets, les idées et les rencontres se multiplient, mais aucun ne prend assez de place pour vraiment compter. Il y a aussi le refus par réflexe. Tu peux rejeter ce que tout le monde fait, même quand cette façon de faire est simplement bonne.
+
+- **ciel_signe_3:astre_signe:jupiter_poissons · Comment ça marche** — REFUSÉ : allongé (94 → 132 mots)
+  - proposé : Tu es très sensible à ce qui t'entoure, comme un capteur qui reçoit des signaux que les autres remarquent à peine. Tu absorbes les émotions, les ambiances et les non-dits. Ces informations te servent, même quand tu ignores comment tu les as perçues. Tu appelles ça l'intuition. En réalité, tu lis les situations avec une grande finesse, si rapidement que tu n'as pas le temps de comprendre comment tu y arrives. Ta confiance vient du sentiment que les choses vont s'arranger. Cette confiance peut sembler fragile, mais elle tient souvent bon. Les occasions arrivent quand tu acceptes de lâcher prise plutôt que de tout contrôler. Tu laisses les choses suivre leur cours, et quelque chose finit par se présenter. Cette façon de faire fonctionne assez souvent pour que tu lui fasses confiance.
+
+- **ciel_signe_3:astre_signe:jupiter_poissons · Le revers** — REFUSÉ : allongé (88 → 108 mots)
+  - proposé : Quand tes limites sont floues, tu laisses tout entrer. Tu as appris que dire non pouvait blesser et que l'amour se prouvait en s'effaçant. Cette leçon s'est installée si tôt qu'elle ressemble maintenant à ta personnalité. Alors tu donnes jusqu'à ne plus savoir ce qui t'appartient. L'épuisement arrive parfois sans prévenir, plusieurs mois après que tout a commencé à peser. Il y a aussi ta façon de laisser les choses dans le flou pour te protéger. Tant que rien n'est nommé, rien ne semble perdu. C'est rassurant sur le moment, mais des situations peuvent ainsi se détériorer pendant des années, sans que tu oses les regarder en face.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_3:astre_signe:jupiter_sagittaire · Comment ça marche**
+  - avant : Le sens fonctionne ici comme un carburant.
+  - après : Le sens te donne ton énergie.
+- **ciel_signe_3:astre_signe:jupiter_sagittaire · Comment ça marche**
+  - avant : Tant que ce que tu fais s'inscrit dans un ensemble, une cause, un savoir, un voyage, une conviction, l'énergie est illimitée.
+  - après : Tant que ce que tu fais s'inscrit dans un ensemble, une cause, un savoir, un voyage ou une conviction, tu avances sans compter tes efforts.
+- **ciel_signe_3:astre_signe:jupiter_sagittaire · Comment ça marche**
+  - avant : La fatigue s'efface, les obstacles rétrécissent.
+  - après : La fatigue s'efface et les obstacles rétrécissent.
+- **ciel_signe_3:astre_signe:jupiter_sagittaire · Comment ça marche**
+  - avant : Retire le sens, et la même tâche devient insupportable en trois jours.
+  - après : Sans cette raison d'avancer, la même tâche devient insupportable en trois jours.
+- **ciel_signe_3:astre_signe:jupiter_sagittaire · Comment ça marche**
+  - avant : Le souci se nomme horizon plutôt que motivation.
+  - après : Tout repose sur la possibilité de voir plus loin.
+- **ciel_signe_3:astre_signe:jupiter_sagittaire · Comment ça marche**
+  - avant : Et cette exigence te fait effectivement rencontrer des choses que les autres ratent, parce que tu pars quand ils calculent le prix du billet.
+  - après : Cette exigence te fait découvrir des choses qui échappent aux autres, parce que tu pars pendant qu'ils calculent le prix du billet.
+- **ciel_signe_3:astre_signe:jupiter_sagittaire · Comment ça marche**
+  - avant : Le souci se nomme horizon plutôt que motivation.
+  - après : Elle est essentielle à ton équilibre.
+- **ciel_signe_3:astre_signe:jupiter_sagittaire · Le revers**
+  - avant : La promesse dépasse presque toujours le stock.
+  - après : Tu promets souvent plus que tu ne peux livrer.
+- **ciel_signe_3:astre_signe:jupiter_sagittaire · Le revers**
+  - avant : Au moment où tu la fais, tu la crois, entièrement.
+  - après : Au moment de prendre un engagement, tu y crois entièrement.
+- **ciel_signe_3:astre_signe:jupiter_sagittaire · Le revers**
+  - avant : Le problème tient dans une monnaie d'enthousiasme non convertible en heures.
+  - après : Ta sincérité est réelle, mais ton enthousiasme ne se transforme pas toujours en heures disponibles.
+- **ciel_signe_3:astre_signe:jupiter_sagittaire · Le revers**
+  - avant : Alors les gens comptent sur du concret, et tu leur as vendu un horizon.
+  - après : Les gens comptent alors sur des résultats concrets, et tu leur as vendu un horizon.
+- **ciel_signe_3:astre_signe:jupiter_sagittaire · Le revers**
+  - avant : Il y a aussi la fuite qui se déguise en ouverture.
+  - après : Il y a aussi la fuite qui prend l'apparence d'une ouverture.
+- **ciel_signe_3:astre_signe:jupiter_sagittaire · Le revers**
+  - avant : Quand une situation se ferme, partir a toujours l'air de la solution la plus noble.
+  - après : Quand une situation se ferme, partir semble toujours être la solution la plus noble.
+- **ciel_signe_3:astre_signe:jupiter_sagittaire · Le revers**
+  - avant : Parfois c'en est une.
+  - après : Parfois, c'en est une.
+- **ciel_signe_3:astre_signe:jupiter_sagittaire · Le revers**
+  - avant : Quand une situation se ferme, partir a toujours l'air de la solution la plus noble.
+  - après : Parfois, rester et affronter la situation demande simplement plus de courage.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Résumé**
+  - avant : L'expansion se fait par paliers, et chaque palier tient.
+  - après : Tu avances par étapes, et chaque étape consolide la précédente.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Résumé**
+  - avant : L'expansion se fait par paliers, et chaque palier tient.
+  - après : Tu construis tout toi-même, mais ce que tu bâtis dure.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Résumé**
+  - avant : Ce qui s'ouvre s'ouvre lentement, pour longtemps.
+  - après : Les occasions arrivent lentement et ouvrent des portes pour longtemps.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Au quotidien**
+  - avant : On te confie les clés, littéralement, les codes, les comptes, le mot de passe qui compte.
+  - après : On te confie les clés, littéralement, les codes, les comptes et le mot de passe qui compte.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Au quotidien**
+  - avant : Ton plan et ta liste remplacent les mots de réconfort, et ça le sauve mieux.
+  - après : Tu lui proposes un plan et une liste d'actions plutôt que des mots de réconfort, et ça l'aide davantage.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Au quotidien**
+  - avant : Une promotion hors calendrier, tu la declines, et ton jugement est le bon.
+  - après : Une promotion qui arrive hors calendrier, tu la déclines, et ton jugement est le bon.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Au quotidien**
+  - avant : Les plus jeunes viennent chercher ton conseil, et la surprise revient à chaque fois.
+  - après : Les plus jeunes viennent chercher tes conseils, et ça te surprend chaque fois.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Au quotidien**
+  - avant : Tes amitiés ont vingt ans.
+  - après : Tes amitiés durent depuis vingt ans.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Au quotidien**
+  - avant : Ta réputation aussi, et elle travaille pour toi sans que tu la nourrisses.
+  - après : Ta réputation aussi, et elle travaille pour toi sans que tu aies besoin de l'entretenir.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Comment ça marche**
+  - avant : Ta défiance envers la chance fabrique ta chance.
+  - après : Ta méfiance envers la chance te pousse à bâtir la tienne.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Comment ça marche**
+  - avant : Comme tu ne comptes que sur ce que tu as construit, tu construis.
+  - après : Comme tu comptes sur ce que tu construis, tu avances avec méthode.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Comment ça marche**
+  - avant : Et la construction finit par produire des occasions que personne ne t'a offertes.
+  - après : Et tes efforts finissent par créer des occasions que personne ne t'a offertes.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Comment ça marche**
+  - avant : La croissance est ici une affaire de structure.
+  - après : Ta croissance repose sur des bases solides.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Comment ça marche**
+  - avant : Un échelon posé, vérifié, puis le suivant.
+  - après : Tu poses un échelon, tu le vérifies, puis tu passes au suivant.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Comment ça marche**
+  - avant : Ça a l'air lent vu de l'extérieur, et pendant quinze ans on te prend pour quelqu'un de sage.
+  - après : De l'extérieur, ton parcours semble lent.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Comment ça marche**
+  - avant : Ça a l'air lent vu de l'extérieur, et pendant quinze ans on te prend pour quelqu'un de sage.
+  - après : Pendant quinze ans, on te prend pour une personne sage et prudente.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Comment ça marche**
+  - avant : Puis on regarde ce qui existe, et il y a beaucoup.
+  - après : Puis on regarde ce que tu as construit, et il y a beaucoup à voir.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Comment ça marche**
+  - avant : Voilà le vrai mécanisme.
+  - après : Voilà comment ça fonctionne.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Comment ça marche**
+  - avant : La modestie reste une méthode avant d'être une vertu.
+  - après : La modestie est pour toi une méthode autant qu'une vertu.
+- **ciel_signe_3:astre_signe:jupiter_capricorne · Comment ça marche**
+  - avant : Tu ne promets que ce qui est déjà fait aux trois quarts.
+  - après : Tu ne promets que ce que tu as déjà réalisé aux trois quarts.
+- **ciel_signe_3:astre_signe:jupiter_verseau · Résumé**
+  - avant : L'horizon s'élargit par le collectif et par l'idée qui décale.
+  - après : Ton horizon s'élargit grâce aux autres et aux idées qui bousculent les habitudes.
+- **ciel_signe_3:astre_signe:jupiter_verseau · Résumé**
+  - avant : Ce qui s'ouvre arrive par des gens que tu connais à peine, et par des projets que personne ne comprenait au début.
+  - après : Les occasions viennent de gens que tu connais à peine et de projets que personne ne comprenait au départ.
+- **ciel_signe_3:astre_signe:jupiter_verseau · Au quotidien**
+  - avant : Tu défends la personne que le groupe est en train d'exclure, même quand ça t'isole, et ça t'isole.
+  - après : Tu défends la personne que le groupe est en train d'exclure, même si ça t'isole.
+- **ciel_signe_3:astre_signe:jupiter_verseau · Au quotidien**
+  - avant : Au travail, tu proposes le truc bizarre qu'on refuse, et qu'on adopte trois ans plus tard sans se souvenir d'où il venait.
+  - après : Au travail, tu proposes une idée étrange qu'on refuse, puis qu'on adopte trois ans plus tard sans se souvenir de son origine.
+- **ciel_signe_3:astre_signe:jupiter_verseau · Au quotidien**
+  - avant : Tu partages ce que tu sais gratuitement, ce qui déroute les gens.
+  - après : Tu partages gratuitement ce que tu sais, ce qui déroute les gens.
+- **ciel_signe_3:astre_signe:jupiter_verseau · Au quotidien**
+  - avant : Tu supportes mal qu'on te dise comment faire, même quand c'est bien.
+  - après : Tu supportes mal qu'on te dise comment faire, même quand la méthode proposée est bonne.
+- **ciel_signe_3:astre_signe:jupiter_verseau · Au quotidien**
+  - avant : Et l'occasion qui a changé ta trajectoire est venue d'une personne croisée une fois, dans un contexte sans aucun rapport.
+  - après : Et l'occasion qui a changé ta trajectoire est venue d'une personne croisée une seule fois, dans un contexte qui n'avait aucun rapport avec ton travail.
+- **ciel_signe_3:astre_signe:jupiter_poissons · Résumé**
+  - avant : Ce qui s'ouvre flotte sans bord.
+  - après : Ce qui s'ouvre semble sans limites.
+- **ciel_signe_3:astre_signe:jupiter_poissons · Résumé**
+  - avant : La compassion, l'imaginaire, le fait de sentir les gens avant qu'ils parlent.
+  - après : La compassion, l'imaginaire et ta capacité à sentir ce que les autres vivent avant même qu'ils parlent sont autant de portes qui restent toujours ouvertes.
+- **ciel_signe_3:astre_signe:jupiter_poissons · Au quotidien**
+  - avant : Quelqu'un pleure et tu es déjà à côté, sans avoir décidé de bouger.
+  - après : Quelqu'un pleure et tu es déjà à ses côtés, sans même avoir réfléchi.
+- **ciel_signe_3:astre_signe:jupiter_poissons · Au quotidien**
+  - avant : L'argent part vers des non-rembourseurs, tu le sais au moment du geste.
+  - après : Tu donnes de l'argent à des personnes qui ne te rembourseront pas, même si tu le sais au moment de leur venir en aide.
+- **ciel_signe_3:astre_signe:jupiter_poissons · Au quotidien**
+  - avant : Tu pardonnes des choses que ton entourage trouve impardonnables, et la faiblesse n'y est pour rien.
+  - après : Tu pardonnes des gestes que ton entourage trouve impardonnables, parce que tu comprends ce qui les a provoqués.
+- **ciel_signe_3:astre_signe:jupiter_poissons · Au quotidien**
+  - avant : Une musique te traverse d'un état sans nom.
+  - après : Une musique te transporte dans un état difficile à nommer.
+- **ciel_signe_3:astre_signe:jupiter_poissons · Au quotidien**
+  - avant : C'est vers toi que l'aîné de la famille a raconté sa vraie histoire.
+  - après : C'est à toi que l'aîné de la famille a raconté sa véritable histoire.
+- **ciel_signe_3:astre_signe:jupiter_poissons · Au quotidien**
+  - avant : Au travail, tu sens qu'une décision va mal tourner avant tout le monde, sans pouvoir le justifier, et ça tourne mal.
+  - après : Au travail, tu sens qu'une décision va mal tourner avant tout le monde, sans pouvoir expliquer pourquoi.
+- **ciel_signe_3:astre_signe:jupiter_poissons · Au quotidien**
+  - avant : Personne ne t'écoute la fois suivante non plus.
+  - après : Et quand ça arrive, personne ne t'écoute davantage la fois suivante.

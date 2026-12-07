@@ -1,0 +1,262 @@
+# Rapport — ciel_signe_3-astre_signe-saturne_lion-saturne_vierge-saturne_balance-saturne_scorpion.reformule.md
+Appliqués : 12 · inchangés : 0 · refusés : 4
+
+
+- **ciel_signe_3:astre_signe:saturne_vierge · Au quotidien** — REFUSÉ : allongé (101 → 126 mots)
+  - proposé : Tu relis le dossier une dernière fois alors qu'il est déjà bon depuis mardi. Un client te remercie, mais tu repenses à la ligne que tu aurais pu mieux écrire. Ton corps exprime la tension à ta place, par l'estomac, le sommeil ou un malaise qui s'installe le dimanche soir. Tu as un système d'organisation impeccable, et le moindre changement réveille ta culpabilité. Déléguer ne te vient pas naturellement, même par manque d'orgueil. Expliquer une tâche prend plus de temps que la faire, et c'est souvent vrai. Tu es la personne sur qui tout repose au travail, sans que personne s'en rende compte. Et les rares fois où tu as fait les choses à la légère, personne n'a rien remarqué. Ça t'a déstabilisé plus que soulagé.
+
+- **ciel_signe_3:astre_signe:saturne_balance · Comment ça marche** — REFUSÉ : allongé (96 → 123 mots)
+  - proposé : Tu prends les relations très au sérieux dès le départ. Pour toi, un lien comporte des engagements, des responsabilités et des risques. Cette prudence vient souvent du fait que tu as vu de près une relation se défaire difficilement ou tenir dans de mauvaises conditions. Alors tu choisis rarement, tu doutes et tu repousses parfois le moment de t'engager. Ça peut te coûter des années pendant lesquelles tu regardes les autres former des couples et des amitiés avec plus de facilité. Mais les liens que tu construis finissent par être très solides. Quand tu t'engages, tu prends cet engagement au sérieux. Ta loyauté se vérifie dans tes gestes et dans le temps. Et tu fais moins d'erreurs en prenant le temps de choisir.
+
+- **ciel_signe_3:astre_signe:saturne_balance · Le revers** — REFUSÉ : allongé (70 → 95 mots)
+  - proposé : Ton souci d'équité peut finir par ressembler à une comptabilité. Tu crois que le désaccord risque de briser le lien, alors tu cèdes. Mais tu gardes en mémoire chaque concession. Le compte reste ouvert, tu n'en parles jamais et le ressentiment grandit. Tu risques aussi de te retirer poliment, en restant présent sans vraiment t'engager. Il y a également la solitude qui se cache derrière des exigences très élevées. Personne ne semble alors à la hauteur de tes attentes. La peur d'être déçu a longtemps pris le dessus sur ton envie de vivre une relation.
+
+- **ciel_signe_3:astre_signe:saturne_scorpion · Résumé** — REFUSÉ : allongé (28 → 40 mots)
+  - proposé : Tu as besoin de plusieurs années pour accorder ta confiance sans réserve. Le contrôle te donne un sentiment de sécurité et fonctionne très bien. Avec le temps, tu découvres toutefois que lâcher prise peut coûter moins cher que tout contrôler.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_3:astre_signe:saturne_lion · Résumé**
+  - avant : Et l'autorité sortie de là, trente ans plus tard, se passe de contestation.
+  - après : Tu mets du temps à t'autoriser à prendre ta place.
+- **ciel_signe_3:astre_signe:saturne_lion · Résumé**
+  - avant : La peur du ridicule arrive avant l'envie de briller.
+  - après : La peur du ridicule arrive souvent avant l'envie de briller.
+- **ciel_signe_3:astre_signe:saturne_lion · Résumé**
+  - avant : Et l'autorité sortie de là, trente ans plus tard, se passe de contestation.
+  - après : Mais l'autorité que tu développes avec les années finit par s'imposer d'elle-même.
+- **ciel_signe_3:astre_signe:saturne_lion · Au quotidien**
+  - avant : Ton anniversaire, d'autres s'en sont toujours chargés.
+  - après : Pour ton anniversaire, ce sont toujours les autres qui ont organisé quelque chose.
+- **ciel_signe_3:astre_signe:saturne_lion · Au quotidien**
+  - avant : Au travail, tu portes un projet deux ans et tu laisses un autre le présenter, puis tu rentres avec une contrariété sans nom.
+  - après : Au travail, tu portes un projet pendant deux ans, puis tu laisses quelqu'un d'autre le présenter.
+- **ciel_signe_3:astre_signe:saturne_lion · Au quotidien**
+  - avant : Au travail, tu portes un projet deux ans et tu laisses un autre le présenter, puis tu rentres avec une contrariété sans nom.
+  - après : Tu rentres avec une contrariété difficile à nommer.
+- **ciel_signe_3:astre_signe:saturne_lion · Au quotidien**
+  - avant : Avec les enfants, tu es formidable, dans un rapport direct où le regard s'efface.
+  - après : Avec les enfants, tu es formidable.
+- **ciel_signe_3:astre_signe:saturne_lion · Au quotidien**
+  - avant : Avec les enfants, tu es formidable, dans un rapport direct où le regard s'efface.
+  - après : Le contact est direct et tu te soucies peu du regard des autres.
+- **ciel_signe_3:astre_signe:saturne_lion · Au quotidien**
+  - avant : Et un jour, on t'a placé devant, sans prévenir, et tu as été très bien.
+  - après : Et un jour, on t'a placé devant tout le monde sans prévenir.
+- **ciel_signe_3:astre_signe:saturne_lion · Au quotidien**
+  - avant : Ce qui t'a plus effrayé qu'autre chose.
+  - après : Tu as très bien fait ça, mais l'expérience t'a davantage effrayé que réjoui.
+- **ciel_signe_3:astre_signe:saturne_lion · Comment ça marche**
+  - avant : Un décalage tient entre le besoin d'être vu, entier, et l'autorisation, absente.
+  - après : Tu ressens un grand besoin d'être vu et reconnu, mais tu as du mal à t'autoriser à prendre cette place.
+- **ciel_signe_3:astre_signe:saturne_lion · Comment ça marche**
+  - avant : Ça produit deux mouvements opposés.
+  - après : Deux mouvements opposés en découlent.
+- **ciel_signe_3:astre_signe:saturne_lion · Comment ça marche**
+  - avant : Tu recules sous le regard, et tu souffres quand le regard se détourne.
+  - après : Tu recules quand les regards se tournent vers toi, mais tu souffres aussi quand ils se détournent.
+- **ciel_signe_3:astre_signe:saturne_lion · Comment ça marche**
+  - avant : La sortie emprunte la compétence plutôt que la confiance.
+  - après : Tu finis par miser sur la compétence plutôt que sur la confiance.
+- **ciel_signe_3:astre_signe:saturne_lion · Comment ça marche**
+  - avant : Deviens si bon que la place devient indiscutable, et seulement alors, être vu cessera d'être une menace.
+  - après : Tu deviens si bon que ta place s'impose d'elle-même.
+- **ciel_signe_3:astre_signe:saturne_lion · Comment ça marche**
+  - avant : Ça produit deux mouvements opposés.
+  - après : Alors, être vu devient moins menaçant.
+- **ciel_signe_3:astre_signe:saturne_lion · Comment ça marche**
+  - avant : C'est long.
+  - après : Ce chemin est long.
+- **ciel_signe_3:astre_signe:saturne_lion · Comment ça marche**
+  - avant : Ça demande de traverser des humiliations réelles, des moments où on t'a coupé la parole, où on a pris ton travail.
+  - après : Il passe par de vraies humiliations, des moments où on t'a coupé la parole ou pris ton travail.
+- **ciel_signe_3:astre_signe:saturne_lion · Comment ça marche**
+  - avant : Ce qui se construit ensuite est une présence sans esbroufe.
+  - après : Avec les années, tu développes une présence qui n'a pas besoin d'en mettre plein la vue.
+- **ciel_signe_3:astre_signe:saturne_lion · Comment ça marche**
+  - avant : Ceux qui ont craint le regard le portent mieux que ceux qui l'ont toujours eu.
+  - après : Ceux qui ont longtemps craint le regard des autres finissent souvent par mieux l'assumer.
+- **ciel_signe_3:astre_signe:saturne_lion · Le revers**
+  - avant : On a appris tôt que se montrer attire les coups, alors on s'efface.
+  - après : Tu as appris tôt que te montrer pouvait attirer les critiques, alors tu préfères t'effacer.
+- **ciel_signe_3:astre_signe:saturne_lion · Le revers**
+  - avant : Et une pointe d'amertume vise ceux qui s'exposent sans avoir ta maîtrise.
+  - après : Une certaine amertume peut même apparaître envers les personnes qui s'exposent sans avoir ta maîtrise.
+- **ciel_signe_3:astre_signe:saturne_lion · Le revers**
+  - avant : L'amertume, et une sévérité envers les autres qui n'est que la tienne, retournée.
+  - après : Cette amertume peut grandir et te rendre sévère envers les autres, comme tu l'es déjà envers toi-même.
+- **ciel_signe_3:astre_signe:saturne_lion · Le revers**
+  - avant : Une rigidité d'autorité, une raideur, une horreur du défaut.
+  - après : Tu peux aussi prendre le chemin inverse et développer une autorité rigide, avec une grande intolérance aux erreurs.
+- **ciel_signe_3:astre_signe:saturne_lion · Le revers**
+  - avant : C'est la même peur, l'armure mise à l'endroit.
+  - après : Dans les deux cas, la même peur te pousse à te protéger.
+- **ciel_signe_3:astre_signe:saturne_vierge · Résumé**
+  - avant : La rigueur qui en sort est réelle.
+  - après : L'erreur prend ici une importance démesurée.
+- **ciel_signe_3:astre_signe:saturne_vierge · Résumé**
+  - avant : La rigueur qui en sort est réelle.
+  - après : La rigueur que tu développes est bien réelle.
+- **ciel_signe_3:astre_signe:saturne_vierge · Résumé**
+  - avant : La paix arrive plus tard, quand le seuil du bien fait cesse de reculer.
+  - après : La paix arrive plus tard, quand tu cesses de repousser sans cesse la limite de ce qui est assez bien fait.
+- **ciel_signe_3:astre_signe:saturne_vierge · Comment ça marche**
+  - avant : Un juge intérieur, installé jeune, travaille sans vacances.
+  - après : Un juge intérieur, installé très jeune, travaille sans relâche.
+- **ciel_signe_3:astre_signe:saturne_vierge · Comment ça marche**
+  - avant : Il exige autre chose que la qualité : l'absence de faute.
+  - après : Il exige plus que de la qualité.
+- **ciel_signe_3:astre_signe:saturne_vierge · Comment ça marche**
+  - avant : Il exige que personne ne te prenne en faute.
+  - après : Il veut que tu ne commettes aucune faute et que personne ne puisse t'en reprocher une.
+- **ciel_signe_3:astre_signe:saturne_vierge · Comment ça marche**
+  - avant : La nuance est énorme.
+  - après : La nuance est importante.
+- **ciel_signe_3:astre_signe:saturne_vierge · Comment ça marche**
+  - avant : Elle explique pourquoi une réussite ne produit presque rien alors qu'une erreur minuscule tourne trois jours.
+  - après : Elle explique pourquoi une réussite t'apporte si peu de satisfaction, alors qu'une erreur minuscule peut te préoccuper pendant trois jours.
+- **ciel_signe_3:astre_signe:saturne_vierge · Comment ça marche**
+  - avant : Il exige que personne ne te prenne en faute.
+  - après : Cette exigence développe une vraie compétence.
+- **ciel_signe_3:astre_signe:saturne_vierge · Comment ça marche**
+  - avant : Ta compétence devient réelle, sérieuse, dans le détail, et les gens le savent.
+  - après : Tu maîtrises les détails et les gens savent qu'ils peuvent compter sur toi.
+- **ciel_signe_3:astre_signe:saturne_vierge · Comment ça marche**
+  - avant : Le travail des années tient dans une découverte simple et longue à admettre.
+  - après : Avec les années, une découverte finit par s'imposer : le travail suffisamment bien fait existe.
+- **ciel_signe_3:astre_signe:saturne_vierge · Comment ça marche**
+  - avant : Il ne s'obtient par aucun contrôle supplémentaire.
+  - après : Aucun contrôle supplémentaire ne permet de l'atteindre.
+- **ciel_signe_3:astre_signe:saturne_vierge · Comment ça marche**
+  - avant : Il se décide, un jour, sans preuve.
+  - après : Il faut simplement décider que c'est assez.
+- **ciel_signe_3:astre_signe:saturne_vierge · Le revers**
+  - avant : Le contrôle répond à l'angoisse, plutôt qu'à la qualité.
+  - après : Ton besoin de contrôle répond souvent à l'angoisse.
+- **ciel_signe_3:astre_signe:saturne_vierge · Le revers**
+  - avant : On a retenu que la faute se punit, parfois très concrètement, parfois par un regard qui suffisait.
+  - après : Tu as appris que les erreurs étaient punies, parfois très concrètement, parfois par un simple regard qui suffisait.
+- **ciel_signe_3:astre_signe:saturne_vierge · Le revers**
+  - avant : On a retenu que la faute se punit, parfois très concrètement, parfois par un regard qui suffisait.
+  - après : Alors tu restes constamment sur tes gardes.
+- **ciel_signe_3:astre_signe:saturne_vierge · Le revers**
+  - avant : Alors la vigilance devient permanente, et elle se déguise en professionnalisme, ce qui la rend imprenable.
+  - après : Cette vigilance prend l'apparence du professionnalisme, ce qui la rend difficile à remettre en question.
+- **ciel_signe_3:astre_signe:saturne_vierge · Le revers**
+  - avant : Tout le monde applaudit ce qui t'épuise.
+  - après : Tout le monde applaudit une qualité qui t'épuise.
+- **ciel_signe_3:astre_signe:saturne_vierge · Le revers**
+  - avant : Le coût coûteux est la santé, qui encaisse pour toi.
+  - après : Et c'est ta santé qui finit par en payer le prix.
+- **ciel_signe_3:astre_signe:saturne_vierge · Le revers**
+  - avant : Et le monde extérieur a cessé de te noter depuis très longtemps.
+  - après : Pourtant, le monde extérieur a cessé de te juger depuis longtemps.
+- **ciel_signe_3:astre_signe:saturne_vierge · Le revers**
+  - avant : Le juge intérieur est resté en poste, longtemps après le départ de ceux qui l'avaient installé.
+  - après : Le juge intérieur, lui, continue son travail, même si les personnes qui l'ont installé ne sont plus là.
+- **ciel_signe_3:astre_signe:saturne_balance · Résumé**
+  - avant : S'engager auprès de quelqu'un prend du temps, ici.
+  - après : Tu prends du temps avant de t'engager auprès de quelqu'un.
+- **ciel_signe_3:astre_signe:saturne_balance · Résumé**
+  - avant : Et les relations qui tiennent finissent solides d'une façon rare.
+  - après : Les liens se construisent avec soin et les relations qui durent finissent par devenir particulièrement solides.
+- **ciel_signe_3:astre_signe:saturne_balance · Au quotidien**
+  - avant : Ou tu as longtemps refusé d'en accepter une.
+  - après : Ou tu as longtemps refusé de t'engager dans une relation.
+- **ciel_signe_3:astre_signe:saturne_balance · Au quotidien**
+  - avant : Un conflit te coûte physiquement, il t'occupe la nuit, tu prépares tes phrases.
+  - après : Un conflit te pèse jusque dans le corps.
+- **ciel_signe_3:astre_signe:saturne_balance · Au quotidien**
+  - avant : Un conflit te coûte physiquement, il t'occupe la nuit, tu prépares tes phrases.
+  - après : Il t'empêche de dormir et tu prépares tes phrases à l'avance.
+- **ciel_signe_3:astre_signe:saturne_balance · Au quotidien**
+  - avant : Tu tiens tes engagements même sans témoin.
+  - après : Tu respectes tes engagements même quand personne ne peut le vérifier.
+- **ciel_signe_3:astre_signe:saturne_balance · Au quotidien**
+  - avant : Au travail, tu rédiges l'accord que tout le monde respectera, les cas tournés ayant été anticipés.
+  - après : Au travail, tu rédiges des ententes qui tiennent compte des situations possibles et que tout le monde respecte.
+- **ciel_signe_3:astre_signe:saturne_balance · Au quotidien**
+  - avant : Tu as peu d'amis, et ils sont là depuis toujours.
+  - après : Tu as peu d'amis, mais ils sont là depuis toujours.
+- **ciel_signe_3:astre_signe:saturne_balance · Au quotidien**
+  - avant : Et le « tu comptes pour moi » dit à quelqu'un, cinq fois peut-être dans ta vie, reste gravé chez lui.
+  - après : Et les quelques fois où tu as dit « tu comptes pour moi », peut-être cinq dans toute ta vie, la personne s'en souvient encore.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Au quotidien**
+  - avant : Tes mots de passe, tes comptes, tes plans restent en territoire privé.
+  - après : Tes mots de passe, tes comptes et tes projets restent dans ton espace privé.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Au quotidien**
+  - avant : Tu poses des questions sans dire pourquoi tu les poses.
+  - après : Tu poses des questions sans expliquer pourquoi tu les poses.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Au quotidien**
+  - avant : Une porte qui se ferme définitivement, sans scène.
+  - après : Une personne te ment une fois et tu coupes définitivement le lien, sans faire de scène.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Au quotidien**
+  - avant : Tes proches seraient surpris d'apprendre ce que tu gardes en réserve.
+  - après : Tes proches seraient surpris d'apprendre tout ce que tu gardes pour toi.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Au quotidien**
+  - avant : Au travail, tu sais qui manœuvre et tu ne le dis à personne.
+  - après : Au travail, tu sais qui manœuvre dans l'ombre, mais tu n'en parles à personne.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Au quotidien**
+  - avant : Tu gères l'argent partagé toi-même, toujours.
+  - après : Tu gères toi-même l'argent partagé, toujours.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Au quotidien**
+  - avant : Tu tiens dans des situations qui feraient craquer n'importe qui, et tu tiens sans le montrer.
+  - après : Tu traverses des situations qui feraient craquer bien des gens, et tu gardes tout pour toi.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Au quotidien**
+  - avant : Et il y a eu une fois, une seule, où tu as tout dit à quelqu'un.
+  - après : Et il y a eu une fois, une seule, où tu as tout raconté à quelqu'un.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Au quotidien**
+  - avant : Ça reste le moment le plus important de ta vie affective.
+  - après : Ce moment reste le plus important de ta vie affective.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Comment ça marche**
+  - avant : Il y a une méfiance de fond, installée par quelque chose de réel.
+  - après : Tu portes une méfiance profonde qui vient souvent d'une expérience réelle.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Comment ça marche**
+  - avant : Une trahison, un secret de famille, un adulte imprévisible.
+  - après : Une trahison, un secret de famille ou un adulte imprévisible ont pu l'installer.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Comment ça marche**
+  - avant : Il y a une méfiance de fond, installée par quelque chose de réel.
+  - après : Cette méfiance développe chez toi une grande lucidité.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Comment ça marche**
+  - avant : Tu vois les intentions, tu anticipes les retournements, la même surprise ne tombe pas deux fois.
+  - après : Tu repères les intentions, tu prévois les retournements et tu évites de te faire surprendre deux fois par la même situation.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Comment ça marche**
+  - avant : Dans l'intime, dans l'argent partagé, dans le fait de laisser quelqu'un tenir quelque chose qui compte.
+  - après : Mais elle rend aussi très difficile le fait de lâcher le contrôle.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Comment ça marche**
+  - avant : Dans l'intime, dans l'argent partagé, dans le fait de laisser quelqu'un tenir quelque chose qui compte.
+  - après : Dans une relation intime, dans la gestion de l'argent partagé ou chaque fois qu'il faut confier quelque chose d'important à quelqu'un.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Comment ça marche**
+  - avant : C'est de découvrir que la vigilance permanente coûte plus cher que les trahisons qu'elle évite.
+  - après : Avec les années, tu découvres que cette vigilance permanente te coûte parfois plus cher que les trahisons qu'elle permet d'éviter.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Comment ça marche**
+  - avant : Quand ce calcul-là bascule, il reste une profondeur rare.
+  - après : Quand tu acceptes de faire confiance, tu développes une profondeur rare.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Comment ça marche**
+  - avant : Quelqu'un qui sait exactement ce dont les gens sont capables et qui choisit quand même.
+  - après : Tu connais les capacités des autres et tu choisis quand même de leur ouvrir ta porte.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Le revers**
+  - avant : À force de contrôler, tu produis exactement ce que tu redoutes.
+  - après : À force de tout contrôler, tu risques de provoquer ce que tu redoutes.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Le revers**
+  - avant : On a appris que l'ouverture se paie, et c'était vrai, à l'époque, dans ce contexte-là.
+  - après : Tu as appris que l'ouverture pouvait faire mal, et cette expérience a laissé des traces.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Le revers**
+  - avant : Le réflexe demeure.
+  - après : Le réflexe de méfiance demeure.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Le revers**
+  - avant : Alors les proches se heurtent à un mur poli, ils cessent d'essayer, et la solitude qui suit ressemble à une confirmation.
+  - après : Tes proches se heurtent alors à une barrière discrète.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Le revers**
+  - avant : À force de contrôler, tu produis exactement ce que tu redoutes.
+  - après : À force de ne pas réussir à s'approcher, ils cessent d'essayer.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Le revers**
+  - avant : Le mécanisme est parfaitement circulaire, ce qui le rend très difficile à voir de l'intérieur.
+  - après : Leur éloignement semble ensuite confirmer tes craintes.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Le revers**
+  - avant : Le mécanisme est parfaitement circulaire, ce qui le rend très difficile à voir de l'intérieur.
+  - après : Ce mécanisme est difficile à reconnaître quand on le vit.
+- **ciel_signe_3:astre_signe:saturne_scorpion · Le revers**
+  - avant : Rejouer une scène ancienne des centaines de fois, croyant chercher une réponse, surtout à l'abri des surprises.
+  - après : Tu rejoues une scène ancienne des centaines de fois, en espérant trouver une réponse et surtout éviter d'être surpris à nouveau.

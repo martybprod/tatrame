@@ -1,0 +1,124 @@
+# Rapport — ciel_signe_3-astre_signe-uranus_belier-uranus_taureau-uranus_gemeaux-uranus_cancer.reformule.md
+Appliqués : 8 · inchangés : 0 · refusés : 0
+
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_3:astre_signe:uranus_belier · Résumé**
+  - avant : Ce qui secoue arrive vite ici, sans file d'attente.
+  - après : Ici, les bouleversements arrivent vite, sans attendre leur tour.
+- **ciel_signe_3:astre_signe:uranus_belier · Résumé**
+  - avant : Ton tour, cette idée-là existe ailleurs.
+  - après : Cette idée existe aussi ailleurs.
+- **ciel_signe_3:astre_signe:uranus_belier · Comment ça marche**
+  - avant : L'agacement et le geste se touchent presque.
+  - après : L'agacement et le geste se suivent de près.
+- **ciel_signe_3:astre_signe:uranus_belier · Comment ça marche**
+  - avant : Une contrainte devient insupportable, et la rupture suit, en lieu et place de la réflexion.
+  - après : Une contrainte devient insupportable et tu romps avant même d'avoir pris le temps de réfléchir.
+- **ciel_signe_3:astre_signe:uranus_belier · Comment ça marche**
+  - avant : Ça libère et ça casse dans le même mouvement.
+  - après : Le geste libère et détruit dans le même mouvement.
+- **ciel_signe_3:astre_signe:uranus_belier · Comment ça marche**
+  - avant : Les autorités sans preuves passent mal, aussi.
+  - après : Tu supportes mal les autorités qui n'avancent aucune preuve.
+- **ciel_signe_3:astre_signe:uranus_belier · Comment ça marche**
+  - avant : L'ancienneté pèse peu face à ce qui marche maintenant.
+  - après : L'ancienneté compte peu face à ce qui fonctionne aujourd'hui.
+- **ciel_signe_3:astre_signe:uranus_belier · Comment ça marche**
+  - avant : Le résultat se voit à l'échelle d'une époque.
+  - après : Les effets se font sentir à l'échelle d'une époque.
+- **ciel_signe_3:astre_signe:uranus_belier · Comment ça marche**
+  - avant : Ça donne des gens lancés sans permission, qui partent, et découvrent tard que casser un cadre laisse le suivant à construire.
+  - après : Cette énergie donne des gens qui agissent sans permission, qui partent et découvrent parfois trop tard qu'après avoir brisé un cadre, il faut encore construire le suivant.
+- **ciel_signe_3:astre_signe:uranus_taureau · Résumé**
+  - avant : Ce qui secoue vise le solide.
+  - après : Ce qui secoue touche les bases solides.
+- **ciel_signe_3:astre_signe:uranus_taureau · Résumé**
+  - avant : L'argent, la terre, la matière, tout ce qu'on croyait acquis.
+  - après : L'argent, la terre, les biens, tout ce qu'on croyait acquis.
+- **ciel_signe_3:astre_signe:uranus_taureau · Résumé**
+  - avant : Le neuf va lentement ici, et il finit par déplacer des choses lourdes.
+  - après : Le changement avance lentement ici, mais finit par déplacer des choses importantes.
+- **ciel_signe_3:astre_signe:uranus_taureau · Comment ça marche**
+  - avant : L'agitation se voit tard.
+  - après : L'agitation se manifeste tardivement.
+- **ciel_signe_3:astre_signe:uranus_taureau · Comment ça marche**
+  - avant : Elle travaille sur l'intouchable, la valeur des choses, ce qu'on possède, ce qui passe pour stable.
+  - après : Elle remet en question ce qu'on croyait intouchable : la valeur des choses, ce qu'on possède et ce qui semble stable.
+- **ciel_signe_3:astre_signe:uranus_taureau · Comment ça marche**
+  - avant : Cultiver autrement, payer autrement, habiter en autre chose.
+  - après : Cultiver, payer ou habiter autrement.
+- **ciel_signe_3:astre_signe:uranus_taureau · Comment ça marche**
+  - avant : Le rythme tient sa logique, des années de calme, puis un basculement d'un bloc.
+  - après : Le rythme suit sa propre logique : des années de calme, puis un basculement soudain.
+- **ciel_signe_3:astre_signe:uranus_taureau · Comment ça marche**
+  - avant : Le point sensible tient dans une contradiction interne, un besoin de sécurité entier côtoyant une envie de tout renverser.
+  - après : La tension vient d'un besoin profond de sécurité qui côtoie une envie de tout renverser.
+- **ciel_signe_3:astre_signe:uranus_taureau · Comment ça marche**
+  - avant : Ce qui en sort dépasse la révolte spectaculaire.
+  - après : Le résultat dépasse la révolte spectaculaire.
+- **ciel_signe_3:astre_signe:uranus_taureau · Comment ça marche**
+  - avant : C'est un changement dans la définition même de la valeur.
+  - après : Il transforme la définition même de la valeur.
+- **ciel_signe_3:astre_signe:uranus_gemeaux · Résumé**
+  - avant : Ce qui secoue passe par l'information.
+  - après : Les bouleversements passent par l'information.
+- **ciel_signe_3:astre_signe:uranus_gemeaux · Résumé**
+  - avant : La façon d'apprendre, de parler, de se relier bascule.
+  - après : La façon d'apprendre, de parler et de communiquer change.
+- **ciel_signe_3:astre_signe:uranus_gemeaux · Résumé**
+  - avant : Et la génération concernée pense déjà ailleurs.
+  - après : La génération concernée pense déjà autrement.
+- **ciel_signe_3:astre_signe:uranus_gemeaux · Comment ça marche**
+  - avant : Ici, ce sont les circuits qui prennent.
+  - après : Ici, ce sont les circuits de l'information qui changent.
+- **ciel_signe_3:astre_signe:uranus_gemeaux · Comment ça marche**
+  - avant : Comment on sait les choses, comment on se transmet un savoir, ce qu'on appelle une source fiable.
+  - après : La façon de connaître les choses, de transmettre un savoir et de reconnaître une source fiable.
+- **ciel_signe_3:astre_signe:uranus_gemeaux · Comment ça marche**
+  - avant : Ça donne une agilité mentale réelle, et une impatience proportionnelle envers ce qui est lent.
+  - après : Cette influence donne une réelle agilité mentale, mais aussi une impatience envers tout ce qui avance lentement : les cours, les procédures et les longues explications.
+- **ciel_signe_3:astre_signe:uranus_gemeaux · Comment ça marche**
+  - avant : La pensée fonctionne par sauts plutôt que par chaînes.
+  - après : La pensée fonctionne par bonds plutôt que par enchaînements.
+- **ciel_signe_3:astre_signe:uranus_gemeaux · Comment ça marche**
+  - avant : Et une méfiance particulière s'installe.
+  - après : Une méfiance particulière s'installe aussi.
+- **ciel_signe_3:astre_signe:uranus_gemeaux · Comment ça marche**
+  - avant : L'ancienneté d'une formule ne prouve rien.
+  - après : L'ancienneté d'une formule ne suffit pas à la rendre crédible.
+- **ciel_signe_3:astre_signe:uranus_gemeaux · Comment ça marche**
+  - avant : Ce qui se casse à cette période, c'est le monopole des institutions sur la parole autorisée.
+  - après : À cette période, les institutions perdent leur monopole sur la parole autorisée.
+- **ciel_signe_3:astre_signe:uranus_cancer · Résumé**
+  - avant : Ce qui secoue touche la maison.
+  - après : Les bouleversements touchent la maison.
+- **ciel_signe_3:astre_signe:uranus_cancer · Résumé**
+  - avant : Ce qu'on appelle une famille, un foyer, un endroit à soi, la définition se met à bouger.
+  - après : La famille, le foyer et l'endroit où l'on se sent chez soi prennent de nouvelles formes.
+- **ciel_signe_3:astre_signe:uranus_cancer · Résumé**
+  - avant : Et rien ne revient à sa place ensuite.
+  - après : Ensuite, rien ne retrouve tout à fait sa place.
+- **ciel_signe_3:astre_signe:uranus_cancer · Comment ça marche**
+  - avant : Le neuf s'installe à l'endroit le moins prévu, le privé.
+  - après : Le changement s'installe là où on l'attend le moins : dans la vie privée.
+- **ciel_signe_3:astre_signe:uranus_cancer · Comment ça marche**
+  - avant : Ça donne un rapport instable à l'endroit d'où l'on vient.
+  - après : Le rapport à l'endroit d'où l'on vient devient instable.
+- **ciel_signe_3:astre_signe:uranus_cancer · Comment ça marche**
+  - avant : On part loin, on revient, on refait un foyer autrement, on rompt avec le modèle reçu sans savoir par quoi le remplacer.
+  - après : On part loin, on revient, on refait son foyer autrement.
+- **ciel_signe_3:astre_signe:uranus_cancer · Comment ça marche**
+  - avant : On part loin, on revient, on refait un foyer autrement, on rompt avec le modèle reçu sans savoir par quoi le remplacer.
+  - après : On rompt avec le modèle reçu sans savoir encore par quoi le remplacer.
+- **ciel_signe_3:astre_signe:uranus_cancer · Comment ça marche**
+  - avant : Les émotions elles-mêmes fonctionnent par décharges plutôt que par nappes.
+  - après : Les émotions aussi arrivent par décharges plutôt que de façon continue.
+- **ciel_signe_3:astre_signe:uranus_cancer · Comment ça marche**
+  - avant : Un besoin d'appartenance entier, et une incapacité à supporter ce que l'appartenance exige.
+  - après : La tension vient d'un besoin profond d'appartenance qui se heurte à la difficulté de supporter ce qu'elle exige.
+- **ciel_signe_3:astre_signe:uranus_cancer · Comment ça marche**
+  - avant : Ce qui se construit là finit souvent par ressembler à une famille choisie plutôt qu'héritée.
+  - après : Avec le temps, la famille choisie prend souvent la place de la famille héritée.

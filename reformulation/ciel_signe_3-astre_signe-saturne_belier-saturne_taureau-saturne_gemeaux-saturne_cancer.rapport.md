@@ -1,0 +1,238 @@
+# Rapport — ciel_signe_3-astre_signe-saturne_belier-saturne_taureau-saturne_gemeaux-saturne_cancer.reformule.md
+Appliqués : 11 · inchangés : 0 · refusés : 5
+
+
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Le revers** — REFUSÉ : allongé (74 → 104 mots)
+  - proposé : Le silence peut devenir une habitude que tu finis par considérer comme un choix. Tu as appris que te taire permettait d'éviter les ennuis. C'est parfois vrai, mais tu risques aussi de laisser ta place aux autres. Tes idées restent alors dans ta tête, et tu éprouves de l'amertume quand quelqu'un d'autre les exprime. Cette frustration peut finir par te sembler injuste envers les autres. Le doute peut aussi prendre l'apparence de la rigueur. Il te manque toujours un document pour prendre une décision, alors tu continues tes recherches. Il devient important de reconnaître le moment où cette réflexion ne t'aide plus à avancer.
+
+- **ciel_signe_3:astre_signe:saturne_cancer · Résumé** — REFUSÉ : allongé (30 → 40 mots)
+  - proposé : La proximité affective demande du temps et des efforts. Ton besoin de lien est profond, mais tu tardes à montrer ce que tu ressens. Les relations que tu construis ainsi prennent parfois vingt ans à se développer, mais elles durent.
+
+- **ciel_signe_3:astre_signe:saturne_cancer · Au quotidien** — REFUSÉ : allongé (90 → 119 mots)
+  - proposé : Quand tu es malade, tu ne le dis à personne. Quelqu'un te demande comment ça va, tu réponds que tout va bien, puis tu changes de sujet en posant une question. Tu prends soin de ta famille avec une constance discrète, même des personnes qui sont rarement présentes pour toi. Tu as quitté la maison tôt, ou tu as eu beaucoup de difficulté à le faire. Les fêtes de famille te fatiguent sans que tu comprennes toujours pourquoi. Il t'a fallu dix ans avant de considérer un appartement comme ton chez-toi. Et tes confidences les plus personnelles vont seulement à deux ou trois personnes. Elles sont là depuis vingt ans et tu sais que tu peux compter sur elles.
+
+- **ciel_signe_3:astre_signe:saturne_cancer · Comment ça marche** — REFUSÉ : allongé (98 → 118 mots)
+  - proposé : Dépendre de quelqu'un te fait peur, et cette peur vient presque toujours d'une expérience passée. Un jour, souvent très tôt dans ta vie, tu as eu besoin de soutien et il n'était pas là. Tu as alors développé une grande autonomie. Elle fonctionne bien et te rend capable de beaucoup de choses, mais elle maintient aussi une certaine distance dans tes relations. Avec les années, tu découvres que demander de l'aide peut renforcer un lien et que la tendresse est parfois plus facile à recevoir que tu le croyais. Ça prend du temps. Mais cette ouverture te permet ensuite de développer une grande fiabilité affective. Quand tu accordes ta confiance, tu sais entretenir le lien sur la durée.
+
+- **ciel_signe_3:astre_signe:saturne_cancer · Le revers** — REFUSÉ : allongé (79 → 99 mots)
+  - proposé : Ton autonomie peut devenir si forte qu'elle te pousse à tout refuser. Comme tu as peu l'habitude de demander de l'aide, tes besoins s'expriment autrement. Par le contrôle du foyer, par toutes les responsabilités que tu prends ou par une susceptibilité qui peut même te surprendre. La rancune est aussi un risque. Ta colère reste silencieuse plutôt que d'éclater. Tu gardes en mémoire les blessures pendant des années sans en parler aux personnes concernées. Et tu présentes parfois ta solitude comme une préférence. Elle t'a longtemps protégé, mais tu peux maintenant choisir de laisser davantage de place aux autres.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_3:astre_signe:saturne_belier · Résumé**
+  - avant : Vouloir une chose à soi demande un apprentissage.
+  - après : Vouloir quelque chose pour toi demande du temps.
+- **ciel_signe_3:astre_signe:saturne_belier · Résumé**
+  - avant : L'élan est là, la permission met des années.
+  - après : L'élan est là, mais tu mets des années à t'autoriser à agir.
+- **ciel_signe_3:astre_signe:saturne_belier · Résumé**
+  - avant : Le courage s'installe ici, par dépôts successifs.
+  - après : Le courage se construit peu à peu, à force d'expériences.
+- **ciel_signe_3:astre_signe:saturne_belier · Au quotidien**
+  - avant : Tu répètes dans ta tête ce que tu vas dire, et tu le gardes.
+  - après : Tu répètes dans ta tête ce que tu veux dire, puis tu gardes le silence.
+- **ciel_signe_3:astre_signe:saturne_belier · Au quotidien**
+  - avant : Un poste t'intéresse, tu attends la certitude, quelqu'un le prend.
+  - après : Un poste t'intéresse, tu attends d'avoir la certitude de réussir, et quelqu'un d'autre le prend.
+- **ciel_signe_3:astre_signe:saturne_belier · Au quotidien**
+  - avant : La colère monte lentement, tu la tiens des mois, puis elle sort de travers parce qu'elle sort tard.
+  - après : La colère monte lentement.
+- **ciel_signe_3:astre_signe:saturne_belier · Au quotidien**
+  - avant : La colère monte lentement, tu la tiens des mois, puis elle sort de travers parce qu'elle sort tard.
+  - après : Tu la retiens pendant des mois, puis elle sort de travers parce que tu as trop attendu.
+- **ciel_signe_3:astre_signe:saturne_belier · Au quotidien**
+  - avant : Tu admires ceux qui foncent, avec un mélange d'agacement et d'envie.
+  - après : Tu admires les personnes qui foncent, avec un mélange d'agacement et d'envie.
+- **ciel_signe_3:astre_signe:saturne_belier · Au quotidien**
+  - avant : Le sport te fait un bien démesuré.
+  - après : Le sport te fait un bien immense.
+- **ciel_signe_3:astre_signe:saturne_belier · Au quotidien**
+  - avant : Tu as tenu un chantier dur du début à la fin, alors que tous tes compagnons de départ avaient décroché.
+  - après : Tu as mené un chantier difficile du début à la fin, alors que toutes les personnes qui avaient commencé avec toi avaient abandonné.
+- **ciel_signe_3:astre_signe:saturne_belier · Au quotidien**
+  - avant : Et le jour où tu t'es enfin imposé, tout le monde s'y attendait.
+  - après : Et le jour où tu as enfin pris ta place, tout le monde s'y attendait.
+- **ciel_signe_3:astre_signe:saturne_belier · Comment ça marche**
+  - avant : Il y a un frein entre l'envie et le geste.
+  - après : Un frein se glisse entre ton envie et ton geste.
+- **ciel_signe_3:astre_signe:saturne_belier · Comment ça marche**
+  - avant : Tu sais ce que tu veux.
+  - après : Tu sais ce que tu veux, mais tu hésites longtemps avant de passer à l'action.
+- **ciel_signe_3:astre_signe:saturne_belier · Comment ça marche**
+  - avant : Ça donne longtemps l'impression d'un retard sur toi-même.
+  - après : Ce temps d'arrêt te donne souvent l'impression de prendre du retard sur toi-même.
+- **ciel_signe_3:astre_signe:saturne_belier · Comment ça marche**
+  - avant : La force sortie après trente ans a quitté la bravade depuis longtemps.
+  - après : Pourtant, cette attente te permet de faire le tri.
+- **ciel_signe_3:astre_signe:saturne_belier · Comment ça marche**
+  - avant : Les impulsions fragiles s'éteignent, les survivantes sont les vraies.
+  - après : Les envies passagères s'effacent et celles qui restent sont les plus solides.
+- **ciel_signe_3:astre_signe:saturne_belier · Comment ça marche**
+  - avant : La force sortie après trente ans a quitté la bravade depuis longtemps.
+  - après : La force qui apparaît après trente ans a laissé la bravade derrière elle.
+- **ciel_signe_3:astre_signe:saturne_belier · Comment ça marche**
+  - avant : C'est une volonté vérifiée.
+  - après : Elle repose sur une volonté qui a fait ses preuves.
+- **ciel_signe_3:astre_signe:saturne_belier · Comment ça marche**
+  - avant : Un premier refus la raffermi, et ses excuses sont rares.
+  - après : Un premier refus la renforce, et tu reviens rarement sur tes décisions.
+- **ciel_signe_3:astre_signe:saturne_belier · Comment ça marche**
+  - avant : C'est un délai de fabrication.
+  - après : Ce délai fait partie de ta façon de construire ta force.
+- **ciel_signe_3:astre_signe:saturne_belier · Le revers**
+  - avant : Tu peux finir par habiter l'attente.
+  - après : Tu peux finir par t'installer dans l'attente.
+- **ciel_signe_3:astre_signe:saturne_belier · Le revers**
+  - avant : Quelque part, on t'a inculqué que vouloir pour soi était brutal, égoïste, dangereux, souvent en te montrant une colère qui faisait peur.
+  - après : Tu as peut-être appris que vouloir quelque chose pour toi était brutal, égoïste ou dangereux, après avoir vu une colère qui faisait peur.
+- **ciel_signe_3:astre_signe:saturne_belier · Le revers**
+  - avant : Alors ce que tu veux passe par la porte de service, en irritation, en fatigue, en reproche déguisé en remarque.
+  - après : Alors tes désirs s'expriment autrement, par l'irritation, la fatigue ou des reproches déguisés en simples remarques.
+- **ciel_signe_3:astre_signe:saturne_belier · Le revers**
+  - avant : C'est de prendre la prudence pour un caractère.
+  - après : Le risque est de prendre cette prudence pour un trait de caractère permanent.
+- **ciel_signe_3:astre_signe:saturne_belier · Le revers**
+  - avant : Et de lire à cinquante ans la liste des choses qu'un autre aurait faites.
+  - après : Et de découvrir à cinquante ans tout ce que tu aurais aimé oser.
+- **ciel_signe_3:astre_signe:saturne_taureau · Résumé**
+  - avant : Ici, la sécurité se fabrique à la main.
+  - après : Tu construis ta sécurité avec tes propres moyens.
+- **ciel_signe_3:astre_signe:saturne_taureau · Résumé**
+  - avant : Et le sentiment d'avoir assez arrive bien après le fait d'avoir assez.
+  - après : Pourtant, le sentiment d'avoir assez arrive longtemps après le moment où tu as réellement assez.
+- **ciel_signe_3:astre_signe:saturne_taureau · Résumé**
+  - avant : Le décalage dure, puis il se referme.
+  - après : Ce décalage finit par se réduire.
+- **ciel_signe_3:astre_signe:saturne_taureau · Au quotidien**
+  - avant : Un achat de plaisir demande une semaine de délibération et laisse un fond de culpabilité.
+  - après : Un achat pour le plaisir demande une semaine de réflexion et laisse un fond de culpabilité.
+- **ciel_signe_3:astre_signe:saturne_taureau · Au quotidien**
+  - avant : Tu as fait des travaux toi-même pendant des mois pour économiser une somme que tu avais.
+  - après : Tu as fait des travaux toi-même pendant des mois pour économiser une somme que tu avais pourtant déjà.
+- **ciel_signe_3:astre_signe:saturne_taureau · Au quotidien**
+  - avant : Au travail, le poste médiocre mais sûr te retient, et ta valeur déborde le cadre.
+  - après : Au travail, tu restes dans un poste médiocre mais sûr, même si tes compétences dépassent largement ce qu'on te demande.
+- **ciel_signe_3:astre_signe:saturne_taureau · Au quotidien**
+  - avant : Et pourtant, ce que tu as bâti est réel, personne ne te l'a donné, et quand la crise arrive, c'est chez toi que la famille se réfugie.
+  - après : Pourtant, ce que tu as bâti est bien réel.
+- **ciel_signe_3:astre_signe:saturne_taureau · Au quotidien**
+  - avant : Et pourtant, ce que tu as bâti est réel, personne ne te l'a donné, et quand la crise arrive, c'est chez toi que la famille se réfugie.
+  - après : Personne ne te l'a donné et, quand une crise survient, c'est chez toi que la famille trouve refuge.
+- **ciel_signe_3:astre_signe:saturne_taureau · Au quotidien**
+  - avant : Tu gardes des choses au cas où.
+  - après : Tout ça repose sur ta méthode.
+- **ciel_signe_3:astre_signe:saturne_taureau · Comment ça marche**
+  - avant : La peur de manquer t'est venue tôt, souvent sans événement clair.
+  - après : La peur de manquer est apparue tôt, souvent sans événement précis.
+- **ciel_signe_3:astre_signe:saturne_taureau · Comment ça marche**
+  - avant : Un climat familial, une phrase entendue, une période serrée restée sans explication.
+  - après : Elle peut venir du climat familial, d'une phrase entendue ou d'une période difficile dont personne n'a expliqué les raisons.
+- **ciel_signe_3:astre_signe:saturne_taureau · Comment ça marche**
+  - avant : Cette peur produit un rapport au concret pesant et remarquablement efficace.
+  - après : Cette peur t'amène à gérer tes ressources avec beaucoup de prudence et d'efficacité.
+- **ciel_signe_3:astre_signe:saturne_taureau · Comment ça marche**
+  - avant : Tu ne dépenses que ce que tu as, tu vérifies, tu gardes une marge.
+  - après : Tu dépenses seulement ce que tu as, tu vérifies tes comptes et tu gardes une marge.
+- **ciel_signe_3:astre_signe:saturne_taureau · Comment ça marche**
+  - avant : Les années passent, la marge devient patrimoine, et le calme finit par arriver.
+  - après : Les années passent, cette marge devient un patrimoine et la tranquillité finit par arriver.
+- **ciel_signe_3:astre_signe:saturne_taureau · Comment ça marche**
+  - avant : Mais par un autre chemin.
+  - après : Mais elle vient parfois d'une découverte inattendue.
+- **ciel_signe_3:astre_signe:saturne_taureau · Comment ça marche**
+  - avant : Il arrive le jour où tu découvres que tu as survécu à quelque chose sans ce patrimoine.
+  - après : Tu réalises un jour que tu as traversé une épreuve sans avoir besoin de tout ce patrimoine.
+- **ciel_signe_3:astre_signe:saturne_taureau · Comment ça marche**
+  - avant : Et ce déplacement se fait rarement avant quarante ans.
+  - après : C'est alors que tu commences à trouver ta sécurité en toi plutôt que dans tes biens.
+- **ciel_signe_3:astre_signe:saturne_taureau · Comment ça marche**
+  - avant : Et ce déplacement se fait rarement avant quarante ans.
+  - après : Ce changement arrive rarement avant quarante ans.
+- **ciel_signe_3:astre_signe:saturne_taureau · Le revers**
+  - avant : Tu peux finir enfermé dans un confort très bien meublé.
+  - après : Tu peux finir par t'enfermer dans un confort très bien installé.
+- **ciel_signe_3:astre_signe:saturne_taureau · Le revers**
+  - avant : Quelque part, on a retenu que lâcher, c'est perdre.
+  - après : Tu as retenu que lâcher prise, c'était perdre.
+- **ciel_signe_3:astre_signe:saturne_taureau · Le revers**
+  - avant : Les objets, les habitudes, les situations, y compris celles mortes depuis longtemps.
+  - après : Alors tu conserves les objets, les habitudes et les situations, même quand elles n'ont plus leur place dans ta vie.
+- **ciel_signe_3:astre_signe:saturne_taureau · Le revers**
+  - avant : Le corps encaisse en silence, le dos, la nuque, la mâchoire.
+  - après : Ton corps encaisse en silence, dans le dos, la nuque et la mâchoire.
+- **ciel_signe_3:astre_signe:saturne_taureau · Le revers**
+  - avant : L'usure réelle se loge dans le corps et dans les années.
+  - après : Cette tension finit par peser sur ta santé et sur les années qui passent.
+- **ciel_signe_3:astre_signe:saturne_taureau · Le revers**
+  - avant : La vie devient une chose à protéger plutôt qu'à dépenser.
+  - après : La vie devient quelque chose que tu cherches à protéger plutôt qu'à profiter.
+- **ciel_signe_3:astre_signe:saturne_taureau · Le revers**
+  - avant : Et tant que l'assez reste un chiffre, il recule à chaque seuil atteint.
+  - après : Et tant que tu mesures ce qui est assez à l'aide d'un chiffre, ce seuil recule chaque fois que tu l'atteins.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Résumé**
+  - avant : Les mots pèsent, ici.
+  - après : Les mots ont beaucoup de poids pour toi.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Résumé**
+  - avant : Parler a toujours eu un poids, et une phrase de travers marque longtemps.
+  - après : Parler demande toujours un effort, et une phrase maladroite peut te marquer longtemps.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Résumé**
+  - avant : Et c'est exactement pour ça que ta parole finit par valoir quelque chose.
+  - après : Avec le temps, cette attention donne à ta parole une vraie valeur.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Au quotidien**
+  - avant : En réunion, tu as l'analyse juste et tu la gardes, puis quelqu'un la dit à moitié et on l'applaudit.
+  - après : En réunion, tu as la bonne analyse, mais tu la gardes pour toi.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Au quotidien**
+  - avant : Tu écris mieux que tu parles, et de loin.
+  - après : Puis quelqu'un présente une partie de ton idée et reçoit les applaudissements.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Au quotidien**
+  - avant : Les conversations à bâtons rompus te laissent dehors.
+  - après : Les conversations spontanées te laissent souvent à l'écart.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Au quotidien**
+  - avant : Tu préfères un sujet, en profondeur, avec une personne.
+  - après : Tu préfères approfondir un sujet avec une seule personne.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Au quotidien**
+  - avant : On te dit sérieux, parfois froid, alors que ça bouillonne.
+  - après : On te trouve sérieux, parfois froid, alors que tes émotions bouillonnent.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Au quotidien**
+  - avant : Tu écris mieux que tu parles, et de loin.
+  - après : Tu écris beaucoup mieux que tu ne parles.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Au quotidien**
+  - avant : Tu apprends une chose lentement et tu la sais pour toujours, quand d'autres la survolent et l'oublient.
+  - après : Tu apprends lentement, mais tu retiens longtemps, alors que d'autres survolent le sujet et l'oublient.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Au quotidien**
+  - avant : Et quand tu parles enfin, la table se tait.
+  - après : Et quand tu prends enfin la parole, tout le monde autour de la table écoute.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Au quotidien**
+  - avant : Sans contrainte.
+  - après : Sans qu'on ait besoin de te le demander.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Comment ça marche**
+  - avant : Une censure tient entre la pensée et la bouche.
+  - après : Une forme de censure s'installe entre ta pensée et tes paroles.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Comment ça marche**
+  - avant : Tu vois la phrase, tu la vérifies, tu la corriges, et pendant ce temps la conversation est passée.
+  - après : Tu prépares ta phrase, tu la vérifies, tu la corriges et, pendant ce temps, la conversation avance sans toi.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Comment ça marche**
+  - avant : Ça donne longtemps un sentiment de lenteur, alors que ta tête va vite.
+  - après : Tu as longtemps eu l'impression de manquer de rapidité, même si ta pensée va vite.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Comment ça marche**
+  - avant : C'est le filtre qui coûte.
+  - après : C'est cette vérification constante qui te ralentit.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Comment ça marche**
+  - avant : Et le filtre a une origine.
+  - après : Elle a souvent une origine précise.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Comment ça marche**
+  - avant : C'est le filtre qui coûte.
+  - après : Un mot t'a déjà coûté cher.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Comment ça marche**
+  - avant : Une moquerie, une correction publique, un adulte qui reprenait chaque phrase.
+  - après : Une moquerie, une correction devant tout le monde ou un adulte qui reprenait chacune de tes phrases.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Comment ça marche**
+  - avant : Le travail des années consiste à découvrir que la précision peut se dissocier de la peur.
+  - après : Avec les années, tu découvres que tu peux chercher la précision sans avoir peur de te tromper.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Comment ça marche**
+  - avant : Une censure tient entre la pensée et la bouche.
+  - après : Ta parole devient alors plus rare, plus juste et plus écoutée.
+- **ciel_signe_3:astre_signe:saturne_gemeaux · Comment ça marche**
+  - avant : Peu de gens ont ça.
+  - après : Peu de gens développent cette qualité.

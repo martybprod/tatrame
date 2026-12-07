@@ -1,0 +1,247 @@
+# Rapport — ciel_signe_3-astre_signe-mc_belier-mc_taureau-mc_gemeaux-mc_cancer.reformule.md
+Appliqués : 12 · inchangés : 0 · refusés : 4
+
+
+- **ciel_signe_3:astre_signe:mc_gemeaux · Le revers** — REFUSÉ : allongé (78 → 99 mots)
+  - proposé : La visibilité qu'apportent les mots reste fragile. On te trouve brillant, mais ce compliment peut aussi te limiter. On apprécie ton esprit, tandis que les décisions importantes se prennent ailleurs. Le risque est de rester à la surface de ta propre carrière. Beaucoup de portes s'ouvrent, mais peu de choses prennent de la profondeur. Tu peux finir par avoir l'impression de tout survoler. On a beaucoup valorisé ta vitesse, mais moins ta capacité à maintenir un effort dans la durée. Et la dispersion se présente facilement comme de la polyvalence, ce qui la rend difficile à remettre en question.
+
+- **ciel_signe_3:astre_signe:mc_cancer · Résumé** — REFUSÉ : allongé (31 → 41 mots)
+  - proposé : Ce qu'on voit de toi de loin, c'est ta capacité à prendre soin des autres. Ta vie publique te mène vers des rôles où l'on prend les gens en charge. Ta réputation repose davantage sur les liens que sur la performance.
+
+- **ciel_signe_3:astre_signe:mc_cancer · Comment ça marche** — REFUSÉ : allongé (92 → 120 mots)
+  - proposé : Le Milieu du Ciel mérite une explication pour qu'on comprenne bien son rôle. C'est le point culminant du ciel au moment de ta naissance, visible de loin. Il représente ce que le monde perçoit de toi, ton métier, ta réputation et la direction que prend ta vie extérieure. Ici, cette direction passe par les liens. Ton métier devient un foyer. L'équipe devient un lieu d'appartenance, le service un espace d'accueil, et les gens finissent par s'attacher. Tu possèdes une compétence réelle dans ce domaine, même si elle échappe aux évaluations habituelles. Elle explique la fidélité des gens qui ont croisé ton chemin et le mieux-être qui s'installe dans les endroits où tu travailles, même si personne ne sait exactement pourquoi.
+
+- **ciel_signe_3:astre_signe:mc_cancer · Le revers** — REFUSÉ : allongé (73 → 105 mots)
+  - proposé : Quand tu t'attaches à ton travail, il devient difficile de le quitter. Tu as souvent associé le fait de prendre soin des autres à une façon respectable d'occuper ta place. Cette place peut alors devenir un rôle aux horaires illimités. Le coût se mesure en années passées à soutenir les autres sans recevoir la même attention en retour, et sans que cet engagement laisse de trace officielle. Il y a aussi une sensibilité particulière aux critiques professionnelles. Une remarque sur ton travail peut être ressentie comme un rejet, parce que la frontière entre ce que tu fais et ce que tu es est devenue floue.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_3:astre_signe:mc_belier · Résumé**
+  - avant : Le monde te voit arriver, pas patienter.
+  - après : Le monde te voit agir, pas attendre.
+- **ciel_signe_3:astre_signe:mc_belier · Résumé**
+  - avant : Ta vie publique tend vers quelque chose de simple.
+  - après : Ta vie publique suit une direction claire.
+- **ciel_signe_3:astre_signe:mc_belier · Résumé**
+  - avant : Tu ouvres, tu tranches, tu y vas le premier.
+  - après : Tu ouvres la voie, tu tranches, tu prends les devants.
+- **ciel_signe_3:astre_signe:mc_belier · Résumé**
+  - avant : C'est ce qu'on retient.
+  - après : C'est ce qu'on retient de toi.
+- **ciel_signe_3:astre_signe:mc_belier · Au quotidien**
+  - avant : On t'appelle quand le projet coule.
+  - après : On t'appelle quand un projet va mal.
+- **ciel_signe_3:astre_signe:mc_belier · Au quotidien**
+  - avant : Ta prise de parole en premier réunion fait exister l'ordre du jour.
+  - après : Ta prise de parole en premier en réunion donne le ton et fait avancer l'ordre du jour.
+- **ciel_signe_3:astre_signe:mc_belier · Au quotidien**
+  - avant : Un changement de métier franc t'est arrivé au moins une fois, et ton entourage a mis du temps à suivre.
+  - après : Tu as connu au moins un changement de métier radical, et ton entourage a mis du temps à suivre.
+- **ciel_signe_3:astre_signe:mc_belier · Au quotidien**
+  - avant : Les gens te décrivent avec des mots d'énergie, franc, direct, rapide, même ceux qui te connaissent peu.
+  - après : Les gens te décrivent comme une personne énergique, franche, directe et rapide, même ceux qui te connaissent peu.
+- **ciel_signe_3:astre_signe:mc_belier · Au quotidien**
+  - avant : Tu supportes très mal une hiérarchie lente.
+  - après : Tu supportes très mal les hiérarchies lentes.
+- **ciel_signe_3:astre_signe:mc_belier · Au quotidien**
+  - avant : Et quand une équipe piétine, il suffit que tu dises « bon, on commence par quoi ?
+  - après : Et quand une équipe piétine, il suffit que tu demandes « bon, on commence par quoi ?
+- **ciel_signe_3:astre_signe:mc_belier · Au quotidien**
+  - avant : Personne ne le remarque, sauf en ton absence.
+  - après : Personne ne mesure vraiment cet apport, sauf quand tu es absent.
+- **ciel_signe_3:astre_signe:mc_belier · Comment ça marche**
+  - avant : Un point d'abord.
+  - après : Une précision d'abord.
+- **ciel_signe_3:astre_signe:mc_belier · Comment ça marche**
+  - avant : En clair, ce que les gens perçoivent de toi de loin.
+  - après : En clair, il représente ce que les gens perçoivent de toi de loin.
+- **ciel_signe_3:astre_signe:mc_belier · Comment ça marche**
+  - avant : Ta réputation, la direction que prend ton métier même sans l'avoir décidée.
+  - après : Ta réputation et la direction que prend ta vie professionnelle, même sans décision consciente de ta part.
+- **ciel_signe_3:astre_signe:mc_belier · Comment ça marche**
+  - avant : Ta réputation ne repose pas sur ce que tu maîtrises, mais sur le fait que tu bouges quand la salle attend.
+  - après : Ta réputation repose moins sur ce que tu maîtrises que sur ta capacité à agir quand tout le monde attend.
+- **ciel_signe_3:astre_signe:mc_belier · Comment ça marche**
+  - avant : Une fois la chose lancée, on te déplace ailleurs, sans l'avoir demandé.
+  - après : Une fois le projet lancé, on t'envoie ailleurs, même si tu aurais voulu continuer.
+- **ciel_signe_3:astre_signe:mc_belier · Le revers**
+  - avant : Ce que le monde retient tient de l'image, non de l'état réel.
+  - après : L'image que les autres retiennent de toi ne reflète pas toujours ce que tu vis réellement.
+- **ciel_signe_3:astre_signe:mc_belier · Le revers**
+  - avant : On te croit sûr, alors on te met devant.
+  - après : On te croit sûr de toi, alors on te place devant.
+- **ciel_signe_3:astre_signe:mc_belier · Le revers**
+  - avant : Un doute exprimé reste sans oreille pour l'accueillir.
+  - après : Quand tu exprimes un doute, personne ne semble disponible pour l'entendre.
+- **ciel_signe_3:astre_signe:mc_belier · Le revers**
+  - avant : Le personnage encaisse, même le doute.
+  - après : Le personnage doit tenir, même dans ces moments-là.
+- **ciel_signe_3:astre_signe:mc_belier · Le revers**
+  - avant : Il y a l'épuisement de démarrer sans jamais récolter, parce qu'on te sort du projet dès qu'il devient calme.
+  - après : Il y a l'épuisement de toujours démarrer sans jamais récolter, parce qu'on te retire du projet dès que les choses se stabilisent.
+- **ciel_signe_3:astre_signe:mc_belier · Le revers**
+  - avant : Et il y a le conflit qui s'accumule.
+  - après : Il y a aussi les conflits qui s'accumulent.
+- **ciel_signe_3:astre_signe:mc_belier · Le revers**
+  - avant : Ta franchise laisse derrière toi des gens vexés, hors de ta vue.
+  - après : Ta franchise laisse parfois des gens vexés, loin de ton regard.
+- **ciel_signe_3:astre_signe:mc_belier · Le revers**
+  - avant : Ils s'en souviennent.
+  - après : Ils gardent leur rancune en silence et s'en souviennent.
+- **ciel_signe_3:astre_signe:mc_taureau · Résumé**
+  - avant : Ce que le monde retient de toi, c'est que tu ne bouges pas.
+  - après : Ce que le monde retient de toi, c'est ta stabilité.
+- **ciel_signe_3:astre_signe:mc_taureau · Résumé**
+  - avant : Une réputation de solidité, construite sans un geste pour l'obtenir, et presque impossible à défaire.
+  - après : Une réputation de solidité qui s'est construite avec le temps, sans effort pour l'obtenir, et qui reste difficile à ébranler.
+- **ciel_signe_3:astre_signe:mc_taureau · Au quotidien**
+  - avant : Tu es dans la même maison, la même boîte, le même quartier depuis longtemps, et c'est une force que les autres ont fini par envier.
+  - après : Tu habites la même maison, tu travailles dans la même entreprise ou tu vis dans le même quartier depuis longtemps.
+- **ciel_signe_3:astre_signe:mc_taureau · Au quotidien**
+  - avant : Tu es dans la même maison, la même boîte, le même quartier depuis longtemps, et c'est une force que les autres ont fini par envier.
+  - après : Cette stabilité est devenue une qualité que les autres t'envient parfois.
+- **ciel_signe_3:astre_signe:mc_taureau · Au quotidien**
+  - avant : Tu produis un travail qui a une texture.
+  - après : Tu produis un travail qui a une texture, une signature qu'on reconnaît.
+- **ciel_signe_3:astre_signe:mc_taureau · Au quotidien**
+  - avant : Tu refuses les raccourcis, y compris rentables.
+  - après : Tu refuses les raccourcis, même quand ils sont rentables.
+- **ciel_signe_3:astre_signe:mc_taureau · Au quotidien**
+  - avant : Ta parole vaut signature dans ton milieu, et personne ne saurait dater le moment où c'est devenu vrai.
+  - après : Dans ton milieu, ta parole vaut une signature, et personne ne saurait dire à quel moment cette confiance s'est installée.
+- **ciel_signe_3:astre_signe:mc_taureau · Au quotidien**
+  - avant : Et quand une nouveauté débarque, tu attends.
+  - après : Quand une nouveauté arrive, tu prends ton temps.
+- **ciel_signe_3:astre_signe:mc_taureau · Au quotidien**
+  - avant : Souvent elle passe.
+  - après : Souvent, elle passe.
+- **ciel_signe_3:astre_signe:mc_taureau · Au quotidien**
+  - avant : Parfois elle reste, et tu l'adoptes tranquillement, avec deux ans de retard et zéro dégât.
+  - après : Parfois, elle reste et tu l'adoptes tranquillement, avec deux ans de retard et sans avoir causé de dégâts.
+- **ciel_signe_3:astre_signe:mc_taureau · Comment ça marche**
+  - avant : Rien de mystérieux dans le Milieu du Ciel.
+  - après : Le Milieu du Ciel n'a rien de mystérieux.
+- **ciel_signe_3:astre_signe:mc_taureau · Comment ça marche**
+  - avant : C'est le point qui surplombait ta naissance, le sommet du ciel.
+  - après : C'est le point qui surplombait le lieu de ta naissance, le sommet du ciel.
+- **ciel_signe_3:astre_signe:mc_taureau · Comment ça marche**
+  - avant : Par image, ce qui se voit de partout.
+  - après : En image, c'est ce qui se voit de partout.
+- **ciel_signe_3:astre_signe:mc_taureau · Comment ça marche**
+  - avant : Ta vie publique, ton métier, ce qu'on dit de toi en ton absence.
+  - après : Ta vie publique, ton métier et ce qu'on dit de toi en ton absence.
+- **ciel_signe_3:astre_signe:mc_taureau · Comment ça marche**
+  - avant : Ici, ça tend vers la durée.
+  - après : Ici, tout tend vers la durée.
+- **ciel_signe_3:astre_signe:mc_taureau · Comment ça marche**
+  - avant : Ta trajectoire ne fait pas d'à-coups.
+  - après : Ta trajectoire avance sans grands à-coups.
+- **ciel_signe_3:astre_signe:mc_taureau · Comment ça marche**
+  - avant : Elle sédimente, et vers quarante ans on découvre une œuvre là où personne ne voyait qu'un travail régulier.
+  - après : Elle s'accumule avec le temps et, vers quarante ans, on découvre une œuvre là où personne ne voyait qu'un travail régulier.
+- **ciel_signe_3:astre_signe:mc_taureau · Comment ça marche**
+  - avant : On te fait confiance avec le concret, l'argent, les biens, ce qui doit tenir.
+  - après : On te fait confiance pour tout ce qui est concret, l'argent, les biens et ce qui doit durer.
+- **ciel_signe_3:astre_signe:mc_taureau · Comment ça marche**
+  - avant : Cette confiance s'installe lentement et ne se retire jamais.
+  - après : Cette confiance s'installe lentement et résiste au temps.
+- **ciel_signe_3:astre_signe:mc_taureau · Le revers**
+  - avant : Ce qui reste en place risque l'immobilité.
+  - après : Ce qui reste en place risque de devenir immobile.
+- **ciel_signe_3:astre_signe:mc_taureau · Le revers**
+  - avant : On a appris que la constance est la vertu qui paie.
+  - après : Tu as souvent constaté que la constance finit par payer.
+- **ciel_signe_3:astre_signe:mc_taureau · Le revers**
+  - avant : C'est vrai, et ça devient un mur quand le monde autour change de forme.
+  - après : C'est vrai, mais elle peut devenir un mur quand le monde autour change.
+- **ciel_signe_3:astre_signe:mc_taureau · Le revers**
+  - avant : C'est de rester dix ans dans une place devenue trop petite, parce que la quitter renégocierait tout.
+  - après : Le principal risque est de rester trop longtemps dans une place devenue trop petite.
+- **ciel_signe_3:astre_signe:mc_taureau · Le revers**
+  - avant : C'est de rester dix ans dans une place devenue trop petite, parce que la quitter renégocierait tout.
+  - après : Tu peux y passer dix ans parce que la quitter obligerait à tout renégocier.
+- **ciel_signe_3:astre_signe:mc_taureau · Le revers**
+  - avant : Il y a aussi ce que la réputation impose.
+  - après : Il y a aussi le poids de ta réputation.
+- **ciel_signe_3:astre_signe:mc_taureau · Le revers**
+  - avant : On te croit stable, donc on te croit disponible pour toujours.
+  - après : On te croit stable, donc toujours disponible.
+- **ciel_signe_3:astre_signe:mc_taureau · Le revers**
+  - avant : Tes envies de changement paraissent alors incompréhensibles, presque déloyales.
+  - après : Tes envies de changement deviennent alors difficiles à comprendre pour les autres, presque comme une déloyauté.
+- **ciel_signe_3:astre_signe:mc_taureau · Le revers**
+  - avant : C'est vrai, et ça devient un mur quand le monde autour change de forme.
+  - après : Parfois, même toi, tu as du mal à les comprendre.
+- **ciel_signe_3:astre_signe:mc_gemeaux · Résumé**
+  - avant : Ce que le monde voit de toi passe par ce que tu dis.
+  - après : Ce que le monde voit de toi passe par tes paroles.
+- **ciel_signe_3:astre_signe:mc_gemeaux · Résumé**
+  - avant : Ta réputation tient à ta parole, à ta vivacité, à ta capacité à faire circuler ce que d'autres gardent.
+  - après : Ta réputation repose sur ta façon de communiquer, ta vivacité et ta capacité à faire circuler ce que d'autres gardent pour eux.
+- **ciel_signe_3:astre_signe:mc_gemeaux · Au quotidien**
+  - avant : Ton CV a plusieurs vies dessus, et en entretien il faut le justifier alors qu'il te paraît évident.
+  - après : Ton CV raconte plusieurs vies, et en entrevue, tu dois le justifier alors que tout te semble cohérent.
+- **ciel_signe_3:astre_signe:mc_gemeaux · Au quotidien**
+  - avant : Tu écris pour ton travail plus que la fiche de poste ne le prévoyait.
+  - après : Tu écris pour ton travail bien plus que ta fiche de poste ne le prévoyait.
+- **ciel_signe_3:astre_signe:mc_gemeaux · Au quotidien**
+  - avant : On te retient pour un mot que tu as dit une fois.
+  - après : On se souvient parfois d'un mot que tu as dit une seule fois.
+- **ciel_signe_3:astre_signe:mc_gemeaux · Au quotidien**
+  - avant : Tu enseignes, ou tu vends, ou tu présentes, ou les trois.
+  - après : Tu enseignes, tu vends, tu présentes, ou tu fais les trois.
+- **ciel_signe_3:astre_signe:mc_gemeaux · Au quotidien**
+  - avant : Un ancien collègue te recontacte cinq ans après parce que tu connais forcément quelqu'un.
+  - après : Un ancien collègue te recontacte cinq ans plus tard parce que tu connais forcément quelqu'un.
+- **ciel_signe_3:astre_signe:mc_gemeaux · Au quotidien**
+  - avant : Et tu connais quelqu'un.
+  - après : Et tu connais effectivement quelqu'un.
+- **ciel_signe_3:astre_signe:mc_gemeaux · Au quotidien**
+  - avant : Tu t'ennuies dès qu'un poste devient répétitif, et ça arrive plus vite que pour les autres.
+  - après : Tu t'ennuies dès qu'un poste devient répétitif, souvent plus vite que les autres.
+- **ciel_signe_3:astre_signe:mc_gemeaux · Au quotidien**
+  - avant : Et ta réputation se déplace par bouche-à-oreille, jamais par diplôme.
+  - après : Ta réputation se construit par le bouche-à-oreille, bien plus que par les diplômes.
+- **ciel_signe_3:astre_signe:mc_gemeaux · Comment ça marche**
+  - avant : Le Milieu du Ciel est simplement le sommet du ciel à ta naissance, le point aperçu de loin.
+  - après : Le Milieu du Ciel est simplement le sommet du ciel au moment de ta naissance, le point qu'on aperçoit de loin.
+- **ciel_signe_3:astre_signe:mc_gemeaux · Comment ça marche**
+  - avant : Il sert d'image à la vie publique.
+  - après : Il représente ta vie publique.
+- **ciel_signe_3:astre_signe:mc_gemeaux · Comment ça marche**
+  - avant : Le métier, ce qu'on raconte de toi, la pente que ta trajectoire prend d'elle-même.
+  - après : Ton métier, ce qu'on raconte de toi et la direction que prend naturellement ta carrière.
+- **ciel_signe_3:astre_signe:mc_gemeaux · Comment ça marche**
+  - avant : Ici, la pente est celle du lien et du mot.
+  - après : Ici, cette direction passe par les liens et les mots.
+- **ciel_signe_3:astre_signe:mc_gemeaux · Comment ça marche**
+  - avant : Tu deviens l'intermédiaire, la personne qui traduit, transmet, explique, met en relation.
+  - après : Tu deviens la personne qui traduit, transmet, explique et met les gens en relation.
+- **ciel_signe_3:astre_signe:mc_gemeaux · Comment ça marche**
+  - avant : Ta valeur professionnelle ne tient pas à une seule expertise.
+  - après : Ta valeur professionnelle repose moins sur une expertise unique que sur ta capacité à faire circuler l'information.
+- **ciel_signe_3:astre_signe:mc_gemeaux · Comment ça marche**
+  - avant : Ça déroute ceux qui cherchent une case à te donner.
+  - après : Cela déroute ceux qui cherchent à te mettre dans une case.
+- **ciel_signe_3:astre_signe:mc_gemeaux · Comment ça marche**
+  - avant : Tu fais deux métiers, ou trois, cohérents vus de l'intérieur.
+  - après : Tu peux exercer deux ou trois métiers qui, vus de l'intérieur, forment un ensemble cohérent.
+- **ciel_signe_3:astre_signe:mc_cancer · Au quotidien**
+  - avant : Tu connais la situation personnelle de tout le monde dans l'équipe, et personne ne connaît la tienne.
+  - après : Tu connais la situation personnelle de tout le monde dans l'équipe, mais personne ne connaît la tienne.
+- **ciel_signe_3:astre_signe:mc_cancer · Au quotidien**
+  - avant : Tu as un métier où l'on s'occupe des autres, ou bien tu as fait de ton métier ça, quel qu'il soit.
+  - après : Tu exerces un métier où l'on prend soin des autres, ou tu as simplement donné cette dimension à ton travail, quel qu'il soit.
+- **ciel_signe_3:astre_signe:mc_cancer · Au quotidien**
+  - avant : Le nouvel arrivant, c'est toi qui l'as pris en charge, sans que ce soit dans tes tâches.
+  - après : Tu prends le nouvel arrivant en charge, même si cela ne fait pas partie de tes tâches.
+- **ciel_signe_3:astre_signe:mc_cancer · Au quotidien**
+  - avant : On te dit maternel, ou paternel, et parfois ça t'agace.
+  - après : On te dit maternel ou paternel, et parfois ça t'agace.
+- **ciel_signe_3:astre_signe:mc_cancer · Au quotidien**
+  - avant : Tu défends ton équipe contre la hiérarchie même quand elle a tort.
+  - après : Tu défends ton équipe contre la hiérarchie, même quand elle a tort.
+- **ciel_signe_3:astre_signe:mc_cancer · Au quotidien**
+  - avant : Et ton départ d'un poste a fait pleurer plusieurs personnes.
+  - après : Et quand tu as quitté un poste, plusieurs personnes en ont pleuré.

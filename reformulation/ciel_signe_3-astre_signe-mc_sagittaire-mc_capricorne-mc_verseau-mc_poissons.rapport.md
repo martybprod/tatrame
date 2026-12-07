@@ -1,0 +1,223 @@
+# Rapport — ciel_signe_3-astre_signe-mc_sagittaire-mc_capricorne-mc_verseau-mc_poissons.reformule.md
+Appliqués : 9 · inchangés : 0 · refusés : 7
+
+
+- **ciel_signe_3:astre_signe:mc_sagittaire · Le revers** — REFUSÉ : allongé (76 → 92 mots)
+  - proposé : L'envie de nouveaux horizons peut aussi devenir une façon de fuir. On a valorisé chez toi la vision, l'ampleur et la conviction, mais moins la patience nécessaire aux détails. Ceux-ci peuvent alors te sembler insignifiants. Le risque est de partir juste avant la partie difficile, avec une explication toujours très convaincante. Il y a aussi les promesses. Ce que tu annonces en réunion dépasse parfois les délais prévus, même sans exagération volontaire. Ton enthousiasme parle souvent plus vite que ta capacité à livrer. Ceux qui restent derrière doivent ensuite faire les comptes.
+
+- **ciel_signe_3:astre_signe:mc_capricorne · Résumé** — REFUSÉ : allongé (28 → 38 mots)
+  - proposé : Ce qu'on voit de toi, c'est ta capacité à tenir tes responsabilités. Ta vie publique te mène vers des postes où l'on compte sur toi. Ces responsabilités arrivent souvent plus tôt que prévu et pèsent plus lourd qu'annoncé.
+
+- **ciel_signe_3:astre_signe:mc_capricorne · Comment ça marche** — REFUSÉ : allongé (87 → 109 mots)
+  - proposé : Le Milieu du Ciel mérite une explication. C'est le sommet du ciel au moment de ta naissance, donc un point visible de loin. Il représente ce que le monde retient de toi : ton métier, ta réputation et la direction que prend ta vie extérieure. Ici, cette direction mène vers la construction et la responsabilité. Ton parcours avance lentement au début, parfois au point de te décourager, puis s'accélère quand les autres commencent à manquer d'énergie. Ce que tu bâtis dure longtemps. Ta réputation aussi. Elle met des années à se construire, puis elle te précède dans des lieux inconnus et auprès de gens que tu n'as jamais rencontrés.
+
+- **ciel_signe_3:astre_signe:mc_verseau · Comment ça marche** — REFUSÉ : allongé (93 → 114 mots)
+  - proposé : Une explication s'impose. Le Milieu du Ciel est le sommet du ciel au moment de ta naissance, visible de partout. Il représente ta vie extérieure, ton métier, ce qu'on dit de toi et la direction que prend ton parcours. Ici, cette direction passe par la différence et le collectif. Ton travail sert davantage un groupe qu'une personne, une idée qu'une entreprise. Ta trajectoire suit un chemin difficile à comparer aux autres, ce qui complique la façon de te présenter. Personne ne sait vraiment dans quelle catégorie te placer. Cette différence peut te compliquer la vie à trente ans, mais devenir un avantage à cinquante, quand le monde rejoint les idées que tu défendais déjà.
+
+- **ciel_signe_3:astre_signe:mc_poissons · Résumé** — REFUSÉ : allongé (32 → 40 mots)
+  - proposé : Ce que le monde perçoit de toi reste difficile à définir, ce qui le trouble parfois plus que toi. Ta vie publique t'attire vers les domaines qui échappent aux chiffres. Le soin, l'image et tout ce qui touche les gens.
+
+- **ciel_signe_3:astre_signe:mc_poissons · Comment ça marche** — REFUSÉ : allongé (98 → 120 mots)
+  - proposé : Commençons par le terme. Le Milieu du Ciel est le point culminant du ciel à l'heure de ta naissance, visible de loin. Il représente ce que le monde perçoit de toi : ton métier, ta réputation et la direction que prend ta vie extérieure. Ici, cette direction mène vers ce qui est difficile à définir. Ce que tu apportes échappe aux mesures habituelles. Une ambiance, une justesse, un soin, une image. Même pour toi, il reste difficile de résumer ton parcours en un seul mot. Ta trajectoire avance plutôt par détours, au fil des occasions, des rencontres et des portes qui s'ouvrent sans que tu aies à frapper. Cette façon d'avancer fonctionne, même si aucun plan ne peut tout prévoir.
+
+- **ciel_signe_3:astre_signe:mc_poissons · Le revers** — REFUSÉ : allongé (79 → 98 mots)
+  - proposé : Ce qui ne se mesure pas facilement se défend difficilement. Tu as appris que réclamer pouvait sembler déplacé. Tu laisses donc les autres décider de la valeur de ton travail, et ils en profitent parfois sans même s'en rendre compte. Les conséquences sont concrètes. Tu peux être sous-payé, mal crédité ou oublié au générique. Ton ambition cherche aussi une direction claire. Le flou rend les objectifs difficiles à définir et permet d'éviter les déceptions. Il peut ainsi devenir confortable. Mais une carrière entière risque de s'écouler dans ce brouillard, sans choix assez ferme pour lui donner une direction.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **ciel_signe_3:astre_signe:mc_sagittaire · Résumé**
+  - avant : Ce que le monde voit de toi, c'est quelqu'un qui va quelque part.
+  - après : Ce que le monde voit de toi, c'est une personne qui avance vers de nouveaux horizons.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Résumé**
+  - avant : Ta vie publique tend vers le large.
+  - après : Ta vie publique t'attire vers le large.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Résumé**
+  - avant : Un autre pays, un autre savoir, une idée qu'il faut transmettre.
+  - après : Un autre pays, un nouveau savoir ou une idée à transmettre.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Au quotidien**
+  - avant : Tu as travaillé à l'étranger, ou avec l'étranger, ou tu as passé quinze ans à en rêver.
+  - après : Tu as travaillé à l'étranger, avec des gens d'ailleurs ou tu as passé quinze ans à en rêver.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Au quotidien**
+  - avant : Ton métier a une dimension de transmission.
+  - après : Ton métier comporte une dimension de transmission.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Au quotidien**
+  - avant : On te demande ton avis sur la stratégie générale plutôt que sur ton dossier.
+  - après : On te demande ton avis sur la stratégie générale plutôt que sur un dossier précis.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Au quotidien**
+  - avant : Tu as démissionné d'un poste confortable pour une raison que personne n'a comprise, et tu avais raison.
+  - après : Tu as quitté un poste confortable pour une raison que personne n'a comprise, mais tu savais pourquoi.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Au quotidien**
+  - avant : Tu défends une position en réunion avec une chaleur qui déstabilise.
+  - après : Tu défends tes idées en réunion avec une conviction qui peut déstabiliser.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Au quotidien**
+  - avant : Tu as repris des études, ou tu vas le faire.
+  - après : Tu as repris des études, ou tu comptes le faire.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Au quotidien**
+  - avant : Tu supportes mal le petit chef.
+  - après : Tu supportes mal les petits chefs.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Au quotidien**
+  - avant : Et ta réputation, c'est celle de quelqu'un d'honnête et un peu ingérable.
+  - après : Ta réputation est celle d'une personne honnête et difficile à encadrer.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Au quotidien**
+  - avant : Les deux ensemble, toujours.
+  - après : Les deux vont ensemble.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Comment ça marche**
+  - avant : Le sommet du ciel à l'heure de ta naissance, aperçu de loin.
+  - après : En clair, le Milieu du Ciel est le sommet du ciel à l'heure de ta naissance, visible de loin.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Comment ça marche**
+  - avant : Il sert d'image à la vie extérieure, le métier, la réputation, la pente prise sans qu'on l'ait choisie.
+  - après : Il représente ta vie extérieure, ton métier, ta réputation et la direction que prend ton parcours.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Comment ça marche**
+  - avant : Ici, la pente va vers l'ailleurs.
+  - après : Ici, cette direction mène vers l'ailleurs.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Comment ça marche**
+  - avant : Ta trajectoire ne tient ni dans un lieu ni dans une discipline.
+  - après : Ta trajectoire dépasse les limites d'un lieu ou d'une seule discipline.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Comment ça marche**
+  - avant : La personne qui a vécu là-bas, qui pense en grand.
+  - après : Tu as besoin d'espace pour voir grand.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Comment ça marche**
+  - avant : Dans l'esprit des gens, ton nom rime avec conviction ou distance.
+  - après : Dans l'esprit des gens, ton nom évoque la conviction et l'ouverture sur le monde.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Comment ça marche**
+  - avant : La personne qui a vécu là-bas, qui pense en grand.
+  - après : On pense à la personne qui a vécu ailleurs et qui voit les choses en grand.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Comment ça marche**
+  - avant : Et le mécanisme central est simple.
+  - après : Le mécanisme est simple.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Comment ça marche**
+  - avant : Tant que ton travail a un sens, tu es infatigable.
+  - après : Tant que ton travail a du sens, tu peux avancer sans compter tes heures.
+- **ciel_signe_3:astre_signe:mc_sagittaire · Comment ça marche**
+  - avant : Sans sens, la motivation s'éteint au bout de six mois.
+  - après : Quand ce sens disparaît, ta motivation s'éteint en quelques mois.
+- **ciel_signe_3:astre_signe:mc_capricorne · Au quotidien**
+  - avant : On te met chef sans te demander si tu en avais envie, parce qu'il n'y a personne d'autre à qui le confier.
+  - après : On te nomme chef sans même te demander si tu en as envie, parce que personne d'autre ne semble pouvoir prendre cette responsabilité.
+- **ciel_signe_3:astre_signe:mc_capricorne · Au quotidien**
+  - avant : Tu as gravi tous les étages, et ceux qui t'ont vu débuter n'en reviennent pas.
+  - après : Tu as gravi tous les échelons, et les gens qui t'ont connu à tes débuts n'en reviennent pas.
+- **ciel_signe_3:astre_signe:mc_capricorne · Au quotidien**
+  - avant : Tu travailles le week-end sans en parler.
+  - après : Tu refuses les projets mal préparés.
+- **ciel_signe_3:astre_signe:mc_capricorne · Au quotidien**
+  - avant : Tu refuses ce qui manque de préparation, on te trouve rigide, et ton jugement est le bon.
+  - après : On te trouve rigide, mais ton jugement se révèle souvent juste.
+- **ciel_signe_3:astre_signe:mc_capricorne · Au quotidien**
+  - avant : Ton nom rime avec fiabilité dans un milieu où c'est devenu rare.
+  - après : Dans ton milieu, ton nom est devenu synonyme de fiabilité, une qualité rare.
+- **ciel_signe_3:astre_signe:mc_capricorne · Au quotidien**
+  - avant : Tu travailles le week-end sans en parler.
+  - après : Tu travailles les fins de semaine sans en parler.
+- **ciel_signe_3:astre_signe:mc_capricorne · Au quotidien**
+  - avant : Un jeune te demande conseil et tu prends ça très au sérieux.
+  - après : Quand une personne plus jeune te demande conseil, tu prends la demande très au sérieux.
+- **ciel_signe_3:astre_signe:mc_capricorne · Au quotidien**
+  - avant : Tu as refusé un raccourci qui aurait payé.
+  - après : Tu as refusé un raccourci qui aurait pourtant été payant.
+- **ciel_signe_3:astre_signe:mc_capricorne · Au quotidien**
+  - avant : Et à cinquante ans, tu occupes une place que personne n'aurait pariée sur toi à vingt-cinq.
+  - après : Et à cinquante ans, tu occupes une place que personne n'aurait imaginée pour toi à vingt-cinq ans.
+- **ciel_signe_3:astre_signe:mc_capricorne · Le revers**
+  - avant : La responsabilité s'empile, parce qu'elle vient à ceux qui la portent.
+  - après : Les responsabilités s'accumulent souvent sur les épaules des personnes qui savent les porter.
+- **ciel_signe_3:astre_signe:mc_capricorne · Le revers**
+  - avant : Par nécessité plutôt que par choix, on t'a montré que ta valeur se prouve par ce que tu tiens.
+  - après : Par nécessité plus que par choix, tu as appris à mesurer ta valeur à ce que tu arrives à prendre en charge.
+- **ciel_signe_3:astre_signe:mc_capricorne · Le revers**
+  - avant : Alors tu tiens tout, et le fait de tenir devient l'identité entière.
+  - après : Alors tu finis par tout porter, jusqu'à faire de cette responsabilité toute ton identité.
+- **ciel_signe_3:astre_signe:mc_capricorne · Le revers**
+  - avant : Le coût est un métier qui mange le reste, le corps, les liens, les années.
+  - après : Le coût est un travail qui prend presque toute la place, au détriment de ton corps, de tes relations et de tes années.
+- **ciel_signe_3:astre_signe:mc_capricorne · Le revers**
+  - avant : Alors tu tiens tout, et le fait de tenir devient l'identité entière.
+  - après : Et même lorsque tu réussis, tu as parfois du mal à en profiter.
+- **ciel_signe_3:astre_signe:mc_capricorne · Le revers**
+  - avant : Par nécessité plutôt que par choix, on t'a montré que ta valeur se prouve par ce que tu tiens.
+  - après : À chaque étape franchie, un nouvel objectif apparaît déjà.
+- **ciel_signe_3:astre_signe:mc_capricorne · Le revers**
+  - avant : Le sommet reste un déplacement plutôt qu'un lieu.
+  - après : Le sommet semble toujours reculer.
+- **ciel_signe_3:astre_signe:mc_verseau · Résumé**
+  - avant : Ce qu'on voit de toi, c'est l'écart.
+  - après : Ce qu'on remarque chez toi, c'est ta différence.
+- **ciel_signe_3:astre_signe:mc_verseau · Résumé**
+  - avant : Ta vie publique tend vers les endroits où l'on fait autrement.
+  - après : Ta vie publique t'amène vers les milieux où l'on cherche à faire les choses autrement.
+- **ciel_signe_3:astre_signe:mc_verseau · Résumé**
+  - avant : Et ta réputation échappe à tout rangement.
+  - après : Ta réputation échappe aux catégories habituelles.
+- **ciel_signe_3:astre_signe:mc_verseau · Au quotidien**
+  - avant : Ton métier s'est inventé en cours de route.
+  - après : Ton métier s'est inventé au fil de ton parcours.
+- **ciel_signe_3:astre_signe:mc_verseau · Au quotidien**
+  - avant : Tu expliques ce que tu fais aux dîners de famille et personne ne retient.
+  - après : Aux réunions de famille, tu expliques ce que tu fais, mais personne ne retient vraiment.
+- **ciel_signe_3:astre_signe:mc_verseau · Au quotidien**
+  - avant : Tu as quitté une excellente place par principe, sans regret.
+  - après : Tu as quitté un excellent poste par principe, sans le regretter.
+- **ciel_signe_3:astre_signe:mc_verseau · Au quotidien**
+  - avant : Tu travailles bien mieux dans un collectif horizontal, et mal sous un chef.
+  - après : Tu travailles beaucoup mieux dans une équipe où les décisions se prennent ensemble que sous les ordres d'un chef.
+- **ciel_signe_3:astre_signe:mc_verseau · Au quotidien**
+  - avant : Tu as proposé une chose refusée avec mépris et adoptée quatre ans plus tard par ceux qui l'avaient refusée.
+  - après : Tu as proposé une idée rejetée avec mépris, puis adoptée quatre ans plus tard par ceux-là mêmes qui l'avaient refusée.
+- **ciel_signe_3:astre_signe:mc_verseau · Au quotidien**
+  - avant : On te dit original, et parfois ce n'est pas un compliment.
+  - après : On te dit original, parfois sans que ce soit un compliment.
+- **ciel_signe_3:astre_signe:mc_verseau · Au quotidien**
+  - avant : Tu défends le collègue que la boîte veut sortir.
+  - après : Tu défends le collègue que l'entreprise veut mettre à la porte.
+- **ciel_signe_3:astre_signe:mc_verseau · Au quotidien**
+  - avant : Et ta réputation est bâtie sur une chose précise.
+  - après : Ta réputation repose sur une chose précise.
+- **ciel_signe_3:astre_signe:mc_verseau · Au quotidien**
+  - avant : Ton entourage te sait à l'écart des marchés de dupes.
+  - après : Ton entourage sait que tu refuses les compromis douteux.
+- **ciel_signe_3:astre_signe:mc_verseau · Le revers**
+  - avant : Refuser d'entrer dans la case a un prix, et il est payé en monnaie réelle.
+  - après : Refuser de rentrer dans les cases a un prix bien réel.
+- **ciel_signe_3:astre_signe:mc_verseau · Le revers**
+  - avant : On a appris quelque part que se conformer, c'est disparaître.
+  - après : Tu as appris quelque part que te conformer revenait à disparaître.
+- **ciel_signe_3:astre_signe:mc_verseau · Le revers**
+  - avant : Et c'est vrai, ce qui rend la position solide et difficile à interroger.
+  - après : Cette conviction donne de la force à tes choix, mais peut aussi t'empêcher de les remettre en question.
+- **ciel_signe_3:astre_signe:mc_verseau · Le revers**
+  - avant : Le coût est une carrière en dents de scie, avec des idées justes arrivées trop tôt et récoltées par d'autres.
+  - après : Le coût se voit dans une carrière irrégulière, où certaines de tes bonnes idées arrivent trop tôt et sont reprises par d'autres.
+- **ciel_signe_3:astre_signe:mc_verseau · Le revers**
+  - avant : Il y a aussi la posture.
+  - après : Il y a aussi le risque de faire du refus une posture.
+- **ciel_signe_3:astre_signe:mc_verseau · Le revers**
+  - avant : Dire non par principe finit par ressembler à une identité, et de simples bonnes choses passent à la trappe pour préserver cette image.
+  - après : À force de dire non par principe, tu peux écarter de bonnes occasions simplement pour rester fidèle à cette image.
+- **ciel_signe_3:astre_signe:mc_poissons · Au quotidien**
+  - avant : Personne dans ta famille ne sait vraiment décrire ton travail.
+  - après : Dans ta famille, personne ne sait vraiment décrire ton travail.
+- **ciel_signe_3:astre_signe:mc_poissons · Au quotidien**
+  - avant : Une série de hasards, vus de loin, forme la ligne étonnamment cohérente de ton parcours.
+  - après : De loin, une série de hasards forme pourtant une trajectoire étonnamment cohérente.
+- **ciel_signe_3:astre_signe:mc_poissons · Au quotidien**
+  - avant : Ton métier touche à l'image, au son, au soin, au soulagement de quelque chose.
+  - après : Ton métier touche à l'image, au son, au soin ou au soulagement de la souffrance.
+- **ciel_signe_3:astre_signe:mc_poissons · Au quotidien**
+  - avant : Tu sens l'ambiance d'une équipe en dix minutes, et tu as raison.
+  - après : Tu ressens l'ambiance d'une équipe en dix minutes, et ton impression est souvent juste.
+- **ciel_signe_3:astre_signe:mc_poissons · Au quotidien**
+  - avant : On te confie les gens fragiles.
+  - après : On te confie les personnes qui ont besoin d'attention.
+- **ciel_signe_3:astre_signe:mc_poissons · Au quotidien**
+  - avant : Tu as du mal à facturer ce que tu vaux.
+  - après : Tu as du mal à demander le prix qui correspond à ton travail.
+- **ciel_signe_3:astre_signe:mc_poissons · Au quotidien**
+  - avant : Le chiffre te paraît obscène pour ce genre de chose.
+  - après : Le chiffre te paraît presque déplacé pour ce genre de contribution.
+- **ciel_signe_3:astre_signe:mc_poissons · Au quotidien**
+  - avant : Tu as raté un poste par manque d'aplomb et tu en as obtenu un autre sans rien demander.
+  - après : Tu as déjà raté un poste par manque d'assurance, puis obtenu un autre sans même le demander.
+- **ciel_signe_3:astre_signe:mc_poissons · Au quotidien**
+  - avant : Et ce que tu fais laisse une trace chez les gens, longtemps après.
+  - après : Et ce que tu fais laisse une trace chez les gens, longtemps après ton passage.
