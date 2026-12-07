@@ -317,6 +317,38 @@ def _cles_fil_domaine(domaine, dominante, phase):
     return cles
 
 
+def fil_pistes(domaine, dominante, potentiel, phase):
+    """Les QUATRE pistes d'écriture d'un domaine, chacune avec sa chaîne de
+    repli (précis → générique) : le déclencheur rapide du jour, le transit
+    lent qui travaille en fond, le socle (phase ou tonalité), le domaine seul.
+
+    Pourquoi : `_cles_fil_domaine` sert toujours la première clé qui existe,
+    et comme le corpus a une entrée pour chaque transit rapide, les pistes
+    lentes, de phase, de tonalité et de base n'étaient JAMAIS lues (mesuré le
+    2026-12-07 : 240 pas sur 420 jamais affichés en un an, 22 profils).
+    L'app tourne entre les pistes servies (voir `fil_rotation`)."""
+    if domaine not in MAISON_DOMAINE.values():
+        return []
+    pistes = []
+    if dominante:
+        pistes.append([f"{domaine}_transit_{dominante['transit']}_{dominante['classe']}"])
+    lent = next((t for t in (potentiel or []) if t.get("transit") in LENTES), None)
+    if lent:
+        pistes.append([f"{domaine}_transit_{lent['transit']}_{lent['classe']}"])
+    if domaine in DOMAINES_A_PHASE:
+        pistes.append([f"{domaine}_phase_{phase['phase']}"])
+    elif dominante:
+        tonalite = "tension" if dominante["classe"] == "carre-opposition" else "fluide"
+        pistes.append([f"{domaine}_{tonalite}"])
+    pistes.append([domaine])
+    return pistes
+
+
+def fil_rotation(date, n):
+    """L'index de la piste servie : la date tourne, déterministe."""
+    return date.toordinal() % n if n else 0
+
+
 def _cles_fil(dominante, phase, lune):
     """Le Fil du jour : le domaine est imposé par le ciel (maison de la Lune),
     pas choisi. Voir `_cles_fil_domaine` pour la résolution à l'intérieur du

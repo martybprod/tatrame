@@ -1035,11 +1035,10 @@ def _miroir_perdu(profil, jour_note, source_nom, geste):
     if isinstance(d.get("jour"), dict):
         j = d["jour"]
         for slug, label in DOMAINE_LABELS.items():
-            for cle in J._cles_fil_domaine(slug, j.get("dominante"), j.get("phase")):
-                texte = corpus.lire("fil", cle)
-                if texte:
-                    candidats.append((label, texte))
-                    break
+            # Toutes les pistes servies, pas seulement celle du jour : une note
+            # retrouve son geste quelle que soit la piste qui l'a montré.
+            for texte in _fil_servis(j, slug):
+                candidats.append((label, texte))
     # D'abord le bloc NOMMÉ par la note (et qui porte encore ce geste), sinon le
     # premier bloc qui porte exactement ce geste — les libellés d'angle ont pu
     # varier entre la prise de note et aujourd'hui.
@@ -2736,10 +2735,9 @@ def _jour_pour_calcule(profil, date):
             # le corpus gagne. Ancre = le domaine (maison de la Lune) ; puis le
             # transit dominant (raffinement), puis la phase ou la tonalité (le
             # socle), puis le domaine seul (générique, résout toujours).
-            for fcle in J._cles_fil(j["dominante"], j["phase"], j["lune"]):
-                textes[genre] = corpus.lire("fil", fcle)
-                if textes[genre]:
-                    break
+            # Rotation entre les pistes (rapide, lente, socle, base) : sans
+            # elle, seule la piste rapide était jamais lue. Voir J.fil_pistes.
+            textes[genre] = _fil_resolu(j, J.MAISON_DOMAINE.get(j["lune"]["maison"]), date)
 
     # Les couches LENTES (année, mois, phase, Lune en maison) restent à l'écran des
     # jours ou des semaines : un seul pas y devient un refrain (simulation du
@@ -2861,12 +2859,7 @@ def api_explorer(profil_id, domaine):
         return jsonify({"complet": False, "domaine": domaine, "texte": None})
 
     d = _jour_pour(profil, _date_demandee())
-    j = d["jour"]
-    texte = None
-    for cle in J._cles_fil_domaine(domaine, j["dominante"], j["phase"]):
-        texte = corpus.lire("fil", cle)
-        if texte:
-            break
+    texte = _texte_domaine(d, domaine)
     return jsonify({"domaine": domaine, "date": d["date"], "texte": texte})
 
 
@@ -3452,11 +3445,28 @@ _TITRE_RAPPEL = {"matin": "Ton jour", "midi": "Le fil du jour", "soir": "À méd
 def _texte_domaine(jour_result, domaine):
     """La perle du « fil du jour » pour un domaine choisi — même résolution que
     la route Explorer (`api_explorer`), en process. None si le corpus n'a rien."""
-    j = jour_result["jour"]
-    for cle in J._cles_fil_domaine(domaine, j["dominante"], j["phase"]):
-        texte = corpus.lire("fil", cle)
-        if texte:
-            return texte
+    return _fil_resolu(jour_result["jour"], domaine,
+                       dt.date.fromisoformat(jour_result["date"]))
+
+
+def _fil_servis(j, domaine):
+    """Les textes du Fil que le corpus sert pour ce domaine ce jour-là, une
+    par piste (rapide, lente, socle, base — voir `J.fil_pistes`)."""
+    servis = []
+    for piste in J.fil_pistes(domaine, j.get("dominante"), j.get("potentiel"), j.get("phase")):
+        for cle in piste:
+            texte = corpus.lire("fil", cle)
+            if texte:
+                servis.append(texte)
+                break
+    return servis
+
+
+def _fil_resolu(j, domaine, date):
+    """LE texte du Fil pour ce domaine à cette date : la date tourne entre les
+    pistes servies. Source unique du Fil du jour, d'Explorer et du Journal."""
+    servis = _fil_servis(j, domaine)
+    return servis[J.fil_rotation(date, len(servis))] if servis else None
     return None
 
 
