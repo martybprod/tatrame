@@ -49,6 +49,7 @@ Object.assign(LIB, {
   pourquoi_c_est_personnel: "Pourquoi c'est personnel", si_tu_ne_te_reconnais_pas: 'Si tu ne te reconnais pas',
   alimenter: 'Ce qui la nourrit', contrarie: 'Quand elle est contrariée', invitation_personnelle: "L'invitation",
   pour_l_annee: "Pour l'année",
+  conditionnement: 'Ce qui se rejoue en toi',
 });
 
 /* Une liste de [intertitre, texte] à partir d'un objet du corpus, dans un
@@ -97,7 +98,7 @@ function voixArcane(B, cle, nom) {
   const s = [];
   if (a.lecture) s.push(['', a.lecture]);
   if (a.lecture_etat) s.push(['Dans ton ciel', a.lecture_etat]);
-  for (const k of ['alimenter', 'contrarie', 'invitation_personnelle']) if (a[k]) s.push([LIB[k], a[k]]);
+  for (const k of ['conditionnement', 'alimenter', 'contrarie', 'invitation_personnelle']) if (a[k]) s.push([LIB[k], a[k]]);
   return s.length ? { titre: `${nom} : ${a.nom}`, de: `${nom} · ${a.nom}`, sections: s } : null;
 }
 function voixGlobaux(B, filtre) {
@@ -111,31 +112,54 @@ function voixDetail(obj, titre, de) {
   return s.length ? { titre, de, sections: s } : null;
 }
 
+/* Les liens d'un astre : ses aspects avec les autres astres. Chaque aspect
+   n'est lu QU'UNE fois — il revient à l'astre qui vient en premier dans
+   l'ordre des questions (Vénus–Uranus se lit avec Vénus, pas avec Uranus). */
+const ORDRE_ASTRES = ['soleil', 'asc', 'lune', 'venus', 'mercure', 'mars', 'mc', 'jupiter', 'saturne', 'pluton', 'uranus', 'neptune'];
+const rangAstre = k => { const i = ORDRE_ASTRES.indexOf(k); return i < 0 ? 99 : i; };
+const article = k => (k === 'lune' || k === 'venus') ? 'ta' : 'ton';
+function voixLiens(B, cle) {
+  const a = B.ciel?.astres?.[cle];
+  const liste = (a?.textes?.aspects || []).filter(x => x?.corpus?.texte &&
+    [...(x.corps || [])].sort((m, n) => rangAstre(m) - rangAstre(n))[0] === cle);
+  if (!liste.length) return null;
+  const s = [];
+  for (const x of liste) {
+    const autre = (x.corps || []).find(c => c !== cle) || x.autre;
+    const nomAsp = LEX?.aspects?.[x.aspect]?.nom || x.aspect;
+    s.push([`${nomAstre(cle)} et ${nomAstre(autre)} · ${nomAsp}`, '']);
+    if (x.corpus.en_bref) s.push(['', x.corpus.en_bref]);
+    s.push(['', x.corpus.texte]);
+  }
+  return { titre: `Les liens de ${article(cle)} ${nomAstre(cle)}`, de: `Les liens de ${article(cle)} ${nomAstre(cle)} · ${liste.length} aspect${liste.length > 1 ? 's' : ''}`, sections: s };
+}
+const A = k => [[k, 'ciel', B => voixAstre(B, k)], ['liens_' + k, 'ciel', B => voixLiens(B, k)]];
+
 /* Les 11 questions. Chaque voix : [id, système, fonction(B) → voix|null]. */
 const QUESTIONS = [
   { id: 'qui', q: 'Qui es-tu au fond ?', voix: [
-    ['soleil', 'ciel', B => voixAstre(B, 'soleil')],
-    ['asc', 'ciel', B => voixAstre(B, 'asc')],
+    ...A('soleil'),
+    ...A('asc'),
     ['periode', 'ciel', B => { const p = B.portrait?.textes?.periode_soleil; return p ? { titre: p.nom, de: `Ta période du Soleil · ${p.nom}`, sections: [['', p.essence], ['', p.texte]].filter(x => x[1]) } : null; }],
     ['chinois', 'animal', B => { const c = B.apercu?.chinois; if (!c?.portrait) return null;
       return { titre: c.signe, de: `${c.signe}${c.portrait.en_un_mot ? ' · ' + c.portrait.en_un_mot : ''}`,
         sections: [['', c.portrait.resume], ['', c.portrait.portrait], [c.nuance ? `La nuance de l'élément${c.nuance.en_un_mot ? ' · ' + c.nuance.en_un_mot : ''}` : '', c.nuance?.nuance]].filter(x => x[1]) }; }],
   ]},
   { id: 'besoin', q: 'De quoi as-tu besoin pour être bien ?', voix: [
-    ['lune', 'ciel', B => voixAstre(B, 'lune')],
+    ...A('lune'),
     ['foyer', 'nombre', B => voixNombre(B, 'foyer', 'Ton nombre du foyer')],
   ]},
   { id: 'aimer', q: 'Comment aimes-tu ?', voix: [
-    ['venus', 'ciel', B => voixAstre(B, 'venus')],
+    ...A('venus'),
   ]},
   { id: 'parler', q: 'Comment penses-tu et parles-tu ?', voix: [
-    ['mercure', 'ciel', B => voixAstre(B, 'mercure')],
+    ...A('mercure'),
     ['voix', 'nombre', B => voixNombre(B, 'voix', 'Ton nombre de la voix')],
   ]},
   { id: 'avancer', q: "Qu'est-ce qui te fait avancer ?", voix: [
-    ['mars', 'ciel', B => voixAstre(B, 'mars')],
+    ...A('mars'),
     ['elan', 'nombre', B => voixNombre(B, 'elan', "Ton nombre de l'élan")],
-    ['mc', 'ciel', B => voixAstre(B, 'mc')],
+    ...A('mc'),
   ]},
   { id: 'vie', q: 'Vers quoi te mène ta vie ?', voix: [
     ['cap', 'nombre', B => voixNombre(B, 'cap', 'Ton but de vie')],
@@ -145,12 +169,12 @@ const QUESTIONS = [
     ['arcane_naissance', 'carte', B => voixArcane(B, 'arcane_naissance', 'Ta carte de naissance')],
   ]},
   { id: 'grandir', q: 'Où grandis-tu le plus facilement ?', voix: [
-    ['jupiter', 'ciel', B => voixAstre(B, 'jupiter')],
+    ...A('jupiter'),
     ['motifs_force', 'ciel', B => { const s = voixGlobaux(B, k => /^(element_dominant|modalite_dominante|maitre)/.test(k));
       return s.length ? { titre: 'Ce qui porte ton ciel', de: 'Élément, rythme et astre maître', sections: s } : null; }],
   ]},
   { id: 'temps', q: "Qu'est-ce qui te demande du temps ?", voix: [
-    ['saturne', 'ciel', B => voixAstre(B, 'saturne')],
+    ...A('saturne'),
     ['arcane_fond', 'carte', B => voixArcane(B, 'arcane_fond', 'Ta carte de fond')],
   ]},
   { id: 'racines', q: "D'où viens-tu, où vas-tu ?", voix: [
@@ -160,11 +184,11 @@ const QUESTIONS = [
     ['heritages', 'nombre', B => { const h = B.portrait?.textes?.heritages; if (!h || !Object.keys(h).length) return null;
       const s = []; Object.entries(h).forEach(([num, x]) => { s.push([`L'héritage ${num}${x.en_un_mot ? ' · ' + x.en_un_mot : ''}`, '']); s.push(...sections(x, ORDRE_NOMBRE)); });
       return { titre: 'Tes héritages', de: `Tes héritages · ${Object.keys(h).join(', ')}`, sections: s.filter(x => x[0] || x[1]) }; }],
-    ['pluton', 'ciel', B => voixAstre(B, 'pluton')],
+    ...A('pluton'),
   ]},
   { id: 'unique', q: "Qu'est-ce qui te rend unique ?", voix: [
-    ['uranus', 'ciel', B => voixAstre(B, 'uranus')],
-    ['neptune', 'ciel', B => voixAstre(B, 'neptune')],
+    ...A('uranus'),
+    ...A('neptune'),
     ['motifs_trait', 'ciel', B => { const s = voixGlobaux(B, k => !/^(element_dominant|modalite_dominante|maitre)/.test(k));
       return s.length ? { titre: 'Les motifs de ton ciel', de: 'Ce qui se remarque dans ton ciel', sections: s } : null; }],
   ]},
@@ -173,6 +197,11 @@ const QUESTIONS = [
       return voixDetail(a?.detail, `Ton année ${n ?? ''}`.trim(), `Ton année personnelle${n != null ? ' · ' + n : ''}`); }],
     ['mois_perso', 'nombre', B => { const m = B.jour?.textes?.mois_perso; const n = B.jour?.jour?.mois_personnel;
       return voixDetail(m?.detail || m, `Ton mois ${n ?? ''}`.trim(), `Ton mois personnel${n != null ? ' · ' + n : ''}`); }],
+    ['univers', 'nombre', B => { const u = B.jour?.textes?.annee_perso?.univers; const n = B.jour?.jour?.annee_personnelle; if (!u) return null;
+      const s = [['', `Le monde est en année ${u.universelle}${u.en_un_mot ? ', ' + u.en_un_mot : ''}.${n != null ? ` Toi, tu es en année ${n}.` : ''}`], ['', u.climat], [u.titre || '', u.texte], ['', u.decalage]].filter(x => x[1]);
+      return { titre: "L'année du monde", de: `L'année du monde · ${u.universelle}`, sections: s }; }],
+    ['carte_annee', 'carte', B => { const c = B.jour?.carte_annee; if (!c?.lecture) return null;
+      return { titre: `Ta carte de l'année : ${c.nom}`, de: `Ta carte de l'année · ${c.nom}`, sections: [['', c.lecture], ['Son message', c.message]].filter(x => x[1]) }; }],
     ['traversee', 'nombre', B => { const v = B.jour?.vie; return voixDetail(v?.corpus, `Ta traversée · ${v?.age_ans ?? ''} ans`, `Ta traversée de vie${v?.corpus?.en_un_mot ? ' · ' + v.corpus.en_un_mot : ''}`); }],
   ]},
 ];
@@ -190,7 +219,52 @@ function charger() {
   ETAT = (d && typeof d.lus === 'object') ? d : { lus: {}, pos: null, saison: null, vue: null };
 }
 function sauver() { try { localStorage.setItem(CLE + profilId, JSON.stringify(ETAT)); } catch (e) {} }
-const estLue = v => ETAT.lus[v.id] === v.emp;
+
+/* LES BOUCHÉES (2026-12-07, retour de Martin : « des plus petites
+   bouchées ») — chaque voix est coupée en parties d'environ 2 minutes, aux
+   frontières de ses propres sections (jamais au milieu d'un paragraphe).
+   La carte du Jour propose UNE bouchée ; on continue si on en a envie.
+   Une voix est lue quand toutes ses bouchées le sont ; la rosace allume
+   le point à moitié en cours de route. */
+const BOUCHEE_CIBLE = 380, BOUCHEE_MIN = 140;     // mots (≈ 1,5 à 2,5 min)
+function decouper(sections) {
+  const parts = [];
+  let cur = [], n = 0;
+  const motsSec = s => mots(s[0]) + mots(s[1]);
+  sections.forEach((s, i) => {
+    // un intertitre seul (ex. le nom d'un aspect) reste collé à son texte
+    const titreSeul = s[0] && !s[1];
+    if (n >= BOUCHEE_CIBLE && !(cur.length && cur[cur.length - 1][0] && !cur[cur.length - 1][1])) { parts.push(cur); cur = []; n = 0; }
+    cur.push(s); n += motsSec(s);
+    if (titreSeul) return;
+  });
+  if (cur.length) {
+    const nCur = cur.reduce((a, s) => a + motsSec(s), 0);
+    if (parts.length && nCur < BOUCHEE_MIN) parts[parts.length - 1].push(...cur); else parts.push(cur);
+  }
+  return parts.map(secs => {
+    const brut = secs.map(s => s.join(' ')).join(' ');
+    return { sections: secs, mots: mots(brut), emp: empreinte(brut) };
+  });
+}
+
+/* Lu ? Une bouchée garde l'empreinte de SON texte. Les voix lues avant le
+   découpage (clé = id de la voix, empreinte de la voix entière) comptent
+   comme entièrement lues — personne ne perd ce qu'il a déjà lu. */
+const lueEntiere = v => ETAT.lus[v.id] === v.emp;
+const bLue = (v, i) => lueEntiere(v) || ETAT.lus[`${v.id}#${i}`] === v.bouchees[i].emp;
+const nbBLues = v => v.bouchees.filter((_, i) => bLue(v, i)).length;
+const estLue = v => nbBLues(v) === v.bouchees.length;
+const enCours = v => !estLue(v) && nbBLues(v) > 0;
+const motsRestants = v => v.bouchees.reduce((a, b, i) => a + (bLue(v, i) ? 0 : b.mots), 0);
+function marquer(v, i, valeur) {
+  if (lueEntiere(v) && !valeur) {           // ancienne voix entière : on la déplie en bouchées
+    delete ETAT.lus[v.id];
+    v.bouchees.forEach((b, k) => { if (k !== i) ETAT.lus[`${v.id}#${k}`] = b.emp; });
+  }
+  if (valeur) ETAT.lus[`${v.id}#${i}`] = v.bouchees[i].emp; else delete ETAT.lus[`${v.id}#${i}`];
+  sauver();
+}
 
 /* Le modèle : les questions avec leurs voix résolues sur le bundle. */
 function construire(B) {
@@ -199,14 +273,22 @@ function construire(B) {
       let r = null;
       try { r = f(B); } catch (e) { r = null; }
       if (!r || !r.sections?.length) return null;
+      r.sections = r.sections.map(([h, t]) => [h || '', t == null ? '' : String(t)]).filter(x => x[0] || x[1]);
       const brut = r.sections.map(s => s.join(' ')).join(' ');
-      return { id, sys, ...r, mots: mots(brut), emp: empreinte(brut) };
+      return { id, sys, ...r, mots: mots(brut), emp: empreinte(brut), bouchees: decouper(r.sections) };
     }).filter(Boolean);
     return { ...q, voix, mots: voix.reduce((a, v) => a + v.mots, 0) };
   }).filter(q => q.voix.length);
 }
 const minutes = n => Math.max(1, Math.round(n / MOTS_MIN));
 const lusDe = q => q.voix.filter(estLue).length;
+const finie = q => lusDe(q) === q.voix.length;
+const entamee = q => q.voix.some(v => nbBLues(v) > 0);
+/* La prochaine bouchée à lire dans une question : {v, i} ou null. */
+function prochaine(q) {
+  for (const v of q.voix) for (let i = 0; i < v.bouchees.length; i++) if (!bLue(v, i)) return { v, i };
+  return null;
+}
 
 /* La question du jour — trois règles, la première qui s'applique gagne. */
 function questionDuJour(B) {
@@ -219,18 +301,21 @@ function questionDuJour(B) {
   sauver();
   const recente = ETAT.saison.depuis && B.jour?.date &&
     (new Date(B.jour.date) - new Date(ETAT.saison.depuis)) / 864e5 < 3;
-  if (recente && qSaison && lusDe(qSaison) < qSaison.voix.length)
+  if (recente && qSaison && !finie(qSaison))
     return { q: qSaison, pourquoi: `Ton mois ${j.mois_personnel} commence : voici ce que cette nouvelle saison t'apporte.` };
-  // 2. La maison que la Lune éclaire aujourd'hui.
+  // 2. Une question déjà entamée passe avant une nouvelle : on finit ce qu'on a commencé.
+  const commencee = MODELE.find(q => entamee(q) && !finie(q));
+  // 3. La maison que la Lune éclaire aujourd'hui.
   const m = j.lune?.maison;
   const qLune = m && MODELE.find(q => q.id === MAISON_QUESTION[m]);
-  if (qLune && lusDe(qLune) < qLune.voix.length) {
+  if (qLune && !finie(qLune) && (!commencee || commencee.id === qLune.id)) {
     const quoi = LEX?.maisons?.[m]?.quoi;
     return { q: qLune, pourquoi: `Aujourd'hui, la Lune éclaire ta maison ${m}${quoi ? ' : ' + quoi : ''}. Un bon moment pour lire cette question.` };
   }
-  // 3. La première question pas encore terminée.
-  const suite = MODELE.find(q => lusDe(q) < q.voix.length);
-  if (suite) return { q: suite, pourquoi: lusDe(suite) ? 'Tu avais commencé cette question : elle t\'attend là où tu l\'as laissée.' : 'La suite de ta lecture.' };
+  if (commencee) return { q: commencee, pourquoi: "Tu avais commencé cette question : la suite t'attend là où tu l'as laissée." };
+  // 4. La première question pas encore terminée.
+  const suite = MODELE.find(q => !finie(q));
+  if (suite) return { q: suite, pourquoi: 'La suite de ta lecture.' };
   return { q: qLune || MODELE[0], fini: true, pourquoi: 'Toutes tes questions sont lues. Ta rosace est complète : relis celle que tu veux.' };
 }
 
@@ -245,18 +330,22 @@ function rosace(B, opts = {}) {
   let fils = '', points = '';
   const fond = `<circle cx="${cx}" cy="${cy}" r="132" fill="none" stroke="var(--bord)" stroke-width=".6"/>`
     + `<circle cx="${cx}" cy="${cy}" r="3" fill="${COUL.ciel}"/>`;
+  // l'écart entre deux points se resserre quand une question a beaucoup de voix
+  const maxV = Math.max(...MODELE.map(q => q.voix.length)), pas = Math.min(24, 76 / Math.max(1, maxV - 1));
   MODELE.forEach((q, i) => {
     const a = rot + i * 2 * Math.PI / n;
     let px = cx, py = cy, tout = `M${cx},${cy}`, lu = `M${cx},${cy}`, continu = true;
     q.voix.forEach((v, k) => {
-      const r = 52 + k * 24, b = a + courbe * k * .18;
+      const r = 52 + k * pas, b = a + courbe * k * .18;
       const x = cx + r * Math.cos(b), y = cy + r * Math.sin(b);
       const mx = (px + x) / 2 + 9 * Math.cos(b + Math.PI / 2), my = (py + y) / 2 + 9 * Math.sin(b + Math.PI / 2);
       const seg = ` Q${mx.toFixed(1)},${my.toFixed(1)} ${x.toFixed(1)},${y.toFixed(1)}`;
       tout += seg;
       const ok = estLue(v);
       if (ok && continu) lu += seg; else continu = false;
-      points += ok
+      points += enCours(v)
+        ? `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.6" fill="${COUL[v.sys]}" fill-opacity=".4" stroke="${COUL[v.sys]}" stroke-width="1"/>`
+        : ok
         ? `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="8" fill="${COUL[v.sys]}" opacity=".14"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.2" fill="${COUL[v.sys]}"/>`
         : `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.6" fill="none" stroke="var(--encre3)" stroke-opacity=".7" stroke-width="1"/>`;
       px = x; py = y;
@@ -326,6 +415,11 @@ function styles() {
 .gd-fin .gd-rangee{justify-content:center}
 .gd-fin .gd-rosace{max-width:300px;margin:14px auto 4px}
 .gd-taille{display:flex;gap:4px}
+.gd-bouchee{display:flex;align-items:center;gap:8px;margin-top:14px;font-size:14px;color:var(--encre2)}
+.gd-bouchee b{color:var(--encre);font-weight:600}
+.gd-pt{width:8px;height:8px;border-radius:50%;flex:none}
+.gd-surtitre{font:13px var(--sans);color:var(--encre3);letter-spacing:.02em;margin-bottom:-12px}
+.gd-fin .gd-lien{font-size:13px}
 .gd-neuf{stroke-dasharray:1;stroke-dashoffset:1;animation:gd-trace 1.6s cubic-bezier(.2,0,0,1) .3s forwards}
 @keyframes gd-trace{to{stroke-dashoffset:0}}
 @media (prefers-reduced-motion:reduce){.gd-voix.depot{animation:none}.gd-prog{transition:none}}`;
@@ -335,7 +429,7 @@ function styles() {
 }
 
 const court = v => /^(Ton|Ta) /.test(v.titre) ? v.titre.replace(/^T/, 't').split(' en ')[0].split(' : ')[0].split(' · ')[0] : v.titre.split(' : ')[0];
-const puces = q => q.voix.map(v => `<span class="gd-puce"><i style="background:${COUL[v.sys]}"></i>${esc(court(v))}</span>`).join('');
+const puces = q => q.voix.filter(v => !v.id.startsWith('liens_')).map(v => `<span class="gd-puce"><i style="background:${COUL[v.sys]}"></i>${esc(court(v))}</span>`).join('');
 const prenom = B => (B.portrait?.profil?.prenoms_nom?.[0]) || (B.portrait?.profil?.nom_affiche || '').split(' ')[0] || '';
 
 /* ── ① La carte dans Le Jour ───────────────────────────────────── */
@@ -347,20 +441,21 @@ function carteJour() {
   styles(); charger();
   MODELE = construire(B);
   if (!MODELE.length) { hote.innerHTML = ''; return; }
-  const { q, pourquoi, fini } = questionDuJour(B);
-  const reste = q.voix.filter(v => !estLue(v)), nom = prenom(B);
-  const min = minutes((fini ? q.voix : reste).reduce((a, v) => a + v.mots, 0));
+  const { q, pourquoi, fini } = questionDuJour(B), nom = prenom(B);
+  const p = prochaine(q);
+  const bouchee = p ? `<div class="gd-bouchee"><span class="gd-pt" style="background:${COUL[p.v.sys]}"></span>
+      <span>Aujourd'hui : <b>${esc(court(p.v))}</b>${p.v.bouchees.length > 1 ? ` · partie ${p.i + 1} sur ${p.v.bouchees.length}` : ''}</span></div>` : '';
   hote.innerHTML = `<div class="carte gd-carte">
     ${rosace(B, { classe: 'gd-medaillon' })}
     <div class="chapo">${nom ? esc(nom) + ', une' : 'Une'} question pour toi aujourd'hui</div>
     <div class="gd-q">${esc(typo(q.q))}</div>
     <p class="gd-pourquoi">${esc(pourquoi)}</p>
     <div class="gd-puces">${puces(q)}</div>
+    ${bouchee}
     <div class="gd-rangee">
-      <button class="gd-bouton" type="button" data-gd="lire">${fini ? 'Relire' : lusDe(q) ? 'Reprendre' : 'Lire'}</button>
-      <span class="gd-min">${q.voix.length} voix · ≈ ${min} min · à ton rythme</span>
+      <button class="gd-bouton" type="button" data-gd="lire">${fini ? 'Relire' : `Lire · ${minutes(p.v.bouchees[p.i].mots)} min`}</button>
+      <button class="gd-lien" type="button" data-gd="trame">${nom ? 'En apprendre plus sur ' + esc(nom) : 'Toutes tes questions'}</button>
     </div>
-    <div class="gd-rangee" style="margin-top:10px"><button class="gd-lien" type="button" data-gd="trame">${nom ? 'En apprendre plus sur ' + esc(nom) : 'Toutes tes questions'}</button></div>
   </div>`;
   hote.querySelector('[data-gd="lire"]').onclick = () => ouvrir({ question: q.id });
   hote.querySelector('[data-gd="trame"]').onclick = () => ouvrir({});
@@ -399,22 +494,23 @@ function pageTrame(neuve) {
   const B = window.TRAME_BUNDLE, g = racine();
   QUESTION_OUVERTE = null; OBS?.disconnect();
   const total = MODELE.reduce((a, q) => a + q.voix.length, 0), nbLus = MODELE.reduce((a, q) => a + lusDe(q), 0);
-  const qLues = MODELE.filter(q => lusDe(q) === q.voix.length).length;
-  const resteMin = minutes(MODELE.reduce((a, q) => a + q.voix.filter(v => !estLue(v)).reduce((b, v) => b + v.mots, 0), 0));
+  const qLues = MODELE.filter(finie).length;
+  const resteMin = minutes(MODELE.reduce((a, q) => a + q.voix.reduce((b, v) => b + motsRestants(v), 0), 0));
   const duJour = questionDuJour(B).q, nom = prenom(B);
   const ligne = q => {
-    const l = lusDe(q), fini = l === q.voix.length, jour = q.id === duJour.id;
-    const fils = q.voix.map(v => `<i style="${estLue(v) ? 'background:' + COUL[v.sys] : ''}"></i>`).join('');
+    const fini = finie(q), jour = q.id === duJour.id;
+    const nbB = q.voix.reduce((a, v) => a + v.bouchees.length, 0), lusB = q.voix.reduce((a, v) => a + nbBLues(v), 0);
+    const fils = q.voix.map(v => `<i style="${estLue(v) ? 'background:' + COUL[v.sys] : enCours(v) ? `background:${COUL[v.sys]};opacity:.45` : ''}"></i>`).join('');
     const neuf = q.saison && ETAT.saison?.depuis && !fini;
     return `<button type="button" class="gd-question ${fini ? 'lue' : ''} ${jour ? 'jour' : ''}" data-q="${q.id}">
       <span class="gd-fils" aria-hidden="true">${fils}</span>
-      <span class="gd-t">${esc(typo(q.q))}${neuf ? '<span class="gd-neuf-etiq">nouveau</span>' : ''}${l && !fini ? `<small>${l} voix lue${l > 1 ? 's' : ''} sur ${q.voix.length}</small>` : ''}</span>
-      <span class="gd-m">${fini ? 'lue' : '≈ ' + minutes(q.voix.filter(v => !estLue(v)).reduce((a, v) => a + v.mots, 0)) + ' min'}</span></button>`;
+      <span class="gd-t">${esc(typo(q.q))}${neuf ? '<span class="gd-neuf-etiq">nouveau</span>' : ''}${lusB && !fini ? `<small>${lusB} partie${lusB > 1 ? 's' : ''} lue${lusB > 1 ? 's' : ''} sur ${nbB}</small>` : ''}</span>
+      <span class="gd-m">${fini ? 'lue' : '≈ ' + minutes(q.voix.reduce((a, v) => a + motsRestants(v), 0)) + ' min'}</span></button>`;
   };
   g.innerHTML = `<div class="gd-barre"><button type="button" data-gd="fermer">‹ Le Jour</button><span class="gd-compte">${nbLus} voix sur ${total}</span></div>
     <div class="gd-page">
       <h2>${nom ? 'La trame de ' + esc(nom) : 'Ta trame'}</h2>
-      <p class="gd-sous">${qLues} question${qLues > 1 ? 's' : ''} lue${qLues > 1 ? 's' : ''} sur ${MODELE.length}${nbLus < total ? ` · il reste ≈ ${resteMin} min, à lire quand tu veux` : ' · toutes tes voix sont lues'}.
+      <p class="gd-sous">${qLues} question${qLues > 1 ? 's' : ''} lue${qLues > 1 ? 's' : ''} sur ${MODELE.length}${nbLus < total ? ` · il reste ≈ ${resteMin} min, par petites parties de 2 minutes` : ' · toutes tes voix sont lues'}.
         Chaque question réunit ce que ton ciel, tes nombres, tes cartes et ton animal en disent ; chaque voix lue allume un point de ta rosace.</p>
       <div class="gd-cadre">${rosace(B, { neuve })}</div>
       <div class="gd-legende">${Object.keys(COUL).map(k => `<span><i style="background:${COUL[k]}"></i>${{ ciel: 'ton ciel', nombre: 'tes nombres', animal: 'ton animal', carte: 'tes cartes' }[k]}</span>`).join('')}</div>
@@ -428,55 +524,141 @@ function pageTrame(neuve) {
   g.scrollTop = 0;
 }
 
-function pageQuestion(id) {
-  const B = window.TRAME_BUNDLE, g = racine();
-  const q = MODELE.find(x => x.id === id);
-  if (!q) return pageTrame();
-  QUESTION_OUVERTE = q.id;
-  TEMPS = new Map(); ENTREE = new Map();
-  const voixHtml = q.voix.map(v => `<section class="gd-voix" style="--c:${COUL[v.sys]}" data-v="${v.id}">
-      <div class="gd-qui">${QUI[v.sys]}</div>
-      <div class="gd-de">${esc(v.de)} · ≈ ${minutes(v.mots)} min</div>
-      ${v.sections.map(([h, t]) => `${h ? `<h4>${esc(h)}</h4>` : ''}${t ? `<p>${esc(t)}</p>` : ''}`).join('')}
-      <button type="button" class="gd-lu" aria-pressed="${estLue(v)}">${estLue(v) ? 'Lue ✓' : 'Marquer comme lue'}</button>
-      <span class="gd-sentinelle" aria-hidden="true"></span>
-    </section>`).join('');
-  const taille = ETAT.taille || 18.5;
-  g.innerHTML = `<div class="gd-barre" style="position:sticky"><button type="button" data-gd="trame">‹ Ta trame</button>
+const barreLecture = () => `<div class="gd-barre"><button type="button" data-gd="trame">‹ Ta trame</button>
       <span class="gd-taille"><button type="button" data-gd="moins" aria-label="Texte plus petit">A−</button><button type="button" data-gd="plus" aria-label="Texte plus grand">A+</button></span>
-      <span class="gd-compte" data-gd="compte"></span><i class="gd-prog"></i></div>
-    <div class="gd-page gd-lecture" style="--gd-taille:${taille}px">
-      <h2>${esc(typo(q.q))}</h2>
-      <p class="gd-sous" style="font-family:var(--sans)">${q.voix.length > 1 ? `${q.voix.length} voix te répondent. Lis-les dans l'ordre ou une seule aujourd'hui : chaque voix lue allume un point de ta rosace.` : 'Une voix te répond ; une fois lue, elle allume un point de ta rosace.'}</p>
-      ${voixHtml}
-      <div class="gd-fin" data-gd="fin"></div>
-    </div>`;
+      <span class="gd-compte" data-gd="compte"></span><i class="gd-prog"></i></div>`;
+function cablerBarre(g) {
   g.querySelector('[data-gd="trame"]').onclick = () => pageTrame();
   const regler = d => { ETAT.taille = Math.min(24, Math.max(15.5, (ETAT.taille || 18.5) + d)); sauver(); g.querySelector('.gd-lecture').style.setProperty('--gd-taille', ETAT.taille + 'px'); };
   g.querySelector('[data-gd="moins"]').onclick = () => regler(-1.5);
   g.querySelector('[data-gd="plus"]').onclick = () => regler(1.5);
+}
+const htmlSections = secs => secs.map(([h, t]) => `${h ? `<h4>${esc(h)}</h4>` : ''}${t ? `<p>${esc(t)}</p>` : ''}`).join('');
+
+/* ③ Une question : par défaut UNE bouchée (la prochaine à lire). Une
+   question déjà toute lue s'ouvre en entier, pour la relire d'un trait ;
+   « Lire toute la question » donne aussi ce mode à tout moment. */
+function pageQuestion(id, opts = {}) {
+  const q = MODELE.find(x => x.id === id);
+  if (!q) return pageTrame();
+  const p = opts.v ? { v: q.voix.find(v => v.id === opts.v), i: opts.i || 0 } : prochaine(q);
+  if (opts.tout || !p || !p.v) return pageEntiere(q);
+  pageBouchee(q, p.v, p.i);
+}
+
+function pageBouchee(q, v, i) {
+  const g = racine(), b = v.bouchees[i];
+  QUESTION_OUVERTE = q.id; TEMPS = new Map(); ENTREE = new Map();
+  const nbB = q.voix.reduce((a, x) => a + x.bouchees.length, 0);
+  const rang = q.voix.slice(0, q.voix.indexOf(v)).reduce((a, x) => a + x.bouchees.length, 0) + i + 1;
+  g.innerHTML = `${barreLecture()}
+    <div class="gd-page gd-lecture" style="--gd-taille:${ETAT.taille || 18.5}px">
+      <p class="gd-surtitre">${esc(typo(q.q))}</p>
+      <section class="gd-voix" style="--c:${COUL[v.sys]}" data-v="${v.id}" data-b="${i}">
+        <div class="gd-qui">${QUI[v.sys]}</div>
+        <div class="gd-de">${esc(v.de)}${v.bouchees.length > 1 ? ` · partie ${i + 1} sur ${v.bouchees.length}` : ''} · ≈ ${minutes(b.mots)} min</div>
+        ${htmlSections(b.sections)}
+        <button type="button" class="gd-lu" aria-pressed="${bLue(v, i)}">${bLue(v, i) ? 'Lue ✓' : 'Marquer comme lue'}</button>
+        <span class="gd-sentinelle" aria-hidden="true"></span>
+      </section>
+      <div class="gd-fin" data-gd="fin"></div>
+    </div>`;
+  g.querySelector('[data-gd="compte"]').textContent = `partie ${rang} sur ${nbB}`;
+  cablerBarre(g);
+  g.querySelector('.gd-lu').onclick = () => basculer(q, v, i, !bLue(v, i));
+  finBouchee(q, v, i);
+  g.scrollTop = 0;
+  observer(q);
+  suivreDefilement(g);
+}
+
+/* La fin d'une bouchée : on continue (2 min de plus) ou on s'arrête là. */
+function finBouchee(q, v, i, neuve) {
+  const B = window.TRAME_BUNDLE, fin = racine().querySelector('[data-gd="fin"]');
+  if (!fin) return;
+  // la suite : dans la même question d'abord, puis la question suivante
+  let suite = null;
+  const ordre = q.voix.flatMap(x => x.bouchees.map((_, k) => ({ v: x, i: k })));
+  const ici = ordre.findIndex(o => o.v === v && o.i === i);
+  suite = ordre.slice(ici + 1).find(o => !bLue(o.v, o.i)) || ordre.slice(0, ici).find(o => !bLue(o.v, o.i));
+  const autreQ = !suite && MODELE.find(x => x.id !== q.id && !finie(x));
+  const voixFinie = estLue(v), questionFinie = finie(q);
+  const titre = questionFinie ? (q.voix.length > 1 ? 'Toutes les voix de cette question sont lues.' : 'Cette question est lue.')
+    : voixFinie ? 'Cette voix est lue : un point de plus dans ta rosace.' : '';
+  fin.innerHTML = `${titre ? `<p>${titre}</p>` : ''}
+    ${voixFinie ? rosace(B, { neuve }) : ''}
+    <div class="gd-rangee">
+      ${suite ? `<button type="button" class="gd-bouton" data-gd="suite">Continuer · ${esc(court(suite.v))} · ${minutes(suite.v.bouchees[suite.i].mots)} min</button>`
+        : autreQ ? `<button type="button" class="gd-bouton" data-gd="autre">${esc(typo(autreQ.q))}</button>` : ''}
+      <button type="button" class="gd-bouton discret" data-gd="demain">C'est assez pour aujourd'hui</button>
+    </div>
+    <p class="gd-min" style="margin-top:14px"><button type="button" class="gd-lien" data-gd="tout">Lire toute la question</button> · <button type="button" class="gd-lien" data-gd="trame2">Voir ta rosace</button></p>`;
+  // « Continuer » vaut lecture : on a atteint la fin de la bouchée.
+  const lire = () => { if (!bLue(v, i)) marquer(v, i, true); };
+  fin.querySelector('[data-gd="suite"]')?.addEventListener('click', () => { lire(); pageBouchee(q, suite.v, suite.i); });
+  fin.querySelector('[data-gd="autre"]')?.addEventListener('click', () => { lire(); pageQuestion(autreQ.id); });
+  fin.querySelector('[data-gd="demain"]').onclick = () => { lire(); fermer(); };
+  fin.querySelector('[data-gd="tout"]').onclick = () => pageEntiere(q);
+  fin.querySelector('[data-gd="trame2"]').onclick = () => pageTrame();
+}
+
+/* La question entière (relecture, ou au choix) : toutes les voix d'un trait. */
+function pageEntiere(q) {
+  const g = racine();
+  QUESTION_OUVERTE = q.id; TEMPS = new Map(); ENTREE = new Map();
+  const voixHtml = q.voix.map(v => `<section class="gd-voix" style="--c:${COUL[v.sys]}" data-v="${v.id}" data-b="tout">
+      <div class="gd-qui">${QUI[v.sys]}</div>
+      <div class="gd-de">${esc(v.de)} · ≈ ${minutes(v.mots)} min</div>
+      ${htmlSections(v.sections)}
+      <button type="button" class="gd-lu" aria-pressed="${estLue(v)}">${estLue(v) ? 'Lue ✓' : 'Marquer comme lue'}</button>
+      <span class="gd-sentinelle" aria-hidden="true"></span>
+    </section>`).join('');
+  g.innerHTML = `${barreLecture()}
+    <div class="gd-page gd-lecture" style="--gd-taille:${ETAT.taille || 18.5}px">
+      <h2>${esc(typo(q.q))}</h2>
+      <p class="gd-sous" style="font-family:var(--sans)">${q.voix.length > 1 ? `${q.voix.length} voix te répondent, ici d'un seul tenant.` : 'Une voix te répond.'}</p>
+      ${voixHtml}
+      <div class="gd-fin" data-gd="fin"></div>
+    </div>`;
+  cablerBarre(g);
   g.querySelectorAll('.gd-voix').forEach(s => {
     const v = q.voix.find(x => x.id === s.dataset.v);
-    s.querySelector('.gd-lu').onclick = () => basculer(q, v, !estLue(v));
+    s.querySelector('.gd-lu').onclick = () => basculer(q, v, 'tout', !estLue(v));
   });
-  majFin(q);
-  // Reprise : dépose sur la première voix non lue (ou la position gardée).
+  finEntiere(q);
   const pos = ETAT.pos?.q === q.id ? ETAT.pos : null;
   const cible = (pos && g.querySelector(`[data-v="${pos.v}"]`)) || g.querySelector(`[data-v="${(q.voix.find(v => !estLue(v)) || {}).id}"]`);
   g.scrollTop = 0;
   if (cible && (pos || lusDe(q))) {
     requestAnimationFrame(() => {
-      const y = cible.getBoundingClientRect().top + g.scrollTop - 70 + (pos?.dy || 0);
-      g.scrollTo({ top: Math.max(0, y), behavior: 'auto' });
+      g.scrollTo({ top: Math.max(0, cible.getBoundingClientRect().top + g.scrollTop - 70 + (pos?.dy || 0)), behavior: 'auto' });
       cible.classList.add('depot'); setTimeout(() => cible.classList.remove('depot'), 1700);
     });
   }
   observer(q);
   suivreDefilement(g);
 }
+function finEntiere(q, neuve) {
+  const B = window.TRAME_BUNDLE, fin = racine().querySelector('[data-gd="fin"]');
+  if (!fin) return;
+  const l = lusDe(q), total = MODELE.reduce((a, x) => a + x.voix.length, 0), nbLus = MODELE.reduce((a, x) => a + lusDe(x), 0);
+  const suivante = MODELE.find(x => x.id !== q.id && !finie(x));
+  fin.innerHTML = l < q.voix.length
+    ? `<span class="gd-min">${l} voix lue${l > 1 ? 's' : ''} sur ${q.voix.length} — le reste t'attend ici, à ton rythme.</span>
+       <div class="gd-rangee"><button type="button" class="gd-bouton discret" data-gd="trame2">Voir ta rosace</button></div>`
+    : `<p>${q.voix.length > 1 ? 'Toutes les voix de cette question sont lues.' : 'Cette voix est lue.'}</p>
+       ${rosace(B, { neuve })}
+       <span class="gd-min">${nbLus} voix lues sur ${total}</span>
+       <div class="gd-rangee">
+         <button type="button" class="gd-bouton discret" data-gd="trame2">Voir ta rosace</button>
+         ${suivante ? `<button type="button" class="gd-bouton" data-gd="suite">${esc(typo(suivante.q))}</button>` : ''}
+       </div>`;
+  fin.querySelector('[data-gd="suite"]')?.addEventListener('click', () => pageQuestion(suivante.id));
+  fin.querySelector('[data-gd="trame2"]').onclick = () => pageTrame();
+}
 
-/* Lu = vraiment lu : la fin de la voix a été vue ET la voix est restée
-   sous les yeux au moins le tiers de son temps de lecture estimé (8 s min.).
+/* Lu = vraiment lu : la fin du passage a été vue ET il est resté sous les
+   yeux au moins le tiers de son temps de lecture estimé (6 s min.).
    Le bouton tranche dans les deux sens. */
 function observer(q) {
   OBS?.disconnect();
@@ -486,67 +668,49 @@ function observer(q) {
     for (const e of entrees) {
       const s = e.target.closest('.gd-voix'), id = s?.dataset.v;
       if (!id) continue;
-      const v = q.voix.find(x => x.id === id);
+      const v = q.voix.find(x => x.id === id), bi = s.dataset.b;
+      const cle = id + '#' + bi;
       if (e.target.classList.contains('gd-sentinelle')) {
-        if (e.isIntersecting && !estLue(v)) {
-          const deja = (TEMPS.get(id) || 0) + (ENTREE.has(id) ? t - ENTREE.get(id) : 0);
-          if (deja >= Math.max(8000, v.mots / MOTS_MIN * 60000 / 3)) basculer(q, v, true);
+        const dejaLu = bi === 'tout' ? estLue(v) : bLue(v, +bi);
+        if (e.isIntersecting && !dejaLu) {
+          const n = bi === 'tout' ? v.mots : v.bouchees[+bi].mots;
+          const deja = (TEMPS.get(cle) || 0) + (ENTREE.has(cle) ? t - ENTREE.get(cle) : 0);
+          if (deja >= Math.max(6000, n / MOTS_MIN * 60000 / 3)) basculer(q, v, bi === 'tout' ? 'tout' : +bi, true);
         }
         continue;
       }
-      if (e.isIntersecting) ENTREE.set(id, t);
-      else if (ENTREE.has(id)) { TEMPS.set(id, (TEMPS.get(id) || 0) + t - ENTREE.get(id)); ENTREE.delete(id); }
+      if (e.isIntersecting) ENTREE.set(cle, t);
+      else if (ENTREE.has(cle)) { TEMPS.set(cle, (TEMPS.get(cle) || 0) + t - ENTREE.get(cle)); ENTREE.delete(cle); }
     }
   }, { root: g, threshold: [0, .01] });
   g.querySelectorAll('.gd-voix, .gd-sentinelle').forEach(el => OBS.observe(el));
 }
 
-function basculer(q, v, valeur) {
-  if (valeur) ETAT.lus[v.id] = v.emp; else { delete ETAT.lus[v.id]; TEMPS.delete(v.id); ENTREE.delete(v.id); }
-  sauver();
-  const b = racine().querySelector(`[data-v="${v.id}"] .gd-lu`);
-  if (b) { b.setAttribute('aria-pressed', String(valeur)); b.textContent = valeur ? 'Lue ✓' : 'Marquer comme lue'; }
-  majFin(q, valeur ? q.id : null);
+/* Marquer une bouchée (i) ou toute la voix ('tout'), puis remettre la fin à jour. */
+function basculer(q, v, i, valeur) {
+  if (i === 'tout') v.bouchees.forEach((_, k) => marquer(v, k, valeur)); else marquer(v, i, valeur);
+  if (!valeur) [...TEMPS.keys()].filter(k => k.startsWith(v.id + '#')).forEach(k => { TEMPS.delete(k); ENTREE.delete(k); });
+  const s = racine().querySelector(`[data-v="${v.id}"]`), b = s?.querySelector('.gd-lu');
+  const ok = i === 'tout' ? estLue(v) : bLue(v, i);
+  if (b) { b.setAttribute('aria-pressed', String(ok)); b.textContent = ok ? 'Lue ✓' : 'Marquer comme lue'; }
+  if (i === 'tout') finEntiere(q, valeur ? q.id : null); else finBouchee(q, v, i, valeur && estLue(v) ? q.id : null);
   suivreDefilement(racine());
 }
 
-function majFin(q, neuve) {
-  const B = window.TRAME_BUNDLE, fin = racine().querySelector('[data-gd="fin"]');
-  if (!fin) return;
-  const l = lusDe(q), total = MODELE.reduce((a, x) => a + x.voix.length, 0), nbLus = MODELE.reduce((a, x) => a + lusDe(x), 0);
-  const suivante = MODELE.find(x => x.id !== q.id && lusDe(x) < x.voix.length);
-  if (l < q.voix.length) {
-    fin.innerHTML = `<span class="gd-min">${l} voix lue${l > 1 ? 's' : ''} sur ${q.voix.length} — le reste t'attend ici, à ton rythme.</span>
-      <div class="gd-rangee"><button type="button" class="gd-bouton discret" data-gd="trame2">Voir ta rosace</button></div>`;
-  } else {
-    fin.innerHTML = `<p>${q.voix.length > 1 ? 'Toutes les voix de cette question sont lues.' : 'Cette voix est lue.'}</p>
-      ${rosace(B, { neuve })}
-      <span class="gd-min">${nbLus} voix lues sur ${total}</span>
-      <div class="gd-rangee">
-        <button type="button" class="gd-bouton discret" data-gd="trame2">Voir ta rosace</button>
-        ${suivante ? `<button type="button" class="gd-bouton" data-gd="suite">${esc(typo(suivante.q))}</button>` : ''}
-      </div>
-      <p class="gd-min" style="margin-top:14px">Demain, une autre question t'attendra dans Le Jour.</p>`;
-    fin.querySelector('[data-gd="suite"]')?.addEventListener('click', () => pageQuestion(suivante.id));
-  }
-  fin.querySelector('[data-gd="trame2"]').onclick = () => pageTrame();
-}
-
-/* La barre : progression dans la question + position gardée pour la reprise. */
+/* La barre : progression dans la page + position gardée (mode entier). */
 function suivreDefilement(g) {
   if (!QUESTION_OUVERTE || g.hidden) return;
   const q = MODELE.find(x => x.id === QUESTION_OUVERTE);
   const max = g.scrollHeight - g.clientHeight;
   const p = max > 0 ? g.scrollTop / max : 1;
   const prog = g.querySelector('.gd-prog'); if (prog) prog.style.width = Math.round(p * 100) + '%';
+  const voix = [...g.querySelectorAll('.gd-voix[data-b="tout"]')];
+  if (!voix.length) return;
   const c = g.querySelector('[data-gd="compte"]');
   if (c) c.textContent = `${lusDe(q)} sur ${q.voix.length}`;
-  // la voix sous le haut de l'écran = position de reprise
-  const voix = [...g.querySelectorAll('.gd-voix')];
   const ici = voix.filter(s => s.getBoundingClientRect().top < 120).pop();
   if (ici) {
-    const dy = 120 - ici.getBoundingClientRect().top - 50;
-    ETAT.pos = { q: q.id, v: ici.dataset.v, dy: Math.max(0, Math.round(dy)) };
+    ETAT.pos = { q: q.id, v: ici.dataset.v, dy: Math.max(0, Math.round(120 - ici.getBoundingClientRect().top - 50)) };
     clearTimeout(suivreDefilement.t);
     suivreDefilement.t = setTimeout(sauver, 400);
   }
