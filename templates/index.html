@@ -458,6 +458,31 @@ nav button.actif::after{content:'';position:absolute;left:0;right:0;bottom:0;hei
   #nav button.annonce-surbrillance .annonce-nouveau{opacity:1}
 }
 
+/* ═══ L'INDICATEUR DE CYCLE (mois / année personnels) ═══
+   Un petit encadré, PAS un second message du jour : il signale simplement
+   qu'un cycle a tourné (le mois personnel le 1er du mois, l'année personnelle
+   le 1er janvier) et mène à SON message, déjà lisible dans le tiroir « Ton
+   mois / Ton année ». Même grammaire visuelle que l'annonce « nouveau » du
+   tarot : or sur encre, deux battements à l'arrivée, jamais en boucle,
+   pulsation coupée en prefers-reduced-motion. Il s'efface quand on l'a lu. */
+.cycle-nouveau{
+  display:flex;align-items:center;gap:10px;width:100%;
+  margin-top:12px;padding:10px 14px;text-align:left;
+  background:rgba(217,185,92,.10);color:var(--encre);
+  border:1px solid rgba(217,185,92,.45);border-radius:10px;
+  font:inherit;font-size:13.5px;line-height:1.35;cursor:pointer;
+  transition:background-color .35s ease,border-color .35s ease;
+  animation:annonce-pulse 1.4s ease 2 .5s both;
+}
+.cycle-nouveau:hover{background:rgba(217,185,92,.16);border-color:rgba(233,212,148,.75)}
+.cycle-nouveau .cycle-ico{color:var(--accent);display:inline-flex;flex:none}
+.cycle-nouveau .cycle-txt{flex:1}
+.cycle-nouveau .cycle-lire{
+  flex:none;font-size:10px;font-weight:600;text-transform:uppercase;
+  letter-spacing:.1em;color:var(--accent);white-space:nowrap;
+}
+@media (prefers-reduced-motion:reduce){.cycle-nouveau{animation:none}}
+
 /* ═══ La barre d'outils de l'en-tête (refonte 2026-08-27) ═══
    Les TROIS outils — Règles, Commentaire, Profil — partagent UNE seule famille
    de pastille (`.outil`), au lieu de deux icônes nues orphelines + une grosse
@@ -3386,6 +3411,39 @@ async function chargerJour(donnees) {
       ${corpsPhase ? `<span class="chev-plein" aria-hidden="true" style="position:absolute;right:18px;top:50%">⌄</span>` : ''}
     </div>`;
 
+  /* ═══ LE CHANGEMENT DE CYCLE — un indicateur, PAS un second message du jour.
+     Le mois personnel tourne le 1er du mois, l'année personnelle le 1er
+     janvier (numérologie, côté serveur). On compare au dernier cycle LU,
+     gardé par profil dans localStorage : la première visite pose la référence
+     sans rien annoncer ; ensuite, tant qu'on n'a pas cliqué, l'encadré reste
+     et mène au détail existant du mois/de l'année. En janvier l'année passe
+     avant le mois (le cycle long) : un seul encadré, et le lire règle les
+     deux. Rien n'est calculé ici — tout vient déjà de /api/jour. */
+  const cycleNouveau = (() => {
+    const an = j.jour && j.jour.annee_personnelle;
+    const mo = j.jour && j.jour.mois_personnel;
+    if (an == null || mo == null) return null;
+    const cle = 'tt_cycle_' + profilId;
+    let lu = null;
+    try { lu = JSON.parse(localStorage.getItem(cle) || 'null'); } catch (e) {}
+    if (!lu) {
+      try { localStorage.setItem(cle, JSON.stringify({ annee: an, mois: mo })); } catch (e) {}
+      return null;
+    }
+    if (lu.annee !== an) return { cycle: 'annee', valeur: an };
+    if (lu.mois !== mo) return { cycle: 'mois', valeur: mo };
+    return null;
+  })();
+  const banniereCycle = cycleNouveau ? `
+    <button class="cycle-nouveau" id="cycle-nouveau" type="button">
+      <span class="cycle-ico">${icono(ICONES_JOUR.cycle, 16)}</span>
+      <span class="cycle-txt">${cycleNouveau.cycle === 'annee'
+        ? `Nouvelle année personnelle : ${cycleNouveau.valeur}`
+        : `Nouveau mois personnel : ${cycleNouveau.valeur}`}</span>
+      <span class="cycle-lire">lire le message →</span>
+    </button>` : '';
+  html += banniereCycle;
+
   /* Tes cartes du jour — les TROIS cartes réunies, juste sous l'en-tête, présentées
      CÔTE À CÔTE (le monde vs toi). TOUJOURS affichées, plus de tiroir à
      déplier (demande de Martin, 2026-08-22) : chaque carte affiche son DOS par
@@ -3809,6 +3867,22 @@ async function chargerJour(donnees) {
   $('#vue-jour').querySelectorAll('.tout-lire[data-cible]').forEach(el => {
     el.onclick = e => { e.stopPropagation(); ouvrirCycle(el.dataset.cible); };
   });
+
+  /* L'encadré de cycle : lire le message règle le cycle pour de bon. En
+     janvier, le clic sur l'année enregistre aussi le mois courant — les deux
+     ont tourné ensemble, et l'année (le cycle long) porte le message. */
+  const bCycle = $('#cycle-nouveau');
+  if (bCycle && cycleNouveau) {
+    bCycle.onclick = () => {
+      ouvrirCycle(cycleNouveau.cycle);
+      try {
+        localStorage.setItem('tt_cycle_' + profilId, JSON.stringify({
+          annee: j.jour.annee_personnelle, mois: j.jour.mois_personnel,
+        }));
+      } catch (e) {}
+      bCycle.remove();
+    };
+  }
 
   initCarteNotifications();
 }
