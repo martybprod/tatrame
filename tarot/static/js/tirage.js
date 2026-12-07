@@ -12,6 +12,13 @@
 
   // le dos porte la date du fichier : jamais de vieux dos servi par le cache
   const DOS_DEFAUT = window.DOS_URL || "img/dos.png";
+  /* Les cinq dos vieillis (grain, bords frottés, coins écornés) — de vraies
+     images générées hors ligne, pas un filtre. Chaque carte de dos reçoit sa
+     variante, en cycle ; DOS_DEFAUT reste le dos d'origine, utilisé pour les
+     images de face manquantes. */
+  const DOS_VARIANTES = (window.DOS_VARIANTES && window.DOS_VARIANTES.length)
+    ? window.DOS_VARIANTES : [DOS_DEFAUT];
+  const dosUrl = (i) => DOS_VARIANTES[((i % DOS_VARIANTES.length) + DOS_VARIANTES.length) % DOS_VARIANTES.length];
   /* Le dos chargé et DÉCODÉ dès l'ouverture de l'app : le paquet n'apparaît
      qu'avec lui (Martin, 2026-11-16 : « le deck est d'abord noir, puis
      écrasé, puis correct » — il s'affichait avant que son image soit prête). */
@@ -28,7 +35,7 @@
       setTimeout(fini, delaiMax);
     });
   }
-  const dosPret = imagePrete(DOS_DEFAUT, 1500);
+  const dosPret = Promise.all(DOS_VARIANTES.map((u) => imagePrete(u, 1500)));
 
   // l'image « de lecture » (récit, plein écran) : sur téléphone la taille
   // intermédiaire (800 px, ~180 Ko) suffit à l'écran ; la face entière
@@ -299,7 +306,7 @@
       el.setAttribute("aria-label", "Carte " + (i + 1) + " sur " + n);
       el.innerHTML =
         '<span class="interieur">' +
-        '<span class="dos"><img src="' + DOS_DEFAUT + '" alt="" draggable="false"></span>' +
+        '<span class="dos"><img src="' + dosUrl(i) + '" alt="" draggable="false"></span>' +
         '<span class="face"><span class="sans-visage">✦</span></span>' +
         "</span>";
       // le doigt (ou la souris) pige par les gestes ci-dessous ; le clic ne
@@ -2158,7 +2165,7 @@
       el.setAttribute("aria-label", carte.nom);
       el.innerHTML =
         '<span class="interieur">' +
-        '<span class="dos"><img src="' + DOS_DEFAUT + '" alt="" draggable="false"></span>' +
+        '<span class="dos"><img src="' + dosUrl(i) + '" alt="" draggable="false"></span>' +
         '<span class="face"></span></span>';
       if (carte.image) {
         el.querySelector(".face").innerHTML =

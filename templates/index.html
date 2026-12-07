@@ -3288,9 +3288,8 @@ function câblerMsgThemeIncomplet() {
    N'apparaît qu'au démarrage : naviguer ensuite ne re-rend jamais ce squelette
    (chargerX re-rend depuis les données déjà là). */
 function rendreSqueletteJour() {
-  const dos = `/static/cartes/mini/dos.webp?v={{ vstat }}`;
-  const carteDos = `<div class="carte-jour-zone" style="cursor:default">` +
-    `<span class="carte-jour"><img class="dos" src="${dos}" alt=""></span></div>`;
+  const carteDos = v => `<div class="carte-jour-zone" style="cursor:default">` +
+    `<span class="carte-jour"><img class="dos" src="/static/cartes/mini/dos_${v}.webp?v={{ vstat }}" alt=""></span></div>`;
   $('#vue-jour').innerHTML = `
     <div class="carte" style="text-align:center;padding:20px 22px 18px">
       <div class="squelette-ligne" style="width:42%;margin:4px auto 0"></div>
@@ -3298,7 +3297,7 @@ function rendreSqueletteJour() {
     </div>
     <div class="jour-section">Tes cartes du jour</div>
     <div class="jour-groupe" style="padding:2px 2px 8px">
-      <div class="pont carte-jour-paire" style="margin-top:14px">${carteDos.repeat(3)}</div>
+      <div class="pont carte-jour-paire" style="margin-top:14px">${[2, 4, 1].map(carteDos).join('')}</div>
     </div>
     <div class="carte" style="margin-top:14px">
       <div class="squelette-ligne" style="width:70%"></div>
@@ -3458,6 +3457,11 @@ async function chargerJour(donnees) {
        plus de dévoilement en deux temps. Nom, cause et invitation vivent
        SEULEMENT en data-attributs, lus par ouvrirCartePlein : ils ne sont
        lisibles qu'en plein écran. */
+    /* Chaque place a SON dos vieilli — cinq variantes d'image générées hors
+       ligne (grain, bords frottés, coins écornés) ; même place, même dos, à
+       chaque visite. Le dos d'origine reste le repli des faces manquantes. */
+    const DOS_PAR_ZONE = { 'z-carte-maj': 2, 'z-carte-perso': 4, 'z-carte-min': 1 };
+    const dosZone = zoneId => `/static/cartes/mini/dos_${DOS_PAR_ZONE[zoneId] || 1}.webp?v={{ vstat }}`;
     const ligneCarte = (zoneId, src, badge, badgeCol, nom, invitation, alt, cause, lecture) => `
       <div class="carte-jour-zone" id="${zoneId}" title="Clique pour l'agrandir"
            data-jour="${j.date}"
@@ -3466,7 +3470,7 @@ async function chargerJour(donnees) {
         <span class="carte-jour">
           <img class="face" src="${miniUrl(src)}" alt="${alt}"
                onerror="this.onerror=null;this.src='/static/cartes/mini/dos.webp?v={{ vstat }}'">
-          <img class="dos" src="/static/cartes/mini/dos.webp?v={{ vstat }}" alt="">
+          <img class="dos" src="${dosZone(zoneId)}" alt="">
         </span>
         <span class="carte-jour-place" role="button" tabindex="0" title="Ce que signifie cette place"
               style="display:inline-block;font-size:9.5px;text-transform:uppercase;letter-spacing:.12em;color:${badgeCol};border:1px solid ${badgeCol};border-radius:12px;padding:4px 10px;cursor:pointer">${badge}</span>

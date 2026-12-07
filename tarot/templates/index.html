@@ -136,7 +136,12 @@
   </div>
 </div>
 
-<script>window.DOS_URL = "img/dos.png?v={{ version_dos }}";</script>
-<script src="js/tirage.js?v=74"></script>
+<script>
+  window.DOS_URL = "img/dos.png?v={{ version_dos }}";
+  /* Les cinq dos vieillis (images réelles, générées hors ligne) — chaque carte
+     de dos reçoit sa variante, en cycle. */
+  window.DOS_VARIANTES = [1, 2, 3, 4, 5].map(n => "img/dos_" + n + ".png?v={{ version_dos }}");
+</script>
+<script src="js/tirage.js?v=76"></script>
 </body>
 </html>
