@@ -3664,18 +3664,20 @@ def _lire_activite():
 
 def _synthese_activite():
     """Agrège le journal : par testeur (dernière visite, nb de sessions, temps
-    total estimé, en ligne ?) + popularité GLOBALE des sections."""
+    total estimé, en ligne ?, DÉTAIL DE LA DERNIÈRE SESSION) + popularité
+    GLOBALE des sections."""
     evts = _lire_activite()
     par_profil = {}
     sections = {}
     for e in evts:
         pid = e.get("profil") or "?"
-        par_profil.setdefault(pid, {"nom": e.get("nom") or pid, "ts": []})
+        par_profil.setdefault(pid, {"nom": e.get("nom") or pid, "evts": []})
         try:
             t = dt.datetime.fromisoformat(e["t"])
         except (KeyError, ValueError):
             continue
-        par_profil[pid]["ts"].append(t)
+        par_profil[pid]["evts"].append(
+            {"t": t, "type": e.get("type") or "", "vue": e.get("vue") or ""})
         if e.get("nom"):
             par_profil[pid]["nom"] = e["nom"]
         if e.get("type") == "nav" and e.get("vue"):
@@ -3683,28 +3685,43 @@ def _synthese_activite():
 
     maintenant = dt.datetime.now(dt.timezone.utc)
     trou = dt.timedelta(minutes=SESSION_TROU_MIN)
+
+    def duree_s(session):
+        """Durée estimée : du 1er au dernier événement ; un seul événement
+        compte pour 1 min (même règle que le temps total)."""
+        return max((session[-1]["t"] - session[0]["t"]).total_seconds(), 60)
+
+    def sections_de(session):
+        """Les sections d'une session, dans l'ordre, sans doublon consécutif."""
+        vues = []
+        for e in session:
+            if e["type"] == "nav" and e["vue"] and (not vues or vues[-1] != e["vue"]):
+                vues.append(e["vue"])
+        return vues
+
     testeurs = []
     for pid, d in par_profil.items():
-        ts = sorted(d["ts"])
-        if not ts:
+        evts_p = sorted(d["evts"], key=lambda e: e["t"])
+        if not evts_p:
             continue
         # Découpe en sessions : un trou > SESSION_TROU_MIN ouvre une session.
-        sessions, courant = [], [ts[0]]
-        for prec, cur in zip(ts, ts[1:]):
-            if cur - prec > trou:
+        sessions, courant = [], [evts_p[0]]
+        for prec, cur in zip(evts_p, evts_p[1:]):
+            if cur["t"] - prec["t"] > trou:
                 sessions.append(courant); courant = [cur]
             else:
                 courant.append(cur)
         sessions.append(courant)
-        # Durée d'une session = du 1er au dernier événement (une session d'un
-        # seul événement compte comme très courte, arrondie à 1 min).
-        total_s = sum(max((s[-1] - s[0]).total_seconds(), 60) for s in sessions)
-        derniere = ts[-1]
+        derniere = evts_p[-1]["t"]
         testeurs.append({
             "nom": d["nom"], "profil": pid,
             "derniere": derniere, "nb_sessions": len(sessions),
-            "total_min": round(total_s / 60),
+            "total_min": round(sum(duree_s(s) for s in sessions) / 60),
             "en_ligne": (maintenant - derniere) < dt.timedelta(minutes=2),
+            # Ce que Martin veut lire sous « dernière visite » : combien de
+            # temps la personne est restée CE jour-là, et dans quelles sections.
+            "derniere_session_min": round(duree_s(sessions[-1]) / 60),
+            "derniere_session_sections": sections_de(sessions[-1]),
         })
     testeurs.sort(key=lambda x: x["derniere"], reverse=True)
     sections_tri = sorted(sections.items(), key=lambda kv: kv[1], reverse=True)
@@ -3992,6 +4009,7 @@ th{color:#999;font-weight:600;font-size:12px;text-transform:uppercase;letter-spa
 .barre span{display:block;height:100%;background:#e9d494}
 .vide{color:#888;margin:20px 0}
 .num{color:#cfc6b2;font-variant-numeric:tabular-nums}
+.session{color:#888;font-size:12px}
 </style></head><body>
 <div class="onglets"><a href="/">← Ta Trame</a> · <b>Tableau de bord</b> · <a href="/admin/commentaires?t={{ jeton }}">💬 Commentaires</a></div>
 <h2>Testeurs ({{ testeurs|length }})</h2>
@@ -4001,7 +4019,7 @@ th{color:#999;font-weight:600;font-size:12px;text-transform:uppercase;letter-spa
 {% for t in testeurs %}
 <tr>
   <td><span class="pastille {{ 'on' if t.en_ligne else '' }}"></span>{{ t.nom }}</td>
-  <td>{{ t.derniere_txt }}</td>
+  <td>{{ t.derniere_txt }}<br><span class="session">session : {{ t.derniere_session_txt }}</span></td>
   <td class="num">{{ t.nb_sessions }}</td>
   <td class="num">{{ t.total_txt }}</td>
 </tr>
@@ -4063,6 +4081,10 @@ def admin_bord():
     for t in testeurs:
         t["derniere_txt"] = _fmt_depuis(t["derniere"])
         t["total_txt"] = _fmt_duree(t["total_min"])
+        vues = [_LIBELLES_VUE.get(v, v) for v in t["derniere_session_sections"]]
+        t["derniere_session_txt"] = (
+            _fmt_duree(t["derniere_session_min"])
+            + (" · " + " → ".join(vues) if vues else ""))
     maxi = sections[0][1] if sections else 1
     sections_v = [(_LIBELLES_VUE.get(v, v), n, round(100 * n / maxi))
                   for v, n in sections]
@@ -4085,6 +4107,11 @@ def api_admin_donnees():
             "nom": t["nom"], "derniere": _fmt_depuis(t["derniere"]),
             "nb_sessions": t["nb_sessions"], "total": _fmt_duree(t["total_min"]),
             "en_ligne": t["en_ligne"],
+            "derniere_session": {
+                "duree": _fmt_duree(t["derniere_session_min"]),
+                "sections": [_LIBELLES_VUE.get(v, v)
+                             for v in t["derniere_session_sections"]],
+            },
         } for t in testeurs],
         "sections": [{"nom": _LIBELLES_VUE.get(v, v), "n": n,
                       "pct": round(100 * n / maxi)} for v, n in sections],

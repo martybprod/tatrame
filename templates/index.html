@@ -274,6 +274,7 @@ header{margin-bottom:26px; position:relative}
 .tb-meta{white-space:nowrap}
 .tb-point{width:7px;height:7px;border-radius:50%;background:#7fc47a;flex:none}
 .tb-meta{text-align:right;font-size:12px;line-height:1.45;color:var(--encre3)}
+.tb-session{white-space:normal}
 .tb-barre{display:grid;grid-template-columns:1fr auto;gap:4px 10px;margin-bottom:10px;font-size:13px}
 .tb-barre b{font-weight:500;color:var(--encre2,var(--encre))}
 .tb-barre i{grid-column:1/-1;height:6px;border-radius:3px;background:var(--papier2);position:relative;overflow:hidden}
@@ -1753,12 +1754,19 @@ async function ouvrirTableauBord() {
           title="Supprimer">×</button></header>
       <p>${T(c.texte)}</p></article>`).join('')
     || '<p class="tb-vide">Aucun commentaire en attente.</p>';
-  const testeurs = tst.map(t =>
-    `<li class="tb-ligne">
+  const testeurs = tst.map(t => {
+    const ds = t.derniere_session || {};
+    const toutes = ds.sections || [];
+    const vues = toutes.slice(0, 5).join(' → ') + (toutes.length > 5 ? ' …' : '');
+    const derniereSession = ds.duree
+      ? `dernière : ${T(ds.duree)}${vues ? ' · ' + T(vues) : ''}`
+      : '';
+    return `<li class="tb-ligne">
       <span class="tb-nom">${t.en_ligne ? '<i class="tb-point" aria-hidden="true"></i>' : ''}${T(t.nom)}
         ${t.en_ligne ? '<em>en ligne</em>' : ''}</span>
-      <span class="tb-meta">${T(t.derniere)}<br>${t.nb_sessions} session${t.nb_sessions > 1 ? 's' : ''}&nbsp;·&nbsp;${T(t.total)}</span>
-    </li>`).join('') || '<p class="tb-vide">Aucune activité enregistrée.</p>';
+      <span class="tb-meta">${T(t.derniere)}${derniereSession ? '<br><span class="tb-session">' + derniereSession + '</span>' : ''}<br>${t.nb_sessions} session${t.nb_sessions > 1 ? 's' : ''}&nbsp;·&nbsp;${T(t.total)}</span>
+    </li>`;
+  }).join('') || '<p class="tb-vide">Aucune activité enregistrée.</p>';
   const sections = secs.map(s =>
     `<li class="tb-barre"><span>${T(s.nom)}</span><b>${s.n}</b>
       <i style="--p:${s.pct}%" aria-hidden="true"></i></li>`).join('')
