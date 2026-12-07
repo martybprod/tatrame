@@ -3719,6 +3719,9 @@ async function chargerJour(donnees) {
   // Le Fil du jour, PROMU : inséré ICI (juste après « Tes cartes du jour »,
   // avant « Explorer ») pour être vu dès l'ouverture. Son propre groupe au
   // liseré doré (.jour-groupe-fil) le distingue des tiroirs neutres d'Explorer.
+  // Le guide de lecture (static/guide.js, 2026-12-07) : la question du jour
+  // pour lire les textes sur soi — rempli par guideRafraichir() plus bas.
+  html += `<div id="guide-jour"></div>`;
   if (filDuJour) {
     html += `<div class="jour-groupe jour-groupe-fil">${filDuJour}</div>`;
   }
@@ -3923,6 +3926,7 @@ async function chargerJour(donnees) {
   }
 
   initCarteNotifications();
+  window.guideRafraichir?.();
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -5744,6 +5748,7 @@ async function demarrer() {
   const bundle = (profilId === profilAnticipe && await bundleAnticipe)
     || await (await fetch(`/api/bundle/${profilId}`)).json();
   LEX = bundle.lexique || LEX;
+  window.TRAME_BUNDLE = bundle;      // relu par le guide de lecture (static/guide.js)
   chargerJour(bundle.jour);
   chargerApercu(bundle.apercu);
   chargerPortrait(bundle.portrait);
@@ -5912,5 +5917,6 @@ function fermerFeedback() {
     <div id="angle-plein-corps"></div>
   </div></div>
 </div>
+<script src="/static/guide.js?v={{ vstat }}" defer></script>
 </body>
 </html>

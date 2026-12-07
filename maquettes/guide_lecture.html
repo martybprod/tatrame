@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ta Trame — Le guide de lecture (proposition)</title>
+<style>
+/* MAQUETTE — « Ta lecture » : un guide pour lire tous les textes sur soi
+   (proposition 2026-12-07, rien n'est codé dans l'app).
+   Couleurs et typos reprises de templates/index.html. */
+:root{
+  --encre:#ece0bd; --encre2:#b3a68a; --encre3:#86795f;
+  --papier:#141110; --papier2:#1e1a16; --bord:#372e1e;
+  --accent:#d9b95c; --accent-doux:#e9d494;
+  --serif:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{font-family:var(--sans);color:var(--encre);background:var(--papier);padding:22px 16px 60px;line-height:1.5}
+.planche{max-width:1240px;margin:0 auto}
+h1{font-family:var(--serif);font-size:26px;font-weight:600}
+h1 span{color:var(--accent-doux)}
+.intro{font-size:14.5px;color:var(--encre2);margin:6px 0 22px;max-width:78ch}
+.ecrans{display:flex;gap:22px;flex-wrap:wrap;align-items:flex-start}
+.tel{width:360px;max-width:100%}
+.tel-nom{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);margin-bottom:8px}
+.ecran{height:700px;overflow-y:auto;border:1px solid var(--bord);border-radius:26px;background:var(--papier);padding:20px 18px 30px;position:relative}
+.ecran::-webkit-scrollbar{width:0}
+.carte{background:var(--papier2);border:1px solid var(--bord);border-radius:var(--r);padding:18px;margin-bottom:14px}
+.chapo{font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:var(--encre3);margin-bottom:8px}
+.fantome{opacity:.38}
+.fantome p{font-size:14px;color:var(--encre2)}
+.serif{font-family:var(--serif)}
+
+/* ① la carte d'entrée dans Le Jour */
+.entree{border-color:#5a4a26;background:linear-gradient(180deg,#221d15,#1b1713)}
+.entree h3{font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.3}
+.entree .pourquoi{font-size:14px;color:var(--encre2);margin-top:8px;line-height:1.55}
+.entree .pourquoi b{color:var(--accent-doux);font-weight:600}
+.rangee{display:flex;align-items:center;gap:12px;margin-top:14px}
+.bouton{background:var(--accent);color:#1a150c;border:0;border-radius:999px;font:600 14px var(--sans);padding:10px 18px;cursor:pointer}
+.bouton.discret{background:none;color:var(--accent-doux);border:1px solid var(--bord)}
+.minutes{font-size:12.5px;color:var(--encre3)}
+.trame{display:flex;gap:3px;margin-top:14px}
+.trame i{flex:1;height:3px;border-radius:2px;background:#3a3122}
+.trame i.lu{background:var(--accent)}
+.trame-leg{font-size:12px;color:var(--encre3);margin-top:6px}
+
+/* ② le sommaire */
+.som-tete h2{font-family:var(--serif);font-weight:500;font-size:25px}
+.som-tete p{font-size:14px;color:var(--encre2);margin-top:4px}
+.partie{margin-top:20px}
+.partie-nom{display:flex;justify-content:space-between;align-items:baseline;font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:var(--encre3);padding-bottom:6px;border-bottom:1px solid var(--bord)}
+.chap{display:flex;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid #2a241a;cursor:pointer}
+.chap .pt{flex:none;width:12px;height:12px;border-radius:50%;border:1.5px dashed var(--encre3)}
+.chap.lu .pt{border:0;background:var(--accent)}
+.chap.encours .pt{border:1.5px solid var(--accent);background:conic-gradient(var(--accent) 0 40%,transparent 40%)}
+.chap .t{flex:1;font-family:var(--serif);font-size:16px}
+.chap.lu .t{color:var(--encre2)}
+.chap .m{font-size:12px;color:var(--encre3)}
+.chap .neuf{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:#1a150c;background:var(--accent-doux);border-radius:999px;padding:2px 7px;margin-left:6px;font-family:var(--sans)}
+.recommande{background:#241e14;border-radius:10px;padding:11px 10px;margin:8px -4px;border:1px solid #4a3d22}
+
+/* ③ la liseuse */
+.liseuse{padding:0;background:#16120f}
+.barre{position:sticky;top:0;background:#16120fee;backdrop-filter:blur(6px);padding:14px 18px 10px;z-index:2}
+.barre-l{display:flex;justify-content:space-between;font-size:12px;color:var(--encre3)}
+.prog{height:2px;background:#3a3122;margin-top:9px;border-radius:2px}
+.prog i{display:block;height:100%;width:35%;background:var(--accent);border-radius:2px;transition:width .2s}
+.texte{padding:10px 24px 30px;font-family:var(--serif);font-size:18.5px;line-height:1.65;color:#e8dcbb}
+.texte .num{font-family:var(--sans);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.texte h2{font-weight:500;font-size:27px;line-height:1.25;margin:6px 0 4px}
+.texte .sous{font-family:var(--sans);font-size:13px;color:var(--encre3);margin-bottom:22px}
+.texte h4{font-family:var(--sans);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--encre2);margin:26px 0 8px;font-weight:600}
+.texte p+p{margin-top:14px}
+.fin{margin:34px 18px 10px;text-align:center;border-top:1px solid var(--bord);padding-top:26px}
+.fin .noeud{width:14px;height:14px;border-radius:50%;background:var(--accent);margin:0 auto 12px;box-shadow:0 0 0 6px #d9b95c22}
+.fin p{font-family:var(--serif);font-size:18px}
+.fin .petit{font-family:var(--sans);font-size:13px;color:var(--encre3);margin-top:6px}
+.fin .rangee{justify-content:center;flex-wrap:wrap}
+
+/* notes */
+.notes{margin-top:34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.note{background:var(--papier2);border:1px solid var(--bord);border-radius:var(--r);padding:18px 20px}
+.note h3{font-family:var(--serif);font-weight:500;font-size:19px;color:var(--accent-doux);margin-bottom:8px}
+.note p,.note li{font-size:14px;color:var(--encre2);line-height:1.6}
+.note ul,.note ol{padding-left:18px}
+.note li+li{margin-top:5px}
+.note b{color:var(--encre)}
+.note a{color:var(--accent-doux)}
+table{width:100%;border-collapse:collapse;font-size:13.5px;color:var(--encre2)}
+td,th{padding:6px 4px;border-bottom:1px solid #2a241a;text-align:left;vertical-align:top}
+th{color:var(--encre3);font-weight:500;font-size:11px;text-transform:uppercase;letter-spacing:.1em}
+td.n{text-align:right;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="planche">
+  <h1>Ta lecture — <span>proposition A (écartée)</span></h1>
+  <p class="intro">Proposition pour Martin, rien n'est codé. Ta Trame contient environ <b>22 000 mots sur la personne</b> (≈ 90 minutes de lecture). Le guide transforme cette masse en <b>un livre à son nom</b> : un chapitre de 3 à 5 minutes par jour, choisi selon le ciel du jour, avec la reprise exacte là où on s'est arrêté. Les trois écrans ci-dessous se touchent : tu peux cliquer.</p>
+
+  <div class="ecrans">
+    <!-- ① LE JOUR -->
+    <div class="tel">
+      <div class="tel-nom">① Dans Le Jour</div>
+      <div class="ecran">
+        <div class="carte fantome"><div class="chapo">Aujourd'hui</div><p class="serif">Le message du matin et le pas du jour restent en tête, comme maintenant.</p></div>
+        <div class="carte fantome"><div class="chapo">La Lune · la phase</div><p>…</p></div>
+
+        <div class="carte entree">
+          <div class="chapo">Ta lecture · chapitre 10 sur 34</div>
+          <h3>En apprendre plus sur Martin&nbsp;:<br><span style="color:var(--accent-doux)">ta Vénus en Bélier</span></h3>
+          <p class="pourquoi">Aujourd'hui, <b>la Lune passe sur ta Vénus</b>. C'est un bon jour pour lire ce qui te touche et ce que tu aimes.</p>
+          <div class="rangee">
+            <button class="bouton" onclick="aller('lis')">Lire le chapitre</button>
+            <span class="minutes">≈ 4 min</span>
+          </div>
+          <div class="trame" id="trame-jour"></div>
+          <div class="trame-leg">9 chapitres lus · <a href="#" onclick="aller('som');return false" style="color:var(--encre2)">voir le sommaire</a></div>
+        </div>
+
+        <div class="carte fantome"><div class="chapo">Le fil du jour</div><p>…</p></div>
+        <div class="carte fantome"><div class="chapo">Ton mois · ton année</div><p>…</p></div>
+      </div>
+    </div>
+
+    <!-- ② LE SOMMAIRE -->
+    <div class="tel">
+      <div class="tel-nom">② Le sommaire (tout reste ouvert)</div>
+      <div class="ecran" id="som">
+        <div class="som-tete">
+          <h2>Le livre de Martin</h2>
+          <p>34 chapitres · 9 lus · il reste ≈ 62 min</p>
+        </div>
+        <div id="parties"></div>
+      </div>
+    </div>
+
+    <!-- ③ LA LISEUSE -->
+    <div class="tel">
+      <div class="tel-nom">③ La liseuse (plein écran)</div>
+      <div class="ecran liseuse" id="lis">
+        <div class="barre">
+          <div class="barre-l"><span>‹ Sommaire</span><span id="reste">il reste ≈ 3 min</span></div>
+          <div class="prog"><i id="prog"></i></div>
+        </div>
+        <div class="texte">
+          <div class="num">Ton ciel intérieur · chapitre 10</div>
+          <h2>Ta Vénus en Bélier</h2>
+          <div class="sous">Ce qui t'attire, ce que tu aimes · ≈ 4 min</div>
+          <p>Le texte du corpus, tel quel. Ici un faux texte : ta façon d'aimer va droit au but. Quand quelque chose te plaît, tu le sais tout de suite, et tu fais le premier pas sans attendre.</p>
+          <p>Tu aimes l'élan des débuts, les rencontres qui démarrent vite et les gens qui disent franchement ce qu'ils pensent.</p>
+          <h4>Dans tes relations</h4>
+          <p>Les intertitres existants du corpus découpent la lecture. Une page = une idée ; la largeur reste autour de 60 caractères par ligne.</p>
+          <p>Ta chaleur se voit dans les gestes : tu proposes, tu organises, tu entraînes.</p>
+          <h4>Ce qui t'aide</h4>
+          <p>Prendre un moment avant de conclure laisse à l'autre le temps de te rejoindre.</p>
+          <p>Le chapitre se termine par une note calme : pas de confettis, pas de série à ne pas briser.</p>
+        </div>
+        <div class="fin">
+          <div class="noeud"></div>
+          <p>Chapitre lu. Un fil de plus dans ta trame.</p>
+          <p class="petit">10 chapitres sur 34</p>
+          <div class="rangee">
+            <button class="bouton discret" onclick="aller('som')">Revenir au Jour</button>
+            <button class="bouton">Lire la suite : ta Mars</button>
+          </div>
+          <p class="petit" style="margin-top:14px">Demain, ton guide te proposera un nouveau chapitre.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="notes">
+    <div class="note">
+      <h3>1. Ce qui existe déjà</h3>
+      <p>Le <b>fil de lecture</b> (2026-11-17) : un point « lu » par bloc, une ligne « Reprendre à… » et un fil de 2 px sous les onglets Tout, Le Portrait et Le Ciel. Il dit <i>où on en est</i>, mais il ne <i>guide</i> pas : la personne doit savoir quel onglet ouvrir, et chaque onglet est un long défilement (Le Ciel ≈ 12 700 mots sur une seule page).</p>
+      <p style="margin-top:8px"><b>Point faible repéré</b> : la mémoire est remise à zéro à chaque déploiement (version VSTAT). Pour un guide de plusieurs semaines, la progression doit survivre aux mises à jour : on ne remettrait en « nouveau » que les chapitres dont le texte a vraiment changé.</p>
+    </div>
+    <div class="note">
+      <h3>2. Le volume réel (profil d'essai complet)</h3>
+      <table>
+        <tr><th>Source</th><th>Contenu</th><th class="n">mots</th></tr>
+        <tr><td>Le Portrait</td><td>but de vie, voix, foyer, élan, 2 arcanes, héritages, lois, nœuds, période</td><td class="n">6 250</td></tr>
+        <tr><td>Le Ciel</td><td>12 astres (signe + maison), 900 à 1 300 mots chacun</td><td class="n">11 500</td></tr>
+        <tr><td>Le Ciel</td><td>grands motifs : élément, maître, amas, trio…</td><td class="n">1 100</td></tr>
+        <tr><td>Tout</td><td>animal chinois, cycle de vie, année</td><td class="n">1 050</td></tr>
+        <tr><td>Le Jour</td><td>année et mois personnels en détail</td><td class="n">2 300</td></tr>
+        <tr><td colspan="2"><b>Total sur soi</b></td><td class="n"><b>≈ 22 000</b></td></tr>
+      </table>
+      <p style="margin-top:8px">À 250 mots/min, c'est ≈ 90 min. Coupé en 34 chapitres de 3 à 5 min, c'est un mois de lecture à un chapitre par jour.</p>
+    </div>
+    <div class="note">
+      <h3>3. Ce que disent les pratiques</h3>
+      <ul>
+        <li><b>Des séances courtes et nommées.</b> Medium trouve que ≈ 7 min capte le plus de lecture ; afficher la durée augmente l'engagement. → chaque chapitre affiche « ≈ 4 min ».</li>
+        <li><b>Un chemin guidé, mais pas une cage.</b> Le chemin unique de Duolingo rend « la suite » évidente, mais lui a valu des critiques pour la liberté perdue ; le cours linéaire de Headspace marche parce qu'on retrouve facilement « son » cours. → une suggestion par jour + un sommaire entièrement ouvert.</li>
+        <li><b>La reprise exacte.</b> Kindle et Readwise Reader gardent la position et montrent « le temps restant dans le chapitre ». → on revient au paragraphe près.</li>
+        <li><b>Un départ déjà entamé.</b> L'effet du progrès offert (Nunes et Drèze, 2006) : on persévère mieux quand on part avec une avance. → les blocs déjà lus via le fil de lecture comptent dès le premier jour.</li>
+        <li><b>Lisibilité.</b> 45 à 90 caractères par ligne (Butterick) ; sur téléphone, serif 18-19 px, interligne 1,6.</li>
+        <li><b>Ce qu'on évite.</b> Co-Star : texte dense, hiérarchie floue, fonctions difficiles à trouver (critiques de Pratt) ; CHANI : des utilisateurs signalent un long texte par planète où le défilement accroche. → un chapitre = un écran à lui, découpé par intertitres.</li>
+        <li><b>Le rythme des feuilletons</b> (Kindle Vella, Radish) : chaque épisode finit sur une envie de suite. → la fin de chapitre annonce le suivant par son nom.</li>
+      </ul>
+    </div>
+    <div class="note">
+      <h3>4. La structure : un livre en 5 parties</h3>
+      <ol>
+        <li><b>Ton essentiel</b> (6 ch.) : Soleil, Lune, Ascendant, but de vie, ta carte, ton animal. On commence par ce qu'on reconnaît tout de suite.</li>
+        <li><b>Ton ciel intérieur</b> (6 ch.) : Mercure, Vénus, Mars, voix, foyer, élan.</li>
+        <li><b>Tes grandes forces</b> (8 ch.) : Jupiter à Pluton, Milieu du Ciel, ta période, d'où tu viens et où tu vas (nœuds).</li>
+        <li><b>Les motifs de ta trame</b> (8 ch.) : élément dominant, maître, amas, trio, héritages, lois, carte de fond.</li>
+        <li><b>Tes saisons</b> (6 ch., toujours vivants) : ton année, ton mois, ton cycle de vie. Ils redeviennent « nouveaux » quand le nombre change.</li>
+      </ol>
+      <p style="margin-top:8px">Aucun nouveau texte à écrire : chaque chapitre est un texte déjà dans le corpus. Les seuls ajouts sont les titres des parties et une phrase « pourquoi aujourd'hui » par règle.</p>
+    </div>
+    <div class="note">
+      <h3>5. Le choix du chapitre du jour (déterministe)</h3>
+      <p>Chaque matin, la première règle qui s'applique gagne :</p>
+      <ol>
+        <li><b>Changement de nombre</b> : nouveau mois ou nouvelle année personnelle depuis moins de 3 jours → « Ton mois 7 commence : voici ce qu'il t'apporte. »</li>
+        <li><b>Le ciel touche un de tes astres</b> : la Lune ou un transit du jour passe sur un astre natal pas encore lu → « Aujourd'hui, la Lune passe sur ta Vénus… »</li>
+        <li><b>Sinon</b> : le prochain chapitre non lu dans l'ordre du livre.</li>
+      </ol>
+      <p style="margin-top:8px">Une fois tout lu, la carte devient discrète : elle ne revient que pour une saison nouvelle ou un texte réécrit.</p>
+    </div>
+    <div class="note">
+      <h3>6. Où, comment, quel ton</h3>
+      <ul>
+        <li><b>Où</b> : une seule carte dans Le Jour, juste sous « Aujourd'hui » et la Lune, au-dessus du Fil du jour. Elle remplace la ligne « Reprendre à… » comme point d'entrée principal.</li>
+        <li><b>Libellé</b> : « En apprendre plus sur Martin » (ta proposition). Variante : « Mieux te connaître, Martin ».</li>
+        <li><b>Mémoire</b> : position dans le chapitre (au paragraphe), chapitres lus, date de lecture — sur l'appareil, liée au profil, partagée avec le fil de lecture existant.</li>
+        <li><b>Lu = vraiment lu</b> : on garde la règle actuelle (fin atteinte + temps passé), plus le geste « marquer comme lu ».</li>
+        <li><b>Ton</b> : tutoiement, formulation positive, genre neutre ; pas de série de jours à ne pas briser, pas de reproche si on saute une journée.</li>
+        <li><b>Accessibilité</b> : progression écrite en mots (pas seulement la barre), mouvement réduit respecté, taille du texte réglable (A− / A+) dans la liseuse.</li>
+      </ul>
+    </div>
+    <div class="note">
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://medium.com/data-lab/the-optimal-post-is-7-minutes-74b9f41509b">Medium Data Lab — la durée optimale (7 min)</a></li>
+        <li><a href="https://martech.org/estimated-reading-times-increase-engagement/">MarTech — afficher le temps de lecture</a></li>
+        <li><a href="https://blog.duolingo.com/new-duolingo-home-screen-design/">Duolingo — le nouveau chemin</a> · <a href="https://piunikaweb.com/2022/12/16/duolingo-app-update-with-path-ui-faces-backlash-from-users/">les critiques</a></li>
+        <li><a href="https://irrationallabs.com/case-studies/headspace-doubled-course-starts/">Irrational Labs — Headspace, les cours</a></li>
+        <li><a href="https://readwise.io/reader/update-oct2024">Readwise Reader — reprendre où on était</a> · <a href="https://www.alphr.com/reset-remaining-chapter-book-time-kindle/">Kindle — temps restant</a></li>
+        <li><a href="https://ideas.repec.org/a/oup/jconrs/v32y2006i4p504-512.html">Nunes et Drèze (2006) — le progrès offert</a></li>
+        <li><a href="https://practicaltypography.com/line-length.html">Butterick — longueur de ligne</a></li>
+        <li><a href="https://ixd.prattsi.org/2024/09/design-critique-co-star-ios-app/">Pratt — critique de Co-Star</a> · <a href="https://apps.apple.com/ca/app/chani/id1532791252">CHANI (App Store)</a></li>
+        <li><a href="https://www.pewresearch.org/journalism/2016/05/05/long-form-reading-shows-signs-of-life-in-our-mobile-news-world/">Pew — la lecture longue sur téléphone</a></li>
+        <li><a href="https://kindlepreneur.com/kindle-vella/">Kindlepreneur — les épisodes de Vella</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+const PARTIES = [
+  ['Ton essentiel', [['Ton Soleil en Taureau',5,'lu'],['Ta Lune en Sagittaire',4,'lu'],['Ton Ascendant',2,'lu'],['Ton but de vie',4,'lu'],['Ta carte de naissance',3,'lu'],['Ton animal chinois',2,'lu']]],
+  ['Ton ciel intérieur', [['Ton Mercure',5,'lu'],['Ta voix',4,'lu'],['Ton foyer',4,'lu'],['Ta Vénus en Bélier',4,'reco'],['Ta Mars',4,''],['Ton élan',3,'']]],
+  ['Tes grandes forces', [['Ton Jupiter',5,''],['Ton Saturne',3,''],['Ton Uranus',5,''],['Ton Neptune',4,''],['Ton Pluton',4,''],['Ton Milieu du Ciel',2,''],['Ta période',1,''],["D'où tu viens, où tu vas",1,'']]],
+  ['Les motifs de ta trame', [['Ton élément dominant',1,''],['Ton maître du thème',1,''],['Ton amas',1,''],['Ton trio',1,''],['Ce qui te manque… et attire',1,''],['Tes héritages',2,''],['Les lois de ton but',1,''],['Ta carte de fond',3,'']]],
+  ['Tes saisons', [['Ton année 9',5,'neuf'],['Ton mois 3',4,''],['Ton cycle de vie',2,''],['Ton âge et ses repères',2,''],['Ton année chinoise',1,''],['Ta carte de l\'année',1,'']]],
+];
+let html='';
+PARTIES.forEach(([nom,chs])=>{
+  const lus=chs.filter(c=>c[2]==='lu').length;
+  html+=`<div class="partie"><div class="partie-nom"><span>${nom}</span><span>${lus}/${chs.length}</span></div>`;
+  chs.forEach(([t,m,e])=>{
+    html+=`<div class="chap ${e==='lu'?'lu':''} ${e==='reco'?'encours recommande':''}" onclick="aller('lis')"><span class="pt"></span><span class="t">${t}${e==='neuf'?'<span class="neuf">nouveau</span>':''}${e==='reco'?'<br><span style="font:12.5px var(--sans);color:var(--accent-doux)">suggéré aujourd\'hui · repris au 2ᵉ paragraphe</span>':''}</span><span class="m">${m} min</span></div>`;
+  });
+  html+='</div>';
+});
+document.getElementById('parties').innerHTML=html;
+document.getElementById('trame-jour').innerHTML=Array.from({length:34},(_,i)=>`<i class="${i<9?'lu':''}"></i>`).join('');
+const lis=document.getElementById('lis');
+lis.addEventListener('scroll',()=>{
+  const p=lis.scrollTop/(lis.scrollHeight-lis.clientHeight);
+  document.getElementById('prog').style.width=Math.max(4,Math.round(p*100))+'%';
+  const r=Math.max(0,Math.round(4*(1-p)));
+  document.getElementById('reste').textContent=r?`il reste ≈ ${r} min`:'fin du chapitre';
+});
+function aller(id){const e=document.getElementById(id);e.scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});e.style.outline='1px solid #d9b95c';setTimeout(()=>e.style.outline='',900)}
+</script>
+</body>
+</html>

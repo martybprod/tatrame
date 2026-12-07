@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ta Trame — Les questions et la trame (proposition)</title>
+<style>
+/* MAQUETTE — « Les questions et la trame » (proposition B, 2026-12-07).
+   Rien n'est codé dans l'app. Couleurs et typos de templates/index.html. */
+:root{
+  --encre:#ece0bd; --encre2:#b3a68a; --encre3:#86795f;
+  --papier:#141110; --papier2:#1e1a16; --bord:#372e1e;
+  --accent:#d9b95c; --accent-doux:#e9d494;
+  --ciel:#d9b95c; --nombre:#c9805a; --chinois:#7fa88f; --tarot:#9c86c4;
+  --serif:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{font-family:var(--sans);color:var(--encre);background:var(--papier);padding:22px 16px 60px;line-height:1.5}
+.planche{max-width:1240px;margin:0 auto}
+h1{font-family:var(--serif);font-size:26px;font-weight:600}
+h1 span{color:var(--accent-doux)}
+.intro{font-size:14.5px;color:var(--encre2);margin:6px 0 22px;max-width:80ch}
+.ecrans{display:flex;gap:22px;flex-wrap:wrap;align-items:flex-start}
+.tel{width:360px;max-width:100%}
+.tel-nom{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);margin-bottom:8px}
+.ecran{height:720px;overflow-y:auto;border:1px solid var(--bord);border-radius:26px;background:var(--papier);padding:20px 18px 30px}
+.ecran::-webkit-scrollbar{width:0}
+.carte{background:var(--papier2);border:1px solid var(--bord);border-radius:var(--r);padding:18px;margin-bottom:14px}
+.chapo{font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:var(--encre3);margin-bottom:8px}
+.fantome{opacity:.38}.fantome p{font-size:14px;color:var(--encre2)}
+.bouton{background:var(--accent);color:#1a150c;border:0;border-radius:999px;font:600 14px var(--sans);padding:10px 18px;cursor:pointer}
+.bouton.discret{background:none;color:var(--accent-doux);border:1px solid var(--bord)}
+.minutes{font-size:12.5px;color:var(--encre3)}
+.rangee{display:flex;align-items:center;gap:12px;margin-top:14px;flex-wrap:wrap}
+
+/* ① la carte dans Le Jour */
+.entree{border-color:#5a4a26;background:linear-gradient(180deg,#221d15,#1b1713);padding:0;overflow:hidden}
+.entree .haut{padding:18px 18px 4px}
+.entree .q{font-family:var(--serif);font-size:23px;line-height:1.3;margin-top:2px}
+.entree .pourquoi{font-size:14px;color:var(--encre2);margin-top:8px;line-height:1.55}
+.entree .pourquoi b{color:var(--accent-doux);font-weight:600}
+.voix-puces{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.puce{font-size:11.5px;color:var(--encre2);border:1px solid var(--bord);border-radius:999px;padding:3px 9px 3px 7px;display:flex;align-items:center;gap:6px}
+.puce i{width:14px;height:3px;border-radius:2px;display:block}
+.entree .bas{padding:0 18px 16px}
+.bande{position:absolute;top:10px;right:8px;width:92px;height:86px;opacity:.9}
+.entree{position:relative}.entree .chapo{padding-right:90px}.entree .q{padding-right:70px}
+
+/* ② la trame */
+.tete h2{font-family:var(--serif);font-weight:500;font-size:25px}
+.tete p{font-size:14px;color:var(--encre2);margin-top:4px}
+.metier{margin:14px -6px 6px;border-radius:12px;overflow:hidden;border:1px solid var(--bord);background:#100d0b}
+.metier svg{display:block;width:100%;height:auto}
+.legende{display:flex;gap:12px;flex-wrap:wrap;font-size:11.5px;color:var(--encre3);margin:8px 0 4px}
+.legende span{display:flex;align-items:center;gap:5px}
+.legende i{width:12px;height:3px;border-radius:2px;display:block}
+.question{display:flex;align-items:center;gap:12px;padding:12px 2px;border-bottom:1px solid #2a241a;cursor:pointer}
+.question .fils{flex:none;display:flex;gap:2px}
+.question .fils i{width:4px;height:22px;border-radius:2px;background:#2e271c}
+.question .t{flex:1;font-family:var(--serif);font-size:16.5px;line-height:1.3}
+.question.lue .t{color:var(--encre2)}
+.question .m{font-size:12px;color:var(--encre3);white-space:nowrap}
+.question.jour{background:#241e14;border:1px solid #4a3d22;border-radius:10px;padding:12px 10px;margin:6px -4px}
+.question .sous{display:block;font:12.5px var(--sans);color:var(--accent-doux);margin-top:3px}
+.saison{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:#1a150c;background:var(--accent-doux);border-radius:999px;padding:2px 7px;margin-left:6px;font-family:var(--sans);vertical-align:2px}
+.groupe{font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:var(--encre3);margin:20px 0 4px}
+
+/* ③ la lecture d'une question */
+.lecture{padding:0;background:#16120f}
+.barre{position:sticky;top:0;background:#16120fee;backdrop-filter:blur(6px);padding:14px 18px 10px;z-index:2;display:flex;justify-content:space-between;font-size:12px;color:var(--encre3)}
+.texte{padding:8px 24px 10px;font-family:var(--serif);font-size:18.5px;line-height:1.65;color:#e8dcbb}
+.texte h2{font-weight:500;font-size:28px;line-height:1.25;margin:4px 0 6px}
+.texte .sous{font-family:var(--sans);font-size:13.5px;color:var(--encre3);margin-bottom:8px;line-height:1.5}
+.voix{margin-top:26px;padding-left:16px;border-left:3px solid var(--c)}
+.voix .qui{font-family:var(--sans);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--c);font-weight:600}
+.voix .de{font-family:var(--sans);font-size:13px;color:var(--encre3);margin:2px 0 10px}
+.voix p+p{margin-top:12px}
+.voix .plus{font-family:var(--sans);font-size:13px;color:var(--accent-doux);margin-top:10px;display:inline-block;cursor:pointer}
+.voix.tissee .qui::after{content:" · tissé";color:var(--encre3);font-weight:400}
+.ecart{margin:28px 0 0;padding:16px 18px;border-radius:12px;background:#1f1a13;border:1px solid var(--bord);font-family:var(--sans);font-size:14.5px;color:var(--encre2);line-height:1.6}
+.ecart b{color:var(--encre);font-weight:600}
+.fin{margin:30px 18px 10px;text-align:center;border-top:1px solid var(--bord);padding-top:22px}
+.fin p{font-family:var(--serif);font-size:18px}
+.fin .petit{font-family:var(--sans);font-size:13px;color:var(--encre3);margin-top:6px}
+.fin .rangee{justify-content:center}
+.fin svg{display:block;width:100%;height:auto;border-radius:10px;margin:12px 0 4px;border:1px solid var(--bord)}
+
+/* notes */
+.notes{margin-top:34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.note{background:var(--papier2);border:1px solid var(--bord);border-radius:var(--r);padding:18px 20px}
+.note h3{font-family:var(--serif);font-weight:500;font-size:19px;color:var(--accent-doux);margin-bottom:8px}
+.note p,.note li{font-size:14px;color:var(--encre2);line-height:1.6}
+.note ul,.note ol{padding-left:18px}
+.note li+li{margin-top:5px}
+.note b{color:var(--encre)}
+.note a{color:var(--accent-doux)}
+table{width:100%;border-collapse:collapse;font-size:13px;color:var(--encre2)}
+td,th{padding:6px 4px;border-bottom:1px solid #2a241a;text-align:left;vertical-align:top}
+th{color:var(--encre3);font-weight:500;font-size:11px;text-transform:uppercase;letter-spacing:.1em}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@keyframes tisse{from{stroke-dashoffset:var(--l)}to{stroke-dashoffset:0}}
+.neuf-fil{stroke-dasharray:var(--l);animation:tisse 1.4s cubic-bezier(.2,0,0,1) forwards}
+</style>
+</head>
+<body>
+<div class="planche">
+  <h1>Les questions et <span>la trame</span></h1>
+  <p class="intro">Proposition B pour Martin, rien n'est codé. On ne lit plus « l'astre », puis « le nombre », puis « l'animal » : on lit <b>une question de vie</b>, et chaque système y répond à sa façon. Chaque réponse lue allume un point dans une rosace brodée qui n’appartient qu'à la personne. Le motif dépend de sa date de naissance : deux personnes n'ont jamais la même trame. Les écrans se touchent : clique sur « Lire » ou sur une question.</p>
+
+  <div class="ecrans">
+    <!-- ① LE JOUR -->
+    <div class="tel">
+      <div class="tel-nom">① Dans Le Jour</div>
+      <div class="ecran">
+        <div class="carte fantome"><div class="chapo">Aujourd'hui</div><p>Le message du matin et le pas du jour, comme maintenant.</p></div>
+        <div class="carte fantome"><div class="chapo">La Lune · la phase</div><p>…</p></div>
+
+        <div class="carte entree">
+          <div class="haut">
+            <div class="chapo">Martin, une question pour toi aujourd'hui</div>
+            <div class="q">Comment aimes-tu&nbsp;?</div>
+            <p class="pourquoi">La Lune traverse <b>ta maison 7</b>, celle du couple. C'est un bon moment pour lire ce que ton ciel, tes nombres et ton animal disent de ta façon d'aimer.</p>
+            <div class="voix-puces">
+              <span class="puce"><i style="background:var(--ciel)"></i>ta Vénus</span>
+              <span class="puce"><i style="background:var(--nombre)"></i>ton nombre du foyer</span>
+              <span class="puce"><i style="background:var(--chinois)"></i>ton Cheval</span>
+            </div>
+          </div>
+          <div class="bas">
+            <div class="rangee">
+              <button class="bouton" onclick="aller('lec')">Lire</button>
+              <span class="minutes">3 réponses · ≈ 9 min · à ton rythme</span>
+            </div>
+          </div>
+          <svg class="bande" id="bande-jour" aria-hidden="true"></svg>
+        </div>
+
+        <div class="carte fantome"><div class="chapo">Le fil du jour</div><p>…</p></div>
+      </div>
+    </div>
+
+    <!-- ② TA TRAME -->
+    <div class="tel">
+      <div class="tel-nom">② Ta trame (toutes les questions)</div>
+      <div class="ecran" id="trame">
+        <div class="tete">
+          <h2>La trame de Martin</h2>
+          <p>4 questions lues sur 11 · 9 fils tissés sur 31</p>
+        </div>
+        <div class="metier"><svg id="tapis" viewBox="0 0 320 300" aria-label="Ta trame : 9 fils tissés sur 31"></svg></div>
+        <div class="legende">
+          <span><i style="background:var(--ciel)"></i>ton ciel</span>
+          <span><i style="background:var(--nombre)"></i>tes nombres</span>
+          <span><i style="background:var(--chinois)"></i>ton animal</span>
+          <span><i style="background:var(--tarot)"></i>tes cartes</span>
+        </div>
+        <div id="questions"></div>
+      </div>
+    </div>
+
+    <!-- ③ LA LECTURE -->
+    <div class="tel">
+      <div class="tel-nom">③ Lire une question</div>
+      <div class="ecran lecture" id="lec">
+        <div class="barre"><span>‹ Ta trame</span><span id="compte">1 réponse sur 3</span></div>
+        <div class="texte">
+          <h2>Comment aimes-tu&nbsp;?</h2>
+          <p class="sous">Trois voix te répondent. Lis-les dans l'ordre ou une seule aujourd'hui : chaque voix lue tisse son fil.</p>
+
+          <div class="voix tissee" style="--c:var(--ciel)">
+            <div class="qui">Ton ciel répond</div>
+            <div class="de">Vénus en Bélier, en maison 5 · ≈ 4 min</div>
+            <p>Le texte du corpus, tel quel. Ici, un faux texte : ta façon d'aimer va droit au but. Quand quelqu'un te plaît, tu le sais vite et tu fais le premier pas.</p>
+            <p>Tu aimes l'élan des débuts et les personnes qui disent franchement ce qu'elles pensent.</p>
+            <span class="plus">Lire la suite ⌄</span>
+          </div>
+
+          <div class="voix" style="--c:var(--nombre)">
+            <div class="qui">Tes nombres répondent</div>
+            <div class="de">Ton nombre du foyer : 6 · ≈ 4 min</div>
+            <p>Tu prends soin des autres naturellement. Un foyer, pour toi, c'est un endroit où chacun se sent accueilli.</p>
+            <span class="plus">Lire la suite ⌄</span>
+          </div>
+
+          <div class="voix" style="--c:var(--chinois)">
+            <div class="qui">Ton animal répond</div>
+            <div class="de">Le Cheval · ≈ 1 min</div>
+            <p>Le Cheval aime avec enthousiasme et a besoin d'espace pour rester lui-même.</p>
+          </div>
+
+          <div class="ecart"><b>Là où tes voix se rejoignent</b> : ton ciel et ton animal parlent tous deux d'élan et de liberté. Tes nombres ajoutent le soin du foyer. Tu aimes vivement, et tu construis un lieu où l'on revient.</div>
+        </div>
+        <div class="fin">
+          <p>Deux fils de plus dans ta trame.</p>
+          <svg id="tapis-fin" viewBox="0 0 320 300" aria-hidden="true"></svg>
+          <p class="petit">11 fils tissés sur 31</p>
+          <div class="rangee">
+            <button class="bouton discret" onclick="aller('trame')">Voir ta trame</button>
+            <button class="bouton" onclick="aller('trame')">Une autre question</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="notes">
+    <div class="note">
+      <h3>1. L'idée en deux phrases</h3>
+      <p><b>Les questions</b> donnent un sens à la lecture : on ne lit pas « Vénus » ou « le 6 », on cherche « comment j'aime ». La force de Ta Trame, c'est d'avoir quatre systèmes ; ici, ils se répondent sur la même question, et c'est ce croisement qui surprend.</p>
+      <p style="margin-top:8px"><b>La trame</b> montre le chemin parcouru sans barre ni score : chaque voix lue allume un point et prolonge le fil d’or. La forme est calculé à partir de la date de naissance, donc il est propre à chaque personne. C'est le nom de l'app qui devient l'image.</p>
+    </div>
+    <div class="note">
+      <h3>2. Les 11 questions (tous les textes existants)</h3>
+      <table>
+        <tr><th>Question</th><th>Les voix (textes déjà au corpus)</th></tr>
+        <tr><td>Qui es-tu au fond ?</td><td>Soleil · Ascendant · ta période · ton animal</td></tr>
+        <tr><td>De quoi as-tu besoin pour être bien ?</td><td>Lune · nombre du foyer</td></tr>
+        <tr><td>Comment aimes-tu ?</td><td>Vénus · (foyer) · animal (couple)</td></tr>
+        <tr><td>Comment penses-tu et parles-tu ?</td><td>Mercure · nombre de la voix</td></tr>
+        <tr><td>Qu'est-ce qui te fait avancer ?</td><td>Mars · nombre de l'élan · Milieu du Ciel</td></tr>
+        <tr><td>Vers quoi te mène ta vie ?</td><td>but de vie · lois du but · carte de naissance</td></tr>
+        <tr><td>Où grandis-tu le plus facilement ?</td><td>Jupiter · motifs (élément, maître)</td></tr>
+        <tr><td>Qu'est-ce qui te demande du temps ?</td><td>Saturne · carte de fond</td></tr>
+        <tr><td>D'où viens-tu, où vas-tu ?</td><td>nœuds · héritages · Pluton</td></tr>
+        <tr><td>Qu'est-ce qui te rend unique ?</td><td>Uranus · Neptune · amas · trio</td></tr>
+        <tr><td>Quelle saison traverses-tu ?</td><td>année et mois personnels · cycle de vie · carte de l'année</td></tr>
+      </table>
+      <p style="margin-top:8px">31 voix, ≈ 90 min en tout. Chaque texte a UNE question principale : rien n'est lu deux fois.</p>
+    </div>
+    <div class="note">
+      <h3>3. La question du jour (règles fixes)</h3>
+      <ol>
+        <li><b>Une saison commence</b> (nouveau mois ou nouvelle année personnelle depuis moins de 3 jours) → « Quelle saison traverses-tu ? », marquée « nouveau ».</li>
+        <li><b>La Lune du jour</b> traverse une maison → la question liée à ce domaine (la table maison → domaine existe déjà dans le moteur), si elle a encore des voix non lues.</li>
+        <li><b>Sinon</b> → la première question non terminée, dans l'ordre du tableau.</li>
+      </ol>
+      <p style="margin-top:8px">La phrase « pourquoi aujourd'hui » vient d'un petit gabarit par domaine (12 phrases à écrire, pas plus).</p>
+    </div>
+    <div class="note">
+      <h3>4. « Là où tes voix se rejoignent »</h3>
+      <p>L'encadré final est la partie la plus originale, et la seule qui demande du nouveau contenu. Deux options, à décider ensemble :</p>
+      <ul>
+        <li><b>Simple</b> : des phrases écrites d'avance par paire d'éléments (ex. signe de feu + animal de feu), tirées d'une table, comme les relations.</li>
+        <li><b>Plus tard</b> : sans cet encadré, le guide fonctionne déjà ; on peut l'ajouter question par question.</li>
+      </ul>
+      <p style="margin-top:8px">Tout reste déterministe : aucune IA au moment de la lecture.</p>
+    </div>
+    <div class="note">
+      <h3>5. Ce que la recherche a guidé</h3>
+      <ul>
+        <li><b>Séances courtes et annoncées</b> : chaque voix affiche sa durée (Medium : ≈ 7 min capte le plus de lecture).</li>
+        <li><b>Guidé mais libre</b> : une question proposée par jour, toutes accessibles (le chemin imposé de Duolingo a été critiqué pour la liberté perdue).</li>
+        <li><b>Reprise exacte</b> : on revient à la voix et au paragraphe où on s'était arrêté (Kindle, Readwise Reader).</li>
+        <li><b>Départ déjà entamé</b> : les blocs déjà lus avec le fil de lecture actuel sont tissés dès le premier jour (Nunes et Drèze, 2006).</li>
+        <li><b>Pas de jeu</b> : pas de série à tenir, pas de confettis ; la rosace s’allume, c’est tout.</li>
+      </ul>
+    </div>
+    <div class="note">
+      <h3>6. Où et comment</h3>
+      <ul>
+        <li><b>Où</b> : une carte dans Le Jour, sous « Aujourd'hui » et la Lune. « Ta trame » s'ouvre en plein écran depuis cette carte.</li>
+        <li><b>Mémoire</b> : voix lues et position dans la voix, sur l'appareil, par profil. Elle doit survivre aux mises à jour (le fil actuel repart à zéro à chaque déploiement) : seule une voix dont le texte change redevient « à lire ».</li>
+        <li><b>Lu = vraiment lu</b> : fin atteinte + temps passé, comme le fil actuel, plus un geste manuel.</li>
+        <li><b>Ton</b> : tutoiement, positif, genre neutre (« les personnes qui… »).</li>
+        <li><b>Accessibilité</b> : progression écrite en mots, rosace décrite pour les lecteurs d'écran, mouvement réduit respecté.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+/* La tapisserie : chaînes verticales sombres, fils de trame horizontaux.
+   Chaque fil lu passe dessus/dessous selon un motif en losange décalé par une
+   graine (ici la date de naissance 6/4/1980) : le motif est propre à chacun. */
+const COUL = {c:'#d9b95c',n:'#c9805a',h:'#7fa88f',t:'#9c86c4'};
+// 38 voix dans l'ordre des questions : c=ciel n=nombres h=animal t=cartes
+const VOIX = 'cchc cn chn cn cnc nnt ct cnn cnc cc ncct'.replace(/ /g,'').split('');
+const graine = 6*31 + 4*12 + 1980;
+/* La broderie : une rosace à 11 branches, une par question. Chaque voix est
+   un point sur sa branche ; une voix lue s'allume dans sa couleur et le fil
+   d'or la relie à la précédente. La rotation et la courbure viennent de la
+   date de naissance : chaque personne a sa propre rosace. */
+function broderie(svg, lusParQ, neuveQ){
+  const W=320, H=300, cx=W/2, cy=H/2, n=Q.length;
+  const rot = (graine%360)*Math.PI/180, courbe = .35 + (graine%7)/20;
+  let fils='', points='', fond='';
+  fond += `<circle cx="${cx}" cy="${cy}" r="128" fill="none" stroke="#2c251b" stroke-width=".6"/>`;
+  fond += `<circle cx="${cx}" cy="${cy}" r="3" fill="#d9b95c"/>`;
+  Q.forEach((q,i)=>{
+    const voix=q[1].split(''), lus=lusParQ[i], a=rot+i*2*Math.PI/n;
+    let px=cx, py=cy, chemin=`M${cx},${cy}`, cheminLu=`M${cx},${cy}`;
+    voix.forEach((c,k)=>{
+      const r = 52 + k*24, b = a + courbe*k*0.18;
+      const x = cx + r*Math.cos(b), y = cy + r*Math.sin(b);
+      const mx = (px+x)/2 + 9*Math.cos(b+Math.PI/2), my = (py+y)/2 + 9*Math.sin(b+Math.PI/2);
+      const seg = ` Q${mx.toFixed(1)},${my.toFixed(1)} ${x.toFixed(1)},${y.toFixed(1)}`;
+      chemin += seg; if(k<lus) cheminLu += seg;
+      const lu = k<lus;
+      points += lu
+        ? `<circle cx="${x}" cy="${y}" r="4.2" fill="${COUL[c]}"/><circle cx="${x}" cy="${y}" r="8" fill="${COUL[c]}" opacity=".14"/>`
+        : `<circle cx="${x}" cy="${y}" r="2.6" fill="none" stroke="#5b4e38" stroke-width="1"/>`;
+      px=x; py=y;
+    });
+    fils += `<path d="${chemin}" fill="none" stroke="#3a3124" stroke-width=".8" stroke-dasharray="2 4"/>`;
+    if(lus) fils += `<path d="${cheminLu}" fill="none" stroke="#d9b95c" stroke-width="1.4" stroke-linecap="round" class="${i===neuveQ?'neuf-fil':''}" style="--l:200"/>`;
+  });
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  svg.innerHTML = fond + fils + points;
+}
+
+const Q = [
+  ['Qui es-tu au fond ?','cchc',4,'lue',10],
+  ['De quoi as-tu besoin pour être bien ?','cn',2,'lue',8],
+  ['Comment aimes-tu ?','chn',1,'jour',9],
+  ['Comment penses-tu et parles-tu ?','cn',2,'lue',9],
+  ['Qu\'est-ce qui te fait avancer ?','cnc',2,'',10],
+  ['Vers quoi te mène ta vie ?','nnt',0,'',9],
+  ['Où grandis-tu le plus facilement ?','ct',0,'',6],
+  ['Qu\'est-ce qui te demande du temps ?','cnn',0,'',6],
+  ['D\'où viens-tu, où vas-tu ?','cnc',0,'',6],
+  ['Qu\'est-ce qui te rend unique ?','cc',0,'',10],
+  ['Quelle saison traverses-tu ?','ncct',0,'saison',8],
+];
+let html = '<div class="groupe">La question du jour</div>';
+const rendu = q => {
+  const [t,v,lus,etat,min] = q;
+  const fils = v.split('').map((c,i)=>`<i style="${i<lus?`background:${COUL[c]}`:''}"></i>`).join('');
+  return `<div class="question ${etat==='lue'?'lue':''} ${etat==='jour'?'jour':''}" onclick="aller('lec')">
+    <span class="fils">${fils}</span>
+    <span class="t">${t}${etat==='saison'?'<span class="saison">nouveau</span>':''}${etat==='jour'?'<span class="sous">la Lune traverse ta maison 7 · 1 voix lue sur 3</span>':''}</span>
+    <span class="m">${etat==='lue'?'lue':min+' min'}</span></div>`;
+};
+html += rendu(Q[2]) + '<div class="groupe">Toutes les questions</div>';
+Q.forEach((q,i)=>{ if(i!==2) html += rendu(q); });
+document.getElementById('questions').innerHTML = html;
+const LUS = Q.map(q=>q[2]);
+broderie(document.getElementById('tapis'), LUS, -1);
+const APRES = LUS.slice(); APRES[2] = 3;
+broderie(document.getElementById('tapis-fin'), APRES, 2);
+// Dans Le Jour : la même rosace, en médaillon
+broderie(document.getElementById('bande-jour'), LUS, -1);
+
+function aller(id){const e=document.getElementById(id);e.scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});e.style.outline='1px solid #d9b95c';setTimeout(()=>e.style.outline='',900)}
+</script>
+</body>
+</html>
