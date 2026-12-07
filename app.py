@@ -31,6 +31,7 @@ from pywebpush import webpush
 
 import album as ALBUM
 import auth
+from moteur import accord as ACCORD
 from moteur import ages
 from moteur import aspects as A
 from moteur import chinois
@@ -379,6 +380,39 @@ def _pas_de_cache(reponse):
 
 
 # ------------------------------------------------ verrou serveur (comptes)
+@app.after_request
+def _accorder_genre(reponse):
+    """Accord en genre du corpus (moteur/accord.py) — UN seul point de sortie.
+
+    Toute réponse JSON de l'API passe ici : les repères `{masc|fém[|neutre]}`
+    prennent le genre du profil de l'URL (`profil_id`), et `{b:…}` celui de la
+    personne B des relations. Sans profil (lexique, corpus…), genre « x » : un
+    repère n'arrive JAMAIS brut au navigateur. Enregistré après Compress(app),
+    donc exécuté AVANT la compression (Flask déroule les after_request à
+    l'envers). Le bundle passe ici une seule fois, en entier.
+    """
+    if (not request.path.startswith("/api/") or reponse.direct_passthrough
+            or reponse.mimetype != "application/json"):
+        return reponse
+    corps = reponse.get_data()
+    if b"|" not in corps:          # aucun repère possible : rien à faire
+        return reponse
+    va = request.view_args or {}
+    genre = genre_b = "x"
+    try:
+        if va.get("profil_id"):
+            genre = (_charger(va["profil_id"]) or {}).get("genre") or "x"
+        if va.get("b_genre") in ("profil", "contact") and va.get("b_id"):
+            genre_b = (_charger_entite(va["b_genre"], va["b_id"]) or {}).get("genre") or "x"
+    except Exception:
+        pass
+    donnees = json.loads(corps)
+    rendu = ACCORD.accorder_tout(donnees, genre, genre_b)
+    if rendu != donnees:
+        reponse.set_data(json.dumps(rendu, ensure_ascii=False))
+    return reponse
+
+
 #
 # Une seule porte pour tout l'app : avant CHAQUE requête, si l'URL parle d'un
 # profil (ou d'un contact, qui est une identité de naissance aussi), on exige
@@ -2425,7 +2459,9 @@ class _Libelles(dict):
     coquille dans le corpus ne doit jamais casser la page du Jour."""
 
     def __missing__(self, cle):
-        return ""
+        # Un repère d'accord {masc|fém} n'est pas une variable : on le rend
+        # intact, l'after_request _accorder_genre l'accordera.
+        return "{" + cle + "}" if "|" in cle else ""
 
 
 def _texte_cause(carte_perso):

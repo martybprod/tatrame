@@ -74,6 +74,9 @@ Ils ont déjà été retravaillés une fois. Ta tâche : **la touche finale**, p
 10. Si un champ te paraît mal posé, écris sous lui une ligne `Note : À REVOIR — pourquoi` plutôt que de deviner.
 
 **Format de retour** (c'est ce qui permet de reprendre ton travail) :
+7b. **Repères d'accord `{masculin|féminin}`** : si un texte contient `{attaché|attachée}` (ou une 3e forme
+   `{attaché|attachée|lié de près}`, ou `{b:prêt|prête}` pour l'autre personne), garde-le TEL QUEL avec ses accolades
+   et ses barres : l'app choisit la forme selon le genre. Tu peux en écrire un plutôt que tordre une phrase.
 - **Rends toute ta réponse dans UN SEUL bloc de code Markdown** (entre ```markdown et ```).
 - Garde les lignes de titre `#### [identifiant]` telles quelles, et les étiquettes (`Résumé :`, `Le mouvement :`…).
 - Réécris le texte après les deux-points, **sur une seule ligne par champ**. Tu peux omettre un champ que tu ne changes pas.
