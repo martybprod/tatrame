@@ -43,3 +43,30 @@ def famille(texte):
         if p.search(texte or ""):
             return n
     return "autre"
+
+
+# L'ordre de préférence de « l'autre piste » : les familles les plus
+# nourrissantes d'abord, le point de départ tourne avec la date.
+ORDRE_PISTE = ["savourer", "corps", "gratitude", "dehors", "lien", "douceur",
+               "ecriture", "observation", "parole", "pause", "acceptation",
+               "concret", "limite", "autre"]
+
+
+def autre_piste(date, conseil, couches, exclus=()):
+    """« Autre piste pour aujourd'hui » (Martin, 2026-12-07) : un pas des couches
+    de fond (la Lune, la phase, le mois, l'année), dans une famille différente
+    du pas du jour. Déterministe : ne dépend que de la date.
+
+    conseil : le pas du jour (l'amorce) ; couches : [(origine, texte), …] ;
+    exclus : textes à écarter (la piste de la veille).
+    Rend {origine, texte, famille}, ou None si aucune couche ne convient.
+    """
+    f = famille(conseil)
+    cands = [(o, t, famille(t)) for o, t in couches if t and t not in exclus]
+    cands = [c for c in cands if c[2] not in (f, "focalisation")]
+    k = date.toordinal() % len(ORDRE_PISTE)
+    for fam in ORDRE_PISTE[k:] + ORDRE_PISTE[:k]:
+        for o, t, ff in cands:
+            if ff == fam:
+                return {"origine": o, "texte": t, "famille": ff}
+    return None

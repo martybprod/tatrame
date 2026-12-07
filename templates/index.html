@@ -3267,7 +3267,7 @@ async function ouvrirDomainePlein(domaine, label) {
     const c = r.texte;
     _cacheDomaines[domaine] = c
       ? `<div class="miroir" style="font-size:16px;margin-bottom:8px">${T(c.miroir)}</div>
-         ${blocGestePlie(c.geste, label, c.miroir)}
+         ${blocGeste(c.geste, label, c.miroir)}
          ${aide("D'où vient ce conseil ?", "Une strate de coaching distillée de nombreux ouvrages de développement personnel, réécrite dans la voix de Ta Trame. Tu choisis le domaine ; le transit dominant du jour et la phase ou la tonalité choisissent l'entrée à l'intérieur. C'est le ciel qui décide — reviens demain, ce ne sera pas la même.")}`
       : `<p class="quoi">Le corpus n'a pas encore d'entrée pour cette configuration du ciel, ${T(label).toLowerCase()}.</p>`;
   }
@@ -3533,6 +3533,12 @@ async function chargerJour(donnees) {
       <div class="miroir">${T(titre.miroir)}</div>
       ${titre.geste ? `<p class="sous-rubrique">Comment faire</p>` : ''}
       ${blocGeste(titre.geste, "Aujourd'hui", titre.miroir)}
+      ${/* Autre piste (2026-12-07) : un pas des couches de fond, d'une autre
+         famille que le pas du jour — une option, pas un second devoir. Sa
+         source est nommée pour qu'on la retrouve dans sa couche. */''}
+      ${j.autre_piste && j.autre_piste.texte ? `<p class="sous-rubrique">Autre piste pour aujourd'hui</p>
+        <p class="quoi" style="margin:-4px 0 8px">${T(j.autre_piste.origine)}</p>
+        ${blocGeste(j.autre_piste.texte, j.autre_piste.origine, '')}` : ''}
       ${cielMene && dom ? domCalc : aide("D'où vient ce message ?", "Chaque jour, plusieurs voix se disputent la place : le ciel du jour (une planète qui touche ton thème de naissance), ta numérologie (le changement d'année ou de mois personnel), la Lune (Nouvelle ou Pleine) et ton signe chinois (la relation entre l'animal du jour et le tien). Ta Trame calcule laquelle est la plus marquante aujourd'hui et retient son message, différent pour chacun selon ton thème.")}
       ${cielMene ? domRetourAide : ''}`;
     const idAuj = 'ac-aujourdhui';

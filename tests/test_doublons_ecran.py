@@ -187,3 +187,24 @@ def test_deux_calculs_du_meme_jour_donnent_les_memes_textes():
     app._MEMO_JOURS.clear()
     assert _gestes(d) == a
 
+
+
+# ---- « Autre piste pour aujourd'hui » (2026-12-07) ----
+import datetime as _dt
+from moteur import familles as _F
+
+
+def test_autre_piste_change_de_famille():
+    couches = [("Ton mois", "Note trois idées dans ton carnet."),
+               ("La Lune aujourd'hui", "Savoure ton café en silence.")]
+    p = _F.autre_piste(_dt.date(2026, 12, 7), "Écris une liste de tes envies.", couches)
+    assert p["origine"] == "La Lune aujourd'hui" and p["famille"] == "savourer"
+
+
+def test_autre_piste_ecarte_la_veille_et_reste_deterministe():
+    couches = [("Ton mois", "Savoure ton repas."), ("La phase", "Marche dix minutes.")]
+    d = _dt.date(2026, 12, 7)
+    a = _F.autre_piste(d, "Écris.", couches)
+    assert a == _F.autre_piste(d, "Écris.", couches)
+    b = _F.autre_piste(d, "Écris.", couches, exclus=(a["texte"],))
+    assert b and b["texte"] != a["texte"]

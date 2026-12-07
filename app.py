@@ -2551,7 +2551,28 @@ def _jour_pour(profil, date):
     Le dictionnaire stocké n'est plus touché après insertion ; on rend une
     copie profonde, car certains consommateurs enrichissent le leur.
     """
-    return _jour_brut(profil, date)
+    jour = _jour_brut(profil, date)
+    # L'autre piste ne répète pas celle de la veille (le pas du mois et de
+    # l'année tient la semaine) : on la recalcule en l'écartant.
+    piste = jour.get("autre_piste")
+    if piste:
+        hier = (_jour_brut(profil, date - dt.timedelta(days=1)).get("autre_piste") or {}).get("texte")
+        if hier == piste["texte"]:
+            jour["autre_piste"] = _autre_piste(date, jour["titre"], jour["textes"], exclus=(hier,))
+    return jour
+
+
+def _autre_piste(date, titre, textes, exclus=()):
+    """« Autre piste pour aujourd'hui » — voir moteur/familles.py::autre_piste."""
+    return FAMILLES.autre_piste(
+        date, titre.get("amorce") or titre.get("geste") or "",
+        [(nom, (textes.get(g) or {}).get("geste") or "") for g, nom in _COUCHES_PISTE],
+        exclus)
+
+
+# Les couches de fond qui nourrissent « Autre piste pour aujourd'hui ».
+_COUCHES_PISTE = [("lune_maison", "La Lune aujourd'hui"), ("phase", "Le moment du cycle"),
+                  ("mois_perso", "Ton mois"), ("annee_perso", "Ton année")]
 
 
 def _jour_brut(profil, date):
@@ -2785,6 +2806,12 @@ def _jour_pour_calcule(profil, date):
                                     cle_dominante=dom["cle"] if dom else None,
                                     titres_recents=titres_recents)
 
+    # « Autre piste pour aujourd'hui » (2026-12-07) : sous le pas du jour, dans
+    # son plein écran, un pas des couches de fond, d'une autre famille — les
+    # nouveaux conseils remontent dans le parcours principal sans devenir un
+    # second devoir. La source est nommée : on la retrouve dans sa couche.
+    autre = _autre_piste(date, titre, textes)
+
     return {
         "complet": True,
         "date": date.isoformat(),
@@ -2792,6 +2819,7 @@ def _jour_pour_calcule(profil, date):
         "jour": j,
         "textes": textes,
         "titre": titre,
+        "autre_piste": autre,
         "routeur": routage,
         "repetition_ciel": repetition_ciel,
         "manque": [g for g, _ in j["cles"] if not textes.get(g)],
