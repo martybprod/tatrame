@@ -50,6 +50,7 @@ Object.assign(LIB, {
   alimenter: 'Ce qui la nourrit', contrarie: 'Quand elle est contrariée', invitation_personnelle: "L'invitation",
   pour_l_annee: "Pour l'année",
   conditionnement: 'Ce qui se rejoue en toi',
+  ce_qui_se_passe: 'Ce qui se passe', quand_ca_se_termine: 'Quand ça se termine',
 });
 
 /* Une liste de [intertitre, texte] à partir d'un objet du corpus, dans un
@@ -135,6 +136,37 @@ function voixLiens(B, cle) {
 }
 const A = k => [[k, 'ciel', B => voixAstre(B, k)], ['liens_' + k, 'ciel', B => voixLiens(B, k)]];
 
+/* LES PASSAGES EN COURS (2026-12-07) — « Que traverses-tu en ce moment ? »
+   Chaque transit lent actif (Jupiter, Saturne, Pluton sur Soleil, Lune, Asc,
+   MC ; calculé par moteur/transits_lents.py, livré dans B.jour.transits_lents)
+   est une voix. Les textes ne portent aucune date : c'est l'app qui affiche
+   la fenêtre (« d'octobre 2026 à juin 2027 »). L'id de la voix inclut le
+   début du passage : un nouveau passage sur le même point se relit. */
+const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+const deMois = m => (/^[aeiouéèêàâîôûy]/i.test(m) ? "d'" : 'de ') + m;
+function fenetre(t) {
+  const d = new Date(t.debut + 'T12:00:00'), f = new Date(t.fin + 'T12:00:00');
+  const md = MOIS[d.getMonth()], mf = MOIS[f.getMonth()];
+  const memeAn = d.getFullYear() === f.getFullYear();
+  if (memeAn && md === mf) return `en ${md} ${d.getFullYear()}`;
+  const de = t.debut_ouvert ? `depuis au moins ${md} ${d.getFullYear()}` : `${deMois(md)}${memeAn ? '' : ' ' + d.getFullYear()}`;
+  const a = t.fin_ouvert ? `jusqu'après ${mf} ${f.getFullYear()}` : `à ${mf} ${f.getFullYear()}`;
+  return `${de} ${a}`;
+}
+const ORDRE_PASSAGE = ['en_bref', 'ce_qui_se_passe', 'au_quotidien', 'ce_qui_aide', 'le_revers', 'quand_ca_se_termine'];
+function voixPassages(B) {
+  return (B.jour?.transits_lents || []).map(t => {
+    const astre = nomAstre(t.astre), point = `${article(t.point)} ${nomAstre(t.point)}`;
+    const verbe = LEX?.aspects?.[t.classe]?.nom || t.aspect;
+    const titre = `${astre} ${verbe} ${point}`;
+    return ['tl_' + t.cle + '_' + t.debut, 'ciel', () => {
+      const s = sections(t.texte, ORDRE_PASSAGE);
+      if (!s.length) return null;
+      return { titre, de: `${titre} · ${fenetre(t)}`, nouveau: !!t.nouveau, sections: s };
+    }];
+  });
+}
+
 /* Les 11 questions. Chaque voix : [id, système, fonction(B) → voix|null]. */
 const QUESTIONS = [
   { id: 'qui', q: 'Qui es-tu au fond ?', voix: [
@@ -192,6 +224,7 @@ const QUESTIONS = [
     ['motifs_trait', 'ciel', B => { const s = voixGlobaux(B, k => !/^(element_dominant|modalite_dominante|maitre)/.test(k));
       return s.length ? { titre: 'Les motifs de ton ciel', de: 'Ce qui se remarque dans ton ciel', sections: s } : null; }],
   ]},
+  { id: 'traverser', q: 'Que traverses-tu en ce moment ?', passages: true, voix: voixPassages },
   { id: 'saison', q: 'Quelle saison traverses-tu ?', saison: true, voix: [
     ['annee_perso', 'nombre', B => { const a = B.jour?.textes?.annee_perso; const n = B.jour?.jour?.annee_personnelle;
       return voixDetail(a?.detail, `Ton année ${n ?? ''}`.trim(), `Ton année personnelle${n != null ? ' · ' + n : ''}`); }],
@@ -269,7 +302,8 @@ function marquer(v, i, valeur) {
 /* Le modèle : les questions avec leurs voix résolues sur le bundle. */
 function construire(B) {
   return QUESTIONS.map(q => {
-    const voix = q.voix.map(([id, sys, f]) => {
+    const liste = typeof q.voix === 'function' ? q.voix(B) : q.voix;
+    const voix = liste.map(([id, sys, f]) => {
       let r = null;
       try { r = f(B); } catch (e) { r = null; }
       if (!r || !r.sections?.length) return null;
@@ -301,6 +335,10 @@ function questionDuJour(B) {
   sauver();
   const recente = ETAT.saison.depuis && B.jour?.date &&
     (new Date(B.jour.date) - new Date(ETAT.saison.depuis)) / 864e5 < 3;
+  // 0. Un passage lent commence (moins de deux semaines) : il passe avant tout.
+  const qPassage = MODELE.find(q => q.passages);
+  const vNeuve = qPassage && !finie(qPassage) && qPassage.voix.find(v => v.nouveau && !estLue(v));
+  if (vNeuve) return { q: qPassage, pourquoi: `Un passage commence : ${vNeuve.titre}, ${vNeuve.de.split(' · ').pop()}.` };
   if (recente && qSaison && !finie(qSaison))
     return { q: qSaison, pourquoi: `Ton mois ${j.mois_personnel} commence : voici ce que cette nouvelle saison t'apporte.` };
   // 2. Une question déjà entamée passe avant une nouvelle : on finit ce qu'on a commencé.
@@ -501,7 +539,7 @@ function pageTrame(neuve) {
     const fini = finie(q), jour = q.id === duJour.id;
     const nbB = q.voix.reduce((a, v) => a + v.bouchees.length, 0), lusB = q.voix.reduce((a, v) => a + nbBLues(v), 0);
     const fils = q.voix.map(v => `<i style="${estLue(v) ? 'background:' + COUL[v.sys] : enCours(v) ? `background:${COUL[v.sys]};opacity:.45` : ''}"></i>`).join('');
-    const neuf = q.saison && ETAT.saison?.depuis && !fini;
+    const neuf = !fini && ((q.saison && ETAT.saison?.depuis) || (q.passages && q.voix.some(v => v.nouveau)));
     return `<button type="button" class="gd-question ${fini ? 'lue' : ''} ${jour ? 'jour' : ''}" data-q="${q.id}">
       <span class="gd-fils" aria-hidden="true">${fils}</span>
       <span class="gd-t">${esc(typo(q.q))}${neuf ? '<span class="gd-neuf-etiq">nouveau</span>' : ''}${lusB && !fini ? `<small>${lusB} partie${lusB > 1 ? 's' : ''} lue${lusB > 1 ? 's' : ''} sur ${nbB}</small>` : ''}</span>

@@ -48,6 +48,7 @@ from moteur import tarot as TAR
 from moteur import mineurs as MIN
 from moteur import synthese
 from moteur import temps as TEMPS
+from moteur import transits_lents as TL
 from moteur.corpus import Corpus
 from moteur.geo import ATTRIBUTION, Lieux
 from moteur.numerologie import (annee_personnelle, mois_personnel,
@@ -379,7 +380,6 @@ def _pas_de_cache(reponse):
     return reponse
 
 
-# ------------------------------------------------ verrou serveur (comptes)
 @app.after_request
 def _accorder_genre(reponse):
     """Accord en genre du corpus (moteur/accord.py) — UN seul point de sortie.
@@ -413,6 +413,7 @@ def _accorder_genre(reponse):
     return reponse
 
 
+# ------------------------------------------------ verrou serveur (comptes)
 #
 # Une seule porte pour tout l'app : avant CHAQUE requête, si l'URL parle d'un
 # profil (ou d'un contact, qui est une identité de naissance aussi), on exige
@@ -2573,6 +2574,25 @@ def _choisir_geste(entree, date, rythme, familles_ecran=None):
     return _poser_geste(entree, choisi)
 
 
+def _transits_lents_pour(theme, date):
+    """« Que traverses-tu en ce moment ? » — les passages lents actifs
+    (Jupiter, Saturne, Pluton sur Soleil, Lune, Asc, MC) avec leur fenêtre,
+    et leur texte. Le texte long vient de `transits_lents.json` (lot en
+    rédaction) ; tant qu'il manque, repli sur le message court du jour
+    (`transits_generiques`), marqué `provisoire`."""
+    sortie = []
+    for t in TL.transits_lents(theme, date, TL.serie_skyfield(moteur.eph)):
+        texte = corpus.lire("transits_lents", "transits_lents", t["cle"])
+        provisoire = False
+        if not texte:
+            court = corpus.lire("transits", "transits_generiques", f"{t['astre']}_{t['classe']}")
+            texte = ({"resume": court.get("miroir"), "ce_qui_aide": court.get("geste")}
+                     if court else None)
+            provisoire = True
+        sortie.append({**t, "texte": texte, "provisoire": provisoire})
+    return sortie
+
+
 def _jour_pour(profil, date):
     """Tout le calcul du Jour pour un profil, à une date — factorisé hors de
     la route pour que le scheduler des rappels push (voir `_envoyer_rappels`)
@@ -2867,6 +2887,8 @@ def _jour_pour_calcule(profil, date):
         "pas_semaine": pas_semaine,
         # La couche la plus lente : la traversée de la vie, universelle.
         "vie": _bloc_vie(n["jour"], n["mois"], n["annee"], date),
+        # Les grands passages en cours (fenêtres de dates) — lus par le guide.
+        "transits_lents": _transits_lents_pour(theme, date),
     }
 
 
