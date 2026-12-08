@@ -428,21 +428,29 @@
    "amorce": "Prends une décision qui reflète vraiment tes valeurs ou exprime clairement ta position sur un sujet important. Tu peux affirmer qui tu es sans attendre l'approbation des autres.",
    "miroir": "Une envie d'agir pour toi-même, sans détour ni permission demandée à personne, monte fort aujourd'hui. Ce n'est pas de l'impatience ordinaire, c'est ton identité qui réclame d'être exprimée par un geste, tout de suite.",
    "geste": "Fais aujourd'hui une chose qui affirme clairement qui tu es, une décision, une prise de position, un pas en avant. Pas besoin de la justifier longuement aux autres. L'élan sait déjà pourquoi il pousse.",
-   "pensee_soir": "Cette envie d'agir pour toi-même, sans demander permission, où a-t-elle atterri aujourd'hui ? Repense au geste qu'elle a fini par devenir."
+   "pensee_soir": "Cette envie d'agir pour toi-même, sans demander permission, où a-t-elle atterri aujourd'hui ? Repense au geste qu'elle a fini par devenir.",
+   "source_livre": "d'après Brené Brown",
+   "source_idee": "§20.7"
   },
   "mars_carre-opposition_soleil": {
    "amorce": "Fais un premier pas vers ce que tu souhaites, même si tu hésites encore à te lancer. L'envie suffit, l'assurance vient en marchant.",
    "approche": {
     "miroir": "Une envie d'avancer commence à se cogner contre une hésitation intérieure. Le blocage n'est pas encore net, mais tu sens déjà que quelque chose freine ton élan.",
-    "geste": "Repère ce qui, précisément, retient ton envie d'agir aujourd'hui. Tu n'as rien à forcer maintenant, juste à nommer ce qui commence à freiner ta place."
+    "geste": "Repère ce qui, précisément, retient ton envie d'agir aujourd'hui. Tu n'as rien à forcer maintenant, juste à nommer ce qui commence à freiner ta place.",
+    "source_livre": "d'après Patrice Ras",
+    "source_idee": "§10.9"
    },
    "coeur": {
     "miroir": "Tu veux avancer et affirmer ta place aujourd'hui, mais une hésitation freine, comme si le droit d'agir manquait. L'envie est là, la permission intérieure tarde à suivre.",
-    "geste": "Avance quand même d'un petit pas, sans attendre un feu vert qui ne vient pas toujours à temps. Choisis la version la plus modeste de ton envie. Elle suffit largement pour aujourd'hui."
+    "geste": "Avance quand même d'un petit pas, sans attendre de feu vert. Prends la version de ton envie qui demande deux minutes et réalise-la aujourd'hui.",
+    "source_livre": "d'après James Clear",
+    "source_idee": "§1.31"
    },
    "retrait": {
     "miroir": "Le frein qui retenait ton élan ces derniers jours se desserre peu à peu. L'envie d'avancer redevient plus simple, sans que tu aies eu besoin d'une permission particulière.",
-    "geste": "Repense au petit pas que tu as fini par oser ces derniers jours. Vois si la suite mérite encore d'attendre, maintenant que le frein s'est relâché."
+    "geste": "Repense au petit pas que tu as fini par oser ces derniers jours. Vois si la suite mérite encore d'attendre, maintenant que le frein s'est relâché.",
+    "source_livre": "d'après Viktor E. Frankl",
+    "source_idee": "§5.33"
    },
    "pensee_soir": "L'envie d'avancer était là aujourd'hui, la permission intérieure a traîné. Repense à ce qui l'a retenue — ce n'était peut-être pas ce que tu croyais."
   },
@@ -450,7 +458,9 @@
    "amorce": "Lance-toi dans l'initiative que tu repousses depuis quelque temps, celle qui te ressemble vraiment. Tu peux agir sans avoir à te justifier.",
    "miroir": "S'affirmer aujourd'hui ne demande presque rien. Tu prends ta place naturellement, sans forcer le ton ni t'excuser d'être là. Personne autour de toi n'y trouve rien à redire.",
    "geste": "Prends une initiative que tu remettais depuis un moment, celle qui te ressemble vraiment le plus. Le terrain est facile aujourd'hui pour agir en ton propre nom. Une occasion pareille se joue vite.",
-   "pensee_soir": "Aujourd'hui, tu as pris ta place sans avoir à faire beaucoup d'efforts. Remarque ce moment où tout s'est fait naturellement : il peut t'apprendre quelque chose d'important."
+   "pensee_soir": "Aujourd'hui, tu as pris ta place sans avoir à faire beaucoup d'efforts. Remarque ce moment où tout s'est fait naturellement : il peut t'apprendre quelque chose d'important.",
+   "source_livre": "d'après Elizabeth Gilbert",
+   "source_idee": "§2.15"
   },
   "lune_conjonction_lune": {
    "amorce": "Accorde-toi dix minutes au calme, sans écran ni objectif précis, pour écouter ce que tu ressens. Ce vide-là est utile, ne le comble pas.",
@@ -607,20 +617,26 @@
   "mars_conjonction_lune": {
    "amorce": "Dis clairement à la personne concernée ce dont tu as besoin, sans multiplier les précautions pour adoucir ta demande. La franchise peut rester respectueuse.",
    "miroir": "Un besoin qui patientait depuis un moment réclame maintenant, sans détour ni politesse excessive. Ça sort vite, parfois plus fort que prévu, et ça surprend presque autant que ça soulage.",
-   "geste": "Dis directement ce dont tu as besoin à quelqu'un, sans l'emballer en demande raisonnable. Une phrase brute suffit largement. L'énergie du jour porte mieux la franchise que la diplomatie prudente.",
-   "pensee_soir": "Un besoin qui patientait depuis un moment a réclamé aujourd'hui, plus fort que prévu. Repense à ce qu'il a fini par obtenir, et ce que ça a soulagé."
+   "geste": "Dis directement à quelqu'un ce dont tu as besoin, en commençant par « je », sans multiplier les précautions. L'énergie du jour favorise la franchise et les échanges directs.",
+   "pensee_soir": "Un besoin qui patientait depuis un moment a réclamé aujourd'hui, plus fort que prévu. Repense à ce qu'il a fini par obtenir, et ce que ça a soulagé.",
+   "source_livre": "d'après Amir Levine & Rachel Heller",
+   "source_idee": "§11.26"
   },
   "mars_carre-opposition_lune": {
    "amorce": "Face à l'agacement, demande-toi d'abord ce qui te manque ou ce qui te contrarie vraiment. Tu peux prendre le temps de comprendre avant de réagir.",
    "miroir": "Un besoin non comblé se change en irritation avant même que tu comprennes d'où elle vient vraiment. Tu réagis fort à un petit désagrément qui n'explique pas tout ce qui monte.",
    "geste": "Face à un agacement du jour, demande-toi ce qui manquait juste avant qu'il n'arrive. Un repas sauté, un mot dur, un silence trop long. Nomme-le plutôt que de le retourner contre quelqu'un.",
-   "pensee_soir": "Un petit désagrément a déclenché aujourd'hui une réaction plus forte que lui. Repense à ce qui, en dessous, attendait vraiment d'être entendu."
+   "pensee_soir": "Un petit désagrément a déclenché aujourd'hui une réaction plus forte que lui. Repense à ce qui, en dessous, attendait vraiment d'être entendu.",
+   "source_livre": "d'après Robert M. Sapolsky",
+   "source_idee": "§24.29"
   },
   "mars_sextile-trigone_lune": {
    "amorce": "Exprime clairement ce qui te rassurerait ou ce dont tu as besoin dans une situation en cours. Tu peux demander ce qui compte pour toi sans avoir à t'excuser.",
    "miroir": "Défendre ce dont tu as besoin demande peu d'effort aujourd'hui, presque sans accroc. Ce qui exigeait d'habitude un vrai courage passe cette fois presque tout seul.",
-   "geste": "Demande clairement ce qui te rassurerait dans une situation en cours, sans t'excuser d'avance. Le terrain est favorable pour ça aujourd'hui. Une phrase directe suffit largement, pas besoin d'en dire plus.",
-   "pensee_soir": "Défendre ce dont tu avais besoin n'a presque rien demandé aujourd'hui. Retiens cette facilité — elle dit que le courage n'est pas toujours nécessaire."
+   "geste": "Demande clairement ce qui te rassurerait dans la situation en cours, sans t'excuser d'avance. Une phrase directe exprime l'essentiel, et le contexte se prête bien à ce genre de demande.",
+   "pensee_soir": "Défendre ce dont tu avais besoin n'a presque rien demandé aujourd'hui. Retiens cette facilité — elle dit que le courage n'est pas toujours nécessaire.",
+   "source_livre": "d'après Amir Levine & Rachel Heller",
+   "source_idee": "§11.4"
   },
   "lune_conjonction_venus": {
    "amorce": "Choisis un petit plaisir avant midi, comme une boisson que tu aimes ou une musique qui te plaît. Tu as le droit d'en profiter simplement, sans te justifier.",
@@ -750,19 +766,25 @@
    "amorce": "Fais une place à ce qui te fait envie, mais laisse passer une nuit avant un achat important ou un message qui compte. Tu peux écouter ton envie sans agir dans l'instant.",
    "miroir": "L'envie de te faire plaisir monte fort aujourd'hui, et elle veut aller vite. Un achat, une personne, une envie précise s'impose avec une énergie qui ne demande pas la permission.",
    "geste": "Agis aujourd'hui pour ce qui te plaît, mais donne-toi une nuit avant l'achat ou le message important. L'élan est bon, le laisser reposer un peu ne l'abîme pas.",
-   "pensee_soir": "Une envie de te faire plaisir est montée fort aujourd'hui, pressée. Repense à ce qu'elle est devenue, un achat, un geste, une personne, et si ça t'a vraiment nourri."
+   "pensee_soir": "Une envie de te faire plaisir est montée fort aujourd'hui, pressée. Repense à ce qu'elle est devenue, un achat, un geste, une personne, et si ça t'a vraiment nourri.",
+   "source_livre": "d'après James Clear",
+   "source_idee": "§1.41"
   },
   "mars_carre-opposition_venus": {
    "amorce": "Attends une heure avant de faire un achat qui te tente sur le moment. Tu peux prendre le temps de vérifier si cette envie compte encore pour toi.",
    "miroir": "Tu as envie d'agir tout de suite pour ce qui te plaît. Mais quelque chose freine : le prix, le bon sens, une contrainte. Cette envie contrariée te rend plus impatient que d'habitude.",
    "geste": "Attends une heure avant de céder à une envie d'achat ou de dépense aujourd'hui. Si l'envie tient encore après, elle est vraie. Sinon, c'est juste l'impatience du moment qui parlait.",
-   "pensee_soir": "Quelque chose a freiné aujourd'hui une envie que tu voulais suivre tout de suite. Cette impatience-là, d'où venait-elle vraiment ?"
+   "pensee_soir": "Quelque chose a freiné aujourd'hui une envie que tu voulais suivre tout de suite. Cette impatience-là, d'où venait-elle vraiment ?",
+   "source_livre": "d'après Brené Brown",
+   "source_idee": "§12.38"
   },
   "mars_sextile-trigone_venus": {
    "amorce": "Fais un petit geste pour ce qui te plaît vraiment, sans attendre le moment parfait. Le plaisir commence aussi dans les choses simples.",
    "miroir": "Agir pour ce qui te plaît se fait aujourd'hui sans effort ni calcul. Tu bouges facilement vers une personne ou une chose que tu aimes, et ça avance tout seul, presque sans y penser.",
    "geste": "Fais aujourd'hui un geste simple pour quelqu'un ou quelque chose que tu aimes, sans attendre le moment parfait. Un service rendu, un cadeau spontané. L'élan est là, autant s'en servir maintenant.",
-   "pensee_soir": "Tu as avancé aujourd'hui vers ce qui te plaît sans y penser vraiment. Repense à ce moment où ça s'est fait tout seul."
+   "pensee_soir": "Tu as avancé aujourd'hui vers ce qui te plaît sans y penser vraiment. Repense à ce moment où ça s'est fait tout seul.",
+   "source_livre": "d'après Brené Brown",
+   "source_idee": "§12.19"
   },
   "lune_conjonction_mars": {
    "amorce": "Mets-toi en mouvement dès que l'envie te prend, que ce soit pour marcher d'un bon pas ou ranger quelque chose. Tu peux agir sans analyser chaque détail.",
@@ -878,7 +900,9 @@
    "amorce": "Accorde-toi le droit de commencer quelque chose de neuf, même si d'anciens dossiers restent ouverts. Tu peux choisir un nouveau départ sans tout avoir terminé avant.",
    "miroir": "Ton élan retrouve aujourd'hui la même position qu'à un point de départ, deux ans plus tôt. Une envie de repartir s'installe, nette, sans que rien d'extérieur l'explique vraiment.",
    "geste": "Lance quelque chose de neuf plutôt que de continuer ce qui traîne. Un projet, une démarche, un message que tu remets depuis des mois. Choisis-le pour marquer ce redémarrage.",
-   "pensee_soir": "Ton élan est revenu aujourd'hui à un point de départ d'il y a deux ans. Repense à ce qui a changé depuis, et à ce qui redémarre pareil."
+   "pensee_soir": "Ton élan est revenu aujourd'hui à un point de départ d'il y a deux ans. Repense à ce qui a changé depuis, et à ce qui redémarre pareil.",
+   "source_livre": "d'après Claire Weekes",
+   "source_idee": "§16.46"
   },
   "mars_carre-opposition_mars": {
    "amorce": "Arrête-toi une minute et regarde dans quelle direction tu veux vraiment avancer avant de repartir. Tu peux laisser retomber la précipitation sans renoncer à ton élan.",
@@ -892,7 +916,9 @@
    "amorce": "Reprends ce projet qui compte pour toi depuis longtemps et consacre-lui un moment concret. Tu peux retrouver ton élan en revenant à ce qui te motive vraiment.",
    "miroir": "Ton élan d'aujourd'hui rejoint celui qui te porte depuis toujours, sans accroc entre les deux. Foncer te ressemble particulièrement bien en ce moment, presque sans effort à fournir.",
    "geste": "Reprends un projet qui te tient à coeur depuis longtemps et avance dessus aujourd'hui. Le terrain est bon, profite de cette facilité plutôt que de la laisser filer.",
-   "pensee_soir": "Ton élan d'aujourd'hui a rejoint celui qui te porte depuis toujours, sans friction. Repense à ce que ça a permis de faire sans y penser."
+   "pensee_soir": "Ton élan d'aujourd'hui a rejoint celui qui te porte depuis toujours, sans friction. Repense à ce que ça a permis de faire sans y penser.",
+   "source_livre": "d'après Cal Newport",
+   "source_idee": "§13.24"
   },
   "lune_conjonction_mercure": {
    "amorce": "Avant une conversation importante, prends deux minutes pour mettre des mots sur ce que tu ressens, juste pour toi. Tu pourras ensuite parler avec plus de recul.",
@@ -1007,20 +1033,26 @@
   "mars_conjonction_mercure": {
    "amorce": "Dis clairement la phrase que tu prépares dans ta tête depuis ce matin. Tu peux aller droit au but sans chercher la formulation parfaite.",
    "miroir": "Aujourd'hui les mots sortent presque aussi vite que l'idée qui les précède, tu dis les choses sans détour ni délai. Ce qui prend d'habitude trois brouillons sort en une fois, tout droit.",
-   "geste": "Dis maintenant la phrase directe que tu répètes dans ta tête depuis ce matin, avant qu'elle refroidisse. Aujourd'hui elle sortira plus franche et plus nette que si tu attends demain.",
-   "pensee_soir": "Ce qui prend d'habitude trois brouillons est sorti d'un coup aujourd'hui. Repense à ce que cette vitesse-là a gagné, ou perdu, en justesse."
+   "geste": "Dis maintenant à voix haute la phrase claire que tu répètes dans ta tête depuis ce matin. Une parole exprimée au bon moment garde toute sa force, tandis que les pensées répétées perdent de leur netteté.",
+   "pensee_soir": "Ce qui prend d'habitude trois brouillons est sorti d'un coup aujourd'hui. Repense à ce que cette vitesse-là a gagné, ou perdu, en justesse.",
+   "source_livre": "d'après Patrice Ras",
+   "source_idee": "§10.2"
   },
   "mars_carre-opposition_mercure": {
    "amorce": "Quelques instants de plus avant de répondre, juste le temps de choisir tes mots. L'impulsion n'a pas à parler à ta place.",
    "miroir": "Ta langue va plus vite que ta pensée aujourd'hui. Une réplique un peu sèche sort avant même que tu aies eu le temps de la peser. L'impatience s'invite dans les mots avant que tu la remarques.",
-   "geste": "Compte jusqu'à trois avant de répondre au message qui t'agace, rien de plus. Ce court délai suffit souvent à changer complètement le ton de ce que tu allais écrire.",
-   "pensee_soir": "Une réplique un peu sèche est sortie aujourd'hui avant que tu aies eu le temps de la peser. Repense à ce qu'elle disait vraiment, une fois l'impatience retombée."
+   "geste": "Compte jusqu'à trois avant de répondre au message qui t'agace. Ce court délai t'aide à choisir tes mots et à garder un ton plus calme.",
+   "pensee_soir": "Une réplique un peu sèche est sortie aujourd'hui avant que tu aies eu le temps de la peser. Repense à ce qu'elle disait vraiment, une fois l'impatience retombée.",
+   "source_livre": "d'après Eckhart Tolle",
+   "source_idee": "§3.24"
   },
   "mars_sextile-trigone_mercure": {
    "amorce": "Règle cet échange que tu repousses depuis quelque temps avec un message court et clair. Quelques mots bien choisis peuvent suffire à dénouer la situation.",
    "miroir": "Ce qui traînait dans un échange se règle aujourd'hui sans détour, une phrase claire suffit là où d'habitude il en fallait dix. Trancher et le dire, aujourd'hui, ça va presque tout seul.",
-   "geste": "Règle aujourd'hui l'échange que tu traînes depuis un moment, en un message clair et court. Ça devrait se conclure plus vite et plus net que ce que tu redoutais.",
-   "pensee_soir": "Une phrase claire a réglé aujourd'hui ce qui traînait depuis un moment. Repense à ce qui a rendu ce moment si direct."
+   "geste": "Règle aujourd'hui l'échange que tu repousses depuis un moment, avec un message clair et court. Une discussion menée à terme libère plus d'espace que de longues hésitations.",
+   "pensee_soir": "Une phrase claire a réglé aujourd'hui ce qui traînait depuis un moment. Repense à ce qui a rendu ce moment si direct.",
+   "source_livre": "d'après Cal Newport",
+   "source_idee": "§13.12"
   },
   "lune_conjonction_saturne": {
    "amorce": "Ce soir, note dans deux colonnes ce qui relève de la fatigue et ce qui relève de tes obligations. Tout n'a pas à porter le même poids.",
@@ -1121,20 +1153,26 @@
   "mars_conjonction_saturne": {
    "amorce": "Dirige ton énergie vers la tâche la plus exigeante de ta journée, et avance étape par étape. Tu peux respecter tes limites tout en gardant ta détermination.",
    "miroir": "Ton envie d'avancer se cogne directement contre le cadre que tu t'es fixé. Tu sens la poussée et la limite au même endroit, comme deux forces qui se tiennent l'une contre l'autre sans céder.",
-   "geste": "Mets cette énergie dans la tâche la plus exigeante de ta liste, celle que la discipline seule fait avancer d'habitude. Aujourd'hui, l'élan fait le travail à la place de la volonté.",
-   "pensee_soir": "Ta poussée et ta limite se sont tenues aujourd'hui au même endroit, sans que l'une cède. Repense à ce que cet équilibre tendu t'a appris."
+   "geste": "Consacre cette énergie à la tâche la plus ardue de ta liste, celle qui demande habituellement de la discipline. Aujourd'hui, ton élan naturel facilite le travail et t'aide à avancer.",
+   "pensee_soir": "Ta poussée et ta limite se sont tenues aujourd'hui au même endroit, sans que l'une cède. Repense à ce que cet équilibre tendu t'a appris.",
+   "source_livre": "d'après Viktor E. Frankl",
+   "source_idee": "§5.7"
   },
   "mars_carre-opposition_saturne": {
    "amorce": "Sors marcher d'un bon pas ou occupe-toi d'une tâche simple pour libérer ton énergie avant de reprendre ce qui bloque. Tu peux respecter une limite sans rester dans la frustration.",
    "miroir": "Tu voudrais foncer, et une règle, un délai, une limite se met en travers de ton chemin. La frustration monte plus vite que d'habitude devant ce qui te freine ou te fait attendre.",
    "geste": "Avant de forcer contre la limite qui te retient, dépense l'élan ailleurs, une marche rapide, du rangement, un effort physique court. Reviens ensuite vers la contrainte, plus calme qu'avant.",
-   "pensee_soir": "Une règle ou un délai s'est mis en travers de ton élan aujourd'hui. Repense à ce que cette attente forcée t'a montré de ton impatience."
+   "pensee_soir": "Une règle ou un délai s'est mis en travers de ton élan aujourd'hui. Repense à ce que cette attente forcée t'a montré de ton impatience.",
+   "source_livre": "d'après Robert M. Sapolsky",
+   "source_idee": "§24.8"
   },
   "mars_sextile-trigone_saturne": {
    "amorce": "Occupe-toi de la tâche qui demande le plus de constance dans ta journée, même si elle manque d'attrait. La régularité suffit parfois à faire avancer les choses.",
    "miroir": "Ton énergie du jour avance dans le même sens que la discipline que tu t'imposes d'habitude. Ce qui demande normalement de la volonté se fait presque sans y penser, porté par un seul élan.",
    "geste": "Attaque aujourd'hui la tâche exigeante que tu remets depuis un moment, celle qui demande de la constance plus que de l'inspiration. L'élan est de ton côté, profites-en pendant qu'il dure.",
-   "pensee_soir": "Ce qui demande d'habitude de la volonté s'est fait aujourd'hui presque sans y penser. Repense à ce qui a porté cet élan si facilement."
+   "pensee_soir": "Ce qui demande d'habitude de la volonté s'est fait aujourd'hui presque sans y penser. Repense à ce qui a porté cet élan si facilement.",
+   "source_livre": "d'après Cal Newport",
+   "source_idee": "§13.20"
   },
   "lune_conjonction_jupiter": {
    "amorce": "Note cette idée généreuse et laisse-la reposer une heure avant de prendre un engagement. L'enthousiasme mérite d'être accueilli sans te demander de tout promettre immédiatement.",
@@ -1244,13 +1282,17 @@
    "amorce": "Réduis ton grand objectif à une action simple que tu peux mener dès maintenant, sans chercher à tout accélérer. Chaque étape a sa valeur, même la plus modeste.",
    "miroir": "Tu veux foncer sur une grande idée, et quelque chose freine juste au moment où tu pousses. Ce frein n'annule rien, il retarde simplement le tempo.",
    "geste": "Fais une action plus petite que celle que tu voulais aujourd'hui. Garde la grande pour un moment où la route sera moins encombrée qu'en ce moment.",
-   "pensee_soir": "Tu as voulu foncer sur une grande idée aujourd'hui, et quelque chose a freiné juste à ce moment-là. Repense à ce que ce délai a changé, au fond."
+   "pensee_soir": "Tu as voulu foncer sur une grande idée aujourd'hui, et quelque chose a freiné juste à ce moment-là. Repense à ce que ce délai a changé, au fond.",
+   "source_livre": "d'après James Clear",
+   "source_idee": "§1.38"
   },
   "mars_sextile-trigone_jupiter": {
    "amorce": "Donne une impulsion concrète à ce grand projet que tu gardes en tête depuis un moment. La confiance se nourrit aussi de ce que tu entreprends.",
    "miroir": "L'envie d'agir et ta confiance avancent ensemble sans se marcher dessus. Foncer sur une grande idée demande moins d'énergie que d'habitude.",
    "geste": "Lance l'action que tu remettais depuis un moment sur ton grand projet. Le terrain est dégagé aujourd'hui, profites en pour avancer franchement.",
-   "pensee_soir": "Aujourd'hui, foncer sur une grande idée t'a demandé moins d'énergie que d'habitude. Repense à ce que cette aisance t'a permis d'accomplir."
+   "pensee_soir": "Aujourd'hui, foncer sur une grande idée t'a demandé moins d'énergie que d'habitude. Repense à ce que cette aisance t'a permis d'accomplir.",
+   "source_livre": "d'après Elizabeth Gilbert",
+   "source_idee": "§2.37"
   },
   "lune_conjonction_asc": {
    "amorce": "Avant de sortir ou de répondre à quelqu'un, prends un instant pour nommer ton humeur en un mot. Mettre des mots dessus t'aide à choisir comment réagir.",
@@ -1421,20 +1463,26 @@
   "mars_conjonction_asc": {
    "amorce": "Va vers la personne avec qui tu aimerais échanger et engage la conversation simplement. Tu peux laisser la spontanéité t'aider à créer le contact.",
    "miroir": "Ton premier geste part vite aujourd'hui. Tu entres quelque part, tu tends la main, tu ouvres la conversation. Ça se fait avec une énergie qui se voit tout de suite.",
-   "geste": "Fonce vers la personne que tu veux aborder aujourd'hui sans attendre le moment parfait. Ton élan est là maintenant, utilise le pendant qu'il porte au lieu de le garder pour plus tard.",
-   "pensee_soir": "Ton premier geste est parti vite aujourd'hui, une main tendue, une conversation ouverte. Repense à ce que cette énergie visible a déclenché chez l'autre."
+   "geste": "Va vers la personne que tu souhaites aborder, pendant que l'envie est présente. Un premier pas aujourd'hui a plus de valeur que d'attendre le moment parfait.",
+   "pensee_soir": "Ton premier geste est parti vite aujourd'hui, une main tendue, une conversation ouverte. Repense à ce que cette énergie visible a déclenché chez l'autre.",
+   "source_livre": "d'après Matthew Walker",
+   "source_idee": "§23.44"
   },
   "mars_carre-opposition_asc": {
    "amorce": "Attends un petit battement avant de répondre ou de franchir une porte. Ce délai t'aide à laisser aux autres la place de s'exprimer aussi.",
    "miroir": "Ta vivacité arrive plus vite que ta façon habituelle d'aborder les gens aujourd'hui. Tu coupes la parole, tu entres trop fort dans une pièce, et tu le sens après coup.",
    "geste": "Laisse passer trois secondes de plus que d'habitude avant de répondre ou d'entrer quelque part aujourd'hui. Ce petit délai enlève la brusquerie sans enlever l'énergie qui est derrière.",
-   "pensee_soir": "Tu as coupé la parole ou franchi une porte trop fort aujourd'hui, et tu l'as senti après coup. Repense à ce que cette vivacité voulait vraiment dire."
+   "pensee_soir": "Tu as coupé la parole ou franchi une porte trop fort aujourd'hui, et tu l'as senti après coup. Repense à ce que cette vivacité voulait vraiment dire.",
+   "source_livre": "d'après Claire Weekes",
+   "source_idee": "§16.17"
   },
   "mars_sextile-trigone_asc": {
    "amorce": "Fais cette démarche que tu repousses, qu'il s'agisse d'une demande, d'un message ou d'un premier pas. Tu peux commencer sans attendre que tout soit parfaitement aligné.",
    "miroir": "Ton élan et ta façon d'entrer quelque part vont dans le même sens aujourd'hui. Le geste part au bon moment, ni trop tôt ni trop tard, et ça se sent.",
    "geste": "Fais aujourd'hui l'action que tu retardais faute du bon moment, un appel, une demande, un premier pas vers quelqu'un. Ton élan est juste maintenant, il n'a pas besoin d'attendre plus.",
-   "pensee_soir": "Le geste est arrivé au bon moment aujourd'hui, ni trop tôt ni trop tard. Repense à ce que cette justesse t'a permis, sans que tu la calcules."
+   "pensee_soir": "Le geste est arrivé au bon moment aujourd'hui, ni trop tôt ni trop tard. Repense à ce que cette justesse t'a permis, sans que tu la calcules.",
+   "source_livre": "d'après Eckhart Tolle",
+   "source_idee": "§3.8"
   },
   "lune_conjonction_mc": {
    "amorce": "Aujourd'hui, rappelle-toi que ta valeur ne dépend pas de ce que tu accomplis.",
@@ -1578,19 +1626,25 @@
    "amorce": "Fais une démarche concrète vers la direction que tu souhaites donner à ton parcours, même toute petite. Commencer compte davantage que rester dans l'attente.",
    "miroir": "Aujourd'hui, tu ressens une forte envie d'avancer dans ta vie professionnelle ou de changer de direction de vie. Rester sans agir sur ce projet te pèse plus que d'habitude.",
    "geste": "Fais dès maintenant le geste le plus concret possible vers ce que tu construis, un appel, un envoi, une inscription. L'élan est là aujourd'hui, il se perd vite si tu attends demain.",
-   "pensee_soir": "Une envie d'avancer sur ta carrière t'a traversé aujourd'hui avec une force qui ne demandait qu'à sortir. Repense à ce qu'elle a réussi à bouger, même un peu."
+   "pensee_soir": "Une envie d'avancer sur ta carrière t'a traversé aujourd'hui avec une force qui ne demandait qu'à sortir. Repense à ce qu'elle a réussi à bouger, même un peu.",
+   "source_livre": "d'après Viktor E. Frankl",
+   "source_idee": "§5.6"
   },
   "mars_carre-opposition_mc": {
    "amorce": "Concentre ton énergie sur une action que tu peux réellement mener à bien, plutôt que de forcer ce qui bloque. Tu peux avancer à ton rythme, même quand tout ralentit autour de toi.",
    "miroir": "Tu veux avancer sur ta carrière ou ta trajectoire. Mais quelque chose freine : un obstacle, une hiérarchie, une lenteur qui n'est pas la tienne. L'énergie cogne contre un mur qui ne bouge pas.",
    "geste": "Dirige cette impatience vers une action que tu contrôles entièrement, ranger ton espace de travail, finir une tâche annexe. Le mur extérieur attendra demain, ton énergie d'aujourd'hui mérite un terrain qui répond.",
-   "pensee_soir": "Tu as voulu avancer aujourd'hui, et un obstacle qui n'était pas le tien a freiné l'élan. Repense à ce que cette lenteur t'a appris sur ce qui dépend vraiment de toi."
+   "pensee_soir": "Tu as voulu avancer aujourd'hui, et un obstacle qui n'était pas le tien a freiné l'élan. Repense à ce que cette lenteur t'a appris sur ce qui dépend vraiment de toi.",
+   "source_livre": "d'après Claire Weekes",
+   "source_idee": "§16.42"
   },
   "mars_sextile-trigone_mc": {
    "amorce": "Attaque la tâche liée à tes projets qui te semblait lourde hier, en commençant par la première étape concrète. Tu peux avancer sans régler toute la question d'un coup.",
    "miroir": "Tu avances aujourd'hui sur ta direction professionnelle sans avoir à forcer les portes. L'énergie que tu mets dans ce que tu construis rencontre moins de résistance que d'habitude, et ça se sent nettement.",
-   "geste": "Attaque la tâche professionnelle qui te semblait lourde hier. Elle passera plus facilement aujourd'hui. Profite de cette énergie disponible pour avancer d'un cran sur ce qui compte vraiment pour toi.",
-   "pensee_soir": "Tu as avancé aujourd'hui sur ta direction sans avoir à forcer les portes. Repense à ce que cette énergie a construit, presque sans t'en rendre compte."
+   "geste": "Commence la tâche professionnelle qui te semblait lourde hier, en passant directement à sa première étape concrète. Profite de cette énergie disponible pour avancer sur ce qui compte pour toi.",
+   "pensee_soir": "Tu as avancé aujourd'hui sur ta direction sans avoir à forcer les portes. Repense à ce que cette énergie a construit, presque sans t'en rendre compte.",
+   "source_livre": "d'après Cal Newport",
+   "source_idee": "§13.31"
   },
   "lune_conjonction_uranus": {
    "amorce": "Déplace un objet dans la pièce avant de prendre une décision importante qui changerait tes habitudes. Ce petit geste te laisse le temps de distinguer une envie passagère d'un vrai besoin de changement.",
@@ -1692,19 +1746,25 @@
    "amorce": "Fais dix minutes de marche dehors avant de prendre une décision sur un coup de tête. Un peu de recul t'aide à choisir sans étouffer ton besoin de changement.",
    "miroir": "Une envie soudaine de tout quitter ou de tout changer te traverse d'un coup, avec une force qui surprend même toi. Une situation figée depuis longtemps te devient insupportable en une seconde.",
    "geste": "Avant d'agir sur ce coup de tête, marche dix minutes dehors. Si l'envie de rompre tient encore après, garde-la comme une information sérieuse sur toi, pas comme un caprice à ignorer.",
-   "pensee_soir": "Une situation figée depuis longtemps t'est devenue insupportable en une seconde aujourd'hui. Repense à ce que cette envie soudaine cherchait vraiment à changer."
+   "pensee_soir": "Une situation figée depuis longtemps t'est devenue insupportable en une seconde aujourd'hui. Repense à ce que cette envie soudaine cherchait vraiment à changer.",
+   "source_livre": "d'après Eckhart Tolle",
+   "source_idee": "§3.13"
   },
   "mars_carre-opposition_uranus": {
    "amorce": "Dépense ton énergie dans une activité physique ou termine une petite tâche qui te demande un effort. Tu peux retrouver ton calme sans régler le problème tout de suite.",
    "miroir": "Tu voudrais tout lâcher d'un coup, mais quelque chose ou quelqu'un te retient et bloque l'élan. Cette énergie de rupture n'a nulle part où aller, alors elle tourne en rond dans ton corps.",
    "geste": "Dépense cette énergie bloquée ailleurs que dans la situation qui te frustre. Un effort physique, une tâche qui se termine vite. Le corps a besoin de bouger même si la situation reste figée.",
-   "pensee_soir": "Une énergie de rupture a tourné en rond aujourd'hui, retenue par quelqu'un ou quelque chose. Repense à où elle est finalement allée, faute de sortie directe."
+   "pensee_soir": "Une énergie de rupture a tourné en rond aujourd'hui, retenue par quelqu'un ou quelque chose. Repense à où elle est finalement allée, faute de sortie directe.",
+   "source_livre": "d'après Robert M. Sapolsky",
+   "source_idee": "§24.7"
   },
   "mars_sextile-trigone_uranus": {
    "amorce": "Pose le changement que tu envisages depuis quelque temps, en choisissant un geste simple et concret. Tu peux avancer sans transformer chaque décision en combat.",
    "miroir": "Une décision de rupture ou de changement que tu portais depuis un moment devient facile à poser aujourd'hui. L'action suit l'envie sans le combat que tu attendais.",
-   "geste": "Pose ce geste de changement que tu remettais, pendant que ça glisse tout seul. Envoie le message, ferme le dossier, prends la sortie. La facilité du jour ne dure pas toujours.",
-   "pensee_soir": "Une décision de changement que tu portais depuis un moment est devenue facile à poser aujourd'hui. Repense à ce qui a rendu ce geste si simple, sans le combat attendu."
+   "geste": "Fais le changement que tu remettais, pendant que les choses avancent facilement, qu'il s'agisse d'envoyer un message, de fermer un dossier ou de prendre la sortie prévue. Cette facilité mérite d'être mise à profit.",
+   "pensee_soir": "Une décision de changement que tu portais depuis un moment est devenue facile à poser aujourd'hui. Repense à ce qui a rendu ce geste si simple, sans le combat attendu.",
+   "source_livre": "d'après Viktor E. Frankl",
+   "source_idee": "§5.8"
   },
   "lune_conjonction_neptune": {
    "amorce": "Écris ce qui te semble évident ce matin, puis relis-les à tête reposée avant d'agir. Une idée mérite parfois un peu de recul avant de guider tes décisions.",
@@ -1813,14 +1873,18 @@
   "mars_carre-opposition_neptune": {
    "amorce": "Identifie ce qui te fait hésiter, même si cette peur reste difficile à expliquer, puis avance prudemment. Tu peux agir sans avoir dissipé tous tes doutes.",
    "miroir": "Tu veux avancer vite sur quelque chose de précis, et un doute ou une hésitation vague vient freiner l'élan. Ce qui te retient n'a pas vraiment de forme claire, mais il retient quand même.",
-   "geste": "Repère ce qui, dans ton hésitation du jour, ressemble à une peur sans nom plutôt qu'à un obstacle réel. Avance d'un petit geste concret malgré ce flou, sans attendre qu'il se dissipe tout seul.",
-   "pensee_soir": "Un doute sans forme claire a freiné aujourd'hui une envie d'avancer sur quelque chose de précis. Repense à ce que ce flou retenait vraiment."
+   "geste": "Repère ce qui, dans ton hésitation du jour, ressemble davantage à une peur vague qu'à un obstacle réel. Fais un petit pas concret malgré cette incertitude, sans attendre d'avoir toutes les réponses.",
+   "pensee_soir": "Un doute sans forme claire a freiné aujourd'hui une envie d'avancer sur quelque chose de précis. Repense à ce que ce flou retenait vraiment.",
+   "source_livre": "d'après Eckhart Tolle",
+   "source_idee": "§3.15"
   },
   "mars_sextile-trigone_neptune": {
    "amorce": "Fais un premier geste concret pour donner vie à cette idée qui reste dans ta tête. Même une petite avancée compte lorsqu'elle te rapproche de ce qui t'inspire.",
    "miroir": "Ton énergie du jour se met facilement au service de ce que tu espères, sans bras de fer entre agir et rêver. Un geste simple fait avancer un projet qui te tenait surtout à cœur jusque là.",
    "geste": "Consacre un moment d'action concrète aujourd'hui à ce projet qui restait jusqu'ici surtout dans ta tête. L'élan est disponible, profites en pendant qu'il coule sans effort.",
-   "pensee_soir": "Un geste simple a fait avancer aujourd'hui un projet qui te tenait surtout à cœur jusque-là. Repense à ce que ça fait de voir un espoir prendre enfin une forme."
+   "pensee_soir": "Un geste simple a fait avancer aujourd'hui un projet qui te tenait surtout à cœur jusque-là. Repense à ce que ça fait de voir un espoir prendre enfin une forme.",
+   "source_livre": "d'après Elizabeth Gilbert",
+   "source_idee": "§2.25"
   },
   "lune_conjonction_pluton": {
    "amorce": "Accorde-toi dix minutes au calme pour mettre des mots sur ce qui te pèse, sans chercher de solution immédiate. Tu peux simplement accueillir ce que tu ressens.",
@@ -1922,7 +1986,9 @@
    "amorce": "Prends une action bien délimitée dans ce que tu repousses — vider un tiroir, prendre une décision — et avance dessus. Tu peux avancer sans tout bouleverser.",
    "miroir": "Une envie d'agir monte en toi aujourd'hui, forte, presque pressante, tournée vers une chose que tu repousses depuis longtemps. Tu as envie d'en finir, là, maintenant, pas demain.",
    "geste": "Canalise cette poussée dans un geste concret et mesuré, un rangement, un tri, une décision reportée depuis trop longtemps. L'énergie est là, sers-t'en sans tout brusquer autour de toi.",
-   "pensee_soir": "Une envie pressante d'en finir avec une chose repoussée depuis longtemps t'a traversé aujourd'hui. Repense à ce qu'elle a réussi à bouger, même un peu."
+   "pensee_soir": "Une envie pressante d'en finir avec une chose repoussée depuis longtemps t'a traversé aujourd'hui. Repense à ce qu'elle a réussi à bouger, même un peu.",
+   "source_livre": "d'après Claire Weekes",
+   "source_idee": "§16.43"
   },
   "mars_carre-opposition_pluton": {
    "amorce": "Concentre tes efforts sur un seul changement que tu peux faire avancer aujourd'hui, plutôt que de vouloir tout régler en même temps. Tu peux choisir tes priorités sans entrer dans un bras de fer.",
@@ -1935,8 +2001,10 @@
   "mars_sextile-trigone_pluton": {
    "amorce": "Attaque-toi à cette chose que tu repousses depuis longtemps, qu'il s'agisse d'un tri, d'une décision ou d'une conversation. Un geste concret suffit pour amorcer le changement.",
    "miroir": "L'énergie pour transformer une chose ancienne est là aujourd'hui, disponible, sans résistance particulière autour de toi. Ce qui demandait d'habitude un effort se met en mouvement tout seul.",
-   "geste": "Fais aujourd'hui ce pas que tu remettais, un tri, une conversation, une fin de quelque chose. Le terrain est favorable, avance pendant qu'il l'est, sans attendre d'être totalement prêt.",
-   "pensee_soir": "L'énergie pour transformer une chose ancienne s'est mise en mouvement aujourd'hui presque toute seule. Repense à ce que ce mouvement, enfin possible, a changé."
+   "geste": "Fais aujourd'hui le pas que tu remettais, comme trier, parler à quelqu'un ou clore une étape. Le moment est favorable pour avancer sans attendre que toutes les conditions soient réunies.",
+   "pensee_soir": "L'énergie pour transformer une chose ancienne s'est mise en mouvement aujourd'hui presque toute seule. Repense à ce que ce mouvement, enfin possible, a changé.",
+   "source_livre": "d'après James Clear",
+   "source_idee": "§1.37"
   }
  }
 }
