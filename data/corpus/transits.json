@@ -5,110 +5,146 @@
   "soleil_conjonction": {
    "amorce": "Sois toi-même, sans chercher à plaire à tout le monde. Ce que tu fais reflète qui tu es, et les autres le remarquent.",
    "miroir": "Il y a beaucoup de toi dans la pièce aujourd'hui. Ce que tu fais te ressemble, et ça se voit davantage que tu ne le crois.",
-   "geste": "Dis une chose que tu veux, à la première personne, sans la déguiser en besoin collectif. Une phrase suffit. Ce que tu veux se retient mieux dit à voix haute que gardé en tête.",
-   "pensee_soir": "Repense au moment où tu t'es montré tel quel aujourd'hui, sans l'ajuster pour qu'on t'aime davantage. C'est celui-là qui compte, pas les autres."
+   "geste": "Dis aujourd'hui ce que tu veux, en commençant par « je », sans le présenter comme un besoin collectif. Dire clairement ce que tu veux, sans t'excuser, aide l'autre à te comprendre et à te répondre.",
+   "pensee_soir": "Repense au moment où tu t'es montré tel quel aujourd'hui, sans l'ajuster pour qu'on t'aime davantage. C'est celui-là qui compte, pas les autres.",
+   "source_livre": "d'après Amir Levine & Rachel Heller",
+   "source_idee": "§11.27"
   },
   "soleil_carre-opposition": {
    "amorce": "Tu n'as pas à te justifier d'être qui tu es ; ta place se prend tranquillement, par de petits choix qui te ressemblent.",
    "miroir": "Ce que tu as envie de faire et ce qu'on attend de toi ne logent pas au même endroit. D'où cette impression de devoir te justifier juste pour avoir ta place.",
-   "geste": "Prends une décision de dix minutes que personne n'a à valider. L'ordre de tes tâches, ton heure de pause. Ta place se tient par des petites choses, pas par des bras de fer.",
-   "pensee_soir": "Qu'as-tu sacrifié aujourd'hui pour ne pas déranger ? Rien à corriger ce soir — juste un compte à connaître."
+   "geste": "Prends une décision qui ne demande que dix minutes et que personne n'a à valider, comme l'ordre de tes tâches ou l'heure de ta pause. Quand tu choisis, tu affirmes ta place par de petits gestes concrets.",
+   "pensee_soir": "Qu'as-tu sacrifié aujourd'hui pour ne pas déranger ? Rien à corriger ce soir — juste un compte à connaître.",
+   "source_livre": "d'après Stephen R. Covey",
+   "source_idee": "§4.4"
   },
   "soleil_sextile-trigone": {
    "amorce": "Aujourd'hui, demande ce que tu hésites à demander depuis des semaines. Pas besoin de préparer un long discours : exprime simplement ce que tu veux.",
    "miroir": "La place est offerte aujourd'hui. On te suit sans que tu aies à convaincre. C'est exactement le genre de journée qui file sans qu'on l'ait vue passer.",
-   "geste": "Demande maintenant la chose que tu remets depuis des semaines. Pas parce que c'est écrit quelque part. Parce que c'est plus léger aujourd'hui, et que la légèreté ne s'installe pas.",
-   "pensee_soir": "La journée a coulé sans effort. Repense à ce qu'elle t'a offert sans que tu le demandes — rien de tout ça n'était dû."
+   "geste": "Demande maintenant la chose que tu remets depuis des semaines. Une fois ta demande formulée, des appuis apparaissent souvent. Aujourd'hui, les portes s'ouvrent plus facilement.",
+   "pensee_soir": "La journée a coulé sans effort. Repense à ce qu'elle t'a offert sans que tu le demandes — rien de tout ça n'était dû.",
+   "source_livre": "d'après Steven Pressfield",
+   "source_idee": "§8.31"
   },
   "lune_conjonction": {
    "amorce": "Ce matin, ton humeur colore tout ce que tu regardes. Avant de trancher quelque chose d'important, demande-toi ce qu'elle y ajoute.",
    "miroir": "L'humeur prend toute la place. Ce que tu ressens ce matin ne commente pas la journée, il la colore entièrement. Et ça se déguise très bien en lucidité.",
    "geste": "Avant de conclure quoi que ce soit d'important, note ton état en trois mots. Relis-les ce soir. L'écart t'apprendra plus que la conclusion.",
-   "pensee_soir": "Relis les trois mots notés ce matin. L'écart avec ce que tu ressens maintenant dit plus sur ta journée que n'importe quelle conclusion tirée sur le coup."
+   "pensee_soir": "Relis les trois mots notés ce matin. L'écart avec ce que tu ressens maintenant dit plus sur ta journée que n'importe quelle conclusion tirée sur le coup.",
+   "source_livre": "d'après Eckhart Tolle",
+   "source_idee": "§3.2"
   },
   "lune_carre-opposition": {
    "amorce": "Allège ta journée en laissant de côté une chose qui te pèse. Tu n'as pas à tout prendre en charge : garde aussi un peu d'énergie pour toi.",
    "miroir": "Ton humeur et ton agenda ne vont pas dans le même sens. C'est ton humeur qui encaisse, en silence, sans rien réclamer.",
-   "geste": "Retire une chose de ta journée. Une seule, la moins nécessaire. Tu fais de la place à ton besoin de repos. Il en demande peu, mais il en demande.",
-   "pensee_soir": "Ce que tu as retiré aujourd'hui, est-ce que ça a vraiment manqué ? Le silence de ce soir a la réponse, si tu prends le temps de l'écouter."
+   "geste": "Retire de ta journée la chose la moins nécessaire et laisse cet espace libre. Ce que tu enlèves donne de l'air à ce qui reste. Ton humeur, plus fragile aujourd'hui, trouve ainsi un peu de repos.",
+   "pensee_soir": "Ce que tu as retiré aujourd'hui, est-ce que ça a vraiment manqué ? Le silence de ce soir a la réponse, si tu prends le temps de l'écouter.",
+   "source_livre": "d'après Greg McKeown",
+   "source_idee": "§14.27"
   },
   "lune_sextile-trigone": {
    "amorce": "Si quelqu'un te manque aujourd'hui, prends le temps de lui dire. Quelques mots sincères suffisent parfois à faire du bien aux deux personnes.",
    "miroir": "Aujourd'hui, tu es plus disponible à l'intérieur. Tu comprends les gens sans effort, et ce qu'ils ressentent aussi. Cette ouverture passe facilement inaperçue, comme une journée ordinaire.",
-   "geste": "Appelle quelqu'un à qui tu as pensé ces temps-ci, sans raison précise. Tu n'as rien de spécial à dire. Aujourd'hui, tu trouves les mots justes facilement, autant que ça serve à quelqu'un.",
-   "pensee_soir": "As-tu appelé la personne à qui tu pensais ? La justesse d'aujourd'hui ne se garde pas — elle se transmet, ou elle se referme."
+   "geste": "Appelle quelqu'un à qui tu as pensé ces derniers temps, sans raison précise. Savoir qu'une personne a pensé à toi fait du bien, même de loin. Aujourd'hui, les mots justes viennent naturellement.",
+   "pensee_soir": "As-tu appelé la personne à qui tu pensais ? La justesse d'aujourd'hui ne se garde pas — elle se transmet, ou elle se referme.",
+   "source_livre": "d'après Viktor E. Frankl",
+   "source_idee": "§5.22"
   },
   "mercure_conjonction": {
    "amorce": "Laisse sortir tes pensées, même si elles sont encore confuses. Tu n'as pas besoin de trouver les bons mots tout de suite : parler peut t'aider à y voir plus clair.",
    "miroir": "Ça pense vite et ça parle plus vite encore. La journée est saturée de mots, dont une bonne partie n'attendait qu'un espace pour sortir.",
-   "geste": "Dis à voix haute ce qui tourne, seul ou à quelqu'un, dix minutes sans chercher à être clair. Ce qui reste après ça, c'est ce qui compte. Le reste voulait seulement circuler.",
-   "pensee_soir": "De tout ce qui a circulé en mots aujourd'hui, qu'est-ce qui est resté vrai une fois dit ? C'est la seule chose qui valait la peine de sortir."
+   "geste": "Dis à voix haute ce qui tourne dans ta tête, pour toi ou devant quelqu'un. Prends quelques minutes, sans chercher à bien formuler tes idées. Les exprimer libère de l'espace pour voir ce qui compte vraiment.",
+   "pensee_soir": "De tout ce qui a circulé en mots aujourd'hui, qu'est-ce qui est resté vrai une fois dit ? C'est la seule chose qui valait la peine de sortir.",
+   "source_livre": "d'après Cal Newport",
+   "source_idee": "§13.12"
   },
   "mercure_carre-opposition": {
    "amorce": "Aujourd'hui, prends le temps d'écouter l'autre jusqu'au bout avant de répondre, et laisse-toi le droit de reformuler ce que tu as voulu dire.",
    "miroir": "Les mots tombent de travers aujourd'hui. Ce que tu dis arrive autrement que prévu. Tu t'agaces moins du malentendu que d'avoir à répéter.",
    "geste": "Sur la conversation qui coince, reformule ce que l'autre dit avant de répondre. Une phrase. Tu ne cèdes rien. Tu vérifies juste que vous parlez de la même chose.",
-   "pensee_soir": "Repense au malentendu du jour. Étiez-vous vraiment en désaccord, ou juste en train de parler de deux choses différentes sans le savoir ?"
+   "pensee_soir": "Repense au malentendu du jour. Étiez-vous vraiment en désaccord, ou juste en train de parler de deux choses différentes sans le savoir ?",
+   "source_livre": "d'après Stephen R. Covey",
+   "source_idee": "§4.34"
   },
   "mercure_sextile-trigone": {
    "amorce": "Aujourd'hui, envoie ce message que tu réécris depuis des jours. Tu as probablement assez réfléchi : fais confiance à ce que tu veux dire et envoie-le.",
    "miroir": "Tu trouves la phrase juste sans la chercher. Les explications passent, les négociations glissent, et rien ne signale que c'est une bonne journée pour ça.",
-   "geste": "Envoie le message que tu réécris depuis trois jours. Il est probablement déjà bon. Aujourd'hui, ta façon de dire les choses demande moins de retouches que d'habitude.",
-   "pensee_soir": "Le message envoyé aujourd'hui, relis-le ce soir. Ce qui te semblait juste sur le coup l'est-il encore, à froid ?"
+   "geste": "Envoie le message que tu réécris depuis trois jours. Un message envoyé fait avancer les choses, tandis qu'un texte parfait reste en brouillon. Aujourd'hui, tes mots demandent moins de retouches que d'habitude.",
+   "pensee_soir": "Le message envoyé aujourd'hui, relis-le ce soir. Ce qui te semblait juste sur le coup l'est-il encore, à froid ?",
+   "source_livre": "d'après Greg McKeown",
+   "source_idee": "§14.34"
   },
   "venus_conjonction": {
    "amorce": "Aujourd'hui, offre-toi un petit plaisir, juste pour toi. Tu n'as pas besoin d'une occasion spéciale ni d'une raison particulière pour profiter d'un bon moment.",
    "miroir": "Tu as besoin d'être aimé aujourd'hui, et ça ne se présente pas sous ce nom-là. Ça ressemble à une envie d'arranger, de plaire, d'acheter quelque chose de joli.",
-   "geste": "Offre-toi une chose petite et sans témoin. Un détour, un goût, dix minutes de rien. Le plaisir se nourrit aussi tout seul, sans personne à côté, et c'est le jour de le vérifier.",
-   "pensee_soir": "Ce petit geste sans témoin que tu t'es offert aujourd'hui, remarque-le. Ce n'était pas un luxe, c'était une réponse à un vrai besoin."
+   "geste": "Offre-toi une petite chose sans témoin, comme un détour, une saveur ou dix minutes de calme. Tu as le droit de vouloir qu'on prenne soin de toi. Tu peux commencer par t'accorder cette attention.",
+   "pensee_soir": "Ce petit geste sans témoin que tu t'es offert aujourd'hui, remarque-le. Ce n'était pas un luxe, c'était une réponse à un vrai besoin.",
+   "source_livre": "d'après Amir Levine & Rachel Heller",
+   "source_idee": "§11.4"
   },
   "venus_carre-opposition": {
    "amorce": "Offre-toi la douceur et l'attention que tu espères recevoir des autres : tu en es digne, toi aussi.",
    "miroir": "Ton goût et ton devoir tirent chacun de leur côté. La tentation, aujourd'hui, c'est de trancher pour le devoir puis d'en vouloir discrètement à quelqu'un.",
-   "geste": "Repère où tu es en train de dire oui contre ton envie. Pas pour refuser, juste pour le savoir. Une envie qu'on reconnaît arrête de retomber en douce sur les autres.",
-   "pensee_soir": "Repère l'endroit où tu as dit oui contre ton envie aujourd'hui. Rien à réparer ce soir — juste à savoir que ça s'est passé."
+   "geste": "Repère les moments où tu dis oui alors que tu préférerais dire non. Ce oui cache souvent un besoin que tu n'as pas exprimé. Le reconnaître t'aide à en parler plutôt qu'à le faire porter aux autres.",
+   "pensee_soir": "Repère l'endroit où tu as dit oui contre ton envie aujourd'hui. Rien à réparer ce soir — juste à savoir que ça s'est passé.",
+   "source_livre": "d'après Amir Levine & Rachel Heller",
+   "source_idee": "§11.28"
   },
   "venus_sextile-trigone": {
    "amorce": "Pour cette journée, laisse-toi toucher par ce qui est beau autour de toi, sans chercher à en faire quoi que ce soit.",
    "miroir": "Aujourd'hui, le lien avec les autres coule tout seul. On te trouve agréable sans que tu aies rien fait pour ça. C'est tellement facile qu'on oublie d'en profiter.",
-   "geste": "Dis à quelqu'un ce que tu apprécies chez lui, précisément, sans l'emballer dans une blague. Aujourd'hui, ça passe tout seul.",
-   "pensee_soir": "Quelqu'un t'a trouvé agréable aujourd'hui sans que tu forces rien. Reviens sur ce moment avant qu'il ne se dissolve dans le reste de la journée."
+   "geste": "Dis à quelqu'un ce que tu apprécies chez cette personne, en donnant un exemple précis. Exprimer ton appréciation rend le lien plus visible et le renforce. Aujourd'hui, les mots viennent facilement.",
+   "pensee_soir": "Quelqu'un t'a trouvé agréable aujourd'hui sans que tu forces rien. Reviens sur ce moment avant qu'il ne se dissolve dans le reste de la journée.",
+   "source_livre": "d'après Dr. Sue Johnson",
+   "source_idee": "§15.36"
   },
   "mars_conjonction": {
    "amorce": "Prends un moment ce matin pour choisir où mettre ton énergie, puis donne-la entièrement à ce qui compte pour toi.",
    "miroir": "L'énergie est entière aujourd'hui, sans filtre. Elle veut bouger, et elle trouvera bien où aller. Sur quelque chose d'utile, ou pas : c'est ça qui se joue aujourd'hui.",
-   "geste": "Donne un chantier à cette force avant qu'elle ne se choisisse un adversaire. Vingt minutes sur ce qui traîne, physique de préférence. Elle demande à dépenser, pas à avoir raison.",
-   "pensee_soir": "Où est passée l'énergie du jour ? À ce qu'elle a servi, ou à ce qu'elle a abîmé faute d'avoir trouvé où aller."
+   "geste": "Donne un chantier à cette énergie avant qu'elle cherche un adversaire. Passe vingt minutes sur ce qui traîne, de préférence dans une activité physique. Agir sur du concret lui donne une direction utile.",
+   "pensee_soir": "Où est passée l'énergie du jour ? À ce qu'elle a servi, ou à ce qu'elle a abîmé faute d'avoir trouvé où aller.",
+   "source_livre": "d'après Viktor E. Frankl",
+   "source_idee": "§5.6"
   },
   "mars_carre-opposition": {
    "amorce": "Aujourd'hui, prends un instant avant de répondre à ce qui t'agace. Ta réaction ne vient pas toujours de la situation elle-même : prends le temps de comprendre ce qui te dérange vraiment.",
    "miroir": "Ça résiste, et l'agacement arrive avant son objet. La contrariété du jour n'est presque jamais à la taille de la réaction qu'elle déclenche.",
-   "geste": "Reprends la première chose qui t'a irrité ce matin et demande-toi à quoi elle ressemble. Ce n'est pas elle qui pèse, c'est ce qu'elle rappelle. Nomme-le, une phrase, pour toi seul.",
-   "pensee_soir": "Repense à ce qui t'a irrité en premier ce matin. Maintenant que la journée est passée, à quoi ça ressemblait vraiment ?"
+   "geste": "Reviens à la première contrariété de ce matin et demande-toi ce qu'elle te rappelle. Ce qui pèse vient parfois d'une situation plus ancienne. Nomme ce que tu ressens en une phrase, pour toi.",
+   "pensee_soir": "Repense à ce qui t'a irrité en premier ce matin. Maintenant que la journée est passée, à quoi ça ressemblait vraiment ?",
+   "source_livre": "d'après Daniel J. Siegel & Tina Payne Bryson",
+   "source_idee": "§22.23"
   },
   "mars_sextile-trigone": {
    "amorce": "Aujourd'hui, attaque-toi à cette tâche qui t'ennuie. N'attends pas d'en avoir envie pour commencer : le plus difficile, c'est souvent de s'y mettre.",
    "miroir": "Agir est facile aujourd'hui. L'obstacle qui te bloquait la semaine dernière est toujours là, mais il semble moins lourd. Et rien ne te le fera vraiment remarquer.",
-   "geste": "Fais simplement la chose que tu repousses parce qu'elle t'ennuie. Aujourd'hui, elle te demandera moins d'effort que d'habitude. C'est tout l'intérêt de cette journée.",
-   "pensee_soir": "Une fois que tu l'auras faite, remarque simplement qu'elle était moins difficile que prévu. Garde cette information en tête."
+   "geste": "Fais la tâche que tu repousses parce qu'elle t'ennuie. Sur une année, les petits pas des journées ordinaires comptent autant que les grands efforts. Aujourd'hui, celui-ci te demande peu d'énergie.",
+   "pensee_soir": "Une fois que tu l'auras faite, remarque simplement qu'elle était moins difficile que prévu. Garde cette information en tête.",
+   "source_livre": "d'après James Clear",
+   "source_idee": "§1.37"
   },
   "jupiter_conjonction": {
    "amorce": "Laisse-toi rêver grand, puis choisis une seule de ces envies et offre-lui vraiment ton attention.",
    "miroir": "Ces temps-ci, tout te paraît plus grand : les projets, les promesses, la certitude que ça va marcher. Cette ampleur est réelle. Mais le sens de la mesure, lui, n'a pas suivi.",
    "geste": "Prends un engagement récent et divise-le par deux. La durée, le budget, la portée. S'il tient encore, il tenait vraiment. Sinon, c'était l'enthousiasme qui parlait à ta place.",
-   "pensee_soir": "Une promesse ou un projet a grandi aujourd'hui dans ta tête. Tiendrait-il encore, une fois l'enthousiasme du jour retombé ?"
+   "pensee_soir": "Une promesse ou un projet a grandi aujourd'hui dans ta tête. Tiendrait-il encore, une fois l'enthousiasme du jour retombé ?",
+   "source_livre": "d'après Morgan Housel",
+   "source_idee": "§21.18"
   },
   "jupiter_carre-opposition": {
    "amorce": "En ce moment, tu as le droit de refuser une occasion intéressante. Tu n'as pas besoin de tout accepter ni de remplir chaque moment de ta journée.",
    "miroir": "Ce que tu commences aujourd'hui peut te demander plus d'efforts que prévu. Cette période ne teste pas tant ta chance que ta capacité à dire non, même face à une bonne occasion.",
-   "geste": "Décline une proposition intéressante. Pas mauvaise, intéressante. Une seule. Puis regarde ce que la place libérée fait à la semaine suivante.",
-   "pensee_soir": "Ce que tu as décliné aujourd'hui, la place qu'elle a laissée libre — qu'est-ce qu'elle a fait à ta soirée ?"
+   "geste": "Décline une proposition intéressante, mais moins importante que ce qui compte pour toi. Ton temps libre a de la valeur. La place que tu gardes aujourd'hui te le rappellera la semaine prochaine.",
+   "pensee_soir": "Ce que tu as décliné aujourd'hui, la place qu'elle a laissée libre — qu'est-ce qu'elle a fait à ta soirée ?",
+   "source_livre": "d'après Morgan Housel",
+   "source_idee": "§21.11"
   },
   "jupiter_sextile-trigone": {
    "amorce": "Ces temps-ci, ose demander davantage ou viser plus haut, même si cela t'intimide un peu. Tu as le droit de vouloir plus et de tenter ta chance.",
    "miroir": "Les portes ne résistent pas en ce moment. Les coups de pouce arrivent, les gens disent oui. Rien ne t'oblige à t'en servir, et c'est précisément le risque.",
-   "geste": "Demande une chose disproportionnée à quelqu'un qui peut la donner. La saison est courte, et personne ne te préviendra le jour où elle se referme.",
-   "pensee_soir": "Une porte s'est ouverte aujourd'hui, peut-être sans que tu aies eu besoin de la pousser. Prends un moment pour réfléchir à ce que tu pourrais perdre en ne saisissant pas cette occasion."
+   "geste": "Demande quelque chose d'audacieux à une personne qui peut te l'accorder. Un entourage qui t'encourage donne de l'élan pour oser. Profite de cette ouverture pendant qu'elle est là.",
+   "pensee_soir": "Une porte s'est ouverte aujourd'hui, peut-être sans que tu aies eu besoin de la pousser. Prends un moment pour réfléchir à ce que tu pourrais perdre en ne saisissant pas cette occasion.",
+   "source_livre": "d'après Amir Levine & Rachel Heller",
+   "source_idee": "§11.3"
   },
   "saturne_conjonction": {
    "amorce": "Prends le temps de revoir tes engagements et demande-toi lesquels comptent encore vraiment pour toi. Tu peux choisir de laisser tomber ceux qui ne te correspondent plus.",
@@ -122,7 +158,9 @@
    "amorce": "En ce moment, avance à ton rythme, sans te presser : ce qui se construit lentement est souvent ce qui tient le plus longtemps.",
    "miroir": "L'effort ne paie pas tout de suite en ce moment. Le travail est fait, le résultat traîne. Le doute s'installe pile dans cet écart-là.",
    "geste": "Note ce que tu as réellement accompli ce mois-ci, en liste, sans commenter. Ce n'est pas de l'encouragement, c'est une mesure. Et c'est elle qui manque.",
-   "pensee_soir": "Ce que tu as accompli aujourd'hui ne s'est peut-être pas encore vu. Note-le quand même, avant que le doute du soir ne l'efface."
+   "pensee_soir": "Ce que tu as accompli aujourd'hui ne s'est peut-être pas encore vu. Note-le quand même, avant que le doute du soir ne l'efface.",
+   "source_livre": "d'après Cal Newport",
+   "source_idee": "§13.19"
   },
   "saturne_sextile-trigone": {
    "amorce": "Prends un instant pour reconnaître tout ce que tu as construit avec le temps et les efforts. Même si les résultats ne sont pas spectaculaires, ce que tu as accompli est bien réel.",
@@ -136,55 +174,73 @@
    "amorce": "Jour après jour, garde une petite place pour l'imprévu. Tu n'as pas besoin que tout se passe comme prévu pour qu'une journée te fasse du bien.",
    "miroir": "Quelque chose ne rentre plus dans le cadre. Pas par crise, par étroitesse. Ce qui allait très bien commence à te serrer, comme un vêtement devenu trop petit, sans qu'on sache dire depuis quand.",
    "geste": "Change une habitude sans importance. Le trajet, l'ordre du matin, la place à table. Le petit écart révèle où le cadre serre vraiment, et il le révèle sans rien coûter.",
-   "pensee_soir": "Repense au moment où le cadre habituel a semblé un peu trop serré aujourd'hui. Ce n'était pas un caprice — c'était une mesure prise sur le vif."
+   "pensee_soir": "Repense au moment où le cadre habituel a semblé un peu trop serré aujourd'hui. Ce n'était pas un caprice — c'était une mesure prise sur le vif.",
+   "source_livre": "d'après Pema Chödrön",
+   "source_idee": "§9.18"
   },
   "uranus_carre-opposition": {
    "amorce": "En ce moment, si tu ressens le besoin de changer d'air, prends-le au sérieux. Tu n'as pas besoin de tout bouleverser : commence par voir ce qui te manque pour te sentir plus libre.",
    "miroir": "Le calme résiste mal ces temps-ci. Ce que tu as construit fonctionne, et une partie de toi voudrait le mettre dehors. Les deux ont raison, d'où l'inconfort.",
-   "geste": "Écris ce que tu jetterais si rien ne retenait. Ne jette rien. La liste dit ce qui étouffe, et ça ne s'obtient pas autrement.",
-   "pensee_soir": "Ce que tu as eu envie de jeter aujourd'hui, sans le faire — regarde la liste ce soir. Elle dit ce qui étouffe, pas ce qu'il faut détruire."
+   "geste": "Écris ce que tu laisserais derrière toi si rien ne te retenait. Devant ce qui t'étouffe, trois voies s'offrent à toi : partir, changer la situation ou l'accepter. Ta liste t'aide à voir celle qui te convient.",
+   "pensee_soir": "Ce que tu as eu envie de jeter aujourd'hui, sans le faire — regarde la liste ce soir. Elle dit ce qui étouffe, pas ce qu'il faut détruire.",
+   "source_livre": "d'après Viktor E. Frankl",
+   "source_idee": "§5.10"
   },
   "uranus_sextile-trigone": {
    "amorce": "Ces temps-ci, ose partager cette idée un peu inhabituelle que tu gardes pour toi. Tu n'as pas besoin de penser comme tout le monde pour avoir quelque chose d'intéressant à proposer.",
    "miroir": "En ce moment, l'inhabituel passe sans casse. Les écarts que tu tentes trouvent preneur, l'entourage suit. La marge est ouverte, elle ne le restera pas.",
-   "geste": "Dis à voix haute une idée que tu gardes pour toi parce qu'elle est bizarre. Le climat l'accueille mieux qu'il ne le fera l'an prochain.",
-   "pensee_soir": "L'idée bizarre que tu as dite tout haut aujourd'hui, comment a-t-elle été reçue ? Ce climat-là ne dure pas — reviens-y avant qu'il change."
+   "geste": "Dis à voix haute une idée que tu gardes pour toi parce qu'elle te semble bizarre. Cette idée porte ta touche personnelle, et le climat actuel lui réserve un accueil plus favorable que celui de l'an prochain.",
+   "pensee_soir": "L'idée bizarre que tu as dite tout haut aujourd'hui, comment a-t-elle été reçue ? Ce climat-là ne dure pas — reviens-y avant qu'il change.",
+   "source_livre": "d'après Steven Pressfield",
+   "source_idee": "§8.35"
   },
   "neptune_conjonction": {
    "amorce": "En ce moment, tu n'as pas besoin d'avoir toutes les réponses. Évite de te précipiter dans les grandes décisions et prends plutôt le temps de voir ce qui te tient vraiment à cœur.",
    "miroir": "Depuis un moment, tout devient plus flou autour de toi. L'envie est floue, la fatigue vague, les repères moins nets. Rien ne s'affaiblit pour autant. C'est juste l'éclairage qui a changé.",
    "geste": "Ne tranche rien d'important aujourd'hui, et note ce dont tu rêvais à vingt ans. Ce flou-là a des choses à dire. Il les dit mal, mais il les dit.",
-   "pensee_soir": "À quoi as-tu rêvé sans y prêter attention aujourd'hui ? Le flou du jour a peut-être dit quelque chose que la clarté n'aurait pas osé."
+   "pensee_soir": "À quoi as-tu rêvé sans y prêter attention aujourd'hui ? Le flou du jour a peut-être dit quelque chose que la clarté n'aurait pas osé.",
+   "source_livre": "d'après Pema Chödrön",
+   "source_idee": "§9.4"
   },
   "neptune_carre-opposition": {
    "amorce": "En ce moment, écoute ce que tu ressens, et prends quand même le temps de vérifier doucement ce que tu crois savoir.",
    "miroir": "Aujourd'hui, le réel te déçoit sans que tu comprennes bien pourquoi. Souvent, c'est qu'une vieille image du bonheur te sert encore de modèle, et la réalité n'arrive pas à sa hauteur.",
    "geste": "Prends une déception de ces derniers mois et écris à quoi tu la comparais. La comparaison est presque toujours plus instructive que la déception.",
-   "pensee_soir": "Cette déception d'aujourd'hui, à quoi la comparais-tu vraiment ? La réponse en dit souvent plus long que la déception elle-même."
+   "pensee_soir": "Cette déception d'aujourd'hui, à quoi la comparais-tu vraiment ? La réponse en dit souvent plus long que la déception elle-même.",
+   "source_livre": "d'après Patrice Ras",
+   "source_idee": "§10.20"
   },
   "neptune_sextile-trigone": {
    "amorce": "Ces temps-ci, prends en note les idées et les intuitions qui te viennent, même si elles sont encore floues. Tu pourras y revenir plus tard et voir ce qu'elles t'inspirent.",
    "miroir": "Tu perçois juste en ce moment, sans forcer. Tu as l'imaginaire disponible, et l'inspiration ne se fait pas prier. Ça ne réclame rien, donc ça se perd.",
    "geste": "Donne une forme à quelque chose. Une page, une heure de musique, un dessin raté. La qualité importe peu. Ce qui n'a pas de forme repart comme c'est venu.",
-   "pensee_soir": "Ce que tu as capté aujourd'hui sans effort, une image, une intuition : a-t-il pris une forme ? Ou s'est-il déjà dissous dans la journée ?"
+   "pensee_soir": "Ce que tu as capté aujourd'hui sans effort, une image, une intuition : a-t-il pris une forme ? Ou s'est-il déjà dissous dans la journée ?",
+   "source_livre": "d'après Elizabeth Gilbert",
+   "source_idee": "§2.7"
   },
   "pluton_conjonction": {
    "amorce": "Prends le temps de remarquer ce que tu ne fais plus, même dans les petites choses. Tu changes peu à peu, et chaque chose laissée derrière te fait de la place.",
    "miroir": "C'est une saison lente, où quelque chose s'en va sans avoir été annoncé. Une version de toi, un rôle, une manière de tenir. On s'en aperçoit après, jamais pendant.",
-   "geste": "Nomme une chose que tu ne fais plus et qui te définissait il y a trois ans. Juste la nommer. On ne se sépare pas de ce qu'on n'a pas constaté.",
-   "pensee_soir": "Repense à une chose que tu ne fais plus, et qui te définissait il y a quelques années. La nommer ce soir, c'est déjà commencer à s'en détacher."
+   "geste": "Nomme une chose que tu ne fais plus et qui te définissait il y a trois ans. Ce qu'on cesse de faire transforme peu à peu notre identité. Mettre ce changement en mots t'aide à mieux le comprendre.",
+   "pensee_soir": "Repense à une chose que tu ne fais plus, et qui te définissait il y a quelques années. La nommer ce soir, c'est déjà commencer à s'en détacher.",
+   "source_livre": "d'après Daniel J. Siegel & Tina Payne Bryson",
+   "source_idee": "§22.3"
   },
   "pluton_carre-opposition": {
    "amorce": "Ose laisser partir ce qui ne te ressemble plus, même si tu y tenais : c'est ainsi que tu fais de la place à ce qui vient.",
    "miroir": "Tu contrôles moins de choses qu'avant ces temps-ci. Ce qui marchait par la volonté ne répond plus, et ton réflexe, c'est de vouloir tout contrôler encore plus fort. Cela t'épuise, pour rien.",
    "geste": "Repère un endroit où tu tiens tout à bout de bras et lâche une prise sans conséquence. Délègue une tâche, laisse une chose se faire moins bien. Puis regarde ce qui s'effondre. Rien.",
-   "pensee_soir": "Ce que tu as lâché aujourd'hui, même un peu, regarde ce qui s'est vraiment effondré. Souvent, rien."
+   "pensee_soir": "Ce que tu as lâché aujourd'hui, même un peu, regarde ce qui s'est vraiment effondré. Souvent, rien.",
+   "source_livre": "d'après Stephen R. Covey",
+   "source_idee": "§4.12"
   },
   "pluton_sextile-trigone": {
    "amorce": "Termine cette petite chose que tu repousses depuis longtemps, peut-être simplement par habitude. Mettre un point final à ce qui traîne peut te libérer l'esprit et te permettre de passer à autre chose.",
    "miroir": "Le fond bouge sans violence en ce moment. Ce qui doit finir peut finir proprement, ce qui doit changer change sans qu'il faille tout casser. La porte est entrouverte.",
    "geste": "Mets fin à une chose que tu prolonges par habitude. Un abonnement, un dossier, une politesse. Aujourd'hui, ça demande peu d'effort, profites-en.",
-   "pensee_soir": "Cette chose prolongée par habitude que tu as terminée aujourd'hui — remarque comme la porte s'est refermée sans bruit."
+   "pensee_soir": "Cette chose prolongée par habitude que tu as terminée aujourd'hui — remarque comme la porte s'est refermée sans bruit.",
+   "source_livre": "d'après Greg McKeown",
+   "source_idee": "§14.25"
   }
  },
  "transits_precis": {
@@ -192,21 +248,29 @@
    "amorce": "Regarde ton reflet pendant une minute et observe l'expression de ton visage sans chercher à la changer. Tu peux accueillir ce que tu ressens sans te juger.",
    "miroir": "Ton humeur du matin ne commente pas ta journée : elle raconte qui tu es, en ce moment précis. Ce que tu ressens là te ressemble de façon presque trop nette. Ça se lit sur ton visage, avant même que tu parles.",
    "geste": "Regarde-toi une minute dans une vitre ou l'écran de ton téléphone avant de sortir. Note ce que ton expression dit de toi aujourd'hui, sans la corriger. Cette version de toi mérite d'être vue telle quelle, au moins une fois dans la journée.",
-   "pensee_soir": "Ce que tu as ressenti ce matin, est-ce que ça te ressemblait vraiment ? Ou est-ce que c'était juste l'humeur du jour, qui parlait fort ? Les deux se distinguent mieux ce soir."
+   "pensee_soir": "Ce que tu as ressenti ce matin, est-ce que ça te ressemblait vraiment ? Ou est-ce que c'était juste l'humeur du jour, qui parlait fort ? Les deux se distinguent mieux ce soir.",
+   "source_livre": "d'après Eckhart Tolle",
+   "source_idee": "§3.7"
   },
   "lune_carre-opposition_soleil": {
    "amorce": "Avant de reprendre tes responsabilités, prends quelques secondes pour reconnaître ce que tu ressens vraiment. Tu as le droit d'écouter ton état intérieur sans tout laisser tomber.",
    "approche": {
     "miroir": "Un petit décalage s'installe entre ce que tu ressens et ce que la journée attend de toi. Il est léger encore, mais tu le sens déjà venir avant même d'avoir mis les pieds dehors.",
-    "geste": "Repère le moment précis où ce décalage se fait sentir aujourd'hui. Tu n'as rien à corriger tout de suite, juste à le remarquer pendant qu'il est encore petit."
+    "geste": "Repère le moment précis où ce décalage se fait sentir aujourd'hui. Tu n'as rien à corriger tout de suite, juste à le remarquer pendant qu'il est encore petit.",
+    "source_livre": "d'après Eckhart Tolle",
+    "source_idee": "§3.10"
    },
    "coeur": {
     "miroir": "Tu as un rôle à tenir aujourd'hui, professionnel ou familial. Ton état intérieur traîne les pieds, pendant que le reste de toi avance. L'écart demande de l'énergie, une énergie que personne d'autre ne voit passer.",
-    "geste": "Avant d'entrer dans ce rôle, donne trente secondes à ce que tu ressens vraiment, sans le maquiller. Puis avance quand même. Tu ne trahis rien de toi en séparant l'humeur du jour de qui tu es censé être."
+    "geste": "Avant d'entrer dans ce rôle, prends trente secondes pour accueillir ce que tu ressens au fond. Puis avance en tenant compte de ton humeur du jour, sans la confondre avec le rôle que tu joues. Tu restes ainsi fidèle à toi-même.",
+    "source_livre": "d'après Daniel J. Siegel & Tina Payne Bryson",
+    "source_idee": "§22.9"
    },
    "retrait": {
     "miroir": "Le rôle que tu tiens aujourd'hui pèse un peu moins qu'il y a deux ou trois jours. L'écart entre ce que tu ressens et ce qu'on attend de toi se referme doucement, sans que tu aies eu à forcer.",
-    "geste": "Remarque ce qui a changé depuis le début de la semaine, dans ta manière de tenir ce rôle. Note-le, même juste dans ta tête. C'est la preuve que ça bouge, pas seulement que ça pèse."
+    "geste": "Remarque ce qui a changé depuis le début de la semaine, dans ta manière de tenir ce rôle. Note-le, même juste dans ta tête. C'est la preuve que ça bouge, pas seulement que ça pèse.",
+    "source_livre": "d'après Stephen R. Covey",
+    "source_idee": "§4.43"
    },
    "pensee_soir": "Le rôle que tu as tenu aujourd'hui t'a demandé une énergie que personne n'a vue. Reconnais-le ce soir, même si personne d'autre ne l'a fait."
   },
@@ -214,15 +278,21 @@
    "amorce": "Lance-toi dans cette activité que tu repousses faute d'élan, même en y consacrant quelques minutes. Tu as déjà en toi de quoi commencer.",
    "approche": {
     "miroir": "Une aisance légère s'installe entre ton humeur et ton énergie. Les deux commencent à marcher ensemble, et une chose que tu fais chaque jour demande un peu moins d'effort qu'hier.",
-    "geste": "Saisis le premier moment aujourd'hui où une action coule plus facilement. Note-le sans en faire plus : il annonce la couleur du passage."
+    "geste": "Repère le moment où une action devient plus facile que d'habitude, et note-le. Ces moments te montrent les domaines où tu peux t'engager pleinement et avec plaisir.",
+    "source_livre": "d'après Cal Newport",
+    "source_idee": "§13.31"
    },
    "coeur": {
     "miroir": "Aujourd'hui, ton humeur et ta vitalité sont naturellement alignées, ce qui est rare. Tu te sens plein, disponible, et ce que tu entreprends te redonne de l'énergie au lieu de t'en demander.",
-    "geste": "Lance ce que tu repoussais par manque d'élan. Aujourd'hui le moteur est là, la fenêtre est courte : dépense ce surplus pendant qu'il tient."
+    "geste": "Commence ce que tu repousses par manque d'élan. Les bons élans, comme les moins bons, vont et viennent. Profite de celui-ci pendant qu'il est là, sans attendre qu'il dure.",
+    "source_livre": "d'après Pema Chödrön",
+    "source_idee": "§9.21"
    },
    "retrait": {
     "miroir": "Le plein d'énergie se retire, mais il t'a montré un état que tu sais atteindre. Tu as une référence concrète de ce que « en forme » veut dire, pour toi.",
-    "geste": "Retiens précisément ce que tu as réussi à faire à ce niveau. Cette référence te servira plus tard pour reconnaître quand tu y reviens."
+    "geste": "Note par écrit ce que tu as réussi à faire à ce niveau. Cette trace t'aidera à reconnaître ce bon niveau lorsqu'il reviendra.",
+    "source_livre": "d'après Greg McKeown",
+    "source_idee": "§14.13"
    },
    "pensee_soir": "Une journée où humeur et vitalité se sont accordées, ça ne se garde pas. Repense à ce qu'elle t'a permis de faire sans effort."
   },
@@ -354,21 +424,29 @@
    "amorce": "Accorde-toi dix minutes au calme, sans écran ni objectif précis, pour écouter ce que tu ressens. Ce vide-là est utile, ne le comble pas.",
    "miroir": "Une fois par mois, ton humeur revient à son point de départ. C'est une journée de vraie recharge, où ton besoin profond se fait sentir clairement, sans que tu aies à te l'expliquer.",
    "geste": "Isole-toi un moment sans but précis, même dix minutes. Pas pour produire quoi que ce soit. Juste pour laisser ton humeur se retrouver, comme on remet de l'ordre dans une pièce délaissée.",
-   "pensee_soir": "Cette journée de recharge mensuelle, qu'est-ce qu'elle a remis en place en toi ? Ton besoin profond qui s'est fait sentir aujourd'hui mérite d'être reconnu, pas juste ressenti."
+   "pensee_soir": "Cette journée de recharge mensuelle, qu'est-ce qu'elle a remis en place en toi ? Ton besoin profond qui s'est fait sentir aujourd'hui mérite d'être reconnu, pas juste ressenti.",
+   "source_livre": "d'après Pema Chödrön",
+   "source_idee": "§9.25"
   },
   "lune_carre-opposition_lune": {
    "amorce": "Retrouve le geste tout simple qui t'apaisait, t'installer confortablement ou rester un moment en silence. Tu peux te rassurer sans tout comprendre.",
    "approche": {
     "miroir": "Une tension légère s'installe entre ton humeur du moment et ce dont tu as besoin au fond. Les deux ne marchent pas encore tout à fait ensemble, et tu le sens déjà un peu.",
-    "geste": "Sens lequel des deux, l'humeur ou le besoin de fond, tire le plus fort en ce moment. Tu n'as rien à trancher tout de suite, juste à le voir clairement."
+    "geste": "Observe ce qui prend le plus de place en ce moment, ton humeur ou ton besoin de fond. Reconnaître les deux sans les opposer t'aide ensuite à les faire avancer ensemble.",
+    "source_livre": "d'après Faber & Mazlish",
+    "source_idee": "§17.4"
    },
    "coeur": {
     "miroir": "Ton humeur et ton besoin de fond tirent dans deux directions aujourd'hui. Ce qui devrait rassurer agace un peu, et tu hésites sur lequel des deux écouter en premier.",
-    "geste": "Repère ce qui te calmait petit, un geste simple, une position précise, un silence particulier. Refais-le exactement aujourd'hui, sans l'habiller en activité. Le corps se souvient mieux que la tête."
+    "geste": "Repère ce qui te calmait petit, un geste simple, une position précise, un silence particulier. Refais-le exactement aujourd'hui, sans l'habiller en activité. Le corps se souvient mieux que la tête.",
+    "source_livre": "d'après Daniel J. Siegel & Tina Payne Bryson",
+    "source_idee": "§22.34"
    },
    "retrait": {
     "miroir": "L'accord entre ton humeur et ton besoin de fond revient tranquillement. Ce qui tirait dans deux sens il y a deux ou trois jours s'apaise, presque sans que tu aies eu à choisir.",
-    "geste": "Note ce qui a aidé cette tension à retomber ces derniers jours, même un détail minuscule. La prochaine fois que les deux tireront encore, tu sauras déjà quoi essayer."
+    "geste": "Note ce qui a aidé la tension à retomber ces derniers jours, même un petit détail. Un geste qui t'a déjà aidé peut servir de nouveau. Précise dans quelle situation il a été utile.",
+    "source_livre": "d'après James Clear",
+    "source_idee": "§1.22"
    },
    "pensee_soir": "Ton humeur et ton besoin de fond ont tiré dans deux sens aujourd'hui. Lequel des deux as-tu fini par écouter, et pourquoi celui-là ?"
   },
@@ -376,7 +454,9 @@
    "amorce": "Accorde-toi le petit rituel qui t'apaise depuis toujours, même s'il te semble un peu enfantin. Les gestes les plus simples méritent aussi leur place.",
    "miroir": "Aujourd'hui, ton cœur trouve facilement ce qui lui fait du bien. Ce qui t'apaise d'habitude agit encore mieux que d'ordinaire, presque tout seul.",
    "geste": "Offre-toi le petit rituel qui te fait du bien depuis toujours, celui que tu trouves un peu enfantin. Une recette précise, un objet, une habitude du soir. Aujourd'hui, il te fait plus de bien que d'ordinaire.",
-   "pensee_soir": "Le réconfort habituel t'a fait encore plus de bien que d'habitude aujourd'hui. Repense à ce qui l'a rendu si simple."
+   "pensee_soir": "Le réconfort habituel t'a fait encore plus de bien que d'habitude aujourd'hui. Repense à ce qui l'a rendu si simple.",
+   "source_livre": "d'après Viktor E. Frankl",
+   "source_idee": "§5.25"
   },
   "mercure_conjonction_lune": {
    "amorce": "Prends trois lignes pour ce qui te rassurerait vraiment — pas pour ce qui devrait t'apaiser. Tes besoins méritent des mots simples et honnêtes.",
@@ -492,15 +572,21 @@
    "amorce": "Évite de jeter ou de changer quelque chose que tu aimais jusqu'ici simplement parce que cela te plaît moins aujourd'hui. Tu peux attendre un peu avant de te décider.",
    "approche": {
     "miroir": "Un petit agacement commence à poindre contre des choses que tu aimes d'habitude. Il est encore léger, mais tu sens déjà que ton goût habituel vacille un peu.",
-    "geste": "Repère ce qui commence tout juste à t'agacer, un vêtement, un plat, une habitude. N'en tire encore aucune conclusion, laisse simplement l'irritation se montrer."
+    "geste": "Repère ce qui commence tout juste à t'agacer, un vêtement, un plat, une habitude. N'en tire encore aucune conclusion, laisse simplement l'irritation se montrer.",
+    "source_livre": "d'après Patrice Ras",
+    "source_idee": "§10.22"
    },
    "coeur": {
     "miroir": "Ton humeur du jour grince contre ce que tu aimes d'habitude. Le vêtement préféré ne va plus, le plat habituel te tombe dessus. Tu cherches la faute dans l'objet, alors qu'elle est dans ton état.",
-    "geste": "Ne jette rien et ne change rien d'important aujourd'hui. Attends demain pour juger ce vêtement ou ce plat. Contente-toi de noter ce qui coince, sans décider que ça ne te plaît plus."
+    "geste": "Remets à plus tard les décisions sur ce qui t'entoure, comme le choix d'un vêtement ou d'un plat. Ton humeur du jour influence ton regard. Note ce qui te dérange et reviens-y quand ton humeur aura changé.",
+    "source_livre": "d'après Patrice Ras",
+    "source_idee": "§10.8"
    },
    "retrait": {
     "miroir": "L'agacement contre ce que tu aimes d'habitude redescend. Le vêtement, le plat qui te tombaient dessus ces derniers jours retrouvent peu à peu leur place normale.",
-    "geste": "Reprends ce que tu avais mis de côté ces derniers jours sans le juger. Regarde si ça t'agace encore, maintenant que ton humeur a changé."
+    "geste": "Reprends ce que tu avais mis de côté ces derniers jours sans le juger. Regarde si ça t'agace encore, maintenant que ton humeur a changé.",
+    "source_livre": "d'après Patrice Ras",
+    "source_idee": "§10.21"
    },
    "pensee_soir": "Le vêtement, le plat, la chose aimée d'habitude n'a pas fonctionné aujourd'hui. La faute n'était peut-être pas dans l'objet, mais dans l'état où tu l'as reçu."
   },
@@ -508,15 +594,21 @@
    "amorce": "Sors marcher une dizaine de minutes sans te fixer d'objectif et laisse-toi arrêter par ce qui attire ton attention. Tu as le droit de profiter simplement de ce qui te plaît.",
    "approche": {
     "miroir": "Ton humeur commence à s'accorder avec ce que tu aimes. Rien de spectaculaire encore, mais un détail agréable te touche déjà un peu plus facilement que d'habitude.",
-    "geste": "Remarque la première petite chose qui te fait plaisir aujourd'hui, une odeur, une couleur, un geste. Tu n'as rien à chercher, juste à la laisser venir."
+    "geste": "Remarque la première petite chose qui te fait plaisir aujourd'hui, une odeur, une couleur, un geste. Tu n'as rien à chercher, juste à la laisser venir.",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§20.27"
    },
    "coeur": {
     "miroir": "Aujourd'hui, ton humeur et ce que tu aimes marchent dans le même sens sans effort. Une promenade, une odeur de pain, un sourire échangé suffisent à te faire du bien, et ça passe presque inaperçu.",
-    "geste": "Sors marcher dix minutes sans but précis. Laisse-toi arrêter par ce qui te plaît sur le chemin, une vitrine, une fleur, un visage. Ce petit détour compte plus que tu ne crois."
+    "geste": "Sors marcher dix minutes sans but précis. Laisse-toi arrêter par ce qui te plaît, comme une vitrine, une fleur ou un visage. Ces petits moments restent souvent plus longtemps en mémoire que les objets.",
+    "source_livre": "d'après Morgan Housel",
+    "source_idee": "§21.25"
    },
    "retrait": {
     "miroir": "L'accord entre ton humeur et tes goûts commence à se relâcher tranquillement. Les petits plaisirs des derniers jours demandent à nouveau un peu plus d'attention pour être remarqués.",
-    "geste": "Repense au petit plaisir qui t'a le plus marqué ces derniers jours et garde-le en tête. Il reviendra, même si aujourd'hui demande un peu plus d'effort pour le retrouver."
+    "geste": "Repense au petit plaisir qui t'a le plus marqué ces derniers jours et garde-le en tête. Il reviendra, même si aujourd'hui demande un peu plus d'effort pour le retrouver.",
+    "source_livre": "d'après Viktor E. Frankl",
+    "source_idee": "§5.26"
    },
    "pensee_soir": "Une odeur, un sourire, une promenade ont suffi aujourd'hui à te faire du bien, presque sans que tu le remarques. Repense à ce qui est passé si vite."
   },
@@ -598,29 +690,39 @@
    "amorce": "Mets-toi en mouvement dès que l'envie te prend, que ce soit pour marcher d'un bon pas ou ranger quelque chose. Tu peux agir sans analyser chaque détail.",
    "miroir": "Ton humeur du jour et ton envie d'agir se collent l'une à l'autre. Ce que tu ressens se transforme tout de suite en geste, sans détour, sans filtre entre les deux.",
    "geste": "Bouge dès que ça te prend, avant d'analyser. Marche vite dix minutes, range une pièce en accéléré, ou dis tout de suite ce que tu penses à quelqu'un de confiance.",
-   "pensee_soir": "Ce que tu as ressenti aujourd'hui s'est transformé tout de suite en geste, sans filtre. Repense à ce que ça a donné, une fois posé."
+   "pensee_soir": "Ce que tu as ressenti aujourd'hui s'est transformé tout de suite en geste, sans filtre. Repense à ce que ça a donné, une fois posé.",
+   "source_livre": "d'après Eckhart Tolle",
+   "source_idee": "§3.25"
   },
   "lune_carre-opposition_mars": {
    "amorce": "Accorde-toi un moment pour bouger, marcher d'un bon pas ou écrire ce qui t'agace. Tu as le droit de libérer la pression sans la retourner contre quelqu'un.",
    "approche": {
     "miroir": "Une envie de foncer commence à monter, mais elle n'a pas encore trouvé de sortie. Tu sens la pression qui s'accumule, sans savoir encore où elle ira.",
-    "geste": "Bouge physiquement quelques minutes avant que cette pression ne trouve une sortie moins choisie. Marche vite, monte un escalier, secoue les bras. N'importe quoi qui bouge fait l'affaire."
+    "geste": "Bouge physiquement quelques minutes avant que cette pression ne trouve une sortie moins choisie. Marche vite, monte un escalier, secoue les bras. N'importe quoi qui bouge fait l'affaire.",
+    "source_livre": "d'après Robert M. Sapolsky",
+    "source_idee": "§24.7"
    },
    "coeur": {
     "miroir": "Quelque chose en toi voudrait foncer, mais l'humeur du moment retient le geste avant qu'il ne parte. Ça agace plus que la situation elle-même ne le mérite.",
-    "geste": "Laisse sortir l'irritation sans la garder pour toi. Frappe un coussin, écris trois lignes bien senties que tu ne montreras à personne, puis reviens à ce que tu voulais faire."
+    "geste": "Laisse sortir l'irritation sans la garder pour toi. Frappe un coussin, écris trois lignes bien senties que tu ne montreras à personne, puis reviens à ce que tu voulais faire.",
+    "source_livre": "d'après Robert M. Sapolsky",
+    "source_idee": "§24.8"
    },
    "retrait": {
     "miroir": "Ton envie de foncer retombe peu à peu. Ce qui t'agaçait plus que de raison, ces derniers jours, perd de sa charge. Le geste retenu n'a plus besoin de sortir.",
-    "geste": "Repense à ce qui t'a fait bouillir ces derniers jours. Vois si ça mérite encore une action aujourd'hui, ou si l'envie elle-même est déjà retombée."
+    "geste": "Repense à ce qui t'a fait bouillir ces derniers jours. Vois si ça mérite encore une action aujourd'hui, ou si l'envie elle-même est déjà retombée.",
+    "source_livre": "d'après Patrice Ras",
+    "source_idee": "§10.29"
    },
    "pensee_soir": "Une envie de foncer a été retenue aujourd'hui par ton humeur du moment. Ce frein t'a-t-il vraiment protégé, ou juste ralenti ?"
   },
   "lune_sextile-trigone_mars": {
    "amorce": "Enchaîne les petites choses qui te donnent envie d'agir, dans l'ordre où elles te viennent. Tu peux avancer sans tout organiser à l'avance.",
    "miroir": "Ce que tu ressens aujourd'hui pousse dans le même sens que ton envie d'agir. Les deux avancent ensemble, sans que tu aies à forcer quoi que ce soit.",
-   "geste": "Enchaîne les petites actions qui te tentent, dans l'ordre où elles se présentent. Ne planifie pas trop, suis l'élan du moment, il te mènera plus loin qu'un programme serré.",
-   "pensee_soir": "Ce que tu ressentais et ton envie d'agir ont avancé ensemble aujourd'hui, sans que tu forces rien. Repense à ce que ça a rendu possible."
+   "geste": "Enchaîne les petites actions qui te tentent, dans l'ordre où elles te viennent. Suivre ton élan du moment peut te mener plus loin qu'un programme trop serré.",
+   "pensee_soir": "Ce que tu ressentais et ton envie d'agir ont avancé ensemble aujourd'hui, sans que tu forces rien. Repense à ce que ça a rendu possible.",
+   "source_livre": "d'après Eckhart Tolle",
+   "source_idee": "§3.29"
   },
   "mercure_conjonction_mars": {
    "amorce": "Dis clairement ce que tu comptes faire, puis passe à l'action dans la foulée. Un petit engagement suivi d'un geste concret vaut mieux qu'une longue réflexion.",
@@ -704,21 +806,29 @@
    "amorce": "Avant une conversation importante, prends deux minutes pour mettre des mots sur ce que tu ressens, juste pour toi. Tu pourras ensuite parler avec plus de recul.",
    "miroir": "Ce que tu ressens ce matin passe directement dans tes mots, sans détour. Tu parles avec ton humeur du jour, pas avec ta réflexion, et ça s'entend chez qui t'écoute.",
    "geste": "Avant une conversation qui compte, prends deux minutes pour nommer ce que tu ressens, à part. Ensuite seulement, parle. Ta pensée aura une chance de passer devant ton humeur.",
-   "pensee_soir": "Ce que tu ressentais ce matin est passé directement dans tes mots aujourd'hui. Repense à ce que ça a révélé à qui t'écoutait."
+   "pensee_soir": "Ce que tu ressentais ce matin est passé directement dans tes mots aujourd'hui. Repense à ce que ça a révélé à qui t'écoutait.",
+   "source_livre": "d'après Daniel J. Siegel & Tina Payne Bryson",
+   "source_idee": "§22.30"
   },
   "lune_carre-opposition_mercure": {
    "amorce": "Relis ton message et arrête-toi avant de l'envoyer si les mots ne reflètent pas ce que tu veux dire. Tu peux attendre d'avoir les idées plus claires.",
    "approche": {
     "miroir": "Une petite gêne commence à brouiller tes mots aujourd'hui. Rien de grave encore, mais tu sens déjà que la phrase va sortir un peu plus de travers que d'habitude.",
-    "geste": "Repère le moment précis où le mot juste t'échappe aujourd'hui. Laisse ce flottement exister sans chercher tout de suite la formule parfaite, il est encore trop tôt pour ça."
+    "geste": "Repère le moment précis où le mot juste t'échappe aujourd'hui. Laisse ce flottement exister sans chercher tout de suite la formule parfaite, il est encore trop tôt pour ça.",
+    "source_livre": "d'après Pema Chödrön",
+    "source_idee": "§9.54"
    },
    "coeur": {
     "miroir": "Tu cherches tes mots plus que d'habitude aujourd'hui, comme si l'humeur brouillait la phrase avant qu'elle sorte. Tu penses clair, mais ça se bouscule en sortant, et l'agacement vient de là.",
-    "geste": "Sur le message qui ne sort pas bien, arrête-toi une phrase avant la fin. Relis-la demain matin plutôt que ce soir. L'humeur du jour n'aura plus la main sur le choix des mots."
+    "geste": "Sur le message qui ne sort pas bien, arrête-toi une phrase avant la fin. Relis-la demain matin plutôt que ce soir. L'humeur du jour n'aura plus la main sur le choix des mots.",
+    "source_livre": "d'après Stephen R. Covey",
+    "source_idee": "§4.9"
    },
    "retrait": {
     "miroir": "Le brouillard qui embrouillait tes mots ces derniers jours commence à se dissiper. Les phrases reviennent plus simplement, sans cet effort supplémentaire pour dire ce que tu penses vraiment.",
-    "geste": "Relis un message que tu avais laissé de côté ces derniers jours, faute des bons mots. Vois s'il mérite encore une réponse, maintenant que la phrase vient plus facilement."
+    "geste": "Relis le message que tu as laissé de côté en attendant les bons mots, puis réponds maintenant que la phrase te vient. Une réponse en attente occupe ton esprit sans bruit. L'envoyer te libère de cette préoccupation.",
+    "source_livre": "d'après Cal Newport",
+    "source_idee": "§13.13"
    },
    "pensee_soir": "Tu pensais clair aujourd'hui, mais ça s'est bousculé en sortant. Repense à ce que l'humeur a brouillé, plutôt que la pensée elle-même."
   },
@@ -726,7 +836,9 @@
    "amorce": "Dis à une personne de confiance ce que tu ressens vraiment à propos d'un sujet que tu évites souvent. Tu peux parler simplement, sans tout expliquer.",
    "miroir": "Dire ce qui se passe en toi aujourd'hui ne demande presque aucun effort. La phrase arrive avant même que tu aies eu à la chercher. Exprimer un ressenti, même délicat, se fait sans l'embarras habituel.",
    "geste": "Partage avec quelqu'un ce que tu ressens vraiment sur un sujet que tu évites d'habitude. Les mots viendront plus facilement que prévu, profite de cette ouverture pendant qu'elle est là.",
-   "pensee_soir": "Dire ce qui se passait en toi n'a presque rien demandé aujourd'hui. Repense à la phrase qui est sortie sans l'embarras habituel."
+   "pensee_soir": "Dire ce qui se passait en toi n'a presque rien demandé aujourd'hui. Repense à la phrase qui est sortie sans l'embarras habituel.",
+   "source_livre": "d'après Dr. Sue Johnson",
+   "source_idee": "§15.19"
   },
   "mercure_conjonction_mercure": {
    "amorce": "Dis à voix haute l'idée qui te trotte dans la tête, avec tes mots à toi. Tu peux chercher ta propre formulation sans reprendre celle des autres.",
@@ -807,8 +919,10 @@
   "lune_conjonction_saturne": {
    "amorce": "Ce soir, note dans deux colonnes ce qui relève de la fatigue et ce qui relève de tes obligations. Tout n'a pas à porter le même poids.",
    "miroir": "L'humeur qui te traverse ce matin se confond avec le poids que tu portes d'habitude, sans y penser. Ce que tu tiens au sérieux te retombe dessus d'un coup. Comme si la fatigue et le devoir n'étaient plus qu'une seule chose.",
-   "geste": "Nomme ce soir ce qui est vraiment fatigue et ce qui est vraiment devoir. Deux colonnes, deux mots suffisent pour chacune. Tu verras que la deuxième colonne est plus courte que ce que tu croyais ce matin.",
-   "pensee_soir": "Ce que tu portais au sérieux t'est retombé dessus aujourd'hui comme une seule chose avec la fatigue. Repense à ce qui, en dessous, demandait juste du repos."
+   "geste": "Ce soir, fais deux colonnes, l'une pour la fatigue et l'autre pour les devoirs. Écris deux mots dans chacune. La fatigue brouille le jugement et alourdit les tâches. Tu verras peut-être que la colonne des devoirs est plus courte que prévu.",
+   "pensee_soir": "Ce que tu portais au sérieux t'est retombé dessus aujourd'hui comme une seule chose avec la fatigue. Repense à ce qui, en dessous, demandait juste du repos.",
+   "source_livre": "d'après Matthew Walker",
+   "source_idee": "§23.5"
   },
   "lune_carre-opposition_saturne": {
    "amorce": "Allège un peu une obligation prévue aujourd'hui, sans tout abandonner ni rompre un engagement important. Tu peux ajuster tes attentes tout en respectant ce qui compte pour toi.",
@@ -821,8 +935,10 @@
   "lune_sextile-trigone_saturne": {
    "amorce": "Consacre un moment à cette tâche qui demande surtout de la régularité et de la patience. Avancer tranquillement, c'est déjà beaucoup.",
    "miroir": "Il y a une aisance ce matin qui se glisse sans accroc dans ce que tu tiens d'habitude. Le sérieux ne pèse pas, il accompagne, et tu portes ta part sans avoir à te forcer ni à te surveiller.",
-   "geste": "Profite de cette aisance pour avancer la tâche que tu remets depuis des jours, celle qui demande de la constance plus que de l'énergie. Elle se fait plus facilement aujourd'hui que demain.",
-   "pensee_soir": "Le sérieux n'a pas pesé aujourd'hui, il a accompagné. Repense à ce moment où porter ta part s'est fait sans te surveiller."
+   "geste": "Profite de cette aisance pour avancer la tâche que tu remets depuis des jours, celle qui demande de la constance. Sur une année, les séances ordinaires comptent plus que les exploits. Aujourd'hui, cette tâche avance plus facilement.",
+   "pensee_soir": "Le sérieux n'a pas pesé aujourd'hui, il a accompagné. Repense à ce moment où porter ta part s'est fait sans te surveiller.",
+   "source_livre": "d'après Cal Newport",
+   "source_idee": "§13.24"
   },
   "mercure_conjonction_saturne": {
    "amorce": "Mets des mots sur cette pensée qui revient sans cesse, puis décide de ne plus l'alimenter pour le reste de la journée. Tu peux interrompre ce cercle sans tout résoudre.",
@@ -900,7 +1016,9 @@
    "amorce": "Note cette idée généreuse et laisse-la reposer une heure avant de prendre un engagement. L'enthousiasme mérite d'être accueilli sans te demander de tout promettre immédiatement.",
    "miroir": "Ce matin, ton humeur et ta confiance ne font plus qu'un. Tu te sens capable de beaucoup, peut-être un peu plus que ce que la journée peut vraiment tenir.",
    "geste": "Note l'idée généreuse qui te traverse là, sans l'annoncer à personne encore. Laisse-la respirer une heure avant de t'engager, pour voir si elle tient toujours debout.",
-   "pensee_soir": "Tu t'es senti capable de beaucoup aujourd'hui, peut-être un peu plus que ce que la journée pouvait vraiment tenir. Repense à l'écart, sans le juger."
+   "pensee_soir": "Tu t'es senti capable de beaucoup aujourd'hui, peut-être un peu plus que ce que la journée pouvait vraiment tenir. Repense à l'écart, sans le juger.",
+   "source_livre": "d'après Greg McKeown",
+   "source_idee": "§14.26"
   },
   "lune_carre-opposition_jupiter": {
    "amorce": "Reviens à ce qui compte vraiment pour toi et concentre ton attention là-dessus, plutôt que sur tout ce que tu espères accomplir. Le doute n'a pas le dernier mot.",
@@ -913,8 +1031,10 @@
   "lune_sextile-trigone_jupiter": {
    "amorce": "Propose cette idée un peu ambitieuse que tu gardes en tête depuis quelque temps. Même une première discussion suffit pour lui donner une vraie place.",
    "miroir": "Aujourd'hui, ton humeur et ta confiance vont dans le même sens sans que tu aies besoin de forcer. Voir grand te demande moins d'effort que d'habitude, c'est presque naturel.",
-   "geste": "Propose l'idée un peu ambitieuse que tu gardes pour toi depuis un moment. Le climat s'y prête aujourd'hui, profites-en pour la dire à voix haute.",
-   "pensee_soir": "Voir grand ne t'a presque rien demandé aujourd'hui. Repense à ce moment où l'humeur et la confiance ont marché ensemble, sans effort."
+   "geste": "Propose l'idée ambitieuse que tu gardes pour toi depuis un moment. Quand tu te sens en confiance, tu oses plus facilement. Le climat d'aujourd'hui favorise cette démarche. Dis ton idée à voix haute.",
+   "pensee_soir": "Voir grand ne t'a presque rien demandé aujourd'hui. Repense à ce moment où l'humeur et la confiance ont marché ensemble, sans effort.",
+   "source_livre": "d'après Amir Levine & Rachel Heller",
+   "source_idee": "§11.2"
   },
   "mercure_conjonction_jupiter": {
    "amorce": "Présente ta grande idée à quelqu'un de pragmatique, avec des mots simples et des exemples concrets. Tu peux lui donner forme sans tout expliquer d'un seul coup.",

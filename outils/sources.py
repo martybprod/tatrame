@@ -129,6 +129,12 @@ def usages_idees(liste=None):
     return u
 
 
+# Traductions françaises d'un livre déjà distillé : §28 = Daring Greatly (§12),
+# §29 = Atomic Habits (§1). Hors réserve, sinon la réserve compte deux fois le
+# même livre (constaté au Lot 6, 2026-12-07).
+LIVRES_ALIAS = {"28", "29"}
+
+
 def idees_disponibles():
     """Toutes les idées des cartes de concepts (§livre.n → (livre, texte))."""
     if not CONCEPTS.exists():
@@ -140,7 +146,7 @@ def idees_disponibles():
             livre = (m[1], m[2].strip())
             continue
         m = re.match(r"\s*(\d+)\. `\[[^\]]+\]` (.+)", ligne)
-        if m and livre:
+        if m and livre and livre[0] not in LIVRES_ALIAS:
             idees[f"§{livre[0]}.{m[1]}"] = (livre[1], m[2])
     return idees
 
