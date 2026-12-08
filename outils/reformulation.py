@@ -39,6 +39,11 @@ ETIQUETTES = {
     "comment_ca_marche": "Comment ça marche",
     "le_revers": "Le revers",
     "ou_ca_se_joue": "Où ça se joue",
+    # transits_lents (2026-12-07)
+    "en_bref": "En bref",
+    "ce_qui_se_passe": "Ce qui se passe",
+    "ce_qui_aide": "Ce qui aide",
+    "quand_ca_se_termine": "Quand ça se termine",
 }
 CLES = {v: k for k, v in ETIQUETTES.items()}
 
@@ -152,7 +157,7 @@ def _lire_retour(chemin):
     courant = None
     for ligne in txt.splitlines():
         # Le « #### » se perd parfois au copier-coller : on accepte « [id] » seul en début de ligne.
-        t = re.match(r"(?:#+\s*)?\[([a-z_0-9]+:[a-z_0-9]+:[a-z_0-9]+)\]", ligne.strip())
+        t = re.match(r"(?:#+\s*)?\[([a-z_0-9]+:[a-z_0-9]+:[a-z_0-9-]+)\]", ligne.strip())
         if t:
             courant = elements.setdefault(t.group(1), {})
             continue

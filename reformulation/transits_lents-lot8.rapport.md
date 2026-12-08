@@ -1,0 +1,484 @@
+# Rapport — transits_lents-lot8.reformule.md
+Appliqués : 28 · inchangés : 0 · refusés : 0
+
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Résumé**
+  - avant : Pluton se tient en tension avec ton Soleil.
+  - après : Pluton met ton Soleil sous tension.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Résumé**
+  - avant : Il met à l'épreuve une image de toi que tu tenais ferme.
+  - après : Son passage lent et profond met à l'épreuve une image de toi à laquelle tu tiens.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Résumé**
+  - avant : Tu portes ta force sans écraser.
+  - après : Tu découvres ta force en traversant cette période sans chercher à écraser les autres.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Au quotidien**
+  - avant : Le jugement pèse et tu veux prouver que tu as raison.
+  - après : Tu ressens le poids du jugement et tu veux prouver que tu as raison.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Au quotidien**
+  - avant : Tu remarques une jalousie ou une colère que tu ne veux pas montrer.
+  - après : Tu remarques une jalousie ou une colère que tu préfères cacher.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Au quotidien**
+  - avant : Une relation te renvoie à une vieille blessure.
+  - après : Une relation réveille une vieille blessure.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Au quotidien**
+  - avant : Il t'arrive de voir aussi que tu repenses à une remarque des heures après.
+  - après : Tu repenses parfois à une remarque pendant des heures.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Au quotidien**
+  - avant : Une conversation te met sur la défensive avant que tu aies réfléchi.
+  - après : Une conversation te met sur la défensive avant même que tu aies réfléchi.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Au quotidien**
+  - avant : Tu t'aperçois que tu serres les mâchoires.
+  - après : Tu remarques que tu serres les mâchoires et que tu deviens plus sensible.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Au quotidien**
+  - avant : Le soir, la fatigue est là, mais les idées sont plus claires.
+  - après : Le soir, la fatigue se fait sentir, mais tes idées sont plus claires.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Le revers**
+  - avant : Lorsque tu résistes, tu te bats.
+  - après : Lorsque tu résistes, tu entres dans le combat.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Le revers**
+  - avant : Tu veux prouver que tu as raison, tu veux garder le contrôle, tu veux gagner.
+  - après : Tu veux prouver que tu as raison, garder le contrôle et gagner.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Le revers**
+  - avant : Le conflit t'épuise et il ne règle rien.
+  - après : Le conflit t'épuise sans rien régler.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Le revers**
+  - avant : Le second piège consiste à t'effacer.
+  - après : Tu peux aussi choisir de t'effacer.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Le revers**
+  - avant : Tu évites le conflit et tu portes la colère en silence.
+  - après : Tu évites alors les désaccords et tu gardes ta colère pour toi.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Le revers**
+  - avant : Ce qu'il demande, c'est de regarder la peur, et de choisir un acte qui te respecte.
+  - après : Cette période t'invite à regarder la peur qui se cache derrière tes réactions.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Le revers**
+  - avant : Ce qu'il demande, c'est de regarder la peur, et de choisir un acte qui te respecte.
+  - après : Tu peux choisir un geste qui te respecte, même quand la colère monte.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · En bref**
+  - avant : Pluton éprouve ton Soleil, et ta force se révèle dans ce qui résiste.
+  - après : Pluton éprouve ton Soleil et révèle ta force face aux difficultés.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui se passe**
+  - avant : Une situation te renvoie à une peur ancienne.
+  - après : Une situation réveille une peur ancienne.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui se passe**
+  - avant : Un conflit t'oblige à défendre ta place, ou à la quitter.
+  - après : Un conflit t'oblige à défendre ta place ou à envisager de la quitter.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui se passe**
+  - avant : Tu vois que tu réagis plus intensément qu'avant.
+  - après : Tu remarques que tes réactions gagnent en intensité.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui se passe**
+  - avant : Une part de toi veut tout contrôler.
+  - après : Une part de toi veut tout contrôler, tandis qu'une autre voudrait tout laisser tomber.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui se passe**
+  - avant : Le passage te demande de choisir la vérité plutôt que la maîtrise.
+  - après : Pluton t'invite à choisir la vérité plutôt que la maîtrise.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui se passe**
+  - avant : Tu découvres une force que tu ne connaissais pas, une capacité à traverser ce qui te faisait peur.
+  - après : Tu découvres une force nouvelle et une capacité à traverser ce qui te faisait peur.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui se passe**
+  - avant : Le passage te demande de choisir la vérité plutôt que la maîtrise.
+  - après : Cette force repose sur l'honnêteté plutôt que sur la dureté.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui se passe**
+  - avant : Tu peux être puissant sans écraser, et solide sans te fermer.
+  - après : Tu peux exercer ton pouvoir sans écraser les autres et rester solide sans te fermer.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui se passe**
+  - avant : Tu constates que tu réagis plus fort quand quelqu'un doute de toi.
+  - après : Tu réagis plus fortement quand quelqu'un doute de toi.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui se passe**
+  - avant : Une autre veut tout laisser tomber.
+  - après : Le ton des autres te touche davantage.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui se passe**
+  - avant : Tu observes que tu as besoin de temps avant de répondre.
+  - après : Tu remarques aussi que tu as besoin de temps avant de répondre.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui se passe**
+  - avant : Cette transformation te rend plus vrai, et moins dépendant du regard des autres.
+  - après : Cette transformation t'aide à vivre plus près de ta vérité et à moins dépendre du regard des autres.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui aide**
+  - avant : Regarde la peur au lieu de la combattre.
+  - après : Regarde ta peur au lieu de la combattre.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui aide**
+  - avant : Demande-toi ce qui resterait si tu lâchais cette défense.
+  - après : Demande-toi ce qui resterait si tu relâchais tes défenses.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui aide**
+  - avant : Une conversation vraie, une limite posée, un pardon.
+  - après : Choisis un acte honnête et pose-le, comme une conversation vraie, une limite ou un pardon.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui aide**
+  - avant : Tu as la possibilité d'écrire ce qui te met en colère, puis relire et voir ce qui, dans cette colère, protège une valeur importante.
+  - après : Tu peux écrire ce qui te met en colère, puis relire tes mots pour voir quelle valeur cette colère cherche à protéger.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui aide**
+  - avant : Tu peux encore écrire ce que tu aurais voulu dire, puis choisir ce qui mérite une réponse.
+  - après : Écris aussi ce que tu aurais voulu dire et demande-toi si une réponse est nécessaire.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui aide**
+  - avant : Laisse passer une heure avant de répondre.
+  - après : Attends une heure avant de répondre.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Ce qui aide**
+  - avant : Le passage t'apprend à mettre ta puissance au service de ta vérité.
+  - après : Tu peux ainsi mettre ta force au service de ta vérité.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Quand ça se termine**
+  - avant : Tu as moins peur du jugement.
+  - après : Le jugement des autres te fait moins peur.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Quand ça se termine**
+  - avant : Tu emportes aussi l'idée que ta force n'a pas besoin de se prouver.
+  - après : Tu comprends que ta force n'a plus besoin de se prouver.
+- **transits_lents:transits_lents:pluton_carre-opposition_soleil · Quand ça se termine**
+  - avant : Ta présence s'est simplifiée, et elle pèse davantage.
+  - après : Ta présence s'est simplifiée et elle s'affirme davantage.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Résumé**
+  - avant : La période touche ta sensibilité et la façon dont tu te protèges.
+  - après : Cette période touche ta sensibilité et ta façon de te protéger.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Résumé**
+  - avant : Le passage remue ce qui n'a pas été dit.
+  - après : Son passage remue les émotions et les non-dits.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Résumé**
+  - avant : Il peut rendre les émotions plus fortes et les liens plus exigeants.
+  - après : Il peut intensifier tes réactions et rendre tes liens plus exigeants.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Résumé**
+  - avant : Le passage remue ce qui n'a pas été dit.
+  - après : Tu as besoin de patience pour accueillir ce qui remonte et laisser tes relations évoluer.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Au quotidien**
+  - avant : Tu fais un rêve qui te réveille.
+  - après : Un rêve te réveille.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Au quotidien**
+  - avant : Tu constates aussi que tu poses des questions plus directes.
+  - après : Tu poses des questions plus directes.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Au quotidien**
+  - avant : Le lendemain, une conversation simple devient possible.
+  - après : Le lendemain, un échange simple devient possible.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Au quotidien**
+  - avant : Tu acceptes une main tendue sans te justifier.
+  - après : Tu demandes de l'aide plus facilement et tu acceptes une main tendue sans te justifier.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Le revers**
+  - avant : Tu ne dis plus rien et tu attends que l'autre devine.
+  - après : Tu gardes le silence et tu attends que l'autre devine ce que tu ressens.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Le revers**
+  - avant : Ou tu t'accroches.
+  - après : Tu peux aussi t'accrocher à la relation.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Le revers**
+  - avant : Tu vérifies, tu contrôles, tu veux une preuve d'amour.
+  - après : Tu vérifies, tu contrôles et tu réclames des preuves d'amour.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Le revers**
+  - avant : Le lien se serre et se casse.
+  - après : Le lien se resserre jusqu'à devenir fragile.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Le revers**
+  - avant : Tu ne dis plus rien et tu attends que l'autre devine.
+  - après : Tu peux également te réfugier dans l'activité pour éviter tes émotions.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Le revers**
+  - avant : Le temps ne demande pas de tout ressentir d'un coup.
+  - après : Tu as le temps de les accueillir peu à peu.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Le revers**
+  - avant : Le silence protecteur finit par peser plus que la vérité.
+  - après : Le silence protecteur finit par peser plus lourd que la vérité.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Le revers**
+  - avant : Son travail consiste à rester présent à ce qui monte, et de choisir un geste qui respecte ton besoin.
+  - après : Tu peux exprimer tôt ce qui te touche et choisir un geste qui respecte tes besoins.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · En bref**
+  - avant : Pluton met ta Lune à l'épreuve, et ton cœur apprend une vérité plus profonde.
+  - après : Pluton met ta Lune à l'épreuve et invite ton cœur à plus de vérité.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui se passe**
+  - avant : Tu peux te sentir plus sensible au rejet, à l'abandon, à la trahison.
+  - après : Tu peux devenir plus sensible au rejet, à l'abandon ou à la trahison.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui se passe**
+  - avant : Ces peurs parlent fort.
+  - après : Ces peurs prennent beaucoup de place.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui se passe**
+  - avant : Il te demande de les écouter sans leur obéir.
+  - après : Pluton t'invite à les écouter sans les laisser décider pour toi.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui se passe**
+  - avant : Tu remarques aussi une capacité nouvelle à être proche.
+  - après : Tu découvres aussi une nouvelle capacité à vivre la proximité.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui se passe**
+  - avant : Quand tu dis la vérité, le lien se transforme.
+  - après : Quand tu dis la vérité, tes liens évoluent.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui se passe**
+  - avant : Certains s'éloignent, d'autres se rapprochent.
+  - après : Certaines personnes s'éloignent, tandis que d'autres se rapprochent.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui se passe**
+  - avant : Tu apprends que l'intimité n'est pas l'absence de peur.
+  - après : Tu comprends que l'intimité permet de rester en lien malgré la peur.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui se passe**
+  - avant : Cette traversée te rend plus vrai.
+  - après : Cette traversée t'aide à vivre avec plus de sincérité.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui se passe**
+  - avant : Tu observes que tu supportes moins bien les non-dits et les silences chargés.
+  - après : Tu supportes moins bien les non-dits et les silences chargés.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui se passe**
+  - avant : Tu as besoin de savoir où tu en es avec les gens.
+  - après : Tu as besoin de savoir où tu en es avec les autres.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui se passe**
+  - avant : Tu remarques que tu as besoin de réponses claires.
+  - après : Tu recherches des réponses claires.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui se passe**
+  - avant : Elle te demande de la patience, envers toi et envers les autres.
+  - après : Cette période te demande de la patience envers toi-même et les autres.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui aide**
+  - avant : Nomme la peur et le besoin derrière.
+  - après : Nomme la peur et le besoin qui se cachent derrière.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui aide**
+  - avant : Derrière la colère, une blessure.
+  - après : La jalousie peut révéler une peur de perdre, et la colère peut signaler une blessure.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui aide**
+  - avant : Dis-le avec des mots simples, sans accuser.
+  - après : Exprime ce que tu ressens avec des mots simples, sans accuser.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui aide**
+  - avant : Demande ce dont tu as besoin, même si cela te semble trop.
+  - après : Demande ce dont tu as besoin, même si cela te semble beaucoup.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui aide**
+  - avant : Garde une limite claire si elle est nécessaire.
+  - après : Pose une limite claire quand tu en as besoin.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui aide**
+  - avant : Les limites protègent l'intimité au lieu de la détruire.
+  - après : Les limites protègent l'intimité.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui aide**
+  - avant : Prends soin de ton corps, parce que les émotions fortes s'y logent.
+  - après : Prends soin de ton corps, car les émotions fortes peuvent s'y loger.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui aide**
+  - avant : Il y a aussi moyen de nommer ce que tu ressens sans attendre que l'autre le devine.
+  - après : Tu peux nommer ce que tu ressens au lieu d'attendre que l'autre le devine.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui aide**
+  - avant : Laisse l'autre répondre sans te défendre.
+  - après : Écoute sa réponse sans te défendre.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Ce qui aide**
+  - avant : Le passage travaille lentement, et il travaille bien.
+  - après : Ce passage demande du temps et de la patience.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Quand ça se termine**
+  - avant : Tu retiens une intimité plus profonde.
+  - après : Tu gardes une intimité plus profonde.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Quand ça se termine**
+  - avant : Tu as traversé des émotions anciennes et tu les connais mieux.
+  - après : Tu connais mieux les émotions anciennes que tu as traversées.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Quand ça se termine**
+  - avant : Tu comprends aussi que les liens vrais supportent la vérité.
+  - après : Tu comprends que les relations solides peuvent accueillir la vérité.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Quand ça se termine**
+  - avant : Cette période t'apprend aussi que la confiance se reconstruit.
+  - après : La confiance se reconstruit peu à peu.
+- **transits_lents:transits_lents:pluton_carre-opposition_lune · Quand ça se termine**
+  - avant : Tu sais que la vérité du cœur est plus douce que le silence.
+  - après : Tu découvres que la vérité du cœur apporte plus de paix que le silence.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Résumé**
+  - avant : Pluton se tient en tension avec ton Ascendant.
+  - après : Pluton met ton Ascendant sous tension.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Résumé**
+  - avant : Il traverse ton corps, ton apparence et la façon dont tu te montres.
+  - après : Il touche ton corps, ton apparence et ta façon de te montrer.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Résumé**
+  - avant : Le passage peut toucher l'image que tu as de toi.
+  - après : Son passage peut transformer l'image que tu as de toi.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Résumé**
+  - avant : Le corps demande une attention simple, et l'écoute suffit souvent.
+  - après : Il t'invite à écouter les messages de ton corps et à lui accorder une attention simple.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Résumé**
+  - avant : Le temps aide, et le corps demande seulement une écoute simple.
+  - après : Le temps accompagne ce changement.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Au quotidien**
+  - avant : La fatigue est là malgré une nuit correcte.
+  - après : Tu ressens de la fatigue malgré une nuit correcte.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Au quotidien**
+  - avant : Un vêtement te semble être celui d'une autre époque.
+  - après : Un vêtement te semble appartenir à une autre époque.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Au quotidien**
+  - avant : Tu fixes un rendez-vous que tu avais remis.
+  - après : Tu prends enfin un rendez-vous que tu avais remis.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Au quotidien**
+  - avant : Tu remarques que tu marches plus lentement et que tu prends le temps de respirer entre deux tâches.
+  - après : Tu ralentis tes pas et tu prends le temps de respirer entre deux tâches.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Au quotidien**
+  - avant : Une soirée calme te fait plus de bien qu'une sortie.
+  - après : Une soirée tranquille te fait plus de bien qu'une sortie.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Le revers**
+  - avant : Quand tu résistes, tu ignores le corps.
+  - après : Quand tu résistes, tu ignores les signaux de ton corps.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Le revers**
+  - avant : Tu continues, tu serres les dents, tu attends que ça passe.
+  - après : Tu continues, tu serres les dents et tu attends que ça passe.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Le revers**
+  - avant : Le signal revient plus fort.
+  - après : Le signal revient alors plus fort.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Le revers**
+  - avant : Une autre résistance consiste à vouloir contrôler l'image.
+  - après : Tu peux aussi chercher à contrôler ton image.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Le revers**
+  - avant : Tu corriges, tu compares, tu caches.
+  - après : Tu corriges, tu compares et tu caches.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Le revers**
+  - avant : La vérité du corps est souvent plus simple que la peur qu'elle inspire.
+  - après : Pluton t'invite à écouter ton corps avec attention et à respecter ce qu'il exprime.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · En bref**
+  - avant : Pluton met ton Ascendant à l'épreuve, et ton corps demande une vérité plus simple.
+  - après : Pluton éprouve ton Ascendant et t'invite à écouter ton corps.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Ce qui se passe**
+  - avant : Une fatigue qui ne passe pas, une tension qui revient, un sommeil qui demande plus.
+  - après : La fatigue persiste, une tension revient ou ton sommeil réclame plus d'attention.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Ce qui se passe**
+  - avant : Le corps dit souvent ce que la tête évite.
+  - après : Ton corps se fait davantage entendre.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu peux te sentir mal à l'aise dans ta peau, comme si ton apparence ne suivait pas ce que tu deviens.
+  - après : Tu peux te sentir mal à l'aise dans ta peau, comme si ton apparence ne suivait plus ce que tu deviens.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Ce qui se passe**
+  - avant : Les autres réagissent parfois de façon inattendue, et tu te demandes s'ils voient quelque chose que tu ne vois pas.
+  - après : Les autres réagissent parfois de façon inattendue et tu te demandes ce qu'ils remarquent.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Ce qui se passe**
+  - avant : Le passage te rend plus sensible au regard et plus lucide sur tes masques.
+  - après : Tu deviens plus sensible à leur regard et tu reconnais mieux les protections que tu portes.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu portes peut-être une allure qui protège, et elle commence à peser.
+  - après : Une allure qui te servait de protection commence peut-être à peser.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu peux reconnaître ce que ton corps demande.
+  - après : Tu apprends à reconnaître les besoins de ton corps.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu constates que tu as besoin de ralentir, même quand rien ne t'y oblige.
+  - après : Tu constates que tu dois ralentir, même quand rien ne t'y oblige.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Ce qui se passe**
+  - avant : Le corps dit souvent ce que la tête évite.
+  - après : Ton corps exprime parfois ce que tu évites de regarder.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu apprends à écouter le signal avant qu'il ne devienne une plainte.
+  - après : Tu apprends à écouter ses signaux avant que l'inconfort augmente.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Ce qui aide**
+  - avant : Dors, bouge doucement, mange simplement.
+  - après : Dors, bouge doucement et mange simplement.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Ce qui aide**
+  - avant : Va voir quelqu'un si une gêne persiste.
+  - après : Consulte une personne compétente si une gêne persiste.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Ce qui aide**
+  - avant : Ne cherche pas à porter une image qui te demande trop d'effort.
+  - après : Évite de maintenir une image qui te demande trop d'efforts.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Ce qui aide**
+  - avant : Un vêtement confortable peut être une forme de vérité.
+  - après : Un vêtement confortable peut mieux te correspondre.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Ce qui aide**
+  - avant : Regarde ce que tu protèges avec ton apparence et demande-toi si c'est encore nécessaire.
+  - après : Regarde ce que tu cherches à protéger avec ton apparence et demande-toi si tu en as encore besoin.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Ce qui aide**
+  - avant : Écris ce que ton corps te dit, sans chercher à l'interpréter tout de suite.
+  - après : Écris ce que ton corps te dit, sans chercher à tout interpréter.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Ce qui aide**
+  - avant : Le passage demande de la douceur et de la patience.
+  - après : Accorde-toi du temps et de la douceur.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Ce qui aide**
+  - avant : Tu peux aussi laisser une journée vide dans la semaine.
+  - après : Tu peux aussi garder une journée libre dans ta semaine pour ralentir.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Quand ça se termine**
+  - avant : Ce qui reste, c'est un corps plus respecté et une présence plus simple.
+  - après : Tu respectes davantage ton corps et tu dégages une présence plus simple.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Quand ça se termine**
+  - avant : Tu sais reconnaître ce qui te demande du repos.
+  - après : Tu sais reconnaître les moments où tu as besoin de repos.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Quand ça se termine**
+  - avant : Tu te montres avec moins d'armure.
+  - après : Tu te montres avec moins de protections.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Quand ça se termine**
+  - avant : Tu sais reconnaître ce qui te demande du repos.
+  - après : Tu comprends que l'écoute de ton corps t'aide à retrouver la paix.
+- **transits_lents:transits_lents:pluton_carre-opposition_asc · Quand ça se termine**
+  - avant : Le corps se souvient des gestes de soin.
+  - après : Tu gardes aussi le souvenir des gestes qui te font du bien.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Résumé**
+  - avant : Le passage peut bousculer une structure professionnelle, un rôle ou une manière de travailler.
+  - après : Son passage peut bouleverser une structure professionnelle, un rôle ou une façon de travailler.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Résumé**
+  - avant : La période demande de regarder ce qui ne tient plus et de rebâtir ce qui compte.
+  - après : Tu peux regarder ce qui ne tient plus et reconstruire autour de ce qui compte.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Résumé**
+  - avant : Le pouvoir n'est pas le sens.
+  - après : Le pouvoir ne remplace pas le sens.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Au quotidien**
+  - avant : Une réorganisation est annoncée et tu te demandes ce que tu deviens.
+  - après : Une réorganisation est annoncée et tu te demandes quelle place tu vas occuper.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Au quotidien**
+  - avant : Un collègue prend un rôle que tu espérais.
+  - après : Un collègue prend un rôle que tu espérais obtenir.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Au quotidien**
+  - avant : Tu sens une rivalité que tu n'avais pas vue.
+  - après : Tu ressens une rivalité que tu n'avais pas remarquée.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Au quotidien**
+  - avant : Tu penses à démissionner, puis tu te ravises.
+  - après : Tu penses à démissionner, puis tu changes d'idée.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Au quotidien**
+  - avant : Tu t'aperçois que tu travailles plus pour te protéger.
+  - après : Tu remarques que tu travailles davantage pour te protéger.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Au quotidien**
+  - avant : Tu t'aperçois aussi que tu évites certaines conversations et que cela te pèse.
+  - après : Tu évites certaines conversations et cela te pèse.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Au quotidien**
+  - avant : Tu observes que tu vérifies deux fois avant d'envoyer.
+  - après : Tu relis deux fois tes messages avant de les envoyer.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Le revers**
+  - avant : Tu veux garder ta place, tu te bats, tu contrôles.
+  - après : Tu veux garder ta place, tu te bats et tu contrôles.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Le revers**
+  - avant : L'autre piège consiste à tout abandonner.
+  - après : Tu peux aussi tout abandonner.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Le revers**
+  - avant : Tu pars sans préparer, tu brûles ce qui pourrait servir.
+  - après : Tu pars sans préparer la suite et tu détruis ce qui pourrait encore servir.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Le revers**
+  - avant : Il s'agit plutôt de regarder ce qui est fini et de reconstruire sur du vrai.
+  - après : Tu as le temps de regarder ce qui est terminé et de reconstruire sur des bases solides.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Le revers**
+  - avant : La traversée ne demande pas de choisir entre la guerre et la fuite.
+  - après : Tu peux avancer sans choisir entre le conflit et la fuite.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · En bref**
+  - avant : Pluton met ta direction à l'épreuve, et une structure doit changer.
+  - après : Pluton éprouve ta direction professionnelle et t'invite à la transformer.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Ce qui se passe**
+  - avant : Tu sens une pression dans ton travail.
+  - après : Tu ressens une pression dans ton travail.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Ce qui se passe**
+  - avant : Une organisation change, un poste se transforme, un conflit de pouvoir remonte.
+  - après : Une organisation change, un poste se transforme ou un conflit de pouvoir refait surface.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Ce qui se passe**
+  - avant : Ce moment te rend plus sensible aux jeux d'influence et plus {conscient|consciente} de ta propre puissance.
+  - après : Tu deviens plus sensible aux jeux d'influence et plus {conscient|consciente} de ta propre puissance.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Ce qui se passe**
+  - avant : Tu vois que tu ne veux plus jouer certains jeux.
+  - après : Tu vois que tu ne veux plus participer à certains jeux.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Ce qui se passe**
+  - avant : Tu peux regarder ce qui est réel.
+  - après : Tu peux prendre le temps de regarder la situation avant de décider.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Ce qui se passe**
+  - avant : Une structure qui s'effondre laisse parfois voir un terrain plus solide.
+  - après : Une structure qui s'effondre laisse parfois apparaître des bases plus solides.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Ce qui se passe**
+  - avant : Tu constates que tu as besoin de comprendre qui décide et pourquoi.
+  - après : Tu as besoin de comprendre qui prend les décisions et pourquoi.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Ce qui se passe**
+  - avant : Une réunion te laisse plus {fatigué|fatiguée} qu'avant.
+  - après : Une réunion te demande plus d'énergie qu'avant.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Ce qui se passe**
+  - avant : Tu vois que tu as besoin de comprendre les décisions.
+  - après : Tu remarques aussi les non-dits au bureau et tu souhaites mieux comprendre les décisions.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Ce qui se passe**
+  - avant : Cette traversée te demande de l'intégrité plus que de la force.
+  - après : Cette traversée te demande de rester fidèle à tes valeurs.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Ce qui aide**
+  - avant : Tu es plus que ton titre.
+  - après : Tu représentes bien plus que ton titre.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Ce qui aide**
+  - avant : Nomme ce que tu veux garder de ton travail et ce que tu ne veux plus.
+  - après : Nomme ce que tu veux garder de ton travail et ce que tu souhaites quitter.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Ce qui aide**
+  - avant : Tu n'as pas besoin de gagner pour être en paix.
+  - après : Tu peux trouver la paix sans gagner.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Ce qui aide**
+  - avant : Une direction se reconstruit mieux quand le reste de la vie tient.
+  - après : Tu reconstruis plus facilement ta direction quand le reste de ta vie reste stable.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Ce qui aide**
+  - avant : Tu peux écrire ce que tu ne veux plus accepter, puis relire dans une semaine.
+  - après : Écris ce que tu ne veux plus accepter et relis tes notes une semaine plus tard.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Ce qui aide**
+  - avant : Rien ne t'empêche de demander une conversation claire plutôt que de deviner.
+  - après : Demande une conversation claire plutôt que de deviner les intentions des autres.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Quand ça se termine**
+  - avant : Tu as quitté un rôle ou une manière de travailler qui ne te ressemblait plus.
+  - après : Tu as quitté un rôle ou une façon de travailler qui ne te ressemblait plus.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Quand ça se termine**
+  - avant : La place que tu occupes est plus petite peut-être, et plus solide.
+  - après : La place que tu occupes est peut-être moins grande, mais elle repose sur des bases plus solides.
+- **transits_lents:transits_lents:pluton_carre-opposition_mc · Quand ça se termine**
+  - avant : Tu comprends aussi que la place juste vaut mieux qu'une place grande.
+  - après : Tu comprends qu'une place juste vaut mieux qu'un titre prestigieux.

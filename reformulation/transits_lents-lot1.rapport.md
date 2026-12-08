@@ -1,0 +1,547 @@
+# Rapport — transits_lents-lot1.reformule.md
+Appliqués : 27 · inchangés : 0 · refusés : 1
+
+
+- **transits_lents:transits_lents:saturne_conjonction_asc · Le revers** — REFUSÉ : allongé (84 → 104 mots)
+  - proposé : Quand tu forces, ta tenue devient une armure. Tu gardes le corps {droit|droite} pour cacher ce que tu ressens, et tes muscles se raidissent. Tu refuses de demander de l'aide parce que tu associes cette demande à une faiblesse. Tu compares ton apparence à celle des autres et tu trouves toujours un défaut. Cette sévérité finit par peser sur toi. Tu peux aussi chercher à passer inaperçu. Tu choisis des vêtements qui attirent peu l'attention, tu parles bas et tu t'excuses d'occuper de la place. Tu gagnes à trouver une présence qui respecte à la fois tes limites et ta place parmi les autres.
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Résumé**
+  - avant : Saturne, l'astre qui construit, s'arrête sur le cœur de ton identité.
+  - après : Saturne, l'astre qui construit, passe sur le cœur de ton identité.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Résumé**
+  - avant : Il concerne ton élan vital, ta place, ce qui te donne envie de te lever.
+  - après : Il touche ton énergie, ta place et ce qui te donne envie de te lever le matin.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Résumé**
+  - avant : Ces mois demandent de choisir une vie qui te ressemble, avec des engagements qui tiennent.
+  - après : Ces mois t'invitent à choisir une vie qui te ressemble, avec des engagements qui tiennent dans le temps.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Résumé**
+  - avant : Il ne s'agit pas d'une épreuve, mais d'une mise au clair.
+  - après : Tu avances lentement, mais tu poses des bases plus solides.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Résumé**
+  - avant : (nouvelle)
+  - après : Cette période t'aide à voir plus clair dans tes choix.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Au quotidien**
+  - avant : Tu relis, tu vérifies, tu veux que ça tienne.
+  - après : Tu relis, tu vérifies et tu veux que ton travail tienne la route.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Au quotidien**
+  - avant : À la maison, tu remarques les objets et les habitudes qui ne te représentent plus.
+  - après : À la maison, tu remarques les objets et les habitudes qui ne te ressemblent plus.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Au quotidien**
+  - avant : Une conversation avec un proche peut te faire dire une vérité que tu gardais.
+  - après : Une conversation avec un proche peut t'amener à dire une vérité que tu gardais pour toi.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Au quotidien**
+  - avant : Devant le miroir, tu vois le temps passer et tu le trouves moins léger qu'avant.
+  - après : Devant le miroir, tu remarques le temps qui passe et tu le trouves moins léger qu'avant.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Au quotidien**
+  - avant : En fin de journée, tu fais le compte de ta journée et tu te demandes si elle ressemblait à la vie que tu veux.
+  - après : En fin de journée, tu te demandes si ta journée ressemblait à la vie que tu veux.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Au quotidien**
+  - avant : Tu vois aussi que tu supportes mieux les journées sans événement.
+  - après : Tu constates aussi que tu apprécies davantage les journées tranquilles.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Au quotidien**
+  - avant : Une heure de travail bien tenue te laisse plus {satisfait|satisfaite} qu'une soirée remplie.
+  - après : Une heure de travail bien accomplie te laisse plus {satisfait|satisfaite} qu'une soirée remplie.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Au quotidien**
+  - avant : Parfois tu dis non à une invitation qui t'aurait {distrait|distraite}, et tu te sens plus tranquille après.
+  - après : Parfois, tu refuses une invitation qui t'aurait {distrait|distraite}, et tu te sens plus tranquille ensuite.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Le revers**
+  - avant : Si tu forces, ce passage peut devenir sec.
+  - après : Si tu forces, cette période peut devenir pesante.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Le revers**
+  - avant : Tu te mets à mesurer ta valeur au travail accompli.
+  - après : Tu mesures ta valeur au travail accompli.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Le revers**
+  - avant : Tu repousses le plaisir à plus tard, tu te juges sur ce qui reste à faire.
+  - après : Tu repousses le plaisir à plus tard et tu te juges selon ce qu'il te reste à faire.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Le revers**
+  - avant : Les autres te trouvent plus distant, et tu ne comprends pas pourquoi.
+  - après : Les autres te trouvent plus {distant|distante}, et tu as du mal à comprendre pourquoi.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Le revers**
+  - avant : La fatigue s'installe sans que tu t'en aperçoives.
+  - après : La fatigue s'installe peu à peu.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Le revers**
+  - avant : Il y a aussi une forme d'orgueil qui se cache dans l'exigence.
+  - après : Ton exigence peut aussi cacher une forme d'orgueil.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Le revers**
+  - avant : Tu veux être irréprochable, et tu t'épuises à tenir une image.
+  - après : Tu veux être irréprochable et tu t'épuises à maintenir cette image.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Le revers**
+  - avant : Tu repousses le plaisir à plus tard, tu te juges sur ce qui reste à faire.
+  - après : Tu gagnes à retrouver une exigence qui respecte tes limites.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · En bref**
+  - avant : Saturne s'installe sur ton Soleil, et ce que tu es demande à devenir plus solide.
+  - après : Saturne passe sur ton Soleil et t'invite à bâtir une identité plus solide.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui se passe**
+  - avant : Tu remarques peut-être que ce qui suffisait avant ne suffit plus.
+  - après : Tu remarques peut-être que ce qui te suffisait avant ne te convient plus.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui se passe**
+  - avant : Une activité que tu faisais par habitude te paraît vide.
+  - après : Une activité que tu faisais par habitude te semble vide.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui se passe**
+  - avant : Un rôle que tu tenais sans y penser te pèse.
+  - après : Un rôle que tu tenais sans y penser commence à te peser.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui se passe**
+  - avant : Parallèlement, tu sens une envie de sérieux, comme si tu voulais bâtir quelque chose qui tienne.
+  - après : En même temps, tu ressens le besoin de bâtir quelque chose qui dure.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui se passe**
+  - avant : Cette envie n'est pas triste.
+  - après : Cette envie te ramène à ce qui compte vraiment pour toi.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui se passe**
+  - avant : Tu fais plus attention à ce que tu aimes vraiment, et tu supportes moins ce qui te diminue.
+  - après : Tu fais plus attention à tes goûts et tu supportes moins les situations qui te diminuent.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui se passe**
+  - avant : Il y a des jours où tu te trouves sévère, où tu compares ce que tu as fait à ce que tu aurais pu faire.
+  - après : Certains jours, tu te montres sévère envers toi-même.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui se passe**
+  - avant : Il y a des jours où tu te trouves sévère, où tu compares ce que tu as fait à ce que tu aurais pu faire.
+  - après : Tu compares ce que tu as fait à ce que tu aurais pu faire.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui se passe**
+  - avant : C'est le besoin de savoir sur quoi tu peux compter.
+  - après : Tu cherches ainsi à savoir sur quoi tu peux compter.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui se passe**
+  - avant : Peu à peu, tu distingues ce qui est solide en toi de ce qui n'était qu'une apparence.
+  - après : Peu à peu, tu distingues ce qui est solide en toi de ce qui reposait surtout sur les apparences.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui aide**
+  - avant : Ce qui rend ce passage fécond, c'est de choisir une chose à la fois.
+  - après : Pour rendre cette période féconde, commence par examiner ta semaine.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui aide**
+  - avant : Regarde ta semaine et repère l'engagement qui te coûte le plus sans rien te rendre.
+  - après : Repère l'engagement qui te coûte le plus et qui t'apporte le moins.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui aide**
+  - avant : Tu peux le réduire ou le quitter.
+  - après : Tu peux le réduire ou y mettre fin.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui aide**
+  - avant : Ensuite, donne un vrai créneau à ce qui te tient à cœur.
+  - après : Ensuite, réserve un moment régulier à ce qui te tient à cœur, même si ce moment est court.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui aide**
+  - avant : Le corps aide beaucoup.
+  - après : Ton corps a aussi besoin d'attention.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui aide**
+  - avant : Dormir, marcher, manger simplement, voilà une base qui rend le reste possible.
+  - après : Dormir, marcher et manger simplement t'aident à garder une bonne base.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui aide**
+  - avant : Tu te demandes si cela te ressemblera encore dans un an.
+  - après : Quand une décision se présente, demande-toi si elle te ressemblera encore dans un an.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui aide**
+  - avant : Si la réponse est non, tu peux laisser passer.
+  - après : Si la réponse est non, tu peux la laisser de côté.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui aide**
+  - avant : Tu peux aussi demander à quelqu'un de confiance ce qu'il voit de solide en toi.
+  - après : Tu peux aussi demander à une personne de confiance ce qu'elle trouve solide chez toi.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Ce qui aide**
+  - avant : Son regard t'aidera à reconnaître ce que tu ne sais pas encore nommer.
+  - après : Son regard peut t'aider à reconnaître des qualités que tu as du mal à nommer.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Quand ça se termine**
+  - avant : Tu sais mieux ce que tu veux porter et ce que tu ne veux plus porter.
+  - après : Tu gardes une vision plus claire de ce que tu veux porter et de ce que tu veux laisser derrière toi.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Quand ça se termine**
+  - avant : Tes engagements sont moins nombreux, et ils tiennent mieux.
+  - après : Tes engagements sont moins nombreux et tiennent mieux.
+- **transits_lents:transits_lents:saturne_conjonction_soleil · Quand ça se termine**
+  - avant : Tu as traversé une période où il a fallu choisir, et tu as appris que tu peux tenir debout sans applaudissement.
+  - après : Cette période t'a appris à rester fidèle à tes choix, même sans recevoir d'applaudissements.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Résumé**
+  - avant : Elle invite à prendre tes besoins au sérieux, avec des gestes simples et répétés.
+  - après : Cette période t'invite à prendre tes besoins au sérieux et à leur faire une vraie place dans ta vie.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Résumé**
+  - avant : Tu cherches une base qui tient, et le temps t'aide à la bâtir.
+  - après : Tu cherches des repères fiables et un quotidien qui te rassure.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Résumé**
+  - avant : Elle invite à prendre tes besoins au sérieux, avec des gestes simples et répétés.
+  - après : Tu construis cette base grâce à des gestes simples et répétés.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Résumé**
+  - avant : Le rythme est lent, et c'est tant mieux.
+  - après : Le temps joue un rôle important dans ce travail.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Au quotidien**
+  - avant : Chez toi, tu réaménages peut-être une pièce, tu tries des affaires, tu changes un meuble de place.
+  - après : Chez toi, tu réaménages peut-être une pièce, tu tries des affaires ou tu changes un meuble de place.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Au quotidien**
+  - avant : Le dimanche soir te pèse davantage, et tu protèges ta soirée.
+  - après : Le dimanche soir te pèse davantage et tu protèges ta soirée.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Au quotidien**
+  - avant : Une obligation familiale te demande plus que tu ne veux donner.
+  - après : Une obligation familiale te demande plus d'énergie que tu souhaites en donner.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Au quotidien**
+  - avant : Tu réponds moins vite aux messages, ou tu coupes ton téléphone plus tôt.
+  - après : Tu réponds moins vite aux messages ou tu fermes ton téléphone plus tôt.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Au quotidien**
+  - avant : À table, tu préfères une conversation vraie à un bavardage.
+  - après : À table, tu préfères une conversation vraie au bavardage.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Au quotidien**
+  - avant : Une obligation familiale te demande plus que tu ne veux donner.
+  - après : Une amie te raconte sa vie.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Au quotidien**
+  - avant : Une amie te raconte sa vie et tu l'écoutes, puis tu sens le besoin de te retirer un moment.
+  - après : Tu l'écoutes, puis tu ressens le besoin de prendre un moment pour toi.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Au quotidien**
+  - avant : Ton corps te parle par la fatigue, la faim, les tensions.
+  - après : Ton corps te parle par la fatigue, la faim ou les tensions.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Au quotidien**
+  - avant : Tu vois que tu tiens mieux les jours quand la maison est calme.
+  - après : Tu remarques que les journées se passent mieux quand la maison est calme.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Au quotidien**
+  - avant : Tu apprends à l'écouter avant qu'il ne crie.
+  - après : Tu commences à écouter ces signes plus tôt.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Le revers**
+  - avant : Si tu résistes, tu risques de te durcir.
+  - après : Si tu résistes à tes besoins, tu risques de te durcir.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Le revers**
+  - avant : Tu appelles tes besoins des caprices et tu les ranges.
+  - après : Tu les considères comme des caprices et tu les mets de côté.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Le revers**
+  - avant : Tu t'occupes des autres pour ne pas sentir les tiens.
+  - après : Tu t'occupes des autres pour éviter de penser à ce qu'il te faut.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Le revers**
+  - avant : La maison devient un lieu de tâches, et la fatigue s'ajoute à la solitude.
+  - après : La maison devient un lieu rempli de tâches, et la fatigue augmente.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Le revers**
+  - avant : Une autre forme de résistance consiste à tout organiser.
+  - après : Tu peux aussi chercher à tout organiser.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Le revers**
+  - avant : Tu contrôles les horaires, les repas, les visites, pour éviter ce qui remue.
+  - après : Tu contrôles les horaires, les repas et les visites pour éviter les émotions qui remuent.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Le revers**
+  - avant : Si tu résistes, tu risques de te durcir.
+  - après : Ce contrôle t'apporte un calme temporaire.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Le revers**
+  - avant : Il demande une base assez sûre pour accueillir ce que tu ressens.
+  - après : Tu gagnes à construire une base assez rassurante pour accueillir ce que tu ressens.
+- **transits_lents:transits_lents:saturne_conjonction_lune · En bref**
+  - avant : Saturne s'installe sur ta Lune, et ton besoin de sécurité demande une base plus solide.
+  - après : Saturne passe sur ta Lune et t'invite à renforcer ta sécurité intérieure.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui se passe**
+  - avant : Une relation légère peut soudain te paraître insuffisante.
+  - après : Une relation légère peut soudain te sembler insuffisante.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui se passe**
+  - avant : Un logement qui te convenait te semble trop petit ou trop bruyant.
+  - après : Un logement qui te convenait te paraît trop petit ou trop bruyant.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui se passe**
+  - avant : Tu as envie de calme, de repères, de gens fiables.
+  - après : Tu recherches le calme, des repères et des gens fiables.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui se passe**
+  - avant : Pourtant, tu te demandes si tu n'es pas trop {exigeant|exigeante}.
+  - après : Pourtant, tu te demandes parfois si tu n'es pas trop {exigeant|exigeante}.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui se passe**
+  - avant : Une voix ancienne te dit que tes besoins sont un poids.
+  - après : Une vieille habitude te pousse à considérer tes besoins comme un poids.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui se passe**
+  - avant : Ce passage t'invite à la contredire.
+  - après : Cette période t'invite à leur accorder plus de place.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui se passe**
+  - avant : Tu apprends à nommer ce qu'il te faut sans le justifier pendant une heure.
+  - après : Tu apprends à dire ce qu'il te faut sans devoir tout justifier.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui se passe**
+  - avant : Tu constates aussi que les émotions fortes passent plus lentement chez toi.
+  - après : Tu remarques aussi que tes émotions fortes prennent plus de temps à passer.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui se passe**
+  - avant : Tu as besoin de plus de temps pour digérer une contrariété.
+  - après : Tu as besoin de temps pour digérer une contrariété.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui se passe**
+  - avant : Rien ne t'empêche de remarquer que les conversations qui restent en surface t'ennuient plus vite.
+  - après : Les conversations qui restent en surface t'ennuient également plus vite.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui se passe**
+  - avant : Tu deviens plus sensible à ce qui te fait du bien et à ce qui t'épuise.
+  - après : Tu recherches des échanges qui touchent à ce qui compte vraiment pour toi.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui aide**
+  - avant : Garde une marge dans ton emploi du temps.
+  - après : Fais de la place à tes besoins dans ton quotidien.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui aide**
+  - avant : Choisis un endroit de la maison qui sera vraiment à toi, même petit.
+  - après : Aménage un endroit de la maison qui sera vraiment à toi, même s'il est petit.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui aide**
+  - avant : Un fauteuil, une table, un coin près de la fenêtre.
+  - après : Cela peut être un fauteuil, une table ou un coin près de la fenêtre.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui aide**
+  - avant : Ajoute un rituel simple qui revient chaque semaine.
+  - après : Ajoute un rituel simple qui revient chaque semaine, comme un repas, une marche ou un appel.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui aide**
+  - avant : Quand un besoin monte, dis-le avant qu'il ne devienne un reproche.
+  - après : Quand un besoin se fait sentir, exprime-le avant qu'il devienne un reproche.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui aide**
+  - avant : Une phrase suffit, par exemple que tu as besoin de silence ce soir.
+  - après : Tu peux simplement dire que tu as besoin de silence ce soir.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui aide**
+  - avant : Demande de l'aide concrète, pas un soutien vague.
+  - après : Demande une aide concrète plutôt qu'un soutien général.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui aide**
+  - avant : Garde une marge dans ton emploi du temps.
+  - après : Garde aussi des moments libres dans ton emploi du temps.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui aide**
+  - avant : Si un besoin revient plusieurs fois, écris-le.
+  - après : Si un besoin revient souvent, écris-le.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui aide**
+  - avant : Le voir écrit aide à le prendre au sérieux sans en faire une montagne.
+  - après : Le voir sur papier t'aide à lui accorder l'attention qu'il mérite.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Ce qui aide**
+  - avant : C'est la place où ta vie intérieure respire.
+  - après : Tu fais ainsi plus de place à ta vie intérieure.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Quand ça se termine**
+  - avant : Tu gardes un chez-toi plus vrai.
+  - après : Tu gardes un chez-toi qui te ressemble davantage.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Quand ça se termine**
+  - avant : Tu repères mieux ce qu'il te faut et tu sais comment y répondre.
+  - après : Tu reconnais mieux tes besoins et tu sais comment y répondre.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Quand ça se termine**
+  - avant : Les liens qui comptent se sont clarifiés.
+  - après : Tes liens importants sont devenus plus clairs.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Quand ça se termine**
+  - avant : Tu apprends aussi à reconnaître ce qui ne te convient plus avant d'y rester trop longtemps.
+  - après : Tu repères aussi plus tôt les situations qui ne te conviennent pas.
+- **transits_lents:transits_lents:saturne_conjonction_lune · Quand ça se termine**
+  - avant : Tu repères mieux ce qu'il te faut et tu sais comment y répondre.
+  - après : Tu sais mieux demander ce dont tu as besoin et tu constates que les personnes qui comptent restent présentes.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Résumé**
+  - avant : Saturne s'arrête sur ton Ascendant.
+  - après : Saturne passe sur ton Ascendant.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Résumé**
+  - avant : Ce point décrit ton corps, ta façon d'entrer en relation et l'impression que tu laisses.
+  - après : Ce point décrit ton corps, ta façon d'entrer en relation et l'impression que tu laisses aux autres.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Résumé**
+  - avant : Ces mois ajoutent de la tenue à ta présence.
+  - après : Ces mois donnent plus de tenue à ta présence.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Résumé**
+  - avant : La légèreté recule un peu, et une dignité plus calme s'installe.
+  - après : Tu prends davantage ton temps et tu accordes plus d'attention à ton allure.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Résumé**
+  - avant : La légèreté recule un peu, et une dignité plus calme s'installe.
+  - après : Une dignité tranquille s'installe.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Résumé**
+  - avant : Tu gagnes une manière de te tenir qui te coûte moins.
+  - après : Tu trouves une manière de te tenir qui demande moins d'efforts et qui te ressemble davantage.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Au quotidien**
+  - avant : Tu choisis peut-être des vêtements plus simples, plus solides, moins décoratifs.
+  - après : Tu choisis peut-être des vêtements plus simples, plus solides et moins décoratifs.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Au quotidien**
+  - avant : Tu arrives plus tôt à un rendez-vous pour ne pas entrer {essoufflé|essoufflée}.
+  - après : Tu arrives plus tôt à un rendez-vous pour éviter d'entrer {essoufflé|essoufflée}.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Au quotidien**
+  - avant : Dans une réunion, tu parles moins et on t'écoute davantage.
+  - après : Dans une réunion, tu parles moins et les autres t'écoutent davantage.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Au quotidien**
+  - avant : Une photo de toi te surprend, et tu hésites entre la sévérité et l'acceptation.
+  - après : Une photo de toi te surprend.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Au quotidien**
+  - avant : Une photo de toi te surprend, et tu hésites entre la sévérité et l'acceptation.
+  - après : Tu hésites entre un regard sévère sur ton apparence et une meilleure acceptation de ton image.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Au quotidien**
+  - avant : Tu changes ta routine de sommeil, tu marches plus, tu bois moins.
+  - après : Tu modifies tes habitudes de sommeil, tu marches davantage ou tu bois moins.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Au quotidien**
+  - avant : Les gens te demandent si tout va bien parce que ton visage est plus grave.
+  - après : Les gens te demandent si tout va bien parce que ton visage semble plus grave.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Au quotidien**
+  - avant : Tu vois que tu supportes mieux les silences dans une conversation.
+  - après : Tu supportes mieux les silences dans une conversation.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Au quotidien**
+  - avant : Tu n'as plus besoin de remplir chaque instant.
+  - après : Tu ressens moins le besoin de remplir chaque instant.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Au quotidien**
+  - avant : Tu constates que tu te tiens avec plus de calme.
+  - après : Tu remarques que tu te tiens avec plus de calme et que tu abordes tes journées avec davantage de sérieux.
+- **transits_lents:transits_lents:saturne_conjonction_asc · En bref**
+  - avant : Saturne s'installe sur ton Ascendant, et ta présence prend une densité nouvelle.
+  - après : Saturne passe sur ton Ascendant et donne plus de profondeur à ta présence.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui se passe**
+  - avant : On te confie des choses, on te demande un avis, on attend de toi une certaine solidité.
+  - après : On te confie des choses, on te demande ton avis et on compte sur ta fiabilité.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui se passe**
+  - avant : Tu pèses tes mots, tu surveilles ton allure, tu arrives avec une intention.
+  - après : Tu pèses tes mots, tu surveilles ton allure et tu sais mieux pourquoi tu entres dans une pièce.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui se passe**
+  - avant : Le corps se fait sentir aussi.
+  - après : Ton corps réclame aussi plus d'attention.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui se passe**
+  - avant : Une épaule, un dos, un sommeil qui demande plus de soin.
+  - après : Une épaule, ton dos ou ton sommeil te rappellent que tu as besoin d'un rythme régulier.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui se passe**
+  - avant : Ce passage attire ton attention sur l'image que tu projettes, parfois trop.
+  - après : Cette période attire ton attention sur l'image que tu projettes.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui se passe**
+  - avant : Tu peux passer un moment devant le miroir à chercher ce qui ne va pas.
+  - après : Tu peux passer du temps devant le miroir à chercher ce qui pourrait changer.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui se passe**
+  - avant : Une épaule, un dos, un sommeil qui demande plus de soin.
+  - après : Peu à peu, une dignité plus tranquille s'installe.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui se passe**
+  - avant : Dans le même mouvement, tu parles moins vite.
+  - après : Ta façon de te tenir dépend moins du regard des autres.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui se passe**
+  - avant : Ta présence s'installe, et cela se voit avant que tu ne parles.
+  - après : Ta présence devient plus affirmée, même avant que tu prennes la parole.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui aide**
+  - avant : Le corps sait souvent avant la tête.
+  - après : Ton corps joue un rôle important pendant cette période.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui aide**
+  - avant : Donne-lui un rythme.
+  - après : Donne-lui un rythme régulier.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui aide**
+  - avant : Dormir à des heures proches, marcher un peu chaque jour, manger sans te presser.
+  - après : Essaie de dormir à des heures proches, de marcher chaque jour et de manger sans te presser.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui aide**
+  - avant : Choisis une chose visible à simplifier, une coupe, une paire de chaussures, un tiroir.
+  - après : Simplifie un élément visible de ton quotidien, comme ta coupe de cheveux, tes chaussures ou le contenu d'un tiroir.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui aide**
+  - avant : Le corps sait souvent avant la tête.
+  - après : Tu peux procéder progressivement.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui aide**
+  - avant : Arrive quelques minutes avant les rendez-vous.
+  - après : Arrive quelques minutes avant tes rendez-vous.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui aide**
+  - avant : Le corps est le premier allié de ce passage.
+  - après : Tu entres ainsi dans une pièce avec plus de calme.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui aide**
+  - avant : Laisse les gens te voir sans performance.
+  - après : Laisse les autres te voir sans chercher à donner une image parfaite.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui aide**
+  - avant : Une phrase hésitante dite avec calme vaut mieux qu'un discours lisse.
+  - après : Une phrase hésitante, dite calmement, vaut mieux qu'un discours trop travaillé.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui aide**
+  - avant : Si tu hésites sur une tenue, choisis celle dans laquelle tu peux bouger et respirer.
+  - après : Si tu hésites entre deux tenues, choisis celle qui te permet de bouger et de respirer.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Ce qui aide**
+  - avant : Une piste consiste à demander un avis à quelqu'un qui te connaît et qui ne te flatte pas.
+  - après : Tu peux aussi demander l'avis d'une personne qui te connaît bien et qui te répond franchement.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Quand ça se termine**
+  - avant : Le passage laisse une présence plus posée.
+  - après : Ta présence devient plus posée.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Quand ça se termine**
+  - avant : Ton corps t'apparaît comme un allié plutôt qu'un problème.
+  - après : Ton corps te semble davantage un allié qu'un problème.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Quand ça se termine**
+  - avant : Tu gardes aussi le souvenir d'une période où tu as appris à te tenir sans te raidir.
+  - après : Tu gardes le souvenir d'une période où tu as appris à te tenir sans te raidir.
+- **transits_lents:transits_lents:saturne_conjonction_asc · Quand ça se termine**
+  - avant : Tu comprends qu'une allure simple et tenue peut dire beaucoup sans effort.
+  - après : Tu découvres qu'une allure simple et assurée peut en dire beaucoup.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Résumé**
+  - avant : Cette zone parle de ton métier, de ta vocation et de la trace que tu veux laisser.
+  - après : Tu réfléchis davantage au sens de ton travail et à la direction que tu veux prendre.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Résumé**
+  - avant : Ce qu'il demande, c'est de bâtir une place qui tient, avec des étapes réelles et du temps.
+  - après : Cette période t'invite à bâtir une place qui tient dans le temps, avec des étapes concrètes et de la patience.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Au quotidien**
+  - avant : Tu passes plus de temps à planifier, à relire, à préparer une réunion.
+  - après : Tu passes plus de temps à planifier, à relire et à préparer tes réunions.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Au quotidien**
+  - avant : Le dimanche soir, une question revient, celle de savoir si tu veux faire cela encore longtemps.
+  - après : Le dimanche soir, tu te demandes si tu veux continuer ce travail encore longtemps.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Au quotidien**
+  - avant : Tu ranges ton bureau, tu classes tes dossiers, tu supprimes des tâches inutiles.
+  - après : Tu ranges ton bureau, tu classes tes dossiers et tu supprimes des tâches inutiles.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Au quotidien**
+  - avant : Tu en parles avec sérieux et moins de plainte.
+  - après : Tu parles de ton travail avec plus de sérieux et moins de plaintes.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Au quotidien**
+  - avant : Tu observes aussi les gens qui font le métier que tu voudrais faire, et tu apprends de leur manière de travailler.
+  - après : Tu observes aussi les personnes qui exercent le métier que tu aimerais faire.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Au quotidien**
+  - avant : Tu ranges ton bureau, tu classes tes dossiers, tu supprimes des tâches inutiles.
+  - après : Tu regardes leur façon de travailler et tu en tires des leçons.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Au quotidien**
+  - avant : Tu notes des choses dans un carnet, et tu remarques que les mêmes envies reviennent.
+  - après : Tu notes tes réflexions dans un carnet et tu remarques que certaines envies reviennent régulièrement.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Le revers**
+  - avant : Quand tu forces, la carrière devient une preuve.
+  - après : Quand tu forces, ta carrière devient une façon de prouver ta valeur.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Le revers**
+  - avant : Tu travailles pour montrer que tu mérites, et le repos te semble une faute.
+  - après : Tu travailles pour montrer que tu mérites ta place et tu considères le repos comme une faute.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Le revers**
+  - avant : Tu acceptes un rôle trop lourd pour prouver que tu peux.
+  - après : Tu acceptes un rôle trop lourd pour démontrer tes capacités.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Le revers**
+  - avant : L'épuisement arrive avant la reconnaissance.
+  - après : L'épuisement peut arriver avant la reconnaissance.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Le revers**
+  - avant : Le second piège consiste à rester dans un poste qui ne te va plus, par peur du vide.
+  - après : Tu peux aussi rester dans un poste qui ne te convient plus parce que tu crains le vide.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Le revers**
+  - avant : Tu appelles cela de la loyauté, et le temps passe.
+  - après : Tu appelles cela de la loyauté et les années passent.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Le revers**
+  - avant : La comparaison avec les autres revient souvent.
+  - après : Tu compares souvent ton parcours à celui des autres.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Le revers**
+  - avant : Il appelle plutôt à choisir une direction et de la tenir.
+  - après : Cette période t'invite plutôt à choisir une direction qui te convient et à avancer à ton rythme.
+- **transits_lents:transits_lents:saturne_conjonction_mc · En bref**
+  - avant : Saturne s'installe sur ton Milieu du Ciel, et ta direction professionnelle prend forme.
+  - après : Saturne passe sur ton Milieu du Ciel et t'invite à préciser ta direction professionnelle.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui se passe**
+  - avant : Une tâche que tu faisais sans y penser te paraît vide de sens.
+  - après : Une tâche que tu faisais sans y penser te semble vide de sens.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui se passe**
+  - avant : Un titre qui te suffisait ne te suffit plus.
+  - après : Un titre qui te satisfaisait auparavant ne te suffit plus.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui se passe**
+  - avant : À côté de cela, tu sens le besoin de prendre des responsabilités.
+  - après : En même temps, tu ressens le besoin de prendre des responsabilités.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui se passe**
+  - avant : On te confie un dossier, une équipe, une décision.
+  - après : On te confie un dossier, une équipe ou une décision.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui se passe**
+  - avant : Cela te pèse et te grandit en même temps.
+  - après : Cette charge te pèse, mais elle te permet aussi de grandir.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui se passe**
+  - avant : Tu doutes de ta légitimité, puis tu constates que tu fais le travail.
+  - après : Tu doutes parfois de ta légitimité, puis tu constates que tu accomplis le travail demandé.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui se passe**
+  - avant : Une voix intérieure compare sans arrêt ce que tu as accompli à ce qui reste à faire.
+  - après : Une voix intérieure compare sans arrêt tes réalisations à ce qu'il te reste à faire.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui se passe**
+  - avant : Ce passage t'apprend à regarder le chemin parcouru, pas seulement la distance qui reste.
+  - après : Cette période t'invite à regarder le chemin parcouru autant que la distance qui reste.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui se passe**
+  - avant : Tu constates que tu as moins envie de te plaindre et plus envie de comprendre comment les choses fonctionnent.
+  - après : Tu ressens moins le besoin de te plaindre et davantage celui de comprendre comment les choses fonctionnent.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui se passe**
+  - avant : La patience vient avec le temps long.
+  - après : La patience prend sa place dans ton parcours.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui aide**
+  - avant : Ce passage aime les étapes concrètes.
+  - après : Avance par étapes concrètes.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui aide**
+  - avant : Choisis une direction et écris la prochaine marche, une seule, petite et datée.
+  - après : Détermine une direction et écris la prochaine étape, avec une date précise.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui aide**
+  - avant : Parle à une personne qui fait déjà ce que tu voudrais faire.
+  - après : Parle à une personne qui exerce déjà le métier que tu aimerais faire.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui aide**
+  - avant : Demande-lui comment elle a commencé, pas comment elle réussit.
+  - après : Demande-lui comment elle a commencé et quelles étapes l'ont aidée.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui aide**
+  - avant : Prends une responsabilité que tu choisis, pas une responsabilité qui t'est tombée dessus.
+  - après : Prends une responsabilité que tu choisis plutôt qu'une charge qui t'a été imposée.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui aide**
+  - avant : Termine un projet avant d'en ouvrir un autre.
+  - après : Termine un projet avant d'en commencer un autre.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui aide**
+  - avant : Sépare ta valeur de ton titre.
+  - après : Distingue ta valeur personnelle de ton titre professionnel.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui aide**
+  - avant : Ton travail peut changer sans que tu changes.
+  - après : Ton travail peut changer sans que ta valeur change.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui aide**
+  - avant : Si une tâche te semble trop grande, découpe-la jusqu'à ce qu'elle devienne faisable cette semaine.
+  - après : Si une tâche te semble trop importante, découpe-la en petites étapes que tu peux réaliser cette semaine.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui aide**
+  - avant : Note ce qui te donne de l'énergie.
+  - après : Note aussi les activités qui te donnent de l'énergie.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui aide**
+  - avant : Note ce qui te donne de l'énergie.
+  - après : Garde une place pour ta vie personnelle.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Ce qui aide**
+  - avant : Termine un projet avant d'en ouvrir un autre.
+  - après : Tu réfléchis mieux à ton avenir quand tu prends le temps de respirer.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Quand ça se termine**
+  - avant : À la fin, tu emportes une direction que tu peux nommer.
+  - après : Tu repars avec une direction que tu peux nommer.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Quand ça se termine**
+  - avant : Tu sais pourquoi tu fais ce que tu fais, ou tu sais ce que tu ne veux plus.
+  - après : Tu sais mieux pourquoi tu fais ce que tu fais ou ce que tu veux changer.
+- **transits_lents:transits_lents:saturne_conjonction_mc · Quand ça se termine**
+  - avant : Tu gardes une idée plus nette de ce que tu ne veux plus faire de tes journées.
+  - après : Tu gardes une vision plus précise de la place que tu souhaites donner au travail dans tes journées.

@@ -1,0 +1,577 @@
+# Rapport — transits_lents-lot3.reformule.md
+Appliqués : 28 · inchangés : 0 · refusés : 0
+
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Résumé**
+  - avant : Il touche ce qui te met en mouvement et te fait te sentir toi-même.
+  - après : Il soutient ce qui te met en mouvement et te permet de te sentir toi-même.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Résumé**
+  - avant : Ces mois travaillent pour toi.
+  - après : Ces mois favorisent les projets durables.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Résumé**
+  - avant : Ce que tu construis tient, et tu peux avancer sans te presser.
+  - après : Tu peux avancer à ton rythme et construire sur des bases solides.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Résumé**
+  - avant : La patience est récompensée, sans spectacle.
+  - après : La patience porte ses fruits.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Résumé**
+  - avant : Le temps est un allié.
+  - après : Le temps devient un allié et t'aide à faire grandir ce que tu entreprends.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Au quotidien**
+  - avant : Un projet que tu portais depuis longtemps avance enfin.
+  - après : Un projet que tu portes depuis longtemps avance enfin.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Au quotidien**
+  - avant : Quelqu'un te confie une responsabilité et tu l'acceptes sans douter pendant trois jours.
+  - après : Quelqu'un te confie une responsabilité et tu l'acceptes sans passer trois jours à hésiter.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Au quotidien**
+  - avant : Tu ranges ton bureau et les idées s'éclaircissent.
+  - après : Tu ranges ton bureau et tes idées s'éclaircissent.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Au quotidien**
+  - avant : Tu refuses une occasion qui ne te ressemble pas, et un poids s'allège.
+  - après : Tu refuses une occasion qui ne te ressemble pas et tu sens un poids disparaître.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Au quotidien**
+  - avant : Dans la soirée, tu fais le point et tu constates que la journée t'a laissé quelque chose de solide.
+  - après : Le soir, tu fais le point et tu constates que ta journée t'a apporté quelque chose de solide.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Au quotidien**
+  - avant : Tu gardes un rythme sans devoir te surveiller.
+  - après : Tu dors mieux et tu gardes un bon rythme sans devoir te surveiller.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Au quotidien**
+  - avant : Tu reprends une activité que tu avais laissée, et elle te va mieux qu'avant.
+  - après : Tu reprends une activité que tu avais laissée de côté et elle te convient mieux qu'avant.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Le revers**
+  - avant : Ce temps ne demande pas de forcer.
+  - après : Si tu laisses passer les occasions, tu risques de ne pas profiter de cet appui.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Le revers**
+  - avant : Tu minimises ce que tu as fait et tu laisses un autre prendre la place.
+  - après : Tu minimises tes réalisations et tu laisses parfois quelqu'un d'autre prendre ta place.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Le revers**
+  - avant : L'autre piège, c'est de transformer l'aise en routine.
+  - après : Tu peux aussi tomber dans la routine.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Le revers**
+  - avant : Tu fais ce qui marche sans te demander si ça te nourrit encore.
+  - après : Tu répètes ce qui fonctionne sans te demander si cela te nourrit encore.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Le revers**
+  - avant : La patience n'est pas l'immobilité.
+  - après : La patience gagne à rester active.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Le revers**
+  - avant : Tu attends une permission qui ne viendra pas.
+  - après : Tu peux avancer sans te presser et saisir les occasions qui se présentent.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · En bref**
+  - avant : Saturne soutient ton Soleil, et ta maturité devient une force tranquille.
+  - après : Saturne soutient ton Soleil et renforce ta confiance dans la durée.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Tu te découvres plus stable.
+  - après : Tu te sens plus stable dans tes choix.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Une décision qui te semblait lourde devient simple parce que tu sais ce que tu veux.
+  - après : Une décision qui te semblait difficile devient plus simple parce que tu sais ce que tu veux.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Tu constates que les autres te font confiance, parfois plus que tu ne te fais confiance.
+  - après : Tu remarques que les autres te font confiance, parfois davantage que tu ne te fais confiance.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Une responsabilité que tu portais devient plus légère, non parce qu'elle a diminué, mais parce que tu as grandi.
+  - après : Une responsabilité que tu portes te semble plus légère parce que tu as gagné en expérience.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Tu as envie de construire, de tenir, de faire durer.
+  - après : Tu as envie de construire, de tenir tes engagements et de faire durer ce qui compte.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Tu y trouves du plaisir.
+  - après : Tu y trouves un plaisir plus tranquille.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Tu prends du plaisir à faire bien une chose plutôt qu'à en commencer dix.
+  - après : Tu préfères bien faire une chose plutôt que d'en commencer dix.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Elle reconnaît le chemin parcouru.
+  - après : Ta petite voix critique perd de sa force et reconnaît davantage le chemin parcouru.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Tu constates que les autres te font confiance, parfois plus que tu ne te fais confiance.
+  - après : Tu comprends que la maturité te permet de mieux profiter de ce que tu construis.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Tu t'aperçois que tu fais moins d'efforts pour convaincre.
+  - après : Tu fais moins d'efforts pour convaincre les autres.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Les gens voient ce que tu fais et cela suffit.
+  - après : Ils remarquent ton travail et cela te suffit.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Tu te rends compte que tu prends le temps de faire les choses bien.
+  - après : Tu prends le temps de faire les choses correctement et tu te sens davantage en accord avec toi-même.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui aide**
+  - avant : Prends la place qui t'est offerte.
+  - après : Accepte la place qui t'est offerte.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui aide**
+  - avant : Quand on te propose quelque chose qui te ressemble, dis oui sans attendre d'avoir tout prévu.
+  - après : Quand on te propose quelque chose qui te ressemble, réponds oui sans attendre d'avoir tout prévu.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui aide**
+  - avant : Accepte les remerciements sans les minimiser.
+  - après : Accepte les remerciements sans minimiser ce que tu as fait.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui aide**
+  - avant : Choisis l'option durable plutôt que l'option brillante.
+  - après : Choisis une solution durable plutôt qu'une option qui brille davantage.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui aide**
+  - avant : Une petite habitude tenue vaut mieux qu'un grand élan qui retombe.
+  - après : Une petite habitude régulière vaut mieux qu'un grand élan qui retombe.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui aide**
+  - avant : Rien ne t'empêche d'aider quelqu'un à construire ce qu'il veut, parce que la maturité se partage bien.
+  - après : Tu peux aussi aider quelqu'un à construire son propre projet.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui aide**
+  - avant : Si une occasion te tente, réponds dans la journée.
+  - après : Si une occasion te tente, réponds dans la journée pour garder ton élan.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui aide**
+  - avant : Remercie les gens qui t'ont fait confiance, même d'un mot.
+  - après : Remercie les personnes qui t'ont fait confiance, même avec un simple mot.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui aide**
+  - avant : Prends la place qui t'est offerte.
+  - après : Note ce qui a bien fonctionné pour t'en souvenir.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Ce qui aide**
+  - avant : Le passage récompense la patience, pas la précipitation.
+  - après : Cette période favorise la patience et les gestes réfléchis.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Quand ça se termine**
+  - avant : C'est une confiance qui dure.
+  - après : Tu gardes une confiance plus tranquille.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Quand ça se termine**
+  - avant : Les engagements que tu as pris tiennent, et ils te ressemblent.
+  - après : Les engagements que tu as pris tiennent et te ressemblent.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Quand ça se termine**
+  - avant : Tu comprends aussi que tu n'as pas besoin de tout prouver pour avancer.
+  - après : Tu comprends que tu peux avancer sans chercher à tout prouver.
+- **transits_lents:transits_lents:saturne_sextile-trigone_soleil · Quand ça se termine**
+  - avant : Tu as appris que la solidité n'empêche pas la vie.
+  - après : Tu découvres que la solidité laisse aussi de la place à la vie.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Résumé**
+  - avant : Il remue ton monde émotionnel et les liens qui te font du bien.
+  - après : Il soutient ton monde émotionnel et les liens qui te font du bien.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Résumé**
+  - avant : Ces mois permettent de bâtir une base affective plus stable.
+  - après : Ces mois t'aident à construire une base affective plus stable.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Résumé**
+  - avant : Le calme revient par petites touches.
+  - après : Le quotidien devient plus facile à vivre et tes relations gagnent en fiabilité.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Résumé**
+  - avant : Le calme revient par petites touches.
+  - après : Le calme revient peu à peu.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Résumé**
+  - avant : Le temps fait une partie du travail.
+  - après : Tu peux laisser le temps faire son travail.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Au quotidien**
+  - avant : Un proche t'appelle et la conversation est simple.
+  - après : Un proche t'appelle et la conversation se déroule simplement.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Au quotidien**
+  - avant : Tu ranges un placard et tu trouves un objet qui te rappelle quelque chose de bon.
+  - après : Tu ranges un placard et tu retrouves un objet qui te rappelle un bon souvenir.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Au quotidien**
+  - avant : Tu cuisines pour toi sans que ce soit une corvée.
+  - après : Tu cuisines pour toi sans que cela devienne une corvée.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Au quotidien**
+  - avant : Tu dors mieux et le réveil est plus reposant.
+  - après : Tu dors mieux et tu te réveilles avec plus d'énergie.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Au quotidien**
+  - avant : Tu dis non à une invitation sans culpabilité.
+  - après : Tu refuses une invitation sans culpabiliser.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Au quotidien**
+  - avant : Parfois, tu vois que la maison est plus accueillante et tu ne sais pas trop quand cela a changé.
+  - après : Tu remarques que ta maison est plus accueillante, même si tu ne sais pas exactement quand cela a changé.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Au quotidien**
+  - avant : Tu t'aperçois aussi que tu as moins besoin de justifier tes choix auprès des autres.
+  - après : Tu ressens moins le besoin de justifier tes choix auprès des autres.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Au quotidien**
+  - avant : Avec le temps, tu vois que tu as besoin de calme après une journée chargée.
+  - après : Avec le temps, tu comprends que tu as besoin de calme après une journée chargée.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Au quotidien**
+  - avant : Une amie traverse une période difficile et tu l'écoutes sans te perdre.
+  - après : Une amie traverse une période difficile et tu l'écoutes sans t'oublier.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Le revers**
+  - avant : Quand tu résistes, tu remplis le vide.
+  - après : Si tu résistes, tu risques de remplir chaque moment libre.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Le revers**
+  - avant : Tu accumules les activités pour ne pas sentir la solitude.
+  - après : Tu multiplies les activités pour éviter de ressentir la solitude.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Le revers**
+  - avant : Tu prends le soutien pour acquis et tu oublies de nourrir les liens.
+  - après : Tu prends le soutien de tes proches pour acquis et tu oublies d'entretenir ces liens.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Le revers**
+  - avant : Le second piège consiste à veiller sur tout le monde pour ne pas recevoir.
+  - après : Tu peux aussi veiller sur tout le monde sans jamais accepter de recevoir de l'aide.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Le revers**
+  - avant : Tu deviens la personne sur qui tout repose, et la fatigue revient.
+  - après : Tu deviens la personne sur qui tout repose et la fatigue revient.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Le revers**
+  - avant : Ce qu'il demande, c'est de laisser la place à ce qui est déjà là.
+  - après : Tu gagnes à laisser de la place au calme et à accueillir le soutien qui t'entoure.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · En bref**
+  - avant : Saturne soutient ta Lune, et ton foyer devient un appui plus sûr.
+  - après : Saturne soutient ta Lune et renforce ta sécurité intérieure.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui se passe**
+  - avant : Tu as envie de stabilité et tu as les moyens de la construire.
+  - après : Tu ressens davantage de calme dans ta vie intérieure.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui se passe**
+  - avant : Une émotion monte et tu l'accueilles sans te perdre.
+  - après : Une émotion monte et tu arrives à l'accueillir sans te laisser emporter.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui se passe**
+  - avant : Tu observes que la solitude te pèse moins, et avec les autres sans te sentir envahi.
+  - après : La solitude te pèse moins et tu apprécies la présence des autres sans te sentir {envahi|envahie}.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui se passe**
+  - avant : Une vieille inquiétude perd de sa force.
+  - après : Une vieille inquiétude perd peu à peu de sa force.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui se passe**
+  - avant : Cette période te permet de réparer quelque chose.
+  - après : Cette période te permet aussi de réparer certaines choses.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui se passe**
+  - avant : Une relation distendue, une habitude de fuite, un coin de la maison laissé à l'abandon.
+  - après : Tu peux renouer une relation distendue, changer une habitude de fuite ou aménager un coin de la maison que tu avais laissé de côté.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui se passe**
+  - avant : Tu as envie de stabilité et tu as les moyens de la construire.
+  - après : Tu as envie de stabilité et tu trouves des moyens concrets de la construire.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui se passe**
+  - avant : Les moments sans projet te pèsent moins.
+  - après : Les changements se font progressivement.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui se passe**
+  - avant : Tu constates que les silences te pèsent moins qu'avant.
+  - après : Les silences te pèsent moins qu'avant et tu apprécies davantage les moments sans projet.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui se passe**
+  - avant : Il est solide, et cela se sent dans les jours ordinaires.
+  - après : Tu ressens une chaleur intérieure plus profonde, qui se manifeste dans les journées ordinaires.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui aide**
+  - avant : Tu peux encore laisser une pièce vide, sans chercher à la remplir.
+  - après : Accueille les moments de calme sans chercher tout de suite à les remplir.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui aide**
+  - avant : Laisse une soirée vide, un dimanche sans programme.
+  - après : Laisse une soirée libre ou un dimanche sans programme.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui aide**
+  - avant : Crée un rituel qui te fait du bien et tiens-le.
+  - après : Crée un rituel qui te fait du bien et garde-le dans ta semaine.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui aide**
+  - avant : Un repas partagé, une marche, un appel.
+  - après : Cela peut être un repas partagé, une marche ou un appel.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui aide**
+  - avant : Répare une relation par un geste simple, pas par un grand discours.
+  - après : Rapproche-toi d'une personne avec un geste simple plutôt qu'un grand discours.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui aide**
+  - avant : Investis dans les personnes qui sont là depuis longtemps.
+  - après : Entretiens les liens avec les personnes présentes depuis longtemps.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui aide**
+  - avant : Une pièce rangée, une lumière douce, une chaise confortable.
+  - après : Une pièce rangée, une lumière douce ou une chaise confortable peuvent contribuer à ton bien-être.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui aide**
+  - avant : La stabilité se construit par des détails répétés.
+  - après : Tu construis ta stabilité avec ces petites attentions répétées.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui aide**
+  - avant : Une piste consiste à écrire ce qui te fait du bien, pour le retrouver les jours moins calmes.
+  - après : Tu peux aussi écrire ce qui te fait du bien pour le retrouver pendant les journées plus difficiles.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui aide**
+  - avant : Tu peux encore laisser une pièce vide, sans chercher à la remplir.
+  - après : Laisse parfois une pièce libre sans chercher à la remplir.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Ce qui aide**
+  - avant : Une pièce rangée, une lumière douce, une chaise confortable.
+  - après : Cette période t'apporte un soutien, mais tes gestes comptent aussi.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Quand ça se termine**
+  - avant : À la fin, tu emportes un sentiment de sécurité plus profond.
+  - après : Tu gardes un sentiment de sécurité plus profond.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Quand ça se termine**
+  - avant : Les liens qui comptent sont plus solides.
+  - après : Les liens qui comptent sont devenus plus solides.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Quand ça se termine**
+  - avant : Tu retiens aussi que le calme n'est pas un manque d'ambition.
+  - après : Tu comprends que le calme fait partie de la vie et qu'il mérite sa place.
+- **transits_lents:transits_lents:saturne_sextile-trigone_lune · Quand ça se termine**
+  - avant : Tu retiens que la stabilité se cultive dans les jours ordinaires, pas dans les grands moments.
+  - après : Tu découvres que la stabilité se cultive dans les journées ordinaires, autant que dans les grands moments.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Résumé**
+  - avant : Il travaille ton corps, ton allure et ta manière d'aborder la vie.
+  - après : Il soutient ton corps, ton allure et ta manière d'aborder la vie.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Résumé**
+  - avant : Ces mois installent des habitudes durables.
+  - après : Ces mois t'aident à installer des habitudes qui durent.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Résumé**
+  - avant : Il te donne une présence plus assurée et un corps plus disponible.
+  - après : Tu développes une présence plus assurée et tu te sens davantage à l'aise dans ton corps.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Résumé**
+  - avant : La régularité suffit et le corps suit.
+  - après : La régularité porte ses fruits.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Résumé**
+  - avant : Le corps aime ce qui revient.
+  - après : Ton corps répond aux gestes simples que tu répètes.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Au quotidien**
+  - avant : Tu marches plus régulièrement et tu le remarques dans ton sommeil.
+  - après : Tu marches plus régulièrement et tu remarques que tu dors mieux.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Au quotidien**
+  - avant : Tu appelles pour un rendez-vous que tu repoussais.
+  - après : Tu prends enfin un rendez-vous que tu repoussais.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Au quotidien**
+  - avant : Tu manges plus simplement et un poids s'allège.
+  - après : Tu manges plus simplement et tu sens un poids s'alléger.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Au quotidien**
+  - avant : Tu constates aussi que tu dors mieux après une journée dehors.
+  - après : Tu constates aussi que tu dors mieux après une journée passée dehors.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Au quotidien**
+  - avant : Une activité simple te redonne de l'énergie plus qu'une séance intense.
+  - après : Une activité simple te redonne plus d'énergie qu'une séance intense.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Au quotidien**
+  - avant : Ton maintien s'améliore sans que tu y penses.
+  - après : Ton maintien s'améliore sans que tu y penses et tu remarques que tu souris plus facilement.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Le revers**
+  - avant : Si tu résistes, tu attends le bon moment.
+  - après : Si tu résistes, tu attends sans cesse le bon moment.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Le revers**
+  - avant : Tu reportes la marche, le rendez-vous, le changement simple.
+  - après : Tu reportes une marche, un rendez-vous ou un changement simple.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Le revers**
+  - avant : Le corps finit par le rappeler.
+  - après : Ton corps finit par te rappeler ces retards.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Le revers**
+  - avant : La résistance prend aussi la forme de l'excès.
+  - après : Tu peux aussi tomber dans l'excès.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Le revers**
+  - avant : Tu commences un programme ambitieux et tu l'abandonnes.
+  - après : Tu commences un programme ambitieux, puis tu l'abandonnes parce que tu voulais tout changer d'un coup.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Le revers**
+  - avant : Tu commences un programme ambitieux et tu l'abandonnes.
+  - après : Tu gagnes davantage à choisir une petite habitude et à la maintenir.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Le revers**
+  - avant : Tu commences un programme ambitieux et tu l'abandonnes.
+  - après : Ton corps répond mieux à la régularité qu'aux efforts ponctuels.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · En bref**
+  - avant : Saturne soutient ton Ascendant, et ton corps devient un appui durable.
+  - après : Saturne soutient ton Ascendant et renforce ton équilibre physique.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui se passe**
+  - avant : Tu te trouves parfois plus solide dans ton corps.
+  - après : Tu te sens parfois plus solide dans ton corps.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui se passe**
+  - avant : Une routine commencée il y a quelque temps porte ses fruits.
+  - après : Une routine commencée depuis quelque temps porte ses fruits.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui se passe**
+  - avant : Tu montes les escaliers avec moins d'effort, tu dors mieux, tu te tiens plus {droit|droite} sans y penser.
+  - après : Tu montes les escaliers avec moins d'effort, tu dors mieux et tu te tiens plus {droit|droite} sans y penser.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui se passe**
+  - avant : Tu te trouves parfois plus solide dans ton corps.
+  - après : Cette aisance se remarque aussi dans ta présence.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui se passe**
+  - avant : Tu entres dans une pièce sans te demander comment on te voit.
+  - après : Tu entres dans une pièce sans te demander constamment comment les autres te voient.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui se passe**
+  - avant : Les gens te trouvent plus calme, et tu l'es.
+  - après : Les gens te trouvent plus calme et tu ressens aussi ce changement.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui se passe**
+  - avant : Tu vois aussi que tu as moins besoin de plaire.
+  - après : Tu as moins besoin de plaire.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui se passe**
+  - avant : Tu choisis des vêtements qui te vont au lieu de suivre une mode.
+  - après : Tu choisis des vêtements qui te vont plutôt que de suivre la mode.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui se passe**
+  - avant : Ce moment te permet de faire la paix avec une partie de ton image.
+  - après : Cette période t'aide à mieux accepter ton image.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui se passe**
+  - avant : Tu ne cherches plus à corriger chaque détail.
+  - après : Tu cherches moins à corriger chaque détail.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui se passe**
+  - avant : Il t'arrive de constater que tu te sens mieux les jours où tu as bougé, même un peu.
+  - après : Tu remarques que tu te sens mieux les jours où tu bouges, même un peu.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui se passe**
+  - avant : Tu n'as pas besoin de te comparer à une version plus jeune de toi.
+  - après : Tu cesses de comparer ton corps à celui que tu avais plus jeune.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui se passe**
+  - avant : Tu laisses le corps faire son travail, et il répond.
+  - après : Tu lui accordes davantage de confiance et tu vois qu'il répond à tes habitudes.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui aide**
+  - avant : Ancre l'habitude qui fonctionne.
+  - après : Garde les habitudes qui te font du bien.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui aide**
+  - avant : Si une marche te fait du bien, garde-la dans ton agenda.
+  - après : Si une marche t'aide, inscris-la dans ton agenda.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui aide**
+  - avant : Si un horaire de sommeil te réussit, protège-le.
+  - après : Si un horaire de sommeil te convient, protège-le.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui aide**
+  - avant : Choisis une chose à améliorer dans ton apparence et fais-la simplement, une coupe, une paire de lunettes, un vêtement qui te va.
+  - après : Choisis un élément de ton apparence que tu souhaites améliorer et fais un changement simple.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui aide**
+  - avant : Choisis une chose à améliorer dans ton apparence et fais-la simplement, une coupe, une paire de lunettes, un vêtement qui te va.
+  - après : Tu peux changer de coupe, choisir une nouvelle paire de lunettes ou trouver un vêtement qui te va bien.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui aide**
+  - avant : Le passage aime la régularité plus que l'intensité.
+  - après : Privilégie la régularité plutôt qu'une transformation rapide.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui aide**
+  - avant : Tu n'as pas besoin de te préparer un visage.
+  - après : Laisse aussi les gens venir vers toi sans chercher à préparer ton image.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui aide**
+  - avant : Remercie ton corps pour ce qu'il fait au lieu de le corriger.
+  - après : Remercie ton corps pour ce qu'il fait au lieu de toujours chercher à le corriger.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui aide**
+  - avant : Choisis un rendez-vous régulier, comme une marche avec quelqu'un, parce que la régularité tient mieux à deux.
+  - après : Choisis une activité régulière avec quelqu'un, comme une marche.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui aide**
+  - avant : Si une marche te fait du bien, garde-la dans ton agenda.
+  - après : La présence de l'autre peut t'aider à garder cette habitude.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Ce qui aide**
+  - avant : Le passage aime la régularité plus que l'intensité.
+  - après : La régularité compte davantage que l'intensité.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Quand ça se termine**
+  - avant : Le passage laisse un corps plus fiable et une présence plus naturelle.
+  - après : Tu gardes un corps plus fiable et une présence plus naturelle.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Quand ça se termine**
+  - avant : Tu as des habitudes qui tiennent sans effort.
+  - après : Tes habitudes tiennent sans demander beaucoup d'efforts.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Quand ça se termine**
+  - avant : Tu te présentes sans te fabriquer un personnage.
+  - après : Tu te présentes aux autres sans avoir besoin de jouer un rôle.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Quand ça se termine**
+  - avant : Tu comprends aussi que la présence se construit dans les gestes répétés.
+  - après : Tu comprends que ta présence se construit par des gestes répétés.
+- **transits_lents:transits_lents:saturne_sextile-trigone_asc · Quand ça se termine**
+  - avant : Tu te présentes sans te fabriquer un personnage.
+  - après : Tu reconnais aussi les bienfaits des soins que tu accordes à ton corps.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Résumé**
+  - avant : Il traverse ton travail, ton ambition et ce que tu laisses voir au monde.
+  - après : Il accompagne ton travail, tes ambitions et la place que tu occupes dans le monde.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Résumé**
+  - avant : Ces mois donnent de la profondeur à ta direction.
+  - après : Ces mois donnent plus de profondeur à ta direction professionnelle.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Résumé**
+  - avant : Il récompense ce qui a été construit patiemment et ouvre une étape suivante.
+  - après : Tu avances grâce à ce que tu as construit avec patience.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Résumé**
+  - avant : La reconnaissance arrive quand le travail est montré, pas seulement fait.
+  - après : Ton travail gagne en reconnaissance lorsque tu le montres aux autres.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Résumé**
+  - avant : La traversée ne donne pas une réussite soudaine.
+  - après : Cette période prépare une nouvelle étape.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Au quotidien**
+  - avant : Un supérieur te demande de présenter ton travail devant d'autres.
+  - après : Un supérieur te demande de présenter ton travail devant d'autres personnes.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Au quotidien**
+  - avant : Un collègue te demande conseil et tu prends le temps de répondre.
+  - après : Un collègue te demande conseil et tu prends le temps de lui répondre.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Au quotidien**
+  - avant : Tu acceptes un projet qui durera plusieurs mois.
+  - après : Tu acceptes un projet qui s'étendra sur plusieurs mois.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Au quotidien**
+  - avant : Tu ranges tes dossiers et tu vois le chemin parcouru.
+  - après : Tu ranges tes dossiers et tu constates le chemin parcouru.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Au quotidien**
+  - avant : Tu hésites à demander une augmentation, puis tu le fais.
+  - après : Tu hésites à demander une augmentation, puis tu passes à l'action.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Au quotidien**
+  - avant : Tu en parles avec plaisir et moins de plainte.
+  - après : Tu parles de ton travail avec plaisir et moins de plaintes.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Au quotidien**
+  - avant : Tu découvres aussi que les gens viennent te demander conseil plus souvent.
+  - après : Tu remarques que les gens viennent plus souvent te demander conseil.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Au quotidien**
+  - avant : Un supérieur te demande de présenter ton travail devant d'autres.
+  - après : Tu présentes ton travail avec davantage d'assurance.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Au quotidien**
+  - avant : Un jeune collègue te remercie pour quelque chose que tu lui as appris sans y penser.
+  - après : Un jeune collègue te remercie pour quelque chose que tu lui as appris sans même y penser.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Le revers**
+  - avant : Lorsque tu résistes, tu restes dans l'ombre.
+  - après : Si tu résistes, tu risques de rester dans l'ombre.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Le revers**
+  - avant : Tu attends que la reconnaissance vienne sans rien demander.
+  - après : Tu attends que la reconnaissance arrive sans jamais la demander.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Le revers**
+  - avant : Une autre forme de résistance consiste à t'accrocher à un poste qui ne grandit plus.
+  - après : Tu peux aussi t'accrocher à un poste qui ne te permet plus d'avancer.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Le revers**
+  - avant : Tu confonds la sécurité et l'immobilité.
+  - après : Tu confonds alors la sécurité avec l'immobilité.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Le revers**
+  - avant : Il appelle plutôt à prendre la place qui est déjà la tienne.
+  - après : Tu peux prendre ta place sans tout risquer.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Le revers**
+  - avant : Une place qu'on n'occupe pas finit par revenir à quelqu'un d'autre.
+  - après : Les occasions que tu laisses passer peuvent revenir à quelqu'un d'autre.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Le revers**
+  - avant : Il appelle plutôt à prendre la place qui est déjà la tienne.
+  - après : Tu gagnes à reconnaître la place que tu as déjà construite.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · En bref**
+  - avant : Saturne soutient ta direction, et ton travail prend une assise plus solide.
+  - après : Saturne soutient ta direction et donne plus de solidité à ton travail.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui se passe**
+  - avant : Tu vois que ton travail est plus reconnu.
+  - après : Tu remarques que ton travail gagne en reconnaissance.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui se passe**
+  - avant : Pas forcément par un titre, plutôt par une confiance.
+  - après : Cela passe moins par un titre que par la confiance des autres.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui se passe**
+  - avant : On te consulte, on te confie des dossiers, on t'écoute.
+  - après : On te consulte, on te confie des dossiers et on écoute ton avis.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui se passe**
+  - avant : Tu te découvres parfois plus légitime.
+  - après : Tu te sens parfois plus légitime dans ton rôle.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui se passe**
+  - avant : Une direction que tu avais choisie sans certitude se confirme.
+  - après : Une direction que tu avais choisie sans grande certitude commence à se confirmer.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui se passe**
+  - avant : Tu as envie de bâtir pour durer, de structurer, de transmettre.
+  - après : Tu as envie de bâtir quelque chose qui dure, de mieux organiser ton travail et de transmettre tes connaissances.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui se passe**
+  - avant : Tu ne cherches plus à tout obtenir tout de suite.
+  - après : Tu prends le temps de voir plus loin et tu cherches moins à tout obtenir rapidement.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui se passe**
+  - avant : Tu vois le chemin sur plusieurs années.
+  - après : Tu réfléchis à ton parcours sur plusieurs années.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui se passe**
+  - avant : Une responsabilité plus grande peut arriver, et tu as envie de la porter.
+  - après : Une responsabilité plus importante peut se présenter et tu as envie de l'assumer.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui se passe**
+  - avant : C'est la reconnaissance d'un travail réel.
+  - après : Tu reconnais la valeur du travail que tu as accompli.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui se passe**
+  - avant : Tu constates que tu travailles avec moins de tension quand tu sais pourquoi tu le fais.
+  - après : Tu constates aussi que tu travailles avec moins de tension quand tu sais pourquoi tu fais les choses.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui se passe**
+  - avant : Tu n'as plus besoin de vérifier sans arrêt si tu es à la hauteur.
+  - après : Tu vérifies moins souvent si tu es à la hauteur.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui se passe**
+  - avant : Il y a aussi moyen de traverser une période où tu dois choisir entre plusieurs chemins, et le passage t'aide à voir lequel tient.
+  - après : Si plusieurs chemins se présentent, tu arrives mieux à voir lequel repose sur les bases les plus solides.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui aide**
+  - avant : Prends la responsabilité qui t'est offerte.
+  - après : Accepte les responsabilités qui te sont offertes.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui aide**
+  - avant : Ne la refuse pas par modestie.
+  - après : Ne les refuse pas simplement par modestie.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui aide**
+  - avant : Demande les moyens et le temps nécessaires.
+  - après : Demande les moyens et le temps nécessaires pour bien faire ton travail.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui aide**
+  - avant : Montre ce que tu as accompli, avec des faits, pas avec de l'auto-promotion.
+  - après : Présente tes réalisations avec des faits concrets plutôt qu'en cherchant à te mettre en valeur.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui aide**
+  - avant : Construis une relation durable avec quelqu'un qui peut t'apprendre.
+  - après : Développe une relation durable avec une personne qui peut t'apprendre.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui aide**
+  - avant : Ce que tu fais maintenant prépare quelque chose.
+  - après : Réfléchis à la suite, car ton travail actuel prépare de nouvelles possibilités.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui aide**
+  - avant : Prends la responsabilité qui t'est offerte.
+  - après : Transmets aussi tes connaissances.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui aide**
+  - avant : Tu peux, si tu veux, préparer une conversation de reconnaissance avec quelqu'un qui compte dans ton parcours.
+  - après : Tu peux préparer une conversation avec une personne importante dans ton parcours pour parler de la reconnaissance de ton travail.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui aide**
+  - avant : Garde une trace de ce que tu as accompli, pour les jours de doute.
+  - après : Garde une trace de tes réalisations pour les jours où tu doutes.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Ce qui aide**
+  - avant : Le passage récompense la constance et la clarté, pas la vitesse.
+  - après : Cette période favorise la constance et la clarté plutôt que la vitesse.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Quand ça se termine**
+  - avant : Ce que tu retiens, c'est une direction plus assurée.
+  - après : Tu gardes une direction plus assurée.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Quand ça se termine**
+  - avant : Ton travail repose sur des bases que tu as construites.
+  - après : Ton travail repose sur des bases que tu as construites avec patience.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Quand ça se termine**
+  - avant : Tu sais quelle place tu veux occuper et ce que tu veux transmettre.
+  - après : Tu sais quelle place tu veux occuper et quelles connaissances tu souhaites transmettre.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Quand ça se termine**
+  - avant : Cette période t'apprend aussi que la reconnaissance la plus utile est celle qui te laisse libre.
+  - après : Tu comprends que la reconnaissance la plus utile te permet de garder ta liberté.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Quand ça se termine**
+  - avant : Elle ne dépend pas de l'humeur d'un supérieur.
+  - après : Elle ne dépend pas uniquement de l'humeur d'un supérieur.
+- **transits_lents:transits_lents:saturne_sextile-trigone_mc · Quand ça se termine**
+  - avant : Tu découvres que la reconnaissance durable vient du travail tenu dans le temps.
+  - après : Tu découvres que la reconnaissance durable repose sur un travail régulier et bien accompli.

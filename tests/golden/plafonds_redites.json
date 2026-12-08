@@ -251,6 +251,12 @@
   "negatives": 10,
   "echos": 0
  },
+ "transits_lents": {
+  "formules": 1,
+  "mots": 55,
+  "negatives": 13,
+  "echos": 0
+ },
  "univers_detail": {
   "formules": 1,
   "mots": 4,

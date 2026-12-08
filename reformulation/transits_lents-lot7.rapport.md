@@ -1,0 +1,538 @@
+# Rapport — transits_lents-lot7.reformule.md
+Appliqués : 28 · inchangés : 0 · refusés : 0
+
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Résumé**
+  - avant : Il touche le cœur de ton identité et la façon dont tu te tiens dans ta vie.
+  - après : Il touche le cœur de ton identité et ta façon de prendre ta place dans la vie.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Résumé**
+  - avant : Le passage est lent, et il travaille loin des apparences.
+  - après : Son passage est lent et travaille loin des apparences.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Résumé**
+  - avant : Ce qu'il demande, c'est de laisser tomber une version de toi qui n'a plus besoin d'exister.
+  - après : Cette période t'invite à laisser partir une version de toi qui ne te correspond plus.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Résumé**
+  - avant : Le temps fait le travail.
+  - après : Le temps fait son travail.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Au quotidien**
+  - avant : Tu croises une photo de toi d'il y a quelques années et tu ne te reconnais pas tout à fait.
+  - après : Tu croises une ancienne photo et tu ne te reconnais pas tout à fait.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Au quotidien**
+  - avant : Tu changes une habitude sans décider de la changer.
+  - après : Tu changes une habitude sans même l'avoir décidé.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Au quotidien**
+  - avant : Tu distingues que tu t'habilles autrement, que tu parles autrement.
+  - après : Tu remarques que tu t'habilles et que tu parles autrement.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Au quotidien**
+  - avant : Un projet ancien perd son importance.
+  - après : Un ancien projet perd de son importance.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Au quotidien**
+  - avant : Tu vois aussi que tu ne réponds plus à certains messages et que cela ne te pèse pas.
+  - après : Tu ne réponds plus à certains messages, et cela ne te pèse pas.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Au quotidien**
+  - avant : Un objet que tu gardais perd son importance.
+  - après : Un objet que tu gardais perd aussi sa valeur à tes yeux.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Au quotidien**
+  - avant : Tu te sens plus {léger|légère} après l'avoir laissé.
+  - après : Tu te sens plus {léger|légère} après l'avoir laissé partir.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Le revers**
+  - avant : Si tu résistes, tu t'accroches à une version de toi qui ne te va plus.
+  - après : Si tu résistes, tu t'accroches à une version de toi qui ne te convient plus.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Le revers**
+  - avant : Tu défends une image, un rôle, une manière de faire.
+  - après : Tu défends une image, un rôle ou une manière de faire.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Le revers**
+  - avant : L'effort est grand et la fatigue s'installe.
+  - après : Cet effort finit par te fatiguer.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Le revers**
+  - avant : Le transit ne demande pas de tout détruire.
+  - après : Tu peux aussi chercher à tout contrôler.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Le revers**
+  - avant : Tu veux tout décider, tout prévoir, et le corps finit par le rappeler.
+  - après : Tu veux tout décider et tout prévoir, jusqu'à ce que ton corps te rappelle à l'ordre.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Le revers**
+  - avant : Son travail consiste à laisser mourir ce qui est déjà fini.
+  - après : Pluton t'invite à laisser partir ce qui est déjà terminé.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Le revers**
+  - avant : La douceur est de ton côté.
+  - après : La douceur t'aide à traverser ce passage.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · En bref**
+  - avant : Pluton s'installe sur ton Soleil, et quelque chose en toi se défait pour te laisser plus vrai.
+  - après : Pluton passe sur ton Soleil et transforme en profondeur ce qui fonde ton identité.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui se passe**
+  - avant : Tu remarques peut-être que certaines choses ne t'intéressent plus.
+  - après : Certaines choses ne t'intéressent peut-être plus.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui se passe**
+  - avant : Un rôle que tu tenais depuis longtemps te semble être celui d'un autre.
+  - après : Un rôle que tu tenais depuis longtemps te semble appartenir à quelqu'un d'autre.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui se passe**
+  - avant : Une manière de te présenter devient lourde, et tu ne sais pas encore par quoi la remplacer.
+  - après : Une façon de te présenter devient lourde, et tu ne sais pas encore par quoi la remplacer.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui se passe**
+  - avant : Cette transformation peut faire peur, parce qu'elle touche à l'identité.
+  - après : La transformation avance sans bruit, une couche après l'autre.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui se passe**
+  - avant : Tu traverses des moments de doute, puis une clarté revient, plus simple.
+  - après : Tu traverses des moments de doute, puis une clarté plus simple revient.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui se passe**
+  - avant : Tu as moins besoin de prouver.
+  - après : Tu ressens moins le besoin de prouver ta valeur.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui se passe**
+  - avant : Tu découvres que tu peux être sans défendre une image.
+  - après : Tu découvres que tu peux exister sans défendre une image.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui se passe**
+  - avant : Cette transformation peut faire peur, parce qu'elle touche à l'identité.
+  - après : Cette transformation peut faire peur parce qu'elle touche à ton identité.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui se passe**
+  - avant : Tu remarques que tu as moins besoin de te justifier quand on te demande ce que tu fais.
+  - après : Tu remarques aussi que tu te justifies moins quand on te demande ce que tu fais.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui se passe**
+  - avant : Certaines conversations t'ennuient plus vite qu'avant.
+  - après : Certaines conversations t'ennuient plus vite.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui se passe**
+  - avant : Tu découvres que le regard des autres pèse moins.
+  - après : Le regard des autres pèse moins dans tes choix.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui se passe**
+  - avant : Mais elle t'apporte un rapport plus direct à ce que tu es.
+  - après : Tu développes ainsi un rapport plus direct à ce que tu es.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui aide**
+  - avant : Une habitude, un rôle, une conviction.
+  - après : Laisse partir une chose à la fois, comme une habitude, un rôle ou une conviction.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui aide**
+  - avant : Tu peux encore dire à quelqu'un ce que tu laisses derrière toi, pour marquer le passage.
+  - après : Tu peux laisser l'espace libre quelque temps avant de le remplir.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui aide**
+  - avant : Écris ce que tu ne veux plus, puis ce que tu veux faire de l'espace ainsi libéré.
+  - après : Écris ce que tu ne veux plus, puis ce que tu souhaites faire de cet espace.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui aide**
+  - avant : Parle à quelqu'un qui te connaît depuis longtemps, pour voir le chemin parcouru.
+  - après : Parle à quelqu'un qui te connaît depuis longtemps pour mesurer le chemin parcouru.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui aide**
+  - avant : Garde une trace de tes rêves, parce que le passage parle aussi la nuit.
+  - après : Garde une trace de tes rêves, car ce passage se manifeste aussi la nuit.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui aide**
+  - avant : Pluton ne demande pas de contrôle.
+  - après : Pluton t'invite à rester {présent|présente} plutôt qu'à tout contrôler.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui aide**
+  - avant : Tu peux encore dire à quelqu'un ce que tu laisses derrière toi, pour marquer le passage.
+  - après : Tu peux aussi expliquer à quelqu'un ce que tu laisses derrière toi pour marquer ce passage.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Ce qui aide**
+  - avant : Tu peux traverser cette période en te faisant confiance, même quand tu ne vois pas encore la suite.
+  - après : Fais-toi confiance, même quand tu ne vois pas encore la suite.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Quand ça se termine**
+  - avant : Il reste un rapport plus direct à toi.
+  - après : Tu entretiens un rapport plus direct avec toi-même.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Quand ça se termine**
+  - avant : Tu as laissé tomber une apparence qui ne servait plus.
+  - après : Tu as laissé partir une apparence qui ne te servait plus.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Quand ça se termine**
+  - avant : Tu sais mieux ce qui compte et ce qui n'a pas besoin d'être défendu.
+  - après : Tu sais mieux ce qui compte et ce que tu n'as plus besoin de défendre.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Quand ça se termine**
+  - avant : Tu comprends aussi que le changement te ressemble.
+  - après : Tu comprends que tu peux avancer sans tout saisir.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Quand ça se termine**
+  - avant : Tu comprends aussi que le changement te ressemble.
+  - après : Tu reconnais davantage ce qui te ressemble.
+- **transits_lents:transits_lents:pluton_conjonction_soleil · Quand ça se termine**
+  - avant : Une force plus calme est là, et elle vient de loin.
+  - après : Une force plus calme s'est installée, et elle vient de loin.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Résumé**
+  - avant : Cette zone concerne ton besoin de sécurité, ta vie de famille et ton refuge.
+  - après : Il touche ton besoin de sécurité, ta vie de famille et ton refuge.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Résumé**
+  - avant : Il touche les liens qui comptent et les besoins que tu gardais dans l'ombre.
+  - après : Son passage lent et profond remue les liens importants et les besoins que tu gardais dans l'ombre.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Résumé**
+  - avant : Il demande d'écouter ce qui remonte, même quand cela remue.
+  - après : Il t'invite à écouter ce qui remonte, même quand cela te bouleverse.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Résumé**
+  - avant : Le temps aide, et la vérité libère.
+  - après : Le temps t'aide à accueillir ces émotions et à retrouver ta vérité.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Au quotidien**
+  - avant : Une conversation avec un proche remue quelque chose d'ancien.
+  - après : Une conversation avec un proche réveille un souvenir ancien.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Au quotidien**
+  - avant : Tu ranges la maison et tu tombes sur un objet chargé de souvenirs.
+  - après : En rangeant la maison, tu retrouves un objet chargé de souvenirs.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Au quotidien**
+  - avant : Tu pleures plus facilement et tu le laisses faire.
+  - après : Tu recherches plus souvent le silence.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Au quotidien**
+  - avant : Une personne te demande plus de proximité et tu hésites.
+  - après : Une personne te demande davantage de proximité et tu hésites.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Au quotidien**
+  - avant : Tu pleures sans savoir pourquoi, puis tu comprends.
+  - après : Tu pleures sans savoir pourquoi, puis tu comprends peu à peu ce qui te touche.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Au quotidien**
+  - avant : Tu as besoin de fermer la porte et de te retrouver au calme.
+  - après : Tu as besoin de fermer la porte pour retrouver le calme.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Au quotidien**
+  - avant : Tu acceptes l'aide quand elle vient.
+  - après : Tu laisses venir les larmes quand elles arrivent.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Au quotidien**
+  - avant : Le lendemain, les idées s'éclaircissent.
+  - après : Le lendemain, tes idées s'éclaircissent.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Au quotidien**
+  - avant : Tu prends le temps de te retrouver.
+  - après : Tu prends le temps de te retrouver et tu acceptes l'aide quand elle se présente.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Le revers**
+  - avant : Lorsque tu résistes, tu enterres.
+  - après : Lorsque tu résistes, tu enfouis tes émotions.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Le revers**
+  - avant : Tu fais comme si tout allait bien et l'émotion revient par un autre chemin.
+  - après : Tu fais comme si tout allait bien, mais elles reviennent autrement.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Le revers**
+  - avant : L'autre piège consiste à vouloir tout contrôler.
+  - après : Tu peux aussi vouloir tout contrôler.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Le revers**
+  - avant : Tu surveilles les autres, tu vérifies, tu t'accroches.
+  - après : Tu surveilles les autres, tu vérifies et tu t'accroches.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Le revers**
+  - avant : Le lien se serre jusqu'à se casser.
+  - après : Le lien se resserre jusqu'à devenir fragile.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Le revers**
+  - avant : Il demande de la laisser traverser sans t'y perdre.
+  - après : Pluton t'invite à laisser passer l'émotion sans te laisser submerger.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Le revers**
+  - avant : La vérité est plus douce que la peur qu'elle fait.
+  - après : Tu peux découvrir que la vérité apaise davantage que la peur de l'affronter.
+- **transits_lents:transits_lents:pluton_conjonction_lune · En bref**
+  - avant : Pluton s'installe sur ta Lune, et ta vie affective descend vers plus de vérité.
+  - après : Pluton passe sur ta Lune et transforme ta vie affective en profondeur.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui se passe**
+  - avant : Des émotions anciennes peuvent revenir, plus claires qu'avant.
+  - après : Des émotions anciennes peuvent refaire surface avec plus de clarté.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui se passe**
+  - avant : Une peine d'enfance, un besoin jamais dit, une relation qui répète un vieux schéma.
+  - après : Une peine d'enfance, un besoin jamais exprimé ou une relation qui répète un vieux schéma peuvent revenir à ta conscience.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui se passe**
+  - avant : Tu peux traverser des jours de grande intensité, puis des jours plus calmes.
+  - après : Tu traverses parfois des jours très intenses, puis d'autres plus calmes.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui se passe**
+  - avant : Tu constates que tu supportes mieux les silences, et que tu as moins besoin de les remplir.
+  - après : Tu découvres que tu supportes mieux les moments en solo, ou que tu recherches davantage la présence des autres.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui se passe**
+  - avant : Les liens changent.
+  - après : Tes liens évoluent.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui se passe**
+  - avant : Certains se rapprochent quand tu dis la vérité.
+  - après : Certaines personnes se rapprochent quand tu leur parles avec sincérité.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui se passe**
+  - avant : Cette transformation n'est pas confortable tous les jours.
+  - après : Cette transformation demande parfois beaucoup d'énergie.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui se passe**
+  - avant : Tu constates que tu supportes mieux les silences, et que tu as moins besoin de les remplir.
+  - après : Tu supportes mieux les silences et ressens moins le besoin de les remplir.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui se passe**
+  - avant : Tu te trouves parfois plus sensible aux ambiances.
+  - après : Tu deviens aussi plus sensible aux ambiances et tu recherches parfois le calme.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui se passe**
+  - avant : Elle te rend plus vrai, et plus capable d'intimité.
+  - après : Cette période t'aide à vivre des relations plus vraies et une intimité plus profonde.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui aide**
+  - avant : Accueille ce qui monte sans le dramatiser.
+  - après : Accueille ce qui remonte sans dramatiser.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui aide**
+  - avant : Un besoin de sécurité, de reconnaissance, de place.
+  - après : Donne un nom à ton besoin de sécurité, de reconnaissance ou de place.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui aide**
+  - avant : Parle-en à quelqu'un de confiance, pas à tout le monde.
+  - après : Parle-en à une personne de confiance.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui aide**
+  - avant : Garde un moment pour revenir à toi.
+  - après : Garde un moment pour revenir à toi, avec un bain, une marche ou un carnet.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui aide**
+  - avant : Demande de l'aide concrète quand c'est trop.
+  - après : Demande une aide concrète quand tu en as besoin.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui aide**
+  - avant : Laisse les liens se réorganiser.
+  - après : Laisse tes liens évoluer.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui aide**
+  - avant : Une relation qui se transforme n'est pas une relation perdue.
+  - après : Une relation qui se transforme peut trouver une nouvelle place.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui aide**
+  - avant : Pose une limite claire.
+  - après : Pose des limites claires pour protéger tes besoins.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui aide**
+  - avant : Écris une lettre à quelqu'un sans l'envoyer, pour finir une conversation intérieure.
+  - après : Tu peux aussi écrire une lettre sans l'envoyer afin de terminer une conversation intérieure.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui aide**
+  - avant : Le passage demande de la patience et de l'honnêteté, pas de la performance.
+  - après : Ce passage demande de la patience et de l'honnêteté.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui aide**
+  - avant : La vérité rend les liens plus solides.
+  - après : La vérité peut rendre tes liens plus solides.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Ce qui aide**
+  - avant : Tu peux aussi laisser l'autre te consoler.
+  - après : Tu peux aussi accueillir le réconfort de l'autre.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Quand ça se termine**
+  - avant : Tu connais mieux tes besoins et tu sais les dire.
+  - après : Tu connais mieux tes besoins et tu sais les exprimer.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Quand ça se termine**
+  - avant : Les liens qui restent sont plus conscients.
+  - après : Les liens qui restent reposent sur une meilleure compréhension.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Quand ça se termine**
+  - avant : Un poids ancien s'est allégé, et ton foyer porte moins de choses tues.
+  - après : Un poids ancien s'est allégé et ton foyer accueille moins de non-dits.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Quand ça se termine**
+  - avant : La confiance revient, et elle se reconstruit.
+  - après : La confiance revient peu à peu.
+- **transits_lents:transits_lents:pluton_conjonction_lune · Quand ça se termine**
+  - avant : Tu avances avec un cœur plus léger.
+  - après : Tu avances avec le cœur plus léger.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Résumé**
+  - avant : La période porte sur ton corps, ton apparence et la manière dont tu occupes l'espace.
+  - après : Il touche ton corps, ton apparence et ta manière d'occuper l'espace.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Résumé**
+  - avant : Le passage transforme la façon dont tu te montres.
+  - après : Son passage transforme ta façon de te montrer.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Résumé**
+  - avant : Il ne s'agit pas d'un nouveau style, mais d'une présence qui laisse tomber ce qui n'était qu'une protection.
+  - après : Peu à peu, ta présence se libère de ce qui te servait de protection.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Résumé**
+  - avant : Le corps est le premier lieu de ce changement, et ce mouvement ne se commande pas.
+  - après : Le corps devient le premier lieu de ce changement, qui suit son propre rythme.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Au quotidien**
+  - avant : Tu changes de coupe, de style, de rythme.
+  - après : Tu changes de coupe, de style ou de rythme.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Au quotidien**
+  - avant : Un vêtement que tu portais par habitude ne te va plus.
+  - après : Un vêtement que tu portais par habitude ne te convient plus.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Au quotidien**
+  - avant : Tu remarques une tension dans le corps que tu n'avais pas vue.
+  - après : Tu remarques une tension dans ton corps que tu n'avais pas vue.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Au quotidien**
+  - avant : Tu passes devant un miroir et tu t'arrêtes moins longtemps.
+  - après : Tu passes devant un miroir sans t'y attarder.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Au quotidien**
+  - avant : Tu sors sans te préparer autant.
+  - après : Tu sors sans prendre autant de temps pour te préparer.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Au quotidien**
+  - avant : Tu parles moins pour remplir le silence.
+  - après : Tu parles moins pour remplir les silences.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Au quotidien**
+  - avant : Tu portes des couleurs différentes et cela te va.
+  - après : Tu portes d'autres couleurs et tu les apprécies.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Au quotidien**
+  - avant : Les gens t'écoutent quand tu parles bas, et leur regard sur toi change aussi.
+  - après : Les gens t'écoutent même quand tu parles à voix basse.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Au quotidien**
+  - avant : Les gens t'écoutent quand tu parles bas, et leur regard sur toi change aussi.
+  - après : Leur regard sur toi change aussi.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Au quotidien**
+  - avant : Tu apprécies les gestes simples.
+  - après : Tu retrouves du plaisir dans les gestes simples.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Le revers**
+  - avant : Tu gardes une allure qui ne te va plus parce qu'elle rassure, ou tu forces un nouveau look pour échapper à ce que tu ressens.
+  - après : Tu gardes une allure qui ne te correspond plus parce qu'elle te rassure, ou tu forces un nouveau style pour échapper à ce que tu ressens.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Le revers**
+  - avant : Le corps se raidit.
+  - après : Ton corps se raidit.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Le revers**
+  - avant : Une autre résistance consiste à vouloir tout changer d'un coup.
+  - après : Tu peux aussi vouloir tout changer d'un coup.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Le revers**
+  - avant : Il s'agit de laisser tomber l'ancien, doucement.
+  - après : Pluton t'invite à laisser tomber tes anciennes protections et à donner du temps à ta nouvelle présence.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Le revers**
+  - avant : Une autre résistance consiste à vouloir tout changer d'un coup.
+  - après : Tu peux ainsi avancer sans te forcer.
+- **transits_lents:transits_lents:pluton_conjonction_asc · En bref**
+  - avant : Pluton traverse ton Ascendant, et ta présence se transforme en profondeur.
+  - après : Pluton traverse ton Ascendant et transforme ta présence en profondeur.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui se passe**
+  - avant : Ton corps change, ou ta façon de l'habiter change.
+  - après : Ton corps change, ou ta façon de l'habiter évolue.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui se passe**
+  - avant : Une tension ancienne se relâche, une autre se fait sentir.
+  - après : Une tension ancienne se relâche, tandis qu'une autre se fait sentir.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui se passe**
+  - avant : Les gens réagissent différemment à toi.
+  - après : Les gens réagissent différemment à ta présence.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui se passe**
+  - avant : Certains s'approchent de ta présence plus calme, d'autres sont surpris par une intensité qu'ils ne connaissaient pas.
+  - après : Certaines personnes s'en rapprochent, tandis que d'autres découvrent une intensité qu'elles ne connaissaient pas.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui se passe**
+  - avant : Tu peux traverser une période où tu ne sais plus comment t'habiller, comment te présenter.
+  - après : Tu traverses peut-être une période où tu ne sais plus comment t'habiller ni comment te présenter.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui se passe**
+  - avant : Une tension ancienne se relâche, une autre se fait sentir.
+  - après : Tu laisses ton ancienne façon d'être évoluer vers une nouvelle.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui se passe**
+  - avant : Tu peux seulement laisser tomber ce qui n'est plus toi.
+  - après : Pluton t'invite à donner du temps à cette transformation.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui se passe**
+  - avant : Tu peux seulement laisser tomber ce qui n'est plus toi.
+  - après : Tu peux simplement laisser partir ce qui ne te correspond plus.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui se passe**
+  - avant : Tu as besoin de plus de silence pour te retrouver, et les gens te regardent autrement.
+  - après : Tu recherches davantage le silence pour te retrouver.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui se passe**
+  - avant : Tu as besoin de plus de silence pour te retrouver, et les gens te regardent autrement.
+  - après : Tu remarques aussi que les autres te regardent autrement.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui se passe**
+  - avant : Tu n'as plus besoin de te justifier devant un miroir.
+  - après : Tu as moins besoin de te justifier devant le miroir.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui aide**
+  - avant : Laisse le corps faire son travail.
+  - après : Laisse ton corps suivre son rythme.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui aide**
+  - avant : Dors, bouge, respire.
+  - après : Dors, bouge et respire.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui aide**
+  - avant : Ne cherche pas à contrôler le changement d'image.
+  - après : Évite de vouloir contrôler ton image.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui aide**
+  - avant : Change une chose visible quand tu le sens, pas pour fuir.
+  - après : Change un détail visible quand tu en ressens l'envie, plutôt que pour fuir ce que tu vis.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui aide**
+  - avant : Garde des moments de solitude, parce que la transformation a besoin de silence.
+  - après : Regarde les vêtements et les attitudes qui te servaient d'armure.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui aide**
+  - avant : Regarde ce que tu portais comme une armure et demande-toi si tu en as encore besoin.
+  - après : Demande-toi s'ils répondent encore à tes besoins.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui aide**
+  - avant : Entoure-toi de gens qui te voient sans exiger une version ancienne de toi.
+  - après : Entoure-toi de gens qui t'accueillent sans exiger que tu retrouves ton ancienne façon d'être.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui aide**
+  - avant : Garde des moments de solitude, parce que la transformation a besoin de silence.
+  - après : Garde des moments en solo pour retrouver le silence.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Ce qui aide**
+  - avant : La présence qui vient n'a pas besoin d'être expliquée, elle a besoin d'être habitée.
+  - après : Ta nouvelle présence a besoin d'être vécue.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Quand ça se termine**
+  - avant : Le passage laisse une présence plus dense et plus simple.
+  - après : Tu dégages une présence plus profonde et plus simple.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Quand ça se termine**
+  - avant : La paix vient du corps.
+  - après : Tu habites davantage ton corps.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Quand ça se termine**
+  - avant : La transformation se voit moins qu'elle ne se sent, et c'est une paix qui vient du corps.
+  - après : La transformation se ressent plus qu'elle ne se voit.
+- **transits_lents:transits_lents:pluton_conjonction_asc · Quand ça se termine**
+  - avant : Le changement est là, et il dure.
+  - après : Une paix physique s'installe et le changement dure.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Résumé**
+  - avant : Il remue ton travail, ta vocation et la trace que tu veux laisser dans ton métier.
+  - après : Il remue ton travail, ta vocation et la trace que tu souhaites laisser dans ton métier.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Résumé**
+  - avant : Il touche la vérité de ta direction.
+  - après : Son passage lent t'invite à regarder la direction que tu prends.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Résumé**
+  - avant : Il demande de regarder ce qui est fini et de faire de la place à ce qui veut naître.
+  - après : Il te demande de reconnaître ce qui est terminé et de faire de la place à ce qui veut naître.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Résumé**
+  - avant : Le sens passe avant le statut.
+  - après : Le sens prend alors plus d'importance que le statut.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Au quotidien**
+  - avant : Tu remarques des jeux de pouvoir que tu ne veux plus jouer.
+  - après : Tu remarques des jeux de pouvoir auxquels tu ne veux plus participer.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Au quotidien**
+  - avant : Tu penses à changer de métier sans savoir par quoi commencer.
+  - après : Tu penses à changer de métier sans savoir par où commencer.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Au quotidien**
+  - avant : Tu fais le tri dans tes dossiers et tu jettes des choses que tu gardais.
+  - après : Tu fais le tri dans tes dossiers et tu jettes des documents que tu gardais.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Au quotidien**
+  - avant : Le dimanche soir, tu te poses une question plus profonde que d'habitude.
+  - après : Le dimanche soir, une question plus profonde te vient à l'esprit.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Au quotidien**
+  - avant : Tu observes aussi que tu en parles avec plus de franchise.
+  - après : Tu en parles aussi avec plus de franchise.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Au quotidien**
+  - avant : Tu écris quelques lignes sur ce que tu voudrais faire.
+  - après : Tu écris quelques lignes sur ce que tu aimerais faire.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Le revers**
+  - avant : Si tu résistes, tu t'accroches au statut.
+  - après : Si tu résistes, tu t'accroches à ton statut.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Le revers**
+  - avant : Ou tu te bats pour le pouvoir au lieu de chercher le sens.
+  - après : Tu peux aussi te battre pour le pouvoir au lieu de chercher du sens.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Le revers**
+  - avant : L'autre piège, c'est de tout brûler.
+  - après : À l'inverse, tu risques de tout brûler.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Le revers**
+  - avant : Tu quittes sans préparer, tu casses sans construire.
+  - après : Tu pars sans préparer la suite ou tu détruis sans construire.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Le revers**
+  - avant : Ce moment demande de laisser partir ce qui est déjà fini, et de bâtir sur ce qui reste vrai.
+  - après : Ce passage t'invite à laisser partir ce qui est terminé et à bâtir sur ce qui reste vrai pour toi.
+- **transits_lents:transits_lents:pluton_conjonction_mc · En bref**
+  - avant : Pluton traverse ton Milieu du Ciel, et ta vocation se transforme en profondeur.
+  - après : Pluton traverse ton Milieu du Ciel et transforme ta vocation en profondeur.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui se passe**
+  - avant : Une question revient, celle de savoir si ce travail te ressemble encore.
+  - après : Tu te demandes si ton travail te ressemble encore.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui se passe**
+  - avant : Tu peux sentir un malaise diffus, une lassitude qui ne vient pas de la fatigue.
+  - après : Tu peux ressentir un malaise diffus ou une lassitude qui dépasse la fatigue.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui se passe**
+  - avant : À côté de cela, une envie plus profonde se fait entendre.
+  - après : En parallèle, une envie plus profonde se fait entendre, quelque chose que tu n'osais pas nommer.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui se passe**
+  - avant : Le temps te rend plus lucide sur les jeux de pouvoir et les compromis.
+  - après : Le temps t'aide à mieux comprendre les jeux de pouvoir et les compromis.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui se passe**
+  - avant : Tu vois mieux ce que tu ne veux plus.
+  - après : Tu vois plus clairement ce que tu ne veux plus.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui se passe**
+  - avant : Cette clarté peut être déstabilisante, parce qu'elle enlève des certitudes.
+  - après : Cette lucidité peut te déstabiliser, car elle remet certaines certitudes en question.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui se passe**
+  - avant : Tu constates que tu as besoin de vérité.
+  - après : Tu peux prendre le temps avant de décider.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui se passe**
+  - avant : Tu distingues que tu as moins de patience pour les tâches qui n'ont pas de sens.
+  - après : Tu as moins de patience pour les tâches qui manquent de sens.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui se passe**
+  - avant : Une conversation peut faire basculer une idée.
+  - après : Une conversation peut faire évoluer une idée.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui se passe**
+  - avant : Tu te découvres parfois plus lucide sur les compromis.
+  - après : Tu remarques aussi les compromis avec plus de lucidité.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui se passe**
+  - avant : Tu peux commencer par nommer ce qui est terminé.
+  - après : Tu ressens un besoin de vérité et tu peux commencer par nommer ce qui est terminé.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui aide**
+  - avant : Nomme ce qui est fini avant de chercher le nouveau.
+  - après : Nomme ce qui est terminé avant de chercher la suite.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui aide**
+  - avant : Écris ce que tu ne veux plus et ce que tu veux servir.
+  - après : Écris ce que tu ne veux plus et ce que tu souhaites servir.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui aide**
+  - avant : Fais une petite expérience concrète, un projet, une formation, une conversation.
+  - après : Fais une petite expérience concrète, comme un projet, une formation ou une conversation.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui aide**
+  - avant : La transformation se fait par contact avec le réel, pas seulement par réflexion.
+  - après : Tu avances en prenant contact avec la réalité, pas seulement en réfléchissant.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui aide**
+  - avant : La traversée te rend sensible aux compromis.
+  - après : Ce passage te rend plus sensible aux compromis.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui aide**
+  - avant : Choisis ceux que tu peux assumer.
+  - après : Tu peux aussi ralentir.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui aide**
+  - avant : Une piste consiste à écrire ce que tu voudrais transmettre avant de partir.
+  - après : Écris ce que tu aimerais transmettre avant de partir.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui aide**
+  - avant : Écoute ce que ton corps dit du lieu.
+  - après : Écoute ce que ton corps te dit sur ton lieu de travail.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Ce qui aide**
+  - avant : Une direction profonde se voit mieux quand on arrête de courir.
+  - après : Tu vois plus clairement ta direction quand tu prends le temps de l'examiner.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Quand ça se termine**
+  - avant : À la fin, tu emportes une direction plus juste.
+  - après : Tu gardes une direction plus juste.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Quand ça se termine**
+  - avant : Cette période t'apprend aussi que le sens compte plus que le titre.
+  - après : Tu comprends que le sens compte davantage que le titre.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Quand ça se termine**
+  - avant : Tu sais aussi que le chemin se clarifie.
+  - après : Tu vois aussi plus clairement la suite.
+- **transits_lents:transits_lents:pluton_conjonction_mc · Quand ça se termine**
+  - avant : Le chemin est plus étroit et plus solide.
+  - après : Ton chemin devient plus précis et plus solide.

@@ -1,0 +1,472 @@
+# Rapport — transits_lents-lot9.reformule.md
+Appliqués : 28 · inchangés : 0 · refusés : 0
+
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Résumé**
+  - avant : Il touche le cœur de ton identité et la force que tu as gagnée en traversant des choses.
+  - après : Il touche ton identité et la force que tu as gagnée avec le temps.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Résumé**
+  - avant : Il soutient une transformation déjà commencée.
+  - après : Son passage discret soutient une transformation déjà commencée.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Résumé**
+  - avant : Tu n'as pas à tout changer.
+  - après : Tu avances sans tout bouleverser.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Résumé**
+  - avant : La force tranquille se voit dans la durée.
+  - après : Ta force tranquille se révèle dans la durée.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Au quotidien**
+  - avant : Une conversation ancienne trouve une résolution simple.
+  - après : Une ancienne conversation trouve une issue simple.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Au quotidien**
+  - avant : Tu passes une soirée tranquille sans que la solitude pèse.
+  - après : Tu passes une soirée tranquille sans ressentir le besoin de voir quelqu'un.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Au quotidien**
+  - avant : Tu fais un rêve qui te laisse une impression de calme.
+  - après : Un rêve te laisse une impression de calme.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Au quotidien**
+  - avant : Quelqu'un te dit que tu sembles plus calme.
+  - après : Quelqu'un te trouve plus calme.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Au quotidien**
+  - avant : Tu prends le temps de respirer avant de répondre.
+  - après : Tu respires avant de répondre.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Au quotidien**
+  - avant : Le matin, un poids s'allège.
+  - après : Le matin, tu sens qu'un poids s'allège.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Le revers**
+  - avant : Tu comprends beaucoup et tu ne changes rien.
+  - après : Tu comprends beaucoup de choses sans rien changer.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Le revers**
+  - avant : Tu utilises la lucidité pour éviter de sentir.
+  - après : Tu utilises ta lucidité pour éviter certaines émotions.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Le revers**
+  - avant : La seconde résistance consiste à vouloir tout transformer d'un coup.
+  - après : Tu peux aussi vouloir tout transformer d'un coup.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Le revers**
+  - avant : Quand tu résistes, tu restes en surface.
+  - après : Pluton favorise les petits gestes concrets.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Le revers**
+  - avant : Il demande seulement de rester présent à ce qui change.
+  - après : Tu peux rester {présent|présente} à ce qui change sans chercher à tout comprendre.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · En bref**
+  - avant : Pluton soutient ton Soleil, et ta transformation trouve un appui.
+  - après : Pluton soutient ton Soleil et accompagne ta transformation.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Tu vois que ce qui te touchait avant perd de sa force.
+  - après : Ce qui te touchait avant perd de sa force.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Tu oses être plus vrai, et cela te coûte moins.
+  - après : Tu oses être plus {vrai|vraie} et cela te demande moins d'efforts.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Le temps te donne une force tranquille.
+  - après : Le temps renforce ta confiance.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Les gens se confient plus facilement à toi, et ta présence les rassure.
+  - après : Les gens se confient plus facilement à toi et ta présence les rassure.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui se passe**
+  - avant : En même temps, tu peux avoir envie de rester en surface, de peur de ce qui remue en profondeur.
+  - après : Tu peux parfois rester en surface par crainte de ce qui remue en profondeur.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Le passage t'invite à plonger un peu.
+  - après : Pluton t'invite à aller un peu plus loin.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Une conversation vraie, un projet qui te tient à cœur, une décision qui engage.
+  - après : Une conversation sincère, un projet qui te tient à cœur ou une décision importante peuvent accompagner ce mouvement.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Tu parles de toi avec moins de détours, et une décision ancienne te semble plus simple.
+  - après : Tu parles de toi plus directement et une ancienne décision te semble plus simple.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Tu te trouves parfois plus solide sans avoir besoin de le montrer.
+  - après : Tu te sens parfois plus solide sans avoir besoin de le montrer.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Tu peux laisser la transformation continuer, avec confiance.
+  - après : Tu peux laisser cette transformation suivre son cours avec confiance.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui aide**
+  - avant : Utilise cette profondeur pour ce qui compte.
+  - après : Mets cette profondeur au service de ce qui compte.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui aide**
+  - avant : Choisis une transformation et donne-lui un geste concret, une conversation, une décision, un projet.
+  - après : Choisis une transformation et pose un geste concret, comme une conversation, une décision ou un projet.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui aide**
+  - avant : Ne reste pas seulement dans la compréhension, parce que le passage soutient l'action.
+  - après : Passe de la compréhension à l'action.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui aide**
+  - avant : Laisse les autres te voir tel que tu es.
+  - après : Laisse aussi les autres se rapprocher de toi.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui aide**
+  - avant : Garde un rituel de retour à soi.
+  - après : Garde un rituel pour revenir à toi, comme écrire, marcher, prier ou méditer.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui aide**
+  - avant : Remercie ce que tu as traversé, parce que cela t'a rendu plus vrai.
+  - après : Reconnais ce que tu as traversé et ce que cela t'a apporté.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui aide**
+  - avant : Laisse les autres te voir tel que tu es.
+  - après : Laisse les autres te voir {tel|telle} que tu es.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui aide**
+  - avant : La douceur est une forme de puissance.
+  - après : Parle de ce qui change avec une personne de confiance.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui aide**
+  - avant : Choisis une personne à qui parler de ce qui change, et remercie ceux qui t'ont accompagné.
+  - après : Remercie les gens qui t'ont {accompagné|accompagnée}.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Ce qui aide**
+  - avant : La douceur est une forme de puissance.
+  - après : La douceur est aussi une force.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Quand ça se termine**
+  - avant : Le passage laisse une force plus simple et plus profonde.
+  - après : Tu gardes une force plus simple et plus profonde.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Quand ça se termine**
+  - avant : Tu as traversé des choses et tu les portes sans qu'elles te pèsent.
+  - après : Tu portes ton histoire sans qu'elle te pèse.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Quand ça se termine**
+  - avant : Cette période t'apprend que le changement se fait par petites décisions.
+  - après : Tu comprends que le changement passe par de petites décisions.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Quand ça se termine**
+  - avant : Tu sais que la paix se construit.
+  - après : Tu sais que la paix se construit avec le temps.
+- **transits_lents:transits_lents:pluton_sextile-trigone_soleil · Quand ça se termine**
+  - avant : Tu as traversé des choses et tu les portes sans qu'elles te pèsent.
+  - après : Ta force tranquille dure et tu peux évoluer sans tout bouleverser.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Résumé**
+  - avant : Il touche ton monde émotionnel et la façon dont tu laisses entrer les autres.
+  - après : Il touche ton monde émotionnel et ta façon d'accueillir les autres.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Résumé**
+  - avant : Le passage soutient une guérison lente.
+  - après : Son passage soutient une guérison lente.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Résumé**
+  - avant : Il permet de laisser partir ce qui a assez duré, et de laisser entrer plus de proximité.
+  - après : Tu peux laisser partir ce qui a assez duré et accueillir davantage de proximité.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Résumé**
+  - avant : Il ne demande pas de rouvrir toutes les blessures.
+  - après : Le temps accompagne ce mouvement et apaise peu à peu les blessures.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Au quotidien**
+  - avant : Une conversation avec un proche te fait du bien et tu le remarques.
+  - après : Une conversation avec un proche te fait du bien.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Au quotidien**
+  - avant : Tu remarques que tu fais confiance plus facilement.
+  - après : Tu dors mieux et tu fais davantage confiance.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Au quotidien**
+  - avant : Tu réponds plus vite à ceux qui comptent.
+  - après : Tu réponds plus vite aux personnes qui comptent.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Au quotidien**
+  - avant : Une personne se rapproche et tu la laisses entrer.
+  - après : Tu accueilles une personne qui se rapproche.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Au quotidien**
+  - avant : Tu prends le temps de savourer, et la solitude pèse moins.
+  - après : Tu prends le temps de savourer ces moments et la solitude pèse moins.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Le revers**
+  - avant : Tu t'occupes pour ne pas sentir, ou tu te méfies de la douceur comme si elle allait te rendre vulnérable.
+  - après : Tu t'occupes pour éviter tes émotions ou tu te méfies de la douceur, par crainte de devenir vulnérable.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Le revers**
+  - avant : L'autre piège, c'est de vouloir guérir vite.
+  - après : Tu peux aussi vouloir guérir trop vite.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Le revers**
+  - avant : Le passage ne demande pas de tourner la page d'un coup.
+  - après : Ce passage t'invite à respecter ton rythme.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Le revers**
+  - avant : Se méfier de la douceur peut éloigner ce qu'on désire.
+  - après : La méfiance peut éloigner la proximité que tu souhaites.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Le revers**
+  - avant : Tu choisis de faire confiance, et tu laisses le cœur se refermer doucement sur ce qui a été ouvert.
+  - après : Tu peux choisir de faire confiance et laisser ton cœur retrouver son équilibre.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · En bref**
+  - avant : Pluton soutient ta Lune, et ton cœur guérit en profondeur.
+  - après : Pluton soutient ta Lune et accompagne ta guérison émotionnelle.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Ce qui se passe**
+  - avant : Des choses anciennes perdent leur poids.
+  - après : Des souvenirs anciens perdent leur poids.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Ce qui se passe**
+  - avant : Un souvenir revient et tu le regardes avec plus de calme.
+  - après : Tu regardes une expérience passée avec plus de calme.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Ce qui se passe**
+  - avant : Une relation qui te faisait mal te semble plus claire.
+  - après : Une relation qui te faisait mal devient plus facile à comprendre.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Ce qui se passe**
+  - avant : Tu peux parler de ce que tu as vécu sans te perdre.
+  - après : Tu peux parler de ce que tu as vécu sans te perdre dans tes émotions.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Ce qui se passe**
+  - avant : Tu te sens plus proche de toi, et tu ris plus facilement.
+  - après : Tu arrives plus facilement à recevoir de l'aide.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Ce qui se passe**
+  - avant : Tu supportes mieux les émotions fortes.
+  - après : Tu supportes mieux le silence et les moments en solo.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Ce qui se passe**
+  - avant : Un souvenir revient et tu le regardes avec plus de calme.
+  - après : L'intimité te fait moins peur et tu te laisses aimer avec plus de confiance.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Ce qui se passe**
+  - avant : Cette guérison n'est pas spectaculaire, elle se fait dans les jours ordinaires, par des conversations simples et des gestes de soin.
+  - après : Cette guérison avance dans les gestes ordinaires, les conversations simples et les attentions quotidiennes.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Ce qui se passe**
+  - avant : Tu te sens plus proche de toi, et tu ris plus facilement.
+  - après : Tu te sens plus proche de toi-même et tu ris plus facilement.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Ce qui se passe**
+  - avant : Tu supportes mieux les émotions fortes.
+  - après : Tu accueilles mieux les émotions fortes et tu ressens moins le besoin de te protéger.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Ce qui aide**
+  - avant : Laisse la guérison se faire sans la forcer.
+  - après : Laisse la guérison suivre son rythme.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Ce qui aide**
+  - avant : Quand un souvenir revient, donne-lui un peu de place sans t'y installer.
+  - après : Quand un souvenir revient, donne-lui un peu de place sans t'y attarder.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Ce qui aide**
+  - avant : Reçois l'aide quand elle est offerte.
+  - après : Reçois l'aide qu'on t'offre.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Ce qui aide**
+  - avant : Fais des gestes simples qui disent que tu prends soin de toi, un repas, un rangement, une promenade.
+  - après : Prends soin de toi avec des gestes simples, comme préparer un repas, ranger ou marcher.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Ce qui aide**
+  - avant : Tu peux aussi remercier ceux qui t'ont aidé.
+  - après : Tu peux te rapprocher des autres sans tout comprendre.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Ce qui aide**
+  - avant : Écris ce que tu ne veux plus porter, et laisse l'autre te consoler.
+  - après : Écris ce que tu ne veux plus porter et laisse quelqu'un te réconforter.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Ce qui aide**
+  - avant : Dis merci à ce qui t'a aidé.
+  - après : Remercie les personnes qui t'ont {aidé|aidée}.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Quand ça se termine**
+  - avant : À la fin, tu emportes un cœur plus ouvert et plus sûr.
+  - après : Tu gardes un cœur plus ouvert et plus confiant.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Quand ça se termine**
+  - avant : Tu as laissé partir une vieille douleur.
+  - après : Une vieille douleur a perdu de son poids.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Quand ça se termine**
+  - avant : La guérison se remarque dans les jours ordinaires, par les petits gestes, et l'intimité te semble moins dangereuse.
+  - après : La guérison se remarque dans les gestes ordinaires et l'intimité te semble moins risquée.
+- **transits_lents:transits_lents:pluton_sextile-trigone_lune · Quand ça se termine**
+  - avant : La confiance revient par les petits gestes, et elle dure.
+  - après : La confiance revient peu à peu et s'installe dans la durée.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Résumé**
+  - avant : Il concerne ton corps, ton énergie physique et la manière dont tu te présentes.
+  - après : Il touche ton corps, ton énergie et ta façon de te présenter.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Résumé**
+  - avant : Le passage soutient un changement déjà en cours.
+  - après : Son passage soutient un changement déjà commencé.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Résumé**
+  - avant : Il rend le corps plus disponible et la présence plus vraie.
+  - après : Tu te sens plus à l'aise dans ton corps et ta présence devient plus naturelle.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Résumé**
+  - avant : Le corps suit son rythme.
+  - après : Le corps retrouve peu à peu son rythme.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Au quotidien**
+  - avant : Le réveil est plus reposant.
+  - après : Tu te réveilles plus {reposé|reposée} après une bonne nuit.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Au quotidien**
+  - avant : Une douleur ancienne s'est atténuée.
+  - après : Une douleur ancienne s'atténue.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Au quotidien**
+  - avant : Tu portes un vêtement simple et tu te sens bien.
+  - après : Tu portes un vêtement simple dans lequel tu te sens bien.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Au quotidien**
+  - avant : Une personne remarque que tu as changé sans savoir dire quoi.
+  - après : Une personne remarque un changement sans savoir le nommer.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Au quotidien**
+  - avant : Tu acceptes une photo de toi.
+  - après : Tu acceptes qu'on prenne une photo de toi.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Au quotidien**
+  - avant : Tu prends un rendez-vous de santé pour vérifier plutôt que pour t'inquiéter.
+  - après : Tu prends un rendez-vous de santé pour vérifier une situation.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Au quotidien**
+  - avant : Tu remarques que tu respires mieux, et tu apprécies les jours où tu te sens bien.
+  - après : Tu respires mieux et tu apprécies les journées où tu te sens bien.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Au quotidien**
+  - avant : Tu te couches plus tôt et tu laisses une journée sans programme.
+  - après : Tu te couches plus tôt et tu gardes une journée sans programme.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Au quotidien**
+  - avant : Tu portes des vêtements plus simples.
+  - après : Tu choisis des vêtements plus simples.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Au quotidien**
+  - avant : Tu remarques que tu marches plus lentement.
+  - après : Tu prends le temps de marcher à ton rythme.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Le revers**
+  - avant : Tu gardes une allure ancienne parce qu'elle rassure, ou tu forces une transformation pour aller plus vite.
+  - après : Tu gardes une ancienne allure parce qu'elle te rassure, ou tu forces une transformation pour aller plus vite.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Le revers**
+  - avant : Le corps se ferme.
+  - après : Ton corps se crispe.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Le revers**
+  - avant : Tu continues à te corriger.
+  - après : Tu peux aussi passer à côté de ce qui va mieux et continuer à te corriger.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Le revers**
+  - avant : Le passage ne demande pas de performance, il demande de laisser le corps prendre sa nouvelle place.
+  - après : Pluton t'invite à laisser ton corps prendre sa place à son rythme.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · En bref**
+  - avant : Pluton soutient ton Ascendant, et ton corps se renouvelle en profondeur.
+  - après : Pluton soutient ton Ascendant et renouvelle ton rapport au corps.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Ce qui se passe**
+  - avant : Une tension ancienne se relâche, et tu te trouves plus à l'aise dans ta peau sans avoir changé grand-chose.
+  - après : Une tension ancienne se relâche et tu te sens plus à l'aise dans ta peau, même si peu de choses ont changé en apparence.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Ce qui se passe**
+  - avant : Une habitude de soin que tu avais prise porte ses fruits.
+  - après : Une habitude de soin porte ses fruits.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Ce qui se passe**
+  - avant : Tu te montres avec moins d'effort, et le passage te permet de laisser tomber une allure qui protégeait.
+  - après : Tu te présentes avec moins d'effort et tu peux laisser partir une allure qui te protégeait.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Ce qui se passe**
+  - avant : Tu peux avoir envie de simplifier, de porter des vêtements plus proches de toi.
+  - après : Tu as peut-être envie de simplifier ton style et de porter des vêtements qui te ressemblent.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Ce qui se passe**
+  - avant : Tu supportes mieux le regard des autres.
+  - après : Tu accueilles mieux le regard des autres.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Ce qui se passe**
+  - avant : Une présence plus vraie n'a pas besoin d'être spectaculaire, elle se sent.
+  - après : Ta présence devient plus naturelle et tu n'as pas besoin de la mettre en scène.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Ce qui se passe**
+  - avant : Ta posture change sans que tu y penses, et tu respires mieux.
+  - après : Ta posture change sans que tu y penses et tu respires mieux.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Ce qui se passe**
+  - avant : Tu supportes mieux le silence, et tu apprécies les gestes simples.
+  - après : Tu supportes mieux le silence et tu apprécies les gestes simples.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Ce qui se passe**
+  - avant : Une marche lente suffit à te remettre d'aplomb.
+  - après : Une marche tranquille suffit parfois à te remettre d'aplomb.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Ce qui aide**
+  - avant : Ancre les gestes de soin qui fonctionnent.
+  - après : Garde les habitudes de soin qui fonctionnent.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Ce qui aide**
+  - avant : Dors, bouge, mange simplement, et le corps saura te le rendre.
+  - après : Dors, bouge et mange simplement.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Ce qui aide**
+  - avant : Simplifie ton allure quand tu le sens.
+  - après : Simplifie ton allure quand tu en ressens l'envie.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Ce qui aide**
+  - avant : Laisse les autres te voir et remercie ton corps pour ce qu'il fait.
+  - après : Laisse les autres te voir et reconnais ce que ton corps accomplit.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Ce qui aide**
+  - avant : Tu peux utiliser cette présence plus calme pour apaiser quelqu'un, parce qu'une personne posée rassure sans parler.
+  - après : Tu peux aussi utiliser ta présence apaisante pour rassurer quelqu'un.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Ce qui aide**
+  - avant : Le passage ne demande pas d'effort, il demande de ne pas l'interrompre.
+  - après : Le passage t'invite à ne pas interrompre ce qui évolue naturellement.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Ce qui aide**
+  - avant : Note les jours où tu te sens bien et laisse le changement suivre son cours.
+  - après : Note les jours où tu te sens bien et les gestes qui t'aident.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Quand ça se termine**
+  - avant : Ce qui reste, c'est un corps plus libre et une présence plus simple.
+  - après : Tu retrouves un corps plus libre et une présence plus simple.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Quand ça se termine**
+  - avant : Tu as laissé tomber une protection devenue inutile.
+  - après : Tu as laissé partir une protection devenue inutile.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Quand ça se termine**
+  - avant : Tu te montres sans effort.
+  - après : Tu te présentes avec moins d'effort.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Quand ça se termine**
+  - avant : Le changement est réel, même s'il reste discret, et la paix revient par le corps.
+  - après : Le changement reste discret, mais il est réel.
+- **transits_lents:transits_lents:pluton_sextile-trigone_asc · Quand ça se termine**
+  - avant : Le corps se souvient des gestes de soin, et cette mémoire dure.
+  - après : La paix revient par le corps et les gestes de soin continuent de te faire du bien.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Résumé**
+  - avant : Il porte sur ton travail, ta vocation et la trace que tu laisses au-dehors.
+  - après : Il touche ton travail, ta vocation et la trace que tu laisses dans ton métier.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Résumé**
+  - avant : Le passage soutient une transformation professionnelle déjà commencée.
+  - après : Son passage soutient une transformation professionnelle déjà commencée.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Résumé**
+  - avant : Il rend le chemin plus clair et plus vrai.
+  - après : Il rend ta direction plus claire et plus fidèle à tes valeurs.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Résumé**
+  - avant : Le sens se construit dans la durée, et la patience fait partie du travail.
+  - après : La patience accompagne ce travail de fond.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Au quotidien**
+  - avant : Un projet que tu portais depuis longtemps trouve son public.
+  - après : Un projet que tu portes depuis longtemps trouve son public.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Au quotidien**
+  - avant : Une personne te fait confiance pour quelque chose d'important.
+  - après : Une personne te confie quelque chose d'important.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Au quotidien**
+  - avant : Tu ranges tes priorités et tu vois plus clair.
+  - après : Tu réorganises tes priorités et tu y vois plus clair.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Au quotidien**
+  - avant : Une conversation avec un collègue prend un tour plus vrai.
+  - après : Une conversation avec un collègue devient plus sincère.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Au quotidien**
+  - avant : Tu refuses sans te justifier, et les choses avancent sans que tu aies besoin de forcer.
+  - après : Tu refuses sans te justifier et les choses avancent sans que tu forces.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Au quotidien**
+  - avant : Tu choisis tes projets avec soin, et la tension baisse.
+  - après : Tu choisis tes projets avec soin et la tension baisse.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Au quotidien**
+  - avant : Une conversation te conforte.
+  - après : Une conversation te conforte dans ta direction.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Le revers**
+  - avant : Quand tu résistes, tu t'accroches à une ambition ancienne.
+  - après : Quand tu résistes, tu t'accroches à une ancienne ambition.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Le revers**
+  - avant : Tu gardes un rôle qui ne te nourrit plus, ou tu refuses de prendre la place qui t'est offerte.
+  - après : Tu gardes un rôle qui ne te nourrit plus ou tu refuses une place qui s'offre à toi.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Le revers**
+  - avant : Le doute qui revient n'efface pas le chemin parcouru.
+  - après : Tu peux douter du chemin parcouru.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Le revers**
+  - avant : Il appelle plutôt à reconnaître la direction qui est déjà la tienne et à la laisser grandir.
+  - après : Ce passage t'invite à reconnaître la direction qui te ressemble déjà et à la laisser grandir.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Le revers**
+  - avant : Un travail qui a du sens trouve sa place.
+  - après : Un travail qui a du sens trouve sa place avec le temps.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · En bref**
+  - avant : Pluton soutient ta direction, et ton travail trouve une profondeur nouvelle.
+  - après : Pluton soutient ta direction et donne une profondeur nouvelle à ton travail.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Ce qui se passe**
+  - avant : Un projet qui te tenait à cœur avance.
+  - après : Un projet qui te tient à cœur avance.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Ce qui se passe**
+  - avant : Une responsabilité que tu portais avec effort devient plus naturelle, et tu te découvres plus légitime dans ta direction.
+  - après : Une responsabilité que tu assumais avec effort devient plus naturelle.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Ce qui se passe**
+  - avant : Une responsabilité que tu portais avec effort devient plus naturelle, et tu te découvres plus légitime dans ta direction.
+  - après : Tu te sens plus légitime dans ta direction.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Ce qui se passe**
+  - avant : Tu peux laisser tomber une ambition qui n'était pas la tienne.
+  - après : Tu peux laisser partir une ambition qui ne te correspondait pas.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Ce qui se passe**
+  - avant : Les gens le sentent et te font confiance.
+  - après : Les gens le remarquent et te font confiance.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Ce qui se passe**
+  - avant : Tu avances sans tout annoncer.
+  - après : Tu peux préférer avancer discrètement, sans tout annoncer.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Ce qui se passe**
+  - avant : Une direction juste se voit dans la durée plus que dans les discours.
+  - après : Une direction juste se confirme dans la durée.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Ce qui se passe**
+  - avant : Tu en parles avec calme, tu prends le temps de choisir, et tu n'as rien à prouver.
+  - après : Tu en parles avec calme, tu prends le temps de choisir et tu ressens moins le besoin de convaincre.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Ce qui se passe**
+  - avant : Tu oses montrer ton travail, sans chercher à convaincre.
+  - après : Tu oses montrer ton travail sans chercher à prouver ta valeur.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Ce qui aide**
+  - avant : Choisis la direction qui te tient à cœur et donne-lui un pas concret.
+  - après : Choisis la direction qui te tient à cœur et pose un geste concret pour avancer.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Ce qui aide**
+  - avant : Ne cherche pas à tout annoncer, laisse le travail parler.
+  - après : Laisse ton travail parler sans chercher à tout annoncer.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Ce qui aide**
+  - avant : Accepte les responsabilités qui viennent, sans les chercher.
+  - après : Accueille les responsabilités qui se présentent.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Ce qui aide**
+  - avant : Transmets ce que tu sais, parce qu'une direction profonde se partage.
+  - après : Transmets ce que tu sais et partage ton expérience.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Ce qui aide**
+  - avant : Garde du temps pour ce qui n'a rien à voir avec le travail, parce que le sens se nourrit aussi ailleurs.
+  - après : Garde du temps pour les activités qui n'ont rien à voir avec ton métier.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Ce qui aide**
+  - avant : Écris ce que tu veux transmettre, et garde un lien avec les gens qui t'ont aidé.
+  - après : Écris ce que tu souhaites transmettre et garde le contact avec les gens qui t'ont {aidé|aidée}.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Ce qui aide**
+  - avant : Tu peux aussi demander conseil à quelqu'un qui a déjà fait le chemin.
+  - après : Tu peux aussi demander conseil à une personne qui connaît déjà ce chemin.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Ce qui aide**
+  - avant : Garde le rythme.
+  - après : Garde un rythme qui te convient.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Quand ça se termine**
+  - avant : Ce que tu retiens, c'est un travail plus vrai.
+  - après : Tu gardes un travail plus fidèle à tes valeurs.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Quand ça se termine**
+  - avant : Tu sais ce qui te fait avancer, et cela te suffit.
+  - après : Tu sais ce qui te fait avancer.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Quand ça se termine**
+  - avant : Tu gardes une direction qui te ressemble, et elle ne dépend pas d'un titre.
+  - après : Ta direction te ressemble et ne dépend pas d'un titre.
+- **transits_lents:transits_lents:pluton_sextile-trigone_mc · Quand ça se termine**
+  - avant : La reconnaissance se gagne par le travail tenu.
+  - après : Tu comprends que la reconnaissance vient du travail que tu accomplis avec constance.

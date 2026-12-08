@@ -1,0 +1,436 @@
+# Rapport — transits_lents-lot6.reformule.md
+Appliqués : 27 · inchangés : 1 · refusés : 0
+
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Résumé**
+  - avant : Il touche ta vitalité et ta façon de prendre ta place.
+  - après : Il soutient ta vitalité et ta façon de prendre ta place.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Résumé**
+  - avant : Ces semaines s'ouvrent avec une certaine facilité.
+  - après : Ces semaines apportent plus de facilité.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Résumé**
+  - avant : Le passage offre un appui.
+  - après : Les occasions se présentent et ton élan trouve un appui.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Résumé**
+  - avant : Ces semaines s'ouvrent avec une certaine facilité.
+  - après : Tu peux avancer avec confiance, à condition de saisir les possibilités qui comptent.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Au quotidien**
+  - avant : Tu demandes une chose et on te l'accorde.
+  - après : Tu demandes quelque chose et on te l'accorde.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Au quotidien**
+  - avant : Tu invites quelqu'un à déjeuner et le moment est simple.
+  - après : Tu invites quelqu'un à déjeuner et le moment est agréable.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Au quotidien**
+  - avant : Tu oses poser une question que tu gardais.
+  - après : Tu poses une question que tu gardais pour toi.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Au quotidien**
+  - avant : Le soir venu, un poids s'allège.
+  - après : Un poids s'allège en fin de journée.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Au quotidien**
+  - avant : Le soir venu, un poids s'allège.
+  - après : Quelqu'un t'aide à faire avancer un projet.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Au quotidien**
+  - avant : Tu prends le temps de savourer ce qui marche, et la journée t'a laissé de l'énergie au lieu de t'en prendre.
+  - après : Tu prends le temps de savourer ce qui fonctionne et tu termines la journée avec de l'énergie.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Le revers**
+  - avant : Si tu résistes, tu laisses passer.
+  - après : Si tu hésites trop, tu laisses passer des occasions.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Le revers**
+  - avant : Tu attends une meilleure occasion, une permission, un signe.
+  - après : Tu attends une meilleure possibilité, une permission ou un signe.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Le revers**
+  - avant : La porte se referme et tu te dis que ce n'était pas pour toi.
+  - après : La porte se referme et tu crois que cette occasion ne te convenait pas.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Le revers**
+  - avant : Tu acceptes chaque occasion et tu t'éparpilles.
+  - après : À l'inverse, tu peux accepter toutes les propositions et t'éparpiller.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Le revers**
+  - avant : Tu acceptes chaque occasion et tu t'éparpilles.
+  - après : Tu gagnes à reconnaître les occasions qui méritent ton attention et à agir quand le moment se présente.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Les occasions arrivent au bon moment.
+  - après : Les occasions arrivent au bon moment et certaines portes s'ouvrent sans effort.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Tu donnes plus, tu fais confiance plus facilement, et tu es plus disponible.
+  - après : Tu donnes plus facilement, tu fais confiance et tu te rends disponible.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Les gens te répondent bien.
+  - après : Les gens répondent bien à tes propositions.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Tu as envie de partager ce que tu as.
+  - après : Tu as envie de partager ce que tu reçois.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Ce qui se passe**
+  - avant : C'est une saison favorable, et elle demande d'être utilisée.
+  - après : Cette période favorise les initiatives, mais elle demande aussi de passer à l'action.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Tu as envie de partager ce que tu as.
+  - après : Une occasion peut disparaître si tu attends trop longtemps.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Tu peux prendre le risque de demander, de proposer, de montrer ce que tu fais.
+  - après : Tu peux demander, proposer ou montrer ce que tu fais.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Ce qui se passe**
+  - avant : La confiance que tu ressens est réelle, et elle se nourrit de ce que tu oses.
+  - après : La confiance que tu ressens grandit avec les gestes que tu oses poser.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Ce qui se passe**
+  - avant : Tu as envie de partager ce que tu as.
+  - après : Tu as plus de facilité à avancer et à faire connaître tes idées.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Ce qui aide**
+  - avant : Garde une trace des portes qui s'ouvrent.
+  - après : Saisis les occasions qui se présentent.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Ce qui aide**
+  - avant : Demande ce que tu n'aurais pas osé demander.
+  - après : Demande ce que tu n'aurais pas osé demander auparavant.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Ce qui aide**
+  - avant : Remercie concrètement les gens qui t'aident.
+  - après : Remercie les personnes qui t'aident et partage à ton tour ce que tu reçois.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Ce qui aide**
+  - avant : Choisis une personne qui compte et dis-lui ce que son appui t'apporte.
+  - après : Garde un rythme qui te permet de profiter de cette période sans t'épuiser.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Ce qui aide**
+  - avant : Choisis une chose importante et donne-lui ton énergie.
+  - après : Choisis un projet important et donne-lui ton énergie.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Ce qui aide**
+  - avant : Choisis une personne qui compte et dis-lui ce que son appui t'apporte.
+  - après : Prends aussi le temps de dire à une personne ce que son soutien t'apporte.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Ce qui aide**
+  - avant : Le passage récompense le mouvement, pas l'attente.
+  - après : Le mouvement compte davantage que l'attente.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Quand ça se termine**
+  - avant : Le passage laisse une confiance nourrie par des faits.
+  - après : Tu gardes une confiance nourrie par des faits.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Quand ça se termine**
+  - avant : Tu as osé demander, et on t'a répondu.
+  - après : Tu as osé demander et tu as reçu des réponses.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Quand ça se termine**
+  - avant : Tu as pris une place, et elle t'a convenu.
+  - après : Tu as pris ta place et tu as vu qu'elle te convenait.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_soleil · Quand ça se termine**
+  - avant : Tu retiens que la confiance se nourrit de gestes concrets, et que la chance se rencontre en mouvement.
+  - après : Tu comprends que la confiance grandit avec les gestes concrets et que les occasions se saisissent quand tu avances.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Résumé**
+  - avant : Il traverse ton monde émotionnel et ta façon de recevoir l'affection.
+  - après : Il touche ton monde émotionnel et ta façon de recevoir l'affection.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Résumé**
+  - avant : Ces semaines adoucissent les liens.
+  - après : Ces semaines réchauffent tes liens.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Résumé**
+  - avant : Le passage offre de la compagnie, de la compréhension et de la place.
+  - après : Tu trouves plus facilement de la compagnie, de la compréhension et de l'écoute.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Résumé**
+  - avant : La chaleur circule.
+  - après : Tu peux accueillir ce qui vient et laisser la chaleur circuler.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Au quotidien**
+  - avant : Tu cuisines un plat que tu aimes et tu prends le temps de le manger.
+  - après : Tu cuisines un plat que tu aimes et tu prends le temps de le savourer.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Au quotidien**
+  - avant : Tu offres un cadeau qui fait plaisir.
+  - après : Tu offres un cadeau qui touche la personne.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Au quotidien**
+  - avant : Tu remarques que la maison est plus accueillante.
+  - après : Tu trouves ta maison plus accueillante.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Au quotidien**
+  - avant : Tu envoies un message à quelqu'un que tu aimes, sans attendre de réponse.
+  - après : Tu écris à quelqu'un que tu aimes sans attendre de réponse.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Au quotidien**
+  - avant : Tu ne remplis pas chaque silence.
+  - après : Tu laisses les silences exister.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Au quotidien**
+  - avant : Tu cuisines un plat que tu aimes et tu prends le temps de le manger.
+  - après : La présence des autres rend les repas plus joyeux.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Le revers**
+  - avant : Tu organises, tu accumules, tu veux que ça dure, et le plaisir devient une pression.
+  - après : Quand tu veux prolonger le bonheur à tout prix, le plaisir devient une pression.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Le revers**
+  - avant : Tu organises, tu accumules, tu veux que ça dure, et le plaisir devient une pression.
+  - après : Tu organises, tu accumules et tu cherches à tout retenir.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Le revers**
+  - avant : Tu organises, tu accumules, tu veux que ça dure, et le plaisir devient une pression.
+  - après : Tu peux aussi te méfier des bons moments et attendre qu'ils passent.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Le revers**
+  - avant : Tu organises, tu accumules, tu veux que ça dure, et le plaisir devient une pression.
+  - après : Tu gagnes à profiter de ce qui vient sans chercher à le contrôler.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Le revers**
+  - avant : Tu organises, tu accumules, tu veux que ça dure, et le plaisir devient une pression.
+  - après : La joie reste réelle même quand elle suit son cours.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · En bref**
+  - avant : Jupiter soutient ta Lune, et la chaleur revient dans les liens.
+  - après : Jupiter soutient ta Lune et réchauffe tes liens.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Ce qui se passe**
+  - avant : Tu te trouves parfois plus proche des gens.
+  - après : Tu te sens plus proche des gens.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Ce qui se passe**
+  - avant : Tu ris plus facilement et tu pleures aussi plus facilement, et les émotions circulent.
+  - après : Tu ris plus facilement et les larmes viennent aussi plus vite.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Ce qui se passe**
+  - avant : Ce moment te donne envie de prendre soin.
+  - après : Tu as envie de prendre soin des autres.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Ce qui se passe**
+  - avant : Tu cuisines, tu appelles, tu accueilles.
+  - après : Tu cuisines, tu appelles et tu accueilles.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Ce qui se passe**
+  - avant : Une vieille tension familiale peut se relâcher.
+  - après : Une vieille tension familiale peut s'apaiser.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Ce qui se passe**
+  - avant : Parallèlement, tu peux vouloir retenir ce bien-être.
+  - après : Tu peux aussi vouloir retenir ce bien-être en achetant, en organisant ou en multipliant les activités.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Ce qui se passe**
+  - avant : Tu te laisses toucher sans te protéger.
+  - après : Tu gagnes à laisser la joie circuler.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Ce qui se passe**
+  - avant : Tu supportes mieux les émotions fortes, et une tristesse peut passer sans que tu la retiennes.
+  - après : Tu accueilles mieux les émotions fortes et une tristesse peut passer sans que tu cherches à la retenir.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Ce qui se passe**
+  - avant : Tu te laisses toucher sans te protéger.
+  - après : Tu te laisses toucher plus facilement et tu profites des bons moments.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Ce qui aide**
+  - avant : Reçois et savoure.
+  - après : Reçois et savoure ce qui vient.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Ce qui aide**
+  - avant : Quand un bon moment arrive, nomme-le pour toi, cela suffit.
+  - après : Quand un bon moment arrive, prends le temps de le reconnaître.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Ce qui aide**
+  - avant : Fais une place chez toi pour recevoir.
+  - après : Fais une place chez toi pour accueillir tes proches.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Ce qui aide**
+  - avant : Accepte l'aide quand elle vient, parce qu'une main tendue ne diminue pas la tienne.
+  - après : Accepte l'aide quand elle se présente.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Ce qui aide**
+  - avant : Tu peux réparer une relation par un geste simple, un appel, une visite, une parole.
+  - après : Tu peux aussi renouer avec quelqu'un par un geste simple, comme un appel ou une visite.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Ce qui aide**
+  - avant : Garde un moment de calme, pour que la joie ne devienne pas une agitation.
+  - après : Garde des moments de calme pour profiter de cette période sans t'agiter.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Ce qui aide**
+  - avant : Passe du temps avec les gens qui te font du bien.
+  - après : Laisse les autres te consoler et te donner à leur tour.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Ce qui aide**
+  - avant : Dis merci à quelqu'un qui t'a soutenu.
+  - après : Remercie une personne qui t'a {soutenu|soutenue}.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Quand ça se termine**
+  - avant : À la fin, tu emportes un cœur plus ouvert et des liens plus chauds.
+  - après : Tu gardes un cœur plus ouvert et des liens plus chaleureux.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Quand ça se termine**
+  - avant : Tu sais accueillir ce qui vient.
+  - après : Tu sais mieux accueillir ce qui vient.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Quand ça se termine**
+  - avant : Tu as connu une période où la vie t'a fait de la place, et tu en gardes la confiance.
+  - après : Tu as connu une période où la vie t'a fait de la place et tu en gardes la confiance.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_lune · Quand ça se termine**
+  - avant : La chaleur se garde par des gestes réguliers.
+  - après : Tu comprends que la chaleur se nourrit de gestes réguliers.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Résumé**
+  - avant : Il touche ton corps, ton énergie physique et ta manière d'aller vers les autres.
+  - après : Il touche ton corps, ton énergie et ta manière d'aller vers les autres.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Résumé**
+  - avant : Le passage rend le quotidien plus agréable.
+  - après : Ces semaines te donnent de l'élan et rendent le quotidien plus agréable.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Résumé**
+  - avant : Ces semaines donnent de l'élan.
+  - après : Tu as envie de bouger et de profiter de la vie.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Résumé**
+  - avant : La joie se remarque sans effort.
+  - après : Garde un rythme qui respecte ton énergie.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Au quotidien**
+  - avant : Tu sors un soir de semaine et tu tiens le lendemain.
+  - après : Tu sors un soir de semaine et tu gardes ton énergie le lendemain.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Au quotidien**
+  - avant : Tu appelles pour un rendez-vous de santé que tu repoussais.
+  - après : Tu prends un rendez-vous de santé que tu repoussais.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Au quotidien**
+  - avant : Tu sors plus volontiers et tu marches plus vite.
+  - après : Tu sors plus volontiers et tu marches d'un bon pas.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Au quotidien**
+  - avant : Une activité simple te suffit pour te sentir en vie.
+  - après : Une activité simple te fait du bien.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Au quotidien**
+  - avant : Tu souris plus souvent sans raison.
+  - après : Tu souris plus souvent.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Le revers**
+  - avant : Si tu forces, tu brûles l'énergie trop vite.
+  - après : Si tu forces, tu dépenses ton énergie trop vite.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Le revers**
+  - avant : Tu enchaînes les sorties et les activités, et le corps proteste.
+  - après : Tu enchaînes les sorties et les activités, puis ton corps proteste.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Le revers**
+  - avant : Tu as de l'élan et tu le gardes, tu restes sans bouger, tu reportes, tu laisses passer.
+  - après : À l'inverse, tu peux garder ton élan pour toi et remettre tes projets à plus tard.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Le revers**
+  - avant : Tu enchaînes les sorties et les activités, et le corps proteste.
+  - après : Tu gagnes à trouver un rythme entre mouvement et repos.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Le revers**
+  - avant : La vitalité se perd aussi quand on ne fait rien, et le repos fait partie du mouvement.
+  - après : La vitalité se cultive aussi dans les gestes simples et réguliers.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · En bref**
+  - avant : Jupiter soutient ton Ascendant, et ton corps a envie de vie.
+  - après : Jupiter soutient ton Ascendant et donne de l'élan à ton corps.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Ce qui se passe**
+  - avant : Tu te lèves avec plus d'énergie.
+  - après : Tu te lèves avec plus d'énergie et ton corps réclame du mouvement.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Ce qui se passe**
+  - avant : Tu as envie de sortir, de marcher, de danser, de partir.
+  - après : Tu as envie de sortir, de marcher, de danser ou de partir.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Ce qui se passe**
+  - avant : Les gens remarquent que tu as meilleure mine.
+  - après : Tu abordes les autres plus facilement et tu apprécies leur compagnie.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Ce qui se passe**
+  - avant : Pourtant, tu peux vouloir tout faire.
+  - après : Tu peux toutefois vouloir tout faire en même temps.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Ce qui se passe**
+  - avant : Une énergie nouvelle est grisante et elle se confond facilement avec une énergie sans limite.
+  - après : Cette énergie nouvelle est agréable, mais elle a ses limites.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Ce qui se passe**
+  - avant : Les jours de repos te font le plus grand bien.
+  - après : Les jours de repos te font aussi du bien.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Ce qui se passe**
+  - avant : Une promenade suffit à changer ta journée.
+  - après : Une promenade suffit parfois à changer ta journée.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Ce qui se passe**
+  - avant : Les jours de repos te font le plus grand bien.
+  - après : Tu découvres une façon plus agréable de prendre soin de ton corps.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Ce qui aide**
+  - avant : Dors avant d'être épuisé.
+  - après : Dors suffisamment pour garder ton énergie.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Ce qui aide**
+  - avant : Mange de façon simple et suffisante.
+  - après : Mange de façon simple et régulière.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Ce qui aide**
+  - avant : Accepte les invitations qui te ressemblent, et refuse celles qui ne servent qu'à remplir.
+  - après : Accepte les invitations qui te ressemblent et refuse celles qui remplissent ton agenda sans te faire plaisir.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Ce qui aide**
+  - avant : Rien ne t'empêche d'utiliser cette énergie pour aider quelqu'un concrètement.
+  - après : Utilise aussi ton énergie pour aider quelqu'un concrètement.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Ce qui aide**
+  - avant : Choisis une activité que tu peux faire même {fatigué|fatiguée}, pour ne pas l'abandonner.
+  - après : Choisis une activité que tu peux maintenir même quand tu as moins d'énergie.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Ce qui aide**
+  - avant : Note ce qui te donne envie de recommencer.
+  - après : Observe ce qui te donne envie de recommencer.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Ce qui aide**
+  - avant : Le passage récompense la régularité plus que l'intensité.
+  - après : La régularité compte davantage que l'intensité.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Quand ça se termine**
+  - avant : Cette période t'apprend que le corps demande une attention régulière, et que la vitalité se nourrit de gestes simples répétés.
+  - après : Tu comprends que la vitalité se nourrit d'attention et de gestes simples répétés.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_asc · Quand ça se termine**
+  - avant : Tu as trouvé une façon de bouger qui te ressemble.
+  - après : Tu sais mieux respecter le rythme de ton corps.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Résumé**
+  - avant : Jupiter appuie ton Milieu du Ciel.
+  - après : Jupiter soutient ton Milieu du Ciel.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Résumé**
+  - avant : Il concerne ton travail, ton ambition et la place que tu veux prendre dans ton métier.
+  - après : Il touche ton travail, ton ambition et la place que tu veux prendre dans ton métier.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Résumé**
+  - avant : Une occasion, une rencontre ou une reconnaissance peut arriver.
+  - après : Ces semaines peuvent apporter une occasion, une rencontre ou une reconnaissance.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Résumé**
+  - avant : La porte est ouverte, et le reste suivra.
+  - après : Une porte s'ouvre et tu peux la franchir par un geste concret.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Résumé**
+  - avant : Une occasion ne demande qu'à devenir un projet.
+  - après : Une possibilité peut ainsi devenir un projet.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Au quotidien**
+  - avant : Tu présentes ton travail et l'écoute est bonne.
+  - après : Tu présentes ton travail et les gens t'écoutent avec intérêt.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Au quotidien**
+  - avant : Tu remarques que les choses avancent quand tu les montres.
+  - après : Tu remarques que les choses avancent quand tu montres ton travail.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Au quotidien**
+  - avant : Tu choisis tes projets avec soin.
+  - après : Tu progresses à ton rythme et tu choisis tes projets avec soin.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Au quotidien**
+  - avant : Tu peux dire non sans te justifier.
+  - après : Tu dis non sans te justifier.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Au quotidien**
+  - avant : Tu prends le temps de répondre aux messages qui comptent.
+  - après : Tu prends le temps de répondre aux messages importants et de préparer tes rendez-vous.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Au quotidien**
+  - avant : Tu remarques que les choses avancent quand tu les montres.
+  - après : Tu remarques que les gens t'écoutent davantage.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Le revers**
+  - avant : Quand tu résistes, tu laisses la porte se refermer.
+  - après : Si tu hésites trop, tu laisses une occasion passer.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Le revers**
+  - avant : Tu te dis que ce n'est pas le moment.
+  - après : Tu te dis que le moment n'est pas venu.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Le revers**
+  - avant : Tu ne prépares rien et tu comptes sur la chance.
+  - après : À l'inverse, tu peux compter sur la chance sans préparer la suite.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Le revers**
+  - avant : Le passage ne demande pas de tout miser.
+  - après : Tu gagnes à éviter ces deux extrêmes.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Le revers**
+  - avant : Il demande de faire un pas réel quand l'appui est là.
+  - après : Quand un appui se présente, fais un pas concret pour lui donner une suite.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · En bref**
+  - avant : Jupiter soutient ta direction, et une porte s'ouvre dans ton travail.
+  - après : Jupiter soutient ta direction et ouvre des possibilités professionnelles.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Ce qui se passe**
+  - avant : Tu sens que ton travail s'ouvre.
+  - après : Tu sens que ton travail prend une nouvelle direction.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Ce qui se passe**
+  - avant : Une proposition arrive, un projet démarre, un supérieur te fait confiance.
+  - après : Une proposition arrive, un projet démarre ou un supérieur te fait confiance.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Ce qui se passe**
+  - avant : Tu te sens plus légitime dans ta direction.
+  - après : Tu te sens plus légitime dans tes choix et tu as envie de viser plus haut.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Ce qui se passe**
+  - avant : Tu observes que les gens te soutiennent plus facilement.
+  - après : Tu remarques que les gens te soutiennent plus facilement.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Ce qui se passe**
+  - avant : Une conversation donne une idée, une rencontre donne un contact.
+  - après : Une conversation fait naître une idée et une rencontre crée un contact.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Ce qui se passe**
+  - avant : Tu observes que les gens te soutiennent plus facilement.
+  - après : Cette facilité peut toutefois t'inciter à attendre que les choses avancent seules.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Ce qui se passe**
+  - avant : Cette période te demande de faire le pas concret pendant que l'appui est là.
+  - après : Tu gagnes à agir pendant que l'appui est là.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Ce qui se passe**
+  - avant : Une occasion reçue sans geste s'évapore.
+  - après : Une occasion peut s'éloigner si tu ne lui donnes aucune suite.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Ce qui se passe**
+  - avant : Tu acceptes de rendre ton travail visible.
+  - après : Tu acceptes de rendre ton travail visible et tu montres ce que tu as accompli.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Ce qui se passe**
+  - avant : Tu refuses ce qui ne te ressemble pas.
+  - après : Tu refuses aussi ce qui ne te ressemble pas.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Ce qui se passe**
+  - avant : Tu supportes mieux le regard des autres, et tu montres ce que tu fais.
+  - après : Tu te préoccupes moins du regard des autres et tu présentes tes idées avec plus d'assurance.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Ce qui aide**
+  - avant : Remercie les gens qui t'aident, en leur rendant un service concret quand l'occasion se présente.
+  - après : Profite de cette période pour faire un pas concret.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Ce qui aide**
+  - avant : Envoie la proposition, demande la rencontre, montre le portfolio.
+  - après : Envoie ta proposition, demande une rencontre ou présente ton portfolio.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Ce qui aide**
+  - avant : Demande ce que tu veux vraiment.
+  - après : Explique clairement ce que tu souhaites.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Ce qui aide**
+  - avant : Négocie les conditions et garde le rythme.
+  - après : Discute des conditions et garde un rythme de travail réaliste.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Ce qui aide**
+  - avant : Remercie les gens qui t'aident, en leur rendant un service concret quand l'occasion se présente.
+  - après : Remercie les personnes qui t'aident et garde le contact avec celles qui t'ont ouvert une porte.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Ce qui aide**
+  - avant : Pense aussi à la suite, parce qu'une occasion qui arrive prépare la suivante.
+  - après : Pense aussi à la suite, car une occasion peut en préparer une autre.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Ce qui aide**
+  - avant : Tu peux aussi demander une recommandation, proposer ton aide ou remercier ceux qui t'ont soutenu.
+  - après : Tu peux demander une recommandation, proposer ton aide ou solliciter les conseils d'une personne qui connaît déjà ce parcours.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Quand ça se termine**
+  - avant : Ce qui reste, c'est une direction qui a avancé.
+  - après : Tu constates que ta direction a avancé.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Quand ça se termine**
+  - avant : Une occasion est devenue un projet, ou un projet a trouvé son public.
+  - après : Une occasion est devenue un projet ou ton travail a trouvé son public.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Quand ça se termine**
+  - avant : Tu sais que la chance se transforme quand on lui répond par un geste concret.
+  - après : Tu sais que la chance prend forme quand tu lui réponds par un geste concret.
+- **transits_lents:transits_lents:jupiter_sextile-trigone_mc · Quand ça se termine**
+  - avant : Tu gardes une direction qui te ressemble, sans dépendre d'un titre.
+  - après : Tu gardes une direction qui te ressemble et tu sais mieux faire reconnaître ton travail.

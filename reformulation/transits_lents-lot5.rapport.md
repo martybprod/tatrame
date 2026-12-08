@@ -1,0 +1,538 @@
+# Rapport — transits_lents-lot5.reformule.md
+Appliqués : 28 · inchangés : 0 · refusés : 0
+
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Résumé**
+  - avant : La période porte sur ton élan et la façon dont tu veux grandir.
+  - après : La période touche ton élan et ton désir de grandir.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Résumé**
+  - avant : Ces semaines donnent envie de plus, et la vie semble répondre.
+  - après : Ces semaines te donnent envie de voir plus grand et les occasions semblent se multiplier.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Résumé**
+  - avant : L'énergie est là.
+  - après : Tu as de l'énergie, mais tu risques de vouloir tout saisir.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Résumé**
+  - avant : La période porte sur ton élan et la façon dont tu veux grandir.
+  - après : La mesure t'aide à choisir ce que tu peux vraiment faire durer.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Au quotidien**
+  - avant : Tu promets une livraison plus rapide que possible.
+  - après : Tu promets une livraison trop rapide.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Au quotidien**
+  - avant : Tu t'inscris à un cours et tu en commences un autre.
+  - après : Tu t'inscris à un cours, puis tu en commences un autre.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Au quotidien**
+  - avant : Le week-end arrive et tu as encore une liste.
+  - après : Le week-end arrive et ta liste est encore longue.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Au quotidien**
+  - avant : Tu t'aperçois aussi que tu regardes les autres avancer et que tu veux suivre le même rythme.
+  - après : Tu regardes les autres avancer et tu veux suivre leur rythme.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Au quotidien**
+  - avant : Tu finis par annuler quelque chose.
+  - après : Tu finis par annuler une activité.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Au quotidien**
+  - avant : Tu t'assois et tu te demandes où est passée ton énergie.
+  - après : Tu t'assois et tu te demandes où ton énergie est passée.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Le revers**
+  - avant : Tu ne veux rien lâcher et tu t'épuises.
+  - après : Tu refuses de lâcher quoi que ce soit et tu t'épuises.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Le revers**
+  - avant : Tu refuses les occasions par peur de ne pas être à la hauteur.
+  - après : À l'inverse, tu peux refuser des occasions par peur de ne pas être à la hauteur.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Le revers**
+  - avant : La traversée ne t'oblige pas à tout prendre ou à tout laisser.
+  - après : Tu n'as pas à tout prendre ni à tout laisser.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Le revers**
+  - avant : Ce qu'il demande, c'est de reconnaître ce que tu peux porter, et de laisser le reste pour une autre saison.
+  - après : Tu gagnes à reconnaître ce que tu peux porter et à garder le reste pour une autre période.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · En bref**
+  - avant : Jupiter tend ton Soleil vers le haut, et le passage demande de choisir sans te disperser.
+  - après : Jupiter pousse ton Soleil à grandir, et tu dois choisir où mettre ton énergie.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui se passe**
+  - avant : Tu te découvres parfois {poussé|poussée} vers l'avant.
+  - après : Tu te sens parfois {poussé|poussée} vers l'avant.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui se passe**
+  - avant : Tu veux prouver que tu peux, et cette envie est légitime.
+  - après : Tu veux prouver que tu peux réussir, et cet élan te donne de l'énergie.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui se passe**
+  - avant : À côté de cela, tu remarques que plus tu acceptes, plus on te demande.
+  - après : Mais plus tu acceptes, plus on te demande.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui se passe**
+  - avant : Ton agenda se remplit, tes promesses s'accumulent.
+  - après : Ton agenda se remplit et tes promesses s'accumulent.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui se passe**
+  - avant : Une petite voix dit que tu devrais ralentir, et tu la fais taire.
+  - après : Une petite voix t'invite à ralentir, mais tu la fais taire.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui se passe**
+  - avant : Le temps te demande de distinguer l'expansion qui te nourrit de celle qui t'éparpille.
+  - après : Tu dois distinguer les projets qui te nourrissent de ceux qui t'éparpillent.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui se passe**
+  - avant : Tu peux être plus grand sans être partout.
+  - après : Tu peux avancer dans une direction sans être partout.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui se passe**
+  - avant : Tu vois que tu dis oui avant d'avoir vérifié si tu as le temps.
+  - après : Tu remarques que tu dis oui avant de vérifier si tu as le temps.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui se passe**
+  - avant : Ton corps te le rappelle avant ta tête.
+  - après : Ton corps te le rappelle parfois avant même que tu t'en rendes compte.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui se passe**
+  - avant : Avec le temps, tu vois que tu as besoin de repos avant de décider.
+  - après : Tu as besoin de repos pour prendre de bonnes décisions.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui se passe**
+  - avant : Tu gagnes en confiance quand tu tiens, pas quand tu t'éparpilles.
+  - après : Ta confiance grandit surtout quand tu tiens tes engagements.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui aide**
+  - avant : Fais une liste de ce qui est ouvert et ferme une chose.
+  - après : Fais la liste de tes projets en cours et ferme-en un.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui aide**
+  - avant : Une seule suffit, et repose-toi avant que la fatigue ne t'y force.
+  - après : Repose-toi avant que la fatigue t'y oblige.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui aide**
+  - avant : Réduis une promesse de moitié et vois ce qui reste.
+  - après : Réduis une promesse de moitié et regarde ce que tu peux encore tenir.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui aide**
+  - avant : Garde une journée sans engagement dans la semaine.
+  - après : Garde une journée sans engagement dans ta semaine.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui aide**
+  - avant : Avant de dire oui, demande-toi ce que tu abandonnerais pour tenir.
+  - après : Avant de dire oui, demande-toi ce que tu devras laisser de côté.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui aide**
+  - avant : Parle à quelqu'un qui te connaît bien et qui n'a rien à gagner à ton enthousiasme.
+  - après : Parle à quelqu'un qui te connaît bien et qui peut tempérer ton enthousiasme.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui aide**
+  - avant : Fais confiance à ce que tu laisses de côté.
+  - après : Fais confiance à ce que tu choisis de reporter.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Ce qui aide**
+  - avant : La grandeur qui dure est celle qu'on peut tenir un mardi ordinaire.
+  - après : Une ambition durable doit aussi trouver sa place dans un mardi ordinaire.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Quand ça se termine**
+  - avant : Tu sors de cette période avec une confiance plus grande et une vie plus choisie.
+  - après : Tu sors de cette période avec une confiance plus grande et une vie mieux choisie.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Quand ça se termine**
+  - avant : Tu apprends à dire oui à ce qui compte et non au reste.
+  - après : Tu sais dire oui à ce qui compte et non au reste.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Quand ça se termine**
+  - avant : Tu comprends aussi que le choix est une forme de liberté.
+  - après : Tu comprends que tes choix te donnent plus de liberté.
+- **transits_lents:transits_lents:jupiter_carre-opposition_soleil · Quand ça se termine**
+  - avant : Tu sais maintenant que l'expansion la plus solide est celle qui laisse de la place pour respirer.
+  - après : Tu découvres que l'expansion la plus solide laisse aussi de la place pour respirer.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Résumé**
+  - avant : Jupiter pousse ta Lune à s'ouvrir plus grand.
+  - après : Jupiter pousse ta Lune à s'ouvrir davantage.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Résumé**
+  - avant : Ces semaines donnent envie d'accueillir plus, de donner plus, de ressentir plus.
+  - après : Ces semaines donnent envie d'accueillir, de donner et de ressentir davantage.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Résumé**
+  - avant : Le passage réchauffe la vie affective.
+  - après : Ta vie affective se réchauffe.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Résumé**
+  - avant : Il demande aussi une mesure, pour que la générosité ne devienne pas un épuisement.
+  - après : Tu dois toutefois garder une place pour toi, afin que la générosité ne t'épuise pas.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Résumé**
+  - avant : Donner et recevoir demandent la même place.
+  - après : Donner et recevoir ont la même importance.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Au quotidien**
+  - avant : Une conversation familiale remue une vieille tristesse et tu la couvres d'une activité.
+  - après : Une conversation familiale réveille une vieille tristesse et tu la recouvres d'activités.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Au quotidien**
+  - avant : Tu achètes un cadeau à quelqu'un sans occasion.
+  - après : Tu achètes un cadeau sans occasion particulière.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Au quotidien**
+  - avant : Le lendemain, la fatigue est là et tu te demandes pourquoi tu en fais tant.
+  - après : Le lendemain, tu te demandes pourquoi tu en as tant fait.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Au quotidien**
+  - avant : Tu vois aussi que tu portes plus que ta part et que tu ne le dis pas.
+  - après : Tu remarques que tu portes plus que ta part sans le dire.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Au quotidien**
+  - avant : Un proche te propose de l'aide et tu hésites.
+  - après : Un proche te propose de l'aide et tu hésites à accepter.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Au quotidien**
+  - avant : Tu observes que tu as besoin d'une soirée sans personne.
+  - après : Tu ressens le besoin de passer une soirée dans ta bulle.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Au quotidien**
+  - avant : Tu vois que tu dis non plus facilement.
+  - après : Tu apprends à dire non plus facilement.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Au quotidien**
+  - avant : Puis quelqu'un te remercie et tu comprends.
+  - après : Puis quelqu'un te remercie et tu comprends que tes gestes comptent.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Le revers**
+  - avant : Si tu forces, tu débordes de partout.
+  - après : Si tu forces, tu débordes.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Le revers**
+  - avant : Le confort devient une fuite.
+  - après : Le confort devient une façon de fuir ce que tu ressens.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Le revers**
+  - avant : Tu peux aussi te fermer.
+  - après : Tu peux aussi te fermer quand les émotions deviennent trop fortes.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Le revers**
+  - avant : Il appelle plutôt à laisser circuler l'affection sans te perdre dedans.
+  - après : Tu gagnes à laisser circuler l'affection sans t'y perdre.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Le revers**
+  - avant : La générosité forcée devient une dette silencieuse.
+  - après : La générosité reste plus saine quand elle respecte tes limites.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · En bref**
+  - avant : Jupiter tend ta Lune vers le haut, et ton cœur apprend à donner sans se vider.
+  - après : Jupiter pousse ta Lune à s'ouvrir, et tu apprends à donner sans te vider.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui se passe**
+  - avant : Tes émotions sont plus grandes.
+  - après : Tes émotions prennent plus de place.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui se passe**
+  - avant : Tu as envie de t'occuper des autres, de réunir, de consoler.
+  - après : Tu as envie de t'occuper des autres, de réunir les gens et de les consoler.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui se passe**
+  - avant : Une demande d'aide arrive et tu dis oui avant de vérifier si tu as la place.
+  - après : Une demande d'aide arrive et tu acceptes avant de vérifier si tu as le temps.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui se passe**
+  - avant : Tu constates que tu supportes moins bien la tristesse, la tienne ou celle des autres.
+  - après : Tu supportes parfois moins bien la tristesse, la tienne comme celle des autres.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui se passe**
+  - avant : Tu cherches à la compenser par du confort, de la nourriture, de la compagnie.
+  - après : Tu cherches alors du réconfort dans la nourriture, les sorties ou la compagnie.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui se passe**
+  - avant : La traversée te rend plus {généreux|généreuse} et plus fragile en même temps.
+  - après : Cette période te rend plus {généreux|généreuse}, mais aussi plus sensible.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui se passe**
+  - avant : Tu peux apprendre cela maintenant.
+  - après : Tu dois apprendre à recevoir.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui se passe**
+  - avant : Une personne qui donne toujours finit par ne plus savoir demander.
+  - après : Quand tu donnes toujours, tu peux finir par oublier de demander de l'aide.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui se passe**
+  - avant : Tu t'aperçois que tu supportes moins bien le bruit et les demandes qui arrivent toutes en même temps.
+  - après : Tu remarques aussi que le bruit et les demandes simultanées te pèsent davantage.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui se passe**
+  - avant : Tu as besoin de te retirer pour retrouver ton calme.
+  - après : Tu as besoin de moments en retrait pour retrouver ton calme.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui se passe**
+  - avant : Le trop-plein d'émotion te fatigue plus vite.
+  - après : Les émotions fortes te fatiguent plus vite et tu commences à mieux reconnaître tes limites.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui aide**
+  - avant : Donne, mais laisse une place à recevoir.
+  - après : Donne, mais garde aussi une place pour recevoir.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui aide**
+  - avant : Quand on te propose de l'aide, accepte au lieu de dire que ça va.
+  - après : Quand on te propose de l'aide, accepte au lieu de répondre que tout va bien.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui aide**
+  - avant : Garde un moment de calme dans la journée, même court.
+  - après : Garde un moment de calme dans ta journée.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui aide**
+  - avant : Avant de dire oui, vérifie si tu as l'énergie.
+  - après : Avant de dire oui, vérifie si tu as l'énergie nécessaire.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui aide**
+  - avant : Exprime ce que tu ressens sans chercher à le régler tout de suite.
+  - après : Exprime ce que tu ressens sans chercher à tout régler immédiatement.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui aide**
+  - avant : Une émotion n'a pas besoin d'être réparée.
+  - après : Une émotion peut simplement être accueillie.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui aide**
+  - avant : Fais attention au confort qui remplace le soin.
+  - après : Fais attention au confort qui prend la place du soin.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui aide**
+  - avant : Rien ne t'empêche de répondre plus tard, au lieu de dire oui tout de suite.
+  - après : Tu peux aussi prendre le temps de répondre au lieu d'accepter tout de suite.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Ce qui aide**
+  - avant : Garde une heure qui n'appartient à personne.
+  - après : Garde une heure pour toi.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Quand ça se termine**
+  - avant : Ce que tu retiens, c'est un cœur plus vaste et des limites plus claires.
+  - après : Tu gardes un cœur plus ouvert et des limites plus claires.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Quand ça se termine**
+  - avant : Cette période t'apprend aussi que tu peux aimer sans te perdre.
+  - après : Tu comprends que tu peux aimer sans te perdre.
+- **transits_lents:transits_lents:jupiter_carre-opposition_lune · Quand ça se termine**
+  - avant : Ton foyer est plus chaleureux, et tu y trouves aussi de la place pour toi.
+  - après : Ton foyer est plus chaleureux et tu y gardes aussi une place pour toi.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Résumé**
+  - avant : Jupiter se tient en tension avec ton Ascendant.
+  - après : Jupiter forme une tension avec ton Ascendant.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Résumé**
+  - avant : Ces semaines apportent du mouvement et des contacts.
+  - après : Ces semaines apportent du mouvement et de nouvelles rencontres.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Résumé**
+  - avant : Il demande aussi de ne pas confondre énergie et agitation.
+  - après : Tu prends plus de place, mais tu dois distinguer l'énergie de l'agitation.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Résumé**
+  - avant : Ces semaines apportent du mouvement et des contacts.
+  - après : Ton corps a besoin de mouvement et aussi de repos.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Résumé**
+  - avant : Tu peux choisir la mesure.
+  - après : Tu peux choisir un rythme qui te convient.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Au quotidien**
+  - avant : Tu changes de garde-robe et tu jettes ce qui ne te va plus.
+  - après : Tu changes de garde-robe et tu donnes les vêtements qui ne te vont plus.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Au quotidien**
+  - avant : Tu parles à un inconnu dans la file d'attente.
+  - après : Tu parles à un inconnu dans une file d'attente.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Au quotidien**
+  - avant : Tu acceptes une invitation un soir où tu avais prévu de te reposer.
+  - après : Tu acceptes une invitation alors que tu avais prévu de te reposer.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Au quotidien**
+  - avant : Tu ris fort dans un restaurant.
+  - après : Tu ris fort au restaurant.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Au quotidien**
+  - avant : Le lendemain, la fatigue est là, mais la satisfaction aussi.
+  - après : Le lendemain, tu ressens de la fatigue, mais aussi de la satisfaction.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Au quotidien**
+  - avant : Tu observes que les gens viennent vers toi plus facilement.
+  - après : Tu remarques que les gens viennent plus facilement vers toi.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Au quotidien**
+  - avant : Tu acceptes une invitation de plus sans vérifier ton énergie.
+  - après : Tu acceptes une sortie de plus sans vérifier ton énergie.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Au quotidien**
+  - avant : Le lendemain, tu comprends que le corps a ses limites.
+  - après : Le lendemain, tu sens que ton corps a ses limites.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Au quotidien**
+  - avant : Les sorties simples te suffisent.
+  - après : Tu ris plus souvent et les sorties simples te font plaisir.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Au quotidien**
+  - avant : Tu portes un vêtement plus coloré et quelque chose a changé.
+  - après : Tu portes un vêtement plus coloré et tu remarques un changement dans ton allure.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Le revers**
+  - avant : Lorsque tu forces, tu t'agites.
+  - après : Quand tu forces, tu t'agites.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Le revers**
+  - avant : Tu sors trop, tu parles trop, tu dépenses trop.
+  - après : Tu sors trop, tu parles trop et tu dépenses trop.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Le revers**
+  - avant : Le corps se fatigue et tu ne comprends pas pourquoi.
+  - après : Ton corps se fatigue et tu ne comprends pas toujours pourquoi.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Le revers**
+  - avant : Tu as envie de te montrer et tu t'en empêches.
+  - après : Tu peux aussi avoir envie de te montrer, puis te retenir et rester en retrait.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Le revers**
+  - avant : L'agitation peut ressembler à de la joie sans en être.
+  - après : Tu regardes les autres profiter de la vie sans oser les rejoindre.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Le revers**
+  - avant : Le passage ne demande pas de choisir entre l'excès et l'effacement.
+  - après : Tu n'as pas à choisir entre l'excès et l'effacement.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Le revers**
+  - avant : L'agitation peut ressembler à de la joie sans en être.
+  - après : L'agitation peut prendre l'apparence de la joie.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Le revers**
+  - avant : Il demande une présence qui ose se montrer sans se perdre.
+  - après : Tu peux laisser ta présence s'exprimer sans te perdre dans le mouvement.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · En bref**
+  - avant : Jupiter tend ton Ascendant vers le haut, et ta présence apprend à ne pas trop en faire.
+  - après : Jupiter pousse ton Ascendant à prendre de la place, sans perdre la mesure.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu sens plus de vie en toi, et tu veux que ça se voie.
+  - après : Tu sens plus de vie en toi et tu veux que cela se voie.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu changes de style, tu sors plus, tu parles plus.
+  - après : Tu changes de style, tu sors davantage et tu parles plus facilement.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui se passe**
+  - avant : Certains s'approchent, d'autres reculent.
+  - après : Certains s'approchent, d'autres prennent leurs distances.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu observes que tu occupes plus d'espace, parfois sans le vouloir.
+  - après : Tu remarques que tu occupes plus d'espace, parfois sans le vouloir.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui se passe**
+  - avant : Le corps suit avec un appétit de mouvement.
+  - après : Ton corps réclame du mouvement.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu veux marcher, danser, partir.
+  - après : Tu as envie de marcher, de danser ou de partir.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui se passe**
+  - avant : En même temps, tu peux en faire trop.
+  - après : Mais tu peux aussi en faire trop.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui se passe**
+  - avant : Une soirée de plus, un verre de plus, une activité de plus.
+  - après : Une soirée de plus, une activité de plus, et la fatigue s'accumule.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui se passe**
+  - avant : Le passage te donne une énergie qui n'est pas infinie.
+  - après : Cette période te donne de l'énergie, mais elle a ses limites.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui se passe**
+  - avant : Il te demande de la dépenser avec plaisir et avec discernement.
+  - après : Tu gagnes à la dépenser avec plaisir et discernement.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu peux être {présent|présente} sans remplir toute la pièce.
+  - après : Tu peux être {présent|présente} sans chercher à remplir toute la pièce.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu remarques que tu as du mal à rester assis.
+  - après : Tu remarques que tu as du mal à rester en place.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu peux aussi ralentir sans quitter la fête.
+  - après : Une activité en entraîne une autre, mais tu peux aussi ralentir sans quitter la fête.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui aide**
+  - avant : Dépense cette énergie dans ce qui te rend plus {vivant|vivante}, pas dans ce qui te distrait.
+  - après : Dépense ton énergie dans ce qui te fait du bien, pas seulement dans ce qui te distrait.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui aide**
+  - avant : Accepte les sorties qui te font du bien.
+  - après : Accepte les sorties qui te donnent de l'énergie et refuse celles qui servent seulement à remplir ton agenda.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui aide**
+  - avant : Refuse celles qui ne servent qu'à remplir.
+  - après : Écoute ton corps, qui signale parfois la fatigue avant que tu la remarques.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui aide**
+  - avant : Alterne les moments d'expansion et les moments de repos.
+  - après : Alterne les moments de sortie et de repos.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui aide**
+  - avant : Laisse ta présence se montrer sans forcer.
+  - après : Laisse ta présence s'exprimer sans forcer.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui aide**
+  - avant : Tu n'as pas besoin d'être le plus drôle ou le plus visible.
+  - après : Tu n'as pas besoin d'être la personne la plus drôle ou la plus visible.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui aide**
+  - avant : Une piste consiste à utiliser cette aise pour mettre quelqu'un à l'aise.
+  - après : Tu peux aussi utiliser ton aisance pour mettre quelqu'un à l'aise.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui aide**
+  - avant : Prévois un moment de calme après une sortie, pour ne pas enchaîner.
+  - après : Prévois un moment tranquille après une sortie.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui aide**
+  - avant : Choisis une sortie qui te laisse meilleur le lendemain.
+  - après : Choisis les activités qui te laissent de bonne humeur le lendemain.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Ce qui aide**
+  - avant : Laisse un peu de place au silence.
+  - après : Garde aussi une place pour le silence.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Quand ça se termine**
+  - avant : Il reste un corps plus vivant et une présence plus libre.
+  - après : Tu gardes un corps plus vivant et une présence plus libre.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Quand ça se termine**
+  - avant : Tu te montres sans te composer.
+  - après : Tu te montres sans jouer un rôle.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Quand ça se termine**
+  - avant : Tu emportes l'idée que ta présence n'a pas besoin d'être toujours en mouvement.
+  - après : Tu comprends que ta présence peut rayonner même quand tu prends le temps de ralentir.
+- **transits_lents:transits_lents:jupiter_carre-opposition_asc · Quand ça se termine**
+  - avant : La joie se partage mieux quand elle ne cherche pas à convaincre.
+  - après : La joie se partage plus facilement quand tu la laisses venir naturellement.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Résumé**
+  - avant : La période touche ton travail, ton ambition et la place que tu occupes au-dehors.
+  - après : La période touche ton travail, ton ambition et la place que tu occupes dans le monde.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Résumé**
+  - avant : Les occasions professionnelles peuvent se multiplier.
+  - après : Les occasions professionnelles peuvent se multiplier et t'inciter à viser plus haut.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Résumé**
+  - avant : Les occasions professionnelles peuvent se multiplier.
+  - après : Tu dois toutefois distinguer les possibilités qui te nourrissent de celles qui brillent seulement.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Résumé**
+  - avant : Il demande aussi de ne pas promettre plus que ce que tu peux tenir, ni à toi ni aux autres.
+  - après : Évite de promettre plus que tu ne peux tenir, à toi comme aux autres.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Au quotidien**
+  - avant : Une offre arrive et tu la trouves trop belle pour être vraie.
+  - après : Une offre arrive et tu la trouves presque trop belle.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Au quotidien**
+  - avant : Tu acceptes une promotion et tu découvres les réunions supplémentaires.
+  - après : Tu acceptes une promotion et tu découvres qu'elle entraîne plus de réunions.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Au quotidien**
+  - avant : Un client te demande plus et tu dis oui.
+  - après : Un client te demande davantage et tu dis oui.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Au quotidien**
+  - avant : Tu travailles plus tard plusieurs soirs.
+  - après : Tu travailles tard plusieurs soirs.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Au quotidien**
+  - avant : Tu découvres aussi que tu promets plus vite que tu ne peux livrer.
+  - après : Tu remarques que tu promets plus vite que tu ne peux livrer.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Au quotidien**
+  - avant : Un collègue te rappelle une échéance et tu réalises que tu l'avais oubliée.
+  - après : Un collègue te rappelle une échéance que tu avais oubliée.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Au quotidien**
+  - avant : Tu remarques que tu regardes ton agenda avec plus d'attention.
+  - après : Tu regardes ton agenda avec plus d'attention.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Au quotidien**
+  - avant : Tu choisis tes projets sans te presser.
+  - après : Tu prends le temps de choisir tes projets.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Au quotidien**
+  - avant : Tu vois que les gens comptent sur toi et que tu as promis beaucoup.
+  - après : Tu vois que les gens comptent sur toi et que tu as déjà beaucoup promis.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Le revers**
+  - avant : Tu veux tout saisir et tu laisses des gens dans l'attente.
+  - après : Tu veux saisir toutes les occasions et tu fais attendre les autres.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Le revers**
+  - avant : La réputation se fragilise.
+  - après : Ta réputation peut en souffrir.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Le revers**
+  - avant : L'autre piège consiste à refuser toute occasion par peur de ne pas être à la hauteur.
+  - après : À l'inverse, tu peux refuser toute possibilité par peur de ne pas être à la hauteur.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Le revers**
+  - avant : Tu restes dans un travail trop petit pour toi.
+  - après : Tu restes alors dans un travail trop limité pour tes ambitions.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Le revers**
+  - avant : Son travail consiste à grandir à une taille que tu peux tenir.
+  - après : Tu gagnes à choisir une croissance que tu peux vraiment soutenir.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Le revers**
+  - avant : Sans cadre, l'ambition devient une dette.
+  - après : Sans cadre, ton ambition devient une charge.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · En bref**
+  - avant : Jupiter tend ta direction vers le haut, et l'ambition demande un cadre.
+  - après : Jupiter élargit tes ambitions et t'invite à leur donner un cadre.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui se passe**
+  - avant : Tu as envie de plus de responsabilités et de plus de reconnaissance.
+  - après : Tu souhaites plus de responsabilités et de reconnaissance.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui se passe**
+  - avant : Des idées de projets arrivent, des contacts s'ouvrent, une proposition peut te tenter.
+  - après : Des idées de projets arrivent, de nouveaux contacts se créent et une proposition peut te tenter.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui se passe**
+  - avant : Toutefois, tu remarques que l'enthousiasme va plus vite que les moyens.
+  - après : Mais ton enthousiasme va parfois plus vite que les moyens disponibles.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui se passe**
+  - avant : Tu acceptes une charge sans vérifier le temps disponible.
+  - après : Tu acceptes une charge sans vérifier le temps nécessaire.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui se passe**
+  - avant : Tu promets une date sans consulter l'équipe.
+  - après : Tu annonces une échéance sans consulter ton équipe.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui se passe**
+  - avant : Il te donne de l'ambition et une confiance réelle.
+  - après : Cette période renforce ton ambition et ta confiance.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui se passe**
+  - avant : Tu as besoin de vérifier les moyens avant de promettre.
+  - après : Elle t'invite aussi à préparer les conditions de ta réussite.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui se passe**
+  - avant : Une croissance sans structure retombe.
+  - après : Une croissance sans structure finit par ralentir.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui se passe**
+  - avant : Tu peux viser haut et rester honnête sur ce que tu peux livrer.
+  - après : Tu peux viser haut tout en restant réaliste sur ce que tu peux livrer.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui se passe**
+  - avant : Tu distingues que tu acceptes des responsabilités pour prouver que tu peux les porter.
+  - après : Tu remarques que tu acceptes parfois des responsabilités pour prouver ta valeur.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui se passe**
+  - avant : Tu as besoin de vérifier les moyens avant de promettre.
+  - après : Tu dois vérifier les moyens dont tu disposes avant de prendre de nouveaux engagements.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui aide**
+  - avant : Avant d'accepter, demande les moyens.
+  - après : Avant d'accepter un projet, demande quels moyens seront disponibles.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui aide**
+  - avant : Le temps, l'aide, le budget.
+  - après : Vérifie le temps, l'aide et le budget.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui aide**
+  - avant : Une ambition honnête inclut les conditions.
+  - après : Une ambition réaliste tient compte de ces conditions.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui aide**
+  - avant : Choisis un projet et mets-le en priorité.
+  - après : Choisis un projet et donne-lui la priorité.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui aide**
+  - avant : Refuse les occasions qui ne servent qu'à briller.
+  - après : Refuse les occasions qui servent seulement à briller.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui aide**
+  - avant : Prévois la charge réelle, pas la charge idéale.
+  - après : Prévois la charge réelle plutôt que la charge idéale.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui aide**
+  - avant : Garde du temps pour ta vie privée.
+  - après : Garde du temps pour ta vie personnelle.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui aide**
+  - avant : Tu peux encore partager le crédit et déléguer ce que tu n'as pas à porter tout cela toi-même.
+  - après : Partage le mérite et délègue les tâches que tu n'as pas à porter.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui aide**
+  - avant : Tu peux demander une semaine avant de répondre.
+  - après : Tu peux demander conseil à quelqu'un avant de répondre à une offre.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui aide**
+  - avant : Note ce que tu peux vraiment tenir cette semaine.
+  - après : Note ce que tu peux vraiment accomplir cette semaine.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Ce qui aide**
+  - avant : Le temps, l'aide, le budget.
+  - après : Prends le temps de réfléchir avant de t'engager.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Quand ça se termine**
+  - avant : Tu gardes une direction plus grande et plus honnête.
+  - après : Tu gardes une direction plus ambitieuse et plus réaliste.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Quand ça se termine**
+  - avant : Tu as appris à viser haut sans mentir sur les moyens.
+  - après : Tu as appris à viser haut sans promettre l'impossible.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Quand ça se termine**
+  - avant : Ton travail s'est élargi, et tu sais ce que tu peux promettre.
+  - après : Ton travail s'est élargi et tu connais mieux tes capacités.
+- **transits_lents:transits_lents:jupiter_carre-opposition_mc · Quand ça se termine**
+  - avant : Tu retiens que la croissance la plus solide se prépare.
+  - après : Tu comprends que la croissance la plus solide se prépare et que la confiance se gagne avec le temps.

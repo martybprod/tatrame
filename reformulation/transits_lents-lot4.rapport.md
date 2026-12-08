@@ -1,0 +1,517 @@
+# Rapport — transits_lents-lot4.reformule.md
+Appliqués : 28 · inchangés : 0 · refusés : 0
+
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Résumé**
+  - avant : Jupiter, l'astre de l'ouverture, passe sur ton Soleil.
+  - après : Jupiter passe sur ton Soleil.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Résumé**
+  - avant : Il touche ton élan vital et ce qui te fait te sentir {vivant|vivante}.
+  - après : Il touche ton énergie et ce qui te fait te sentir {vivant|vivante}.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Résumé**
+  - avant : Tu as envie de projets, de contacts, de vie.
+  - après : Tu as envie de projets, de rencontres et de découvertes.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Résumé**
+  - avant : Une porte s'ouvre, et elle demande d'être habitée avec un peu de mesure.
+  - après : Une porte s'ouvre et t'invite à avancer avec mesure.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Résumé**
+  - avant : Tu as envie de projets, de contacts, de vie.
+  - après : Tu peux profiter de cet élan sans te disperser.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Résumé**
+  - avant : L'enthousiasme est une ressource.
+  - après : Ton enthousiasme devient une vraie ressource.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Au quotidien**
+  - avant : Tu envoies un message à quelqu'un que tu n'as pas croisé depuis longtemps.
+  - après : Tu écris à quelqu'un que tu n'as pas vu depuis longtemps.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Au quotidien**
+  - avant : Tu achètes un livre de plus, un cours en ligne, un billet.
+  - après : Tu achètes un livre, un cours en ligne ou un billet.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Au quotidien**
+  - avant : Tu parles d'un voyage qui n'est pas encore planifié.
+  - après : Tu parles d'un voyage qui reste à organiser.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Au quotidien**
+  - avant : Après le travail, tu imagines une vie plus grande.
+  - après : Après ta journée, tu imagines une vie plus grande.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Au quotidien**
+  - avant : Puis tu regardes l'heure et tu constates que tu as encore oublié de manger.
+  - après : Puis tu regardes l'heure et tu réalises que tu as oublié de manger.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Au quotidien**
+  - avant : Tu remplis aussi des listes que tu ne relis pas toujours.
+  - après : Tu fais aussi des listes que tu ne relis pas toujours.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Au quotidien**
+  - avant : Un projet prend forme dans une conversation banale.
+  - après : Un projet prend forme au détour d'une conversation.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Au quotidien**
+  - avant : Tu ris de toi, et tu continues.
+  - après : Tu ris de toi et tu continues.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Le revers**
+  - avant : Quand tu forces, tout devient trop.
+  - après : Quand tu forces, tout prend trop de place.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Le revers**
+  - avant : Trop de projets, trop de promesses, trop de dépenses.
+  - après : Tu multiplies les projets, les promesses et les dépenses.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Le revers**
+  - avant : Tu t'engages avec générosité et tu te retrouves avec un agenda impossible.
+  - après : Tu t'engages avec générosité, puis ton agenda déborde.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Le revers**
+  - avant : Les autres attendent de toi ce que tu as promis dans un moment d'enthousiasme.
+  - après : Les autres comptent sur ce que tu as promis dans ton enthousiasme.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Le revers**
+  - avant : La déception arrive, et elle touche plus que prévu.
+  - après : La déception peut alors être forte.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Le revers**
+  - avant : Tu veux prouver que tu peux.
+  - après : Tu peux aussi vouloir prouver que tu es capable de tout.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Le revers**
+  - avant : Son travail consiste à choisir la grandeur qui tient.
+  - après : Cet élan t'invite plutôt à choisir les projets qui peuvent vraiment durer.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · En bref**
+  - avant : Jupiter passe sur ton Soleil, et la vie te fait de la place.
+  - après : Jupiter passe sur ton Soleil et élargit ton horizon.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui se passe**
+  - avant : La confiance vient.
+  - après : La confiance revient.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui se passe**
+  - avant : Les idées arrivent plus vite, les gens répondent plus facilement, et l'envie de commencer quelque chose revient.
+  - après : Les idées arrivent plus vite, les gens répondent plus facilement et tu retrouves l'envie de commencer quelque chose.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui se passe**
+  - avant : Tu t'aperçois que tu parles plus volontiers de tes projets, et tu ris plus souvent.
+  - après : Tu parles plus volontiers de tes projets et tu ris plus souvent.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui se passe**
+  - avant : Cette gaieté est une ressource.
+  - après : Cette gaieté te donne de l'énergie.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui se passe**
+  - avant : Pourtant, tu as tendance à voir grand.
+  - après : Tu as toutefois tendance à voir grand.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui se passe**
+  - avant : Une idée en appelle une autre, et le soir tu as du mal à t'arrêter.
+  - après : En quelques jours, un petit projet peut prendre des proportions énormes dans ta tête.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui se passe**
+  - avant : La traversée te demande seulement de distinguer l'élan de la promesse.
+  - après : Tu gagnes à distinguer l'envie de la promesse.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui se passe**
+  - avant : Tu peux aimer l'idée sans tout miser dessus, et dire oui à une occasion sans dire oui à toutes.
+  - après : Tu peux aimer une idée sans tout miser dessus, ou saisir une occasion sans accepter toutes les autres.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui se passe**
+  - avant : Tu sens une confiance qui grandit, et elle est réelle.
+  - après : Ta confiance grandit et tu t'adaptes plus facilement aux imprévus.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui se passe**
+  - avant : Une idée en appelle une autre, et le soir tu as du mal à t'arrêter.
+  - après : Une idée en entraîne une autre et tu as parfois du mal à t'arrêter le soir.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui se passe**
+  - avant : La traversée te demande seulement de distinguer l'élan de la promesse.
+  - après : Un peu de structure t'aide à garder ton élan.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui aide**
+  - avant : Un projet, une date, une première étape.
+  - après : Définis un projet, une date et une première étape.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui aide**
+  - avant : Garde les autres dans un carnet, sans les abandonner.
+  - après : Note les autres idées dans un carnet pour les retrouver plus tard.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui aide**
+  - avant : Partage ton enthousiasme avec quelqu'un qui sait te ramener au réel sans éteindre ta joie.
+  - après : Parle de ton enthousiasme avec quelqu'un qui sait te ramener au réel sans éteindre ta joie.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui aide**
+  - avant : Diminue la taille de la promesse, pas l'élan.
+  - après : Réduis la promesse, pas ton élan.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui aide**
+  - avant : Si tu annonces quelque chose, annonce une version que tu peux tenir.
+  - après : Si tu annonces quelque chose, choisis une version que tu peux tenir.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui aide**
+  - avant : Garde un moment de calme dans la semaine.
+  - après : Garde un moment de calme dans ta semaine.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui aide**
+  - avant : Tu peux fixer une heure pour arrêter de planifier et revenir à ce qui est déjà là.
+  - après : Fixe une heure pour arrêter de planifier et revenir à ce qui est déjà là.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui aide**
+  - avant : Si un projet te tient, dis-le à quelqu'un qui pourra te rappeler ta promesse.
+  - après : Si un projet te tient à cœur, parle-en à quelqu'un qui pourra te rappeler ton engagement.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Ce qui aide**
+  - avant : Garde un moment de calme dans la semaine.
+  - après : Vérifie aussi tes dépenses avant de les faire.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Quand ça se termine**
+  - avant : Il reste un sentiment plus large de la vie.
+  - après : Tu gardes une vision plus large de la vie.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Quand ça se termine**
+  - avant : Tu as goûté à plus de possibilités et tu as appris à en choisir quelques-unes.
+  - après : Tu as découvert de nouvelles possibilités et tu as appris à en choisir quelques-unes.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Quand ça se termine**
+  - avant : Un projet a grandi.
+  - après : Un projet a grandi et ta confiance aussi.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Quand ça se termine**
+  - avant : Tu as aussi appris que l'enthousiasme se garde mieux quand il a une forme.
+  - après : Tu sais que l'enthousiasme se garde mieux quand il prend une forme concrète.
+- **transits_lents:transits_lents:jupiter_conjonction_soleil · Quand ça se termine**
+  - avant : Il reste un sentiment plus large de la vie.
+  - après : La vie te semble plus vaste qu'avant.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Résumé**
+  - avant : Cette zone touche ta vie affective et les liens qui te font du bien.
+  - après : Il touche ta vie affective et les liens qui te font du bien.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Résumé**
+  - avant : Tu as envie de donner, de recevoir, d'accueillir.
+  - après : Tu as envie de donner, de recevoir et d'accueillir.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Résumé**
+  - avant : Il demande de ne pas confondre générosité et oubli de soi, parce que l'accueil commence par soi.
+  - après : Cette générosité gagne à garder une place pour tes propres besoins.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Résumé**
+  - avant : La chaleur se partage entre les gens.
+  - après : La chaleur se partage avec les gens qui comptent.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Au quotidien**
+  - avant : Tu envoies un message tendre à quelqu'un sans raison.
+  - après : Tu envoies un message tendre sans raison précise.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Au quotidien**
+  - avant : Tu pleures devant un film et tu ne cherches pas à te retenir.
+  - après : Tu pleures devant un film sans chercher à retenir tes larmes.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Au quotidien**
+  - avant : Le soir, la proximité des tiens te fait du bien, et la fatigue arrive aussi.
+  - après : Le soir, la proximité de tes proches te fait du bien, même si la fatigue arrive aussi.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Au quotidien**
+  - avant : Tu t'installes à table sans te presser.
+  - après : Tu prends le temps de t'installer à table.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Au quotidien**
+  - avant : Tu remarques que la maison est plus accueillante, et tu y restes un peu plus longtemps.
+  - après : Tu remarques que la maison est plus accueillante et tu y restes un peu plus longtemps.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Le revers**
+  - avant : Si tu forces, tu débordes.
+  - après : Quand tu forces, tu débordes.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Le revers**
+  - avant : Tu promets de l'aide à trop de gens, tu achètes trop, tu manges trop.
+  - après : Tu promets ton aide à trop de gens, tu achètes trop ou tu manges trop.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Le revers**
+  - avant : L'autre piège consiste à donner pour être aimé.
+  - après : Tu cherches parfois du réconfort dans le confort pour éviter une tristesse.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Le revers**
+  - avant : L'autre piège consiste à donner pour être aimé.
+  - après : Tu peux aussi donner pour te sentir {aimé|aimée}.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Le revers**
+  - avant : On compte alors sur toi, et tu t'épuises.
+  - après : Les autres comptent alors sur toi et tu t'épuises.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Le revers**
+  - avant : Le trop-plein de douceur peut devenir une façon d'éviter une conversation.
+  - après : La douceur peut également servir à éviter une conversation.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Le revers**
+  - avant : Tu peux le remarquer.
+  - après : Tu peux reconnaître ces excès et retrouver un meilleur équilibre.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · En bref**
+  - avant : Jupiter passe sur ta Lune, et ton cœur s'ouvre plus grand.
+  - après : Jupiter passe sur ta Lune et réchauffe tes liens.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui se passe**
+  - avant : La tendresse monte plus facilement.
+  - après : La tendresse vient plus facilement.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui se passe**
+  - avant : Les émotions s'expriment et les larmes viennent plus vite, parfois de joie.
+  - après : Tu exprimes tes émotions et les larmes montent parfois de joie.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui se passe**
+  - avant : Tu as envie de réunir les gens, de cuisiner, d'accueillir.
+  - après : Tu as envie de réunir les gens, de cuisiner et d'accueillir.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui se passe**
+  - avant : Une vieille blessure peut se rouvrir et se refermer plus vite, comme si le cœur avait plus de place.
+  - après : Une vieille blessure peut refaire surface, puis s'apaiser plus vite.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui se passe**
+  - avant : Le passage te rend plus disponible à l'autre, et aussi plus vulnérable à la générosité excessive.
+  - après : Tu te montres plus disponible, mais tu risques aussi de donner plus que tu ne reçois.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui se passe**
+  - avant : Tu peux donner plus que tu ne reçois et trouver cela normal.
+  - après : Tu peux trouver cela normal.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui se passe**
+  - avant : Une voix intérieure dit que tu as assez, et c'est souvent vrai.
+  - après : Pourtant, tu as aussi le droit de recevoir.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui se passe**
+  - avant : Tu remarques que les émotions fortes passent sans te renverser.
+  - après : Tu remarques que les émotions fortes passent sans te submerger.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui se passe**
+  - avant : Une tristesse peut s'éloigner sans que tu la retiennes.
+  - après : Une tristesse peut s'éloigner sans que tu cherches à la retenir.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui se passe**
+  - avant : Tu te laisses approcher sans te fermer.
+  - après : Tu laisses les autres s'approcher plus facilement.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui aide**
+  - avant : Accueille ce qui vient, mais garde un coin pour toi.
+  - après : Accueille ce qui vient, tout en gardant du temps pour toi.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui aide**
+  - avant : Fais de la place sans te vider.
+  - après : Fais de la place aux autres sans t'épuiser.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui aide**
+  - avant : Quand tu donnes, vérifie que tu as encore de quoi tenir.
+  - après : Quand tu donnes, vérifie que tu as encore assez d'énergie pour tes propres besoins.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui aide**
+  - avant : Dis ce que tu ressens, même maladroitement, parce que les mots simples suffisent.
+  - après : Exprime ce que tu ressens, même avec des mots simples.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui aide**
+  - avant : Crée un moment de partage régulier, un repas, un appel.
+  - après : Prévois un moment de partage régulier, comme un repas ou un appel.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui aide**
+  - avant : Tu peux aussi accepter ce qu'on t'offre.
+  - après : Laisse aussi les autres donner et accepte ce qu'ils t'offrent.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui aide**
+  - avant : Mets une limite douce à ta générosité.
+  - après : Pose une limite douce à ta générosité.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui aide**
+  - avant : Une phrase comme je peux t'aider demain, pas ce soir, protège le lien.
+  - après : Tu peux dire : « Je peux t'aider demain, mais pas ce soir.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Ce qui aide**
+  - avant : Demande à quelqu'un de t'aider à recevoir, au lieu de tout préparer toi-même.
+  - après : » Demande de l'aide au lieu de tout préparer toi-même.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Quand ça se termine**
+  - avant : Tu gardes un cœur plus large et un foyer plus accueillant.
+  - après : Tu gardes un cœur plus ouvert et un foyer plus accueillant.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Quand ça se termine**
+  - avant : Tu sais que tu peux recevoir sans te sentir en dette.
+  - après : Tu sais mieux recevoir sans te sentir en dette.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Quand ça se termine**
+  - avant : Les liens se sont réchauffés.
+  - après : Tes liens se sont réchauffés.
+- **transits_lents:transits_lents:jupiter_conjonction_lune · Quand ça se termine**
+  - avant : La générosité la plus solide commence par une place gardée pour soi.
+  - après : Tu comprends que la générosité garde toute sa force quand tu prends aussi soin de toi.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Résumé**
+  - avant : Ces semaines élargissent ta présence.
+  - après : Ces semaines donnent plus d'ampleur à ta présence.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Résumé**
+  - avant : Tu occupes plus facilement ta place, et les gens le remarquent.
+  - après : Tu occupes ta place plus facilement et les gens le remarquent.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Résumé**
+  - avant : Le corps et la parole suivent le même élan.
+  - après : Ton corps et ta parole suivent cet élan.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Résumé**
+  - avant : Il rend ce qui était déjà là plus visible.
+  - après : Ce qui était déjà là devient plus visible.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Au quotidien**
+  - avant : Tu changes de coupe ou de style et un poids s'allège.
+  - après : Tu changes de coupe ou de style et tu te sens plus à l'aise.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Au quotidien**
+  - avant : Tu marches plus, tu parles plus, tu sors plus.
+  - après : Tu marches davantage, tu parles plus et tu sors plus souvent.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Au quotidien**
+  - avant : Une soirée improvisée devient une bonne soirée.
+  - après : Une soirée improvisée devient une belle soirée.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Au quotidien**
+  - avant : Tu prends la parole dans une réunion sans avoir préparé.
+  - après : Tu prends la parole en réunion sans avoir tout préparé.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Au quotidien**
+  - avant : Tu ris d'une situation qui t'aurait agacé avant.
+  - après : Tu ris d'une situation qui t'aurait {agacé|agacée} avant.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Au quotidien**
+  - avant : Le miroir te renvoie un visage plus calme.
+  - après : Le miroir te renvoie un visage plus détendu.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Au quotidien**
+  - avant : Tu constates aussi que tu marches plus volontiers et que tu prends les escaliers sans y penser.
+  - après : Tu prends les escaliers sans même y penser.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Au quotidien**
+  - avant : Une conversation dans la rue te laisse de bonne humeur pour la journée.
+  - après : Une conversation dans la rue te met de bonne humeur pour la journée.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Au quotidien**
+  - avant : Tu te surprends à parler plus fort dans les lieux publics.
+  - après : Tu remarques que tu parles plus fort dans les lieux publics.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Au quotidien**
+  - avant : Tu découvres que les gens viennent vers toi plus facilement.
+  - après : Tu ris plus souvent et les gens viennent vers toi plus facilement.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Le revers**
+  - avant : Lorsque tu forces, tu en fais trop.
+  - après : Quand tu forces, tu en fais trop.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Le revers**
+  - avant : Tu changes tout, tu sors tous les soirs, tu parles plus fort que nécessaire.
+  - après : Tu changes tout, tu sors chaque soir et tu parles plus fort que nécessaire.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Le revers**
+  - avant : L'excès d'aisance peut faire oublier les autres.
+  - après : Ton corps finit par en ressentir les effets.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Le revers**
+  - avant : Tu cherches à plaire au lieu d'être {présent|présente}.
+  - après : Tu peux aussi chercher à plaire au lieu d'être {présent|présente}.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Le revers**
+  - avant : Tu compares ton corps à d'autres.
+  - après : Tu compares ton apparence à celle des autres.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Le revers**
+  - avant : Il demande de laisser ta présence prendre la place qui lui revient.
+  - après : Cet élan t'invite plutôt à laisser ta présence s'exprimer à son rythme.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Le revers**
+  - avant : Tu cherches à plaire au lieu d'être {présent|présente}.
+  - après : Tu peux prendre ta place sans chercher à attirer tous les regards.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · En bref**
+  - avant : Jupiter passe sur ton Ascendant, et ta présence s'épanouit.
+  - après : Jupiter passe sur ton Ascendant et élargit ta présence.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Ce qui se passe**
+  - avant : Tu te découvres plus à l'aise dans ton corps.
+  - après : Tu te sens plus à l'aise dans ton corps.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Ce qui se passe**
+  - avant : Une envie de bouger, de sortir, de rencontrer revient.
+  - après : Tu retrouves l'envie de bouger, de sortir et de rencontrer des gens.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Ce qui se passe**
+  - avant : Tu parles plus facilement à des inconnus, tu ris plus fort, tu oses des choses qui t'auraient intimidé avant.
+  - après : Tu parles plus facilement aux inconnus, tu ris plus fort et tu oses des choses qui t'auraient {intimidé|intimidée} avant.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Ce qui se passe**
+  - avant : Les gens te remarquent, et tu as envie de choisir une chose à la fois.
+  - après : Les gens te remarquent et tu apprécies cette attention.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Ce qui se passe**
+  - avant : Tu veux goûter, essayer, voir.
+  - après : Tu as envie de goûter, d'essayer et de découvrir.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Ce qui se passe**
+  - avant : Tu peux avoir envie de tout changer dans ton apparence.
+  - après : Tu peux aussi vouloir tout changer dans ton apparence.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Ce qui se passe**
+  - avant : Ta présence grandit et ton énergie doit suivre.
+  - après : Ton énergie grandit avec ton envie de vivre.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Ce qui se passe**
+  - avant : Ton rire revient plus vite et tu oses des choses simples.
+  - après : Tu ris plus facilement et tu oses de petits gestes spontanés.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Ce qui se passe**
+  - avant : Tu te vis comme plus proche de ton corps, même les jours ordinaires.
+  - après : Tu te sens plus proche de ton corps, même dans les journées ordinaires.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Ce qui aide**
+  - avant : Prends la parole sur un sujet qui te tient à cœur, pas seulement pour remplir le silence.
+  - après : Prends la parole sur un sujet qui te tient à cœur.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Ce qui aide**
+  - avant : Bouge, parce que le corps a besoin de suivre l'élan.
+  - après : Bouge régulièrement pour donner à ton corps la place de suivre ton élan.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Ce qui aide**
+  - avant : Il y a aussi moyen d'accepter un compliment sans le renvoyer.
+  - après : Prends soin d'un aspect de ton apparence sans chercher à tout changer.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Ce qui aide**
+  - avant : Utilise cette présence pour ce qui compte.
+  - après : Repose-toi pour garder ton enthousiasme.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Ce qui aide**
+  - avant : Il y a aussi moyen de choisir une activité qui te fait rire, même maladroite.
+  - après : Choisis une activité qui te fait rire, même si tu n'y excelles pas.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Ce qui aide**
+  - avant : Laisse les autres te voir avant de te préparer.
+  - après : Laisse les autres te découvrir sans tout préparer.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Ce qui aide**
+  - avant : Il y a aussi moyen d'accepter un compliment sans le renvoyer.
+  - après : Accepte les compliments sans les retourner aussitôt.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Ce qui aide**
+  - avant : Une présence chaleureuse ouvre des portes que les arguments n'ouvrent pas.
+  - après : Ta présence chaleureuse peut faciliter les rencontres.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Quand ça se termine**
+  - avant : Le passage laisse une présence plus libre.
+  - après : Tu gardes une présence plus libre.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Quand ça se termine**
+  - avant : Tu emportes que la joie se remarque sans avoir besoin d'être prouvée.
+  - après : Tu te montres comme tu es et tu te sens bien dans ton corps.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Quand ça se termine**
+  - avant : Tu emportes aussi l'idée que ta présence n'a pas besoin d'être parfaite pour être aimable.
+  - après : Tu comprends que tu n'as pas besoin d'être {parfait|parfaite} pour être {apprécié|appréciée}.
+- **transits_lents:transits_lents:jupiter_conjonction_asc · Quand ça se termine**
+  - avant : Tu sais aussi que la joie se partage.
+  - après : Tu sais aussi que ta joie peut se partager et se remarquer naturellement.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Résumé**
+  - avant : Il concerne ton métier, ta vocation et ce que tu veux transmettre.
+  - après : Il touche ton métier, ta vocation et ce que tu veux transmettre.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Résumé**
+  - avant : Des occasions peuvent se présenter.
+  - après : Des occasions peuvent se présenter et ouvrir de nouvelles portes.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Résumé**
+  - avant : Ce moment demande de choisir la croissance qui te ressemble et de prévoir la place qu'elle prendra.
+  - après : Tu dois toutefois choisir celles qui te ressemblent et prévoir la place qu'elles prendront.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Résumé**
+  - avant : Une porte ouverte ne demande qu'à être franchie.
+  - après : Cette période t'invite à faire grandir tes projets sans perdre de vue ta vie quotidienne.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Au quotidien**
+  - avant : Tu contactes quelqu'un que tu admires et il répond.
+  - après : Tu contactes quelqu'un que tu admires et cette personne te répond.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Au quotidien**
+  - avant : Tu remplis ton agenda de réunions.
+  - après : Ton agenda se remplit de réunions.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Au quotidien**
+  - avant : En fin de journée, la fatigue est là, mais la satisfaction aussi.
+  - après : En fin de journée, tu ressens de la fatigue, mais aussi de la satisfaction.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Au quotidien**
+  - avant : Tu observes aussi que tu oses proposer des choses que tu gardais pour toi.
+  - après : Tu oses proposer des idées que tu gardais pour toi.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Au quotidien**
+  - avant : Une réunion te donne une idée que tu notes tout de suite.
+  - après : Une réunion t'inspire et tu notes aussitôt une idée.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Au quotidien**
+  - avant : Parfois, tu vois que les gens comptent sur toi.
+  - après : Tu remarques que les gens comptent sur toi.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Au quotidien**
+  - avant : Tu distingues que les occasions viennent souvent par des gens que tu connais déjà.
+  - après : Certaines occasions viennent de personnes que tu connais déjà.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Le revers**
+  - avant : Tu acceptes un projet parce qu'il est prestigieux et tu découvres la charge ensuite.
+  - après : Tu acceptes un projet pour son prestige, puis tu découvres toute la charge qu'il demande.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Le revers**
+  - avant : Tu veux tout faire grandir en même temps.
+  - après : Tu veux faire grandir tous tes projets en même temps.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Le revers**
+  - avant : L'équipe suit mal, et la déception arrive.
+  - après : Ton équipe peine à suivre et la déception arrive.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Le revers**
+  - avant : Tu refuses les petites étapes et tu laisses passer les portes réelles.
+  - après : Tu peux aussi attendre une occasion exceptionnelle et laisser passer des possibilités concrètes.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Le revers**
+  - avant : Il invite à choisir une croissance qui tient dans ta vie.
+  - après : Tu gagnes à choisir une croissance qui trouve sa place dans ta vie.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · En bref**
+  - avant : Jupiter élargit ton Milieu du Ciel, et ta direction prend de l'ampleur.
+  - après : Jupiter élargit ton Milieu du Ciel et tes ambitions.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui se passe**
+  - avant : Des idées de projet reviennent, des contacts se créent, une proposition arrive peut-être.
+  - après : De nouvelles idées de projets reviennent, des contacts se créent et une proposition peut arriver.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui se passe**
+  - avant : Tu te trouves parfois plus capable de prendre de la place.
+  - après : Tu te sens plus capable de prendre ta place.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui se passe**
+  - avant : Une responsabilité plus grande te tente.
+  - après : Une responsabilité plus grande te tente et tu imagines une nouvelle dimension pour ton travail.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui se passe**
+  - avant : Il te donne aussi une certaine confiance dans les autres.
+  - après : Tu as envie de viser plus haut et tu fais davantage confiance aux autres.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui se passe**
+  - avant : Tu délègues plus facilement, tu acceptes de l'aide.
+  - après : Tu délègues plus facilement et tu acceptes de l'aide.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui se passe**
+  - avant : Dans le même mouvement, tu peux promettre plus que ce que ton équipe peut tenir.
+  - après : Dans le même mouvement, tu peux promettre plus que ce que ton équipe peut réaliser.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui se passe**
+  - avant : L'enthousiasme professionnel est une bonne chose.
+  - après : Ton enthousiasme professionnel gagne à s'appuyer sur un plan et un calendrier.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui se passe**
+  - avant : Tu découvres que tu penses plus souvent à ce que tu pourrais créer, et moins à ce qui te limite.
+  - après : Tu penses davantage à ce que tu pourrais créer et moins à ce qui te limite.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui se passe**
+  - avant : Le travail te semble moins étroit.
+  - après : Ton travail te semble moins étroit.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui se passe**
+  - avant : Tu te rends compte que tu oses proposer tes idées.
+  - après : Tu oses enfin présenter tes idées.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui se passe**
+  - avant : Sans cela, il devient une dette envers ceux qui comptent sur toi.
+  - après : Tu dois aussi tenir compte des personnes qui comptent sur toi.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui aide**
+  - avant : Choisis l'occasion qui t'apprend quelque chose, pas seulement celle qui brille.
+  - après : Choisis l'occasion qui peut t'apprendre quelque chose, pas seulement celle qui brille.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui aide**
+  - avant : Demande ce que le poste ou le projet demande vraiment avant de dire oui.
+  - après : Avant de dire oui, demande ce que le poste ou le projet exige vraiment.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui aide**
+  - avant : Négocie les moyens, le temps, l'aide.
+  - après : Négocie les moyens, le temps et l'aide dont tu as besoin.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui aide**
+  - avant : Entoure-toi de personnes qui savent faire ce que tu ne sais pas faire.
+  - après : Entoure-toi de personnes qui possèdent les compétences qui te manquent.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui aide**
+  - avant : Garde un projet qui te ressemble, même petit.
+  - après : Prépare les prochaines étapes pour soutenir ta croissance.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui aide**
+  - avant : Une direction qui grandit avec les autres tient plus longtemps qu'une direction solitaire.
+  - après : Partage aussi le mérite avec les autres.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui aide**
+  - avant : Tu peux, si tu veux, demander une rencontre à quelqu'un qui a déjà fait le chemin.
+  - après : Tu peux demander conseil à quelqu'un qui a déjà suivi ce parcours.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui aide**
+  - avant : Garde un projet qui te ressemble, même petit.
+  - après : Garde un projet qui te ressemble, même s'il reste modeste.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Ce qui aide**
+  - avant : Garde enfin un rythme de travail qui peut durer.
+  - après : Exprime clairement ce que tu souhaites et protège un rythme de travail durable.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Quand ça se termine**
+  - avant : À la fin, tu emportes une direction plus large et plus solide.
+  - après : Tu gardes une direction plus large et plus solide.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Quand ça se termine**
+  - avant : Tu retiens aussi que la croissance la plus utile est celle qui laisse une place à ta vie.
+  - après : Tu comprends que la croissance la plus utile laisse aussi de la place à ta vie.
+- **transits_lents:transits_lents:jupiter_conjonction_mc · Quand ça se termine**
+  - avant : Tu as appris que l'ambition tient mieux quand elle est partagée.
+  - après : Tu sais que l'ambition dure plus longtemps quand elle se construit avec les autres.

@@ -1,0 +1,535 @@
+# Rapport — transits_lents-lot2.reformule.md
+Appliqués : 28 · inchangés : 0 · refusés : 0
+
+
+
+## Phrases nouvelles à relire une par une (sens et syntaxe)
+
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Résumé**
+  - avant : Saturne se tient en tension avec ton Soleil.
+  - après : Saturne se place en tension avec ton Soleil.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Résumé**
+  - avant : La période touche ta vitalité et la confiance que tu mets dans ta propre vie.
+  - après : Cette période touche ton énergie et la confiance que tu accordes à tes choix.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Résumé**
+  - avant : Ces mois te demandent plus que tu ne te sens capable de donner.
+  - après : Ces mois te demandent parfois plus que tu ne crois pouvoir donner.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Résumé**
+  - avant : Saturne se tient en tension avec ton Soleil.
+  - après : Tu avances en faisant face aux difficultés.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Résumé**
+  - avant : Ces mois te demandent plus que tu ne te sens capable de donner.
+  - après : Chaque effort te permet de mieux connaître tes capacités.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Résumé**
+  - avant : Ce qui tient vraiment finit par se voir, et ce qui n'était qu'une façade demande à être revisité.
+  - après : Ce qui tient vraiment finit par se voir, et ce qui repose sur les apparences demande à être revu.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Au quotidien**
+  - avant : On te confie une tâche que tu n'as jamais faite et tu acceptes en serrant les dents.
+  - après : On te confie une tâche que tu n'as jamais faite et tu acceptes malgré tes doutes.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Au quotidien**
+  - avant : Tu dis non à une sortie pour finir un travail.
+  - après : Tu refuses une sortie pour terminer un travail.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Au quotidien**
+  - avant : Le miroir te renvoie une image fatiguée, et tu te juges.
+  - après : Devant le miroir, tu remarques les signes de fatigue et tu te juges.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Au quotidien**
+  - avant : Puis une chose aboutit et quelqu'un te remercie.
+  - après : Puis un projet aboutit et quelqu'un te remercie.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Au quotidien**
+  - avant : Tu découvres aussi que tu compares tes progrès à ceux des autres sans connaître leur point de départ.
+  - après : Tu remarques aussi que tu compares tes progrès à ceux des autres sans connaître leur point de départ.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Au quotidien**
+  - avant : Tu réalises que tu l'as fait, sans grande assurance, et que cela a suffi.
+  - après : Tu constates que tu as réussi, même sans grande assurance, et que cela a suffi.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Le revers**
+  - avant : Si tu résistes, tu te punis.
+  - après : Si tu résistes à cette période, tu risques de te punir.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Le revers**
+  - avant : Tu travailles plus pour prouver que tu vaux, et tu ne t'autorises aucun répit.
+  - après : Tu travailles davantage pour prouver ta valeur et tu ne t'accordes aucun répit.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Le revers**
+  - avant : Le corps suit avec des tensions, des nuits courtes, une irritabilité qui surprend.
+  - après : Ton corps réagit par des tensions, des nuits courtes et une irritabilité inhabituelle.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Le revers**
+  - avant : Rien ne t'empêche de résister en t'effaçant.
+  - après : Tu peux aussi te mettre en retrait.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Le revers**
+  - avant : Tu attends le bon moment, tu refuses les occasions, tu laisses passer.
+  - après : Tu attends le bon moment, tu refuses des occasions et tu laisses passer des possibilités.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Le revers**
+  - avant : Son travail consiste à traverser l'épreuve sans te perdre.
+  - après : Tu gagnes à avancer avec rigueur tout en respectant tes limites.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · En bref**
+  - avant : Saturne met ton Soleil à l'épreuve, et ta confiance en sort plus solide.
+  - après : Saturne met ton Soleil à l'épreuve et renforce peu à peu ta confiance.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui se passe**
+  - avant : La tâche te paraît parfois plus grande que toi.
+  - après : Certaines tâches te paraissent plus grandes que tes capacités.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui se passe**
+  - avant : Une responsabilité arrive et tu te demandes si tu as le droit de la prendre.
+  - après : Une responsabilité arrive et tu te demandes si tu peux vraiment l'assumer.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui se passe**
+  - avant : Une critique te touche plus que d'habitude, même quand elle est juste.
+  - après : Une critique te touche davantage que d'habitude, même lorsqu'elle est justifiée.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui se passe**
+  - avant : Tu compares ton parcours à celui des autres et tu trouves des retards partout.
+  - après : Tu compares ton parcours à celui des autres et tu as l'impression d'accumuler les retards.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui se passe**
+  - avant : En même temps, une force se développe.
+  - après : En même temps, tu découvres une force nouvelle.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui se passe**
+  - avant : Tu découvres que tu peux faire des choses difficiles.
+  - après : Tu constates que tu peux accomplir des choses difficiles.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui se passe**
+  - avant : Tu tiens un engagement, tu traverses une période chargée, tu apprends un métier.
+  - après : Tu respectes un engagement, tu traverses une période chargée ou tu apprends un métier.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui se passe**
+  - avant : Chaque effort laisse une trace.
+  - après : Chaque effort te donne une preuve de tes capacités.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui se passe**
+  - avant : Ta confiance cesse d'être une humeur et devient une expérience.
+  - après : Ta confiance repose peu à peu sur ton expérience plutôt que sur ton humeur.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui se passe**
+  - avant : Ce passage t'apprend la différence entre attendre le bon moment et se mettre en route.
+  - après : Tu comprends mieux la différence entre attendre le bon moment et passer à l'action.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui se passe**
+  - avant : Tu t'aperçois que tu supportes mieux une critique quand elle vient de quelqu'un qui te connaît vraiment.
+  - après : Tu remarques aussi qu'une critique te touche moins lorsqu'elle vient d'une personne qui te connaît bien.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui se passe**
+  - avant : La seconde dépend de toi.
+  - après : Tu apprends à faire confiance à ce que tu accomplis.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui aide**
+  - avant : Sépare la voix qui juge de la voix qui constate.
+  - après : Fais la différence entre la voix qui te juge et celle qui décrit la situation.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui aide**
+  - avant : La première dit que tu n'es pas à la hauteur.
+  - après : La première affirme que tu n'es pas à la hauteur.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui aide**
+  - avant : La seconde dit ce qui reste à faire.
+  - après : La seconde te montre ce qu'il reste à faire.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui aide**
+  - avant : Écris la tâche suivante, pas la liste entière.
+  - après : Écris la prochaine tâche plutôt que toute la liste.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui aide**
+  - avant : Demande de l'aide avant d'être au bord du gouffre.
+  - après : Demande de l'aide avant d'être à bout.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui aide**
+  - avant : Garde une marge, un soir libre, une heure sans obligation.
+  - après : Garde du temps libre dans ta semaine, que ce soit une soirée ou une heure sans obligation.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui aide**
+  - avant : Note ce que tu as fait, pas seulement ce qui manque.
+  - après : Réduis tes exigences lorsqu'elles sont inutilement élevées.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui aide**
+  - avant : Note ce que tu as fait, pas seulement ce qui manque.
+  - après : Note ce que tu accomplis, pas seulement ce qu'il te reste à faire.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui aide**
+  - avant : Un carnet de réalisations, même court, donne une mesure plus juste que la mémoire.
+  - après : Un petit carnet de réalisations te donne une mesure plus juste que ta mémoire.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui aide**
+  - avant : Si une journée tourne mal, laisse-la se terminer sans en tirer une conclusion sur toi.
+  - après : Si une journée tourne mal, laisse-la se terminer sans en tirer de conclusion sur ta valeur.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Ce qui aide**
+  - avant : Tu as la possibilité de parler à une personne qui te connaît bien et qui ne te ménage pas.
+  - après : Tu peux aussi parler à une personne qui te connaît bien et qui te répond franchement.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Quand ça se termine**
+  - avant : Tu gardes une confiance qui a passé un test.
+  - après : Tu gardes une confiance qui a traversé des difficultés.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Quand ça se termine**
+  - avant : Tu sais de quoi tu es capable parce que tu l'as fait.
+  - après : Tu connais mieux tes capacités parce que tu as pu les mettre à l'épreuve.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Quand ça se termine**
+  - avant : Tu as moins besoin d'approbation.
+  - après : Tu as moins besoin de l'approbation des autres.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Quand ça se termine**
+  - avant : Tu comprends aussi traverser une période difficile sans te raconter une histoire plus dure que la réalité.
+  - après : Tu sais traverser une période difficile sans rendre la réalité plus dure qu'elle ne l'est.
+- **transits_lents:transits_lents:saturne_carre-opposition_soleil · Quand ça se termine**
+  - avant : Les responsabilités que tu portes te ressemblent davantage, et tu sais dire non à celles qui ne te ressemblent pas.
+  - après : Les responsabilités que tu assumes te ressemblent davantage, et tu sais refuser celles qui ne te conviennent pas.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Résumé**
+  - avant : Saturne exige de ta Lune une base plus solide.
+  - après : Saturne met ta Lune en tension et t'invite à renforcer ta sécurité intérieure.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Résumé**
+  - avant : La période touche ta sensibilité et la manière dont tu te laisses prendre soin.
+  - après : Cette période touche ta sensibilité et ta façon de recevoir de l'attention.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Résumé**
+  - avant : Ces mois chargent ta vie affective d'obligations.
+  - après : Les obligations prennent parfois beaucoup de place dans ta vie affective.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Résumé**
+  - avant : Il demande des limites claires, pour que les liens respirent au lieu de s'user.
+  - après : Tu as besoin de poser des limites claires pour préserver tes liens.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Résumé**
+  - avant : Le lien se construit dans la durée.
+  - après : Tu découvres lesquels peuvent tenir dans la durée.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Au quotidien**
+  - avant : Tu rentres du travail et tu t'occupes des autres avant de t'occuper de toi.
+  - après : Tu rentres du travail et tu t'occupes des autres avant de penser à toi.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Au quotidien**
+  - avant : La maison demande des réparations et tu repousses.
+  - après : La maison demande des réparations et tu les repousses.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Au quotidien**
+  - avant : Le soir venu, tu t'endors difficilement parce que tu repenses à une conversation.
+  - après : Le soir, tu as du mal à t'endormir parce que tu repenses à une conversation.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Au quotidien**
+  - avant : Tu observes aussi que tu as besoin de quelques minutes de calme en rentrant, avant de parler à qui que ce soit.
+  - après : Tu remarques aussi que tu as besoin de quelques minutes de calme en rentrant avant de parler aux autres.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Au quotidien**
+  - avant : Tu t'aperçois que tu as besoin de te reposer avant de répondre.
+  - après : Tu comprends que tu dois parfois te reposer avant de répondre.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Au quotidien**
+  - avant : Un proche te demande comment tu vas, et tu réponds franchement pour une fois.
+  - après : Un proche te demande comment tu vas, et tu lui réponds franchement pour une fois.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Le revers**
+  - avant : Si tu forces, tu avales.
+  - après : Si tu forces, tu gardes tout pour toi.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Le revers**
+  - avant : Tu dis que tout va bien et tu accumules.
+  - après : Tu dis que tout va bien et tu accumules les frustrations.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Le revers**
+  - avant : Puis un détail fait déborder, et tu ne comprends pas d'où vient la colère.
+  - après : Puis un détail fait déborder ta colère, et tu as du mal à comprendre sa source.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Le revers**
+  - avant : Une piste consiste à tout tenir à distance.
+  - après : Tu peux aussi garder les autres à distance.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Le revers**
+  - avant : Tu t'occupes, tu organises, tu ne demandes rien.
+  - après : Tu t'occupes, tu organises et tu ne demandes rien.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Le revers**
+  - avant : Le lien se refroidit sans dispute.
+  - après : Les liens se refroidissent peu à peu.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Le revers**
+  - avant : Il y a aussi la culpabilité, qui revient chaque fois que tu prends du temps pour toi.
+  - après : La culpabilité revient également chaque fois que tu prends du temps pour toi.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Le revers**
+  - avant : Prendre tes besoins au sérieux sans en faire un drame.
+  - après : Tu gagnes à reconnaître tes besoins et à leur faire une place sans te juger.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · En bref**
+  - avant : Saturne met ta Lune à l'épreuve, et tes besoins apprennent à se dire.
+  - après : Saturne met ta Lune à l'épreuve et t'invite à exprimer tes besoins.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui se passe**
+  - avant : Tu observes que tu donnes beaucoup et que tu reçois moins.
+  - après : Tu remarques que tu donnes beaucoup et que tu reçois moins en retour.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui se passe**
+  - avant : Tu te dis que ce n'est pas grave, puis une fatigue ancienne remonte.
+  - après : Tu te dis que ce n'est pas grave, puis une vieille fatigue revient.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui se passe**
+  - avant : Tu as besoin de calme et les autres ont besoin de toi.
+  - après : Tu as besoin de calme pendant que les autres ont besoin de toi.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui se passe**
+  - avant : Le passage te fait sentir cet écart.
+  - après : Cette période te fait mieux voir cet écart.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui se passe**
+  - avant : Il te rend aussi plus lucide sur les liens qui tiennent vraiment.
+  - après : Elle t'aide aussi à reconnaître les liens qui tiennent vraiment.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui se passe**
+  - avant : Tu vois ceux qui prennent sans demander, ceux qui restent quand c'est difficile.
+  - après : Tu remarques les personnes qui prennent sans demander et celles qui restent quand les choses deviennent difficiles.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui se passe**
+  - avant : Tu apprends à dire ce que tu ressens avant que cela ne devienne un reproche.
+  - après : Tu apprends à exprimer tes émotions avant qu'elles se transforment en reproches.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui se passe**
+  - avant : Parfois une conversation simple change beaucoup.
+  - après : Une conversation simple peut parfois changer beaucoup de choses.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui se passe**
+  - avant : Elles permettent de rester proche sans se perdre.
+  - après : Tu découvres que les limites permettent de rester proche des autres sans te perdre.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui se passe**
+  - avant : Tu observes que tu supportes mieux une déception quand tu l'as vue venir.
+  - après : Tu remarques aussi qu'une déception est plus facile à vivre lorsque tu l'as vue venir.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui se passe**
+  - avant : La surprise pèse plus que la nouvelle elle-même.
+  - après : La surprise pèse parfois plus que la nouvelle elle-même.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui aide**
+  - avant : Nomme le besoin avant qu'il ne se transforme en rancune.
+  - après : Exprime tes besoins avant que la frustration s'installe.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui aide**
+  - avant : Protège un moment de repos dans la semaine et tiens-le comme un rendez-vous.
+  - après : Protège un moment de repos dans ta semaine et garde-le comme un rendez-vous.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui aide**
+  - avant : Demande une aide concrète, pas un soutien général.
+  - après : Demande une aide concrète plutôt qu'un soutien général.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui aide**
+  - avant : Simplifie la maison, allège une pièce, ouvre une fenêtre.
+  - après : Simplifie la maison, allège une pièce ou ouvre une fenêtre.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui aide**
+  - avant : Un dîner simple peut suffire.
+  - après : Un repas simple peut suffire.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui aide**
+  - avant : Tu peux encore écrire ce que tu portes pour voir ce qui pourrait être posé.
+  - après : Tu peux aussi écrire ce que tu portes pour voir ce que tu pourrais laisser de côté.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui aide**
+  - avant : Tu peux aussi demander à l'autre ce dont il a besoin, pour sortir du rôle de {celui|celle} qui devine tout.
+  - après : Demande à l'autre ce dont il a besoin pour éviter de jouer le rôle de {celui|celle} qui devine tout.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Ce qui aide**
+  - avant : La période demande de choisir qui entre et à quel rythme.
+  - après : Prends le temps de choisir les personnes avec qui tu partages ton quotidien et la place que tu leur accordes.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Quand ça se termine**
+  - avant : Ce que tu retiens, c'est une intimité plus claire.
+  - après : Tu gardes des liens plus clairs et plus équilibrés.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Quand ça se termine**
+  - avant : Tu sais ce dont tu as besoin et comment le dire.
+  - après : Tu connais mieux tes besoins et tu sais les exprimer.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Quand ça se termine**
+  - avant : Les liens qui comptent ont traversé une période de vérité.
+  - après : Les relations importantes ont traversé une période de vérité.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Quand ça se termine**
+  - avant : Tu sais maintenant reconnaître une relation qui te demande plus qu'elle ne te rend.
+  - après : Tu reconnais mieux les liens qui te demandent beaucoup sans rien te rendre.
+- **transits_lents:transits_lents:saturne_carre-opposition_lune · Quand ça se termine**
+  - avant : Tu découvres que protéger ton calme n'éloigne pas les personnes qui t'aiment.
+  - après : Tu constates que protéger ton calme permet de préserver les relations avec les personnes qui t'aiment.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Résumé**
+  - avant : Saturne se tient en tension avec ton Ascendant.
+  - après : Saturne se place en tension avec ton Ascendant.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Résumé**
+  - avant : La période porte sur ton apparence, ton énergie physique et ton élan vers les autres.
+  - après : Cette période touche ton apparence, ton énergie physique et ta façon d'aller vers les autres.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Résumé**
+  - avant : Les regards se posent parfois sur toi, et tu te sens mal à l'aise dans ta peau.
+  - après : Tu portes parfois plus d'attention au regard des gens et tu te sens moins à l'aise dans ton corps.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Résumé**
+  - avant : Il s'agit plutôt de bâtir une présence qui te ressemble, sans forcer.
+  - après : Ces mois t'invitent à bâtir une présence qui te ressemble, sans chercher à forcer les choses.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Résumé**
+  - avant : Le corps est le premier concerné.
+  - après : Ton corps devient un repère important pour trouver ton rythme.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Au quotidien**
+  - avant : Tu changes de style, tu achètes moins mais mieux.
+  - après : Tu changes de style et tu achètes moins, mais mieux.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Au quotidien**
+  - avant : Dans une réunion, on te regarde parler et tu sens tes épaules se raidir.
+  - après : Dans une réunion, tu sens tes épaules se raidir quand les autres te regardent parler.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Au quotidien**
+  - avant : Tu commences une marche ou un étirement parce que le corps le demande.
+  - après : Tu commences à marcher ou à faire des étirements parce que ton corps le demande.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Au quotidien**
+  - avant : Tu vois aussi que tu te tiens plus {droit|droite} dans les jours où tu as bien dormi.
+  - après : Tu remarques aussi que tu te tiens plus {droit|droite} après une bonne nuit de sommeil.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Au quotidien**
+  - avant : Le corps te le rend tout de suite.
+  - après : Ton corps te le fait sentir rapidement.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Au quotidien**
+  - avant : Tu poses un pas plus lent sans t'en rendre compte.
+  - après : Tu ralentis parfois tes pas sans même t'en rendre compte.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Au quotidien**
+  - avant : Tu découvres que les gens t'écoutent davantage quand tu ralentis.
+  - après : Tu découvres que les gens t'écoutent davantage quand tu prends ton temps.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Le revers**
+  - avant : Lorsque tu résistes, tu te cuirasses.
+  - après : Lorsque tu résistes, tu te construis une armure.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Le revers**
+  - avant : Tu gardes une posture rigide pour ne rien laisser paraître, et le corps se fatigue.
+  - après : Tu gardes une posture rigide pour cacher ce que tu ressens, et ton corps se fatigue.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Le revers**
+  - avant : Tu refuses de reconnaître une gêne et tu attends que ça passe.
+  - après : Tu refuses de reconnaître un malaise et tu attends qu'il passe.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Le revers**
+  - avant : L'autre piège consiste à tout miser sur l'apparence.
+  - après : Tu peux aussi accorder trop d'importance à ton apparence.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Le revers**
+  - avant : Tu changes de look, tu compares, tu corriges sans fin.
+  - après : Tu changes de style, tu te compares et tu cherches sans cesse à corriger des détails.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Le revers**
+  - avant : Tu changes de look, tu compares, tu corriges sans fin.
+  - après : Tu gagnes à trouver une présence qui respecte tes besoins et ton rythme.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · En bref**
+  - avant : Saturne met ta présence à l'épreuve, et ton corps apprend à se tenir autrement.
+  - après : Saturne met ta présence à l'épreuve et t'invite à trouver un nouvel équilibre.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu vois plus clair dans la place que tu occupes.
+  - après : Tu réfléchis davantage à la place que tu occupes et à la façon dont les autres te voient.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui se passe**
+  - avant : Une remarque sur ton apparence te reste en tête plus longtemps que nécessaire.
+  - après : Une remarque sur ton apparence te reste en tête plus longtemps que prévu.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui se passe**
+  - avant : Le corps réclame aussi de l'attention.
+  - après : Ton corps réclame aussi de l'attention.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui se passe**
+  - avant : Une fatigue qui traîne, une tension dans le dos, un sommeil moins réparateur.
+  - après : Tu remarques une fatigue qui dure, une tension dans le dos ou un sommeil moins réparateur.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu as envie de te simplifier, de faire moins d'efforts pour paraître.
+  - après : Tu as envie de simplifier ton apparence et de faire moins d'efforts pour plaire.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu remarques que tu as besoin de silence pour te retrouver.
+  - après : Peu à peu, tu développes une autre façon de te présenter.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu te tiens autrement, tu parles plus lentement, tu arrives avec plus de calme.
+  - après : Tu te tiens différemment, tu parles plus lentement et tu abordes les rencontres avec plus de calme.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui se passe**
+  - avant : Elle vient de la manière dont on habite son corps.
+  - après : Tu comprends que ta présence passe aussi par la façon dont tu habites ton corps.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu vois bien que tu as besoin de te retirer un moment après une rencontre, même agréable.
+  - après : Tu remarques que tu as besoin de prendre un moment pour toi après une rencontre, même agréable.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu remarques que tu as besoin de silence pour te retrouver.
+  - après : Le silence t'aide à retrouver ton équilibre.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui se passe**
+  - avant : Tu as envie de te simplifier, de faire moins d'efforts pour paraître.
+  - après : Cette période te permet de mieux reconnaître ce besoin.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui aide**
+  - avant : Donne au corps une routine simple et tenue.
+  - après : Donne à ton corps une routine simple et régulière.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui aide**
+  - avant : Un peu de mouvement chaque jour, même court, des horaires de sommeil plus réguliers et une alimentation sans complication.
+  - après : Bouge un peu chaque jour, même pendant quelques minutes, garde des heures de sommeil assez stables et mange simplement.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui aide**
+  - avant : Choisis une chose visible à simplifier et laisse le reste tranquille.
+  - après : Choisis un élément visible à simplifier et laisse le reste tranquille.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui aide**
+  - avant : Arrive en avance pour ne pas entrer dans la précipitation.
+  - après : Arrive en avance pour éviter la précipitation.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui aide**
+  - avant : Quand tu te surprends à te juger devant un miroir, demande-toi si tu es à l'aise pour faire ta journée.
+  - après : Quand tu te juges devant le miroir, demande-toi si tu te sens à l'aise pour commencer ta journée.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui aide**
+  - avant : Tu peux aussi demander à une personne de confiance ce que sa présence te fait ressentir.
+  - après : Tu peux aussi demander à une personne de confiance comment elle se sent en ta présence.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui aide**
+  - avant : Choisis une activité physique qui ne ressemble pas à une performance, parce qu'une marche régulière suffit souvent.
+  - après : Choisis une activité physique qui ne ressemble pas à une performance.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui aide**
+  - avant : Donne au corps une routine simple et tenue.
+  - après : Une marche régulière peut suffire.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Ce qui aide**
+  - avant : Le passage se traverse par le corps plus que par les idées.
+  - après : Tu traverses cette période en accordant plus d'attention à ton corps qu'à ton apparence.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Quand ça se termine**
+  - avant : Tu te présentes sans avoir besoin de te composer un visage.
+  - après : Tu habites davantage ton corps et tu te présentes sans avoir besoin de préparer ton visage.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Quand ça se termine**
+  - avant : Les autres te voient plus clairement et cela te coûte moins.
+  - après : Les autres te voient plus clairement et tu te sens plus à l'aise dans les rencontres.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Quand ça se termine**
+  - avant : Cette période t'apprend aussi que ta présence tient mieux quand tu t'accordes du repos.
+  - après : Tu comprends que ta présence gagne en assurance quand tu respectes ton besoin de repos.
+- **transits_lents:transits_lents:saturne_carre-opposition_asc · Quand ça se termine**
+  - avant : Cette période t'a montré qu'une présence calme se remarque plus qu'une présence forcée.
+  - après : Tu découvres qu'une attitude calme attire davantage l'attention qu'une présence forcée.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Résumé**
+  - avant : Saturne demande des comptes à ton Milieu du Ciel.
+  - après : Saturne met ton Milieu du Ciel sous tension.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Résumé**
+  - avant : La période touche ta direction professionnelle et la place que tu prends au-dehors.
+  - après : Cette période touche ta direction professionnelle et la place que tu occupes dans le monde.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Résumé**
+  - avant : Tu te demandes si ta route tient encore.
+  - après : Tu te demandes si ton parcours te convient encore.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Résumé**
+  - avant : Tu te demandes si ta route tient encore.
+  - après : Certaines déceptions t'aident à voir plus clair.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Résumé**
+  - avant : Il demande de regarder le prix que tu paies et de choisir ce qui mérite d'être construit.
+  - après : Tu réfléchis au prix que tu paies pour ton travail et à ce que tu souhaites vraiment construire.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Au quotidien**
+  - avant : Un collègue obtient ce que tu espérais et tu souris quand même.
+  - après : Un collègue obtient le poste que tu espérais et tu lui souris quand même.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Au quotidien**
+  - avant : Tu acceptes une charge supplémentaire parce que refuser te semble risqué.
+  - après : Tu acceptes une charge supplémentaire parce que tu crains de refuser.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Au quotidien**
+  - avant : Tu passes du temps à chercher une autre voie, puis tu refermes l'ordinateur.
+  - après : Tu cherches parfois une autre voie, puis tu refermes ton ordinateur.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Au quotidien**
+  - avant : Une conversation avec un proche te fait dire tout haut ce que tu pensais tout bas.
+  - après : Une conversation avec un proche te pousse à exprimer tout haut ce que tu pensais tout bas.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Au quotidien**
+  - avant : Tu vois bien aussi que tu supportes moins bien les réunions qui ne servent à rien.
+  - après : Tu remarques aussi que tu supportes moins bien les réunions inutiles.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Au quotidien**
+  - avant : Tu vois que certaines tâches te redonnent de l'énergie, et tu t'en souviens.
+  - après : Tu identifies les tâches qui te redonnent de l'énergie et tu gardes cette information en tête.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Le revers**
+  - avant : Lorsque tu forces, tu pousses contre un mur.
+  - après : Lorsque tu forces, tu as l'impression de pousser contre un mur.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Le revers**
+  - avant : Tu travailles plus pour obtenir une reconnaissance qui ne vient pas.
+  - après : Tu travailles davantage pour obtenir une reconnaissance qui tarde à venir.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Le revers**
+  - avant : L'amertume s'installe et tu te durcis avec les autres.
+  - après : L'amertume s'installe et tu deviens plus {dur|dure} avec les autres.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Le revers**
+  - avant : Tu gardes un poste qui t'use parce que tu connais le chemin.
+  - après : Tu peux aussi rester dans un poste par peur du changement.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Le revers**
+  - avant : Tu gardes un poste qui t'use parce que tu connais le chemin.
+  - après : Tu gardes un travail qui t'use parce que tu connais déjà ce chemin.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Le revers**
+  - avant : Tu appelles cela de la prudence et le temps file.
+  - après : Tu appelles cela de la prudence et le temps passe.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Le revers**
+  - avant : Ce moment demande de ne pas confondre la sécurité avec l'immobilité.
+  - après : Tu gagnes à distinguer la sécurité que t'apporte ton travail de l'immobilité qui t'empêche d'avancer.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · En bref**
+  - avant : Saturne met ta direction à l'épreuve, et ton travail demande à devenir plus vrai.
+  - après : Saturne met ta direction professionnelle à l'épreuve et t'invite à revoir tes choix.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui se passe**
+  - avant : Tu sens un poids dans ce que tu fais.
+  - après : Tu ressens un poids dans ton travail.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui se passe**
+  - avant : Le travail demande plus d'heures et donne moins de satisfaction.
+  - après : Il demande plus d'heures et t'apporte moins de satisfaction.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui se passe**
+  - avant : Une reconnaissance attendue n'arrive pas, ou arrive avec des conditions.
+  - après : Une reconnaissance que tu attends n'arrive pas ou s'accompagne de conditions.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui se passe**
+  - avant : Une voix intérieure dit que tu devrais être plus loin, plus {installé|installée}, plus {reconnu|reconnue}.
+  - après : Une voix intérieure te dit que tu devrais être plus loin, plus {installé|installée} et plus {reconnu|reconnue}.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui se passe**
+  - avant : Cette voix compare et ne s'arrête pas.
+  - après : Cette voix compare sans arrêt ton parcours à celui des autres.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui se passe**
+  - avant : Parallèlement, le passage te donne une lucidité rare.
+  - après : En même temps, tu développes une lucidité nouvelle.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui se passe**
+  - avant : Une tâche, un poste, une manière de travailler.
+  - après : Tu vois mieux ce qui ne fonctionne plus, qu'il s'agisse d'une tâche, d'un poste ou d'une façon de travailler.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui se passe**
+  - avant : Tu peux commencer par nommer ce qui ne va plus.
+  - après : Tu peux commencer par nommer ce qui doit changer.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui se passe**
+  - avant : Tu distingues que tu as besoin de comprendre le sens de ce que tu fais, et non seulement de bien le faire.
+  - après : Tu comprends que tu as besoin de trouver un sens à ton travail, au-delà du fait de bien l'accomplir.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui se passe**
+  - avant : Tu vois aussi que tu as besoin de parler à quelqu'un qui comprend ton métier.
+  - après : Tu ressens aussi le besoin de parler à quelqu'un qui connaît bien ton métier.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui se passe**
+  - avant : Cette clarté est le premier matériau d'une direction plus juste.
+  - après : Cette réflexion t'aide à trouver une direction qui te convient davantage.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui aide**
+  - avant : Clarifie ce que réussir veut dire pour toi, pas pour ton entourage.
+  - après : Définis ce que réussir signifie pour toi, plutôt que pour ton entourage.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui aide**
+  - avant : Écris trois choses que tu veux garder dans ton travail et trois choses que tu ne veux plus.
+  - après : Écris trois choses que tu veux garder dans ton travail et trois choses que tu souhaites changer.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui aide**
+  - avant : Choisis une étape réaliste et donne-lui un délai.
+  - après : Choisis une étape réaliste et fixe-toi un délai.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui aide**
+  - avant : Refuse une occasion flatteuse si elle t'éloigne de ce qui compte.
+  - après : Refuse une occasion flatteuse si elle t'éloigne de tes priorités.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui aide**
+  - avant : Demande les moyens dont tu as besoin au lieu d'attendre qu'on les devine.
+  - après : Demande les moyens dont tu as besoin plutôt que d'attendre que les autres les devinent.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui aide**
+  - avant : Tu peux noter ce que tu fais bien, pour ne pas mesurer ton travail uniquement à ce qui manque.
+  - après : Note aussi ce que tu fais bien pour ne pas mesurer ton travail uniquement à ce qui manque.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui aide**
+  - avant : Garde une vie en dehors du travail, parce que la direction se voit mieux quand on n'est pas épuisé.
+  - après : Garde une vie en dehors du travail.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Ce qui aide**
+  - avant : Écris trois choses que tu veux garder dans ton travail et trois choses que tu ne veux plus.
+  - après : Tu réfléchis mieux à ton avenir quand tu as le temps de souffler.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Quand ça se termine**
+  - avant : Tu sais ce que tu veux construire et ce que tu laisses derrière toi.
+  - après : Tu sais mieux ce que tu veux construire et ce que tu souhaites laisser derrière toi.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Quand ça se termine**
+  - avant : Ton travail te ressemble davantage, ou tu as commencé à préparer autre chose.
+  - après : Ton travail te ressemble davantage ou tu as commencé à préparer un changement.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Quand ça se termine**
+  - avant : Tu emportes aussi l'idée que ta valeur ne dépend pas de ton titre.
+  - après : Tu comprends aussi que ta valeur ne dépend pas de ton titre professionnel.
+- **transits_lents:transits_lents:saturne_carre-opposition_mc · Quand ça se termine**
+  - avant : Tu retiens aussi que le chemin compte.
+  - après : Tu retiens que le chemin compte et que tu construis ta légitimité par tes actions.
