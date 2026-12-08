@@ -1,0 +1,15 @@
+1. Nomme à voix haute ce qui te rassurerait en ce moment, même sans personne pour l'entendre. Tu n'as rien à régler tout de suite. Le but est de reconnaître ce besoin et de lui faire une place.
+2. Accorde aujourd'hui une vraie place à ton besoin, même face au rôle qu'on attend de toi. Prends une pause, garde le silence ou exprime un refus avec douceur. Une limite posée calmement protège ton énergie sans créer de conflit.
+3. Montre aujourd'hui un goût bien à toi, même discret, comme un vêtement ou un objet sur ton bureau. Exprimer ce que tu aimes devient plus naturel avec l'habitude, sans avoir à convaincre qui que ce soit.
+4. Accueille aujourd'hui un compliment sur ton goût sans le minimiser. Dis simplement merci, sans ajouter d'excuse. Laisse la reconnaissance prendre sa place.
+5. Exprime aujourd'hui l'avis que tu gardes pour toi depuis un moment, en commençant tes phrases par « je ». Formulé simplement et directement, il a de bonnes chances d'être entendu, alors qu'une allusion pourrait passer inaperçue.
+6. Laisse quelqu'un finir sa phrase avant de répondre, au moins une fois aujourd'hui, même si tu crois déjà connaître la suite. Cette écoute favorise le dialogue et permet à ton idée d'être mieux reçue ensuite.
+7. Présente aujourd'hui, en une phrase claire, l'idée que tu gardais pour un meilleur moment. Le contexte est favorable pour la partager et lui donner une place dans l'esprit des autres.
+8. Dis à voix haute, devant quelqu'un, quel rôle important tu assumes habituellement en silence. Le nommer aide les autres à comprendre ce qu'ils peuvent attendre de toi et permet de faire reconnaître ton travail.
+9. Explique en une phrase calme pourquoi tu tiens à cette limite précise, sans t'excuser ni t'étendre. Dire non avec des mots simples s'apprend, et une limite clairement exprimée aide à clore la discussion.
+10. Avant de sortir ou de répondre au premier appel, nomme ton humeur en un mot, à voix haute. Mettre des mots sur une émotion t'aide à mieux comprendre tes réactions et à choisir ta façon d'aborder les autres.
+11. Va vers une personne que tu abordes rarement en premier, avec un bonjour ou une question simple. Faire le premier pas montre ton intérêt et facilite la conversation, même si l'aisance vient progressivement.
+12. Trouve un moment dans la journée pour décider par toi-même d'une chose, même minime, sans demander d'accord, comme l'heure d'un appel ou l'ordre d'une tâche. Ta liberté se construit aussi dans ces petits choix.
+13. Face à une demande de preuve ou de résultat, distingue clairement ce que tu as déjà fait de ce que tu souhaites encore accomplir. Les deux ont leur importance, et le travail à venir permet de rapprocher les résultats de tes objectifs.
+14. Montre à une personne de confiance le rêve ou le projet que tu gardes d'habitude pour toi. Le partager lui donne une place plus concrète, et la réaction de cette personne peut t'encourager à le poursuivre.
+15. Prends dix minutes au calme avant que la journée t'emporte. Nomme pour toi ce qui pèse, sans chercher à le résoudre tout de suite. Le reconnaître clairement aide déjà à mieux l'aborder.
