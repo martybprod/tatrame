@@ -408,6 +408,7 @@ function styles() {
 .gd-rose:focus-visible{outline:1px solid var(--accent);outline-offset:3px}
 .gd-corps{flex:1;min-width:0;cursor:pointer}
 .gd-carte .gd-q{font-family:var(--serif);font-size:17px;line-height:1.3;color:var(--encre)}
+.gd-carte .gd-pourquoi{font-size:13.5px;line-height:1.45;color:var(--encre2);margin:3px 0 0}
 .gd-carte .gd-sous{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;margin-top:4px;font-size:12.5px;color:var(--encre3)}
 .gd-carte .gd-sous b{font-weight:500;color:var(--accent-doux)}
 .gd-carte .bulle-place{top:68px;left:4px;--fleche:28px}
@@ -490,8 +491,9 @@ function carteJour() {
   hote.innerHTML = `<div class="carte gd-carte">
     <button class="gd-rose" type="button" data-gd="aide" aria-expanded="false" aria-label="À quoi sert cette carte ?">
       ${rosace(B, { classe: 'gd-medaillon' })}<span class="gd-i" aria-hidden="true">i</span></button>
-    <div class="gd-corps" data-gd="lire" role="button" tabindex="0" title="${esc(pourquoi)}">
+    <div class="gd-corps" data-gd="lire" role="button" tabindex="0">
       <div class="gd-q">${esc(typo(q.q))}</div>
+      <p class="gd-pourquoi">${esc(typo(pourquoi))}</p>
       <div class="gd-sous"><b>${fini ? 'Relire ›' : `Lire · ${minutes(p.v.bouchees[p.i].mots)} min ›`}</b>
         <button class="gd-lien" type="button" data-gd="trame">${nom ? 'En apprendre plus sur ' + esc(nom) : 'Toutes tes questions'}</button></div>
     </div>
@@ -509,7 +511,7 @@ function basculerAide(carte, rose) {
   if (ouverte) { ouverte.remove(); rose.setAttribute('aria-expanded', 'false'); return; }
   const b = document.createElement('div');
   b.className = 'bulle-trame bulle-place'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'Ta rosace');
-  b.innerHTML = `<h3>Ta rosace</h3><p>Chaque point est un texte écrit pour toi : ton thème, tes nombres, tes cartes. Chaque jour, une question t'en propose une petite partie, choisie selon le ciel du moment. Les points s'allument à mesure que tu lis.</p>`;
+  b.innerHTML = `<h3>Ta rosace</h3><p>Ces textes ne changent pas d'un jour à l'autre : ils décrivent ton thème complet (ton ciel de naissance, tes nombres, tes cartes). Chaque jour, une question t'en propose une petite partie, choisie selon le ciel du moment. Chaque point de la rosace est un de ces textes, et il s'allume quand tu l'as lu.</p>`;
   carte.appendChild(b); rose.setAttribute('aria-expanded', 'true');
   const fermer = ev => {
     if (ev.type === 'keydown' && ev.key !== 'Escape') return;
