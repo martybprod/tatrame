@@ -44,7 +44,7 @@ CLES = {v: k for k, v in ETIQUETTES.items()}
 
 CONSIGNES = """## Consignes pour l'outil de reformulation — à lire avant tout
 
-Ces textes viennent de **Ta Trame**, une app d'astrologie, de numérologie et de tarot en français québécois.
+Ces textes viennent de **Ta Trame**, une app d'astrologie, de numérologie et de tarot en français standard, compris en France comme au Québec.
 Ils ont déjà été retravaillés une fois. Ta tâche : **la touche finale**, pour qu'ils soient très agréables à lire.
 
 **Relis CHAQUE champ avec ces critères et améliore-le. Laisse un texte tel quel seulement s'il les respecte déjà tous.**
@@ -53,9 +53,17 @@ Ils ont déjà été retravaillés une fois. Ta tâche : **la touche finale**, p
    Le lecteur comprend à la première lecture. Le ton reste celui d'un ami lucide et bienveillant.
 2. **Retire les redites, pas la chaleur.** Une idée dite deux fois : garde la meilleure. Un mot plein qui revient
    trois fois : varie. Mais garde les scènes concrètes, les exemples et les explications. Le texte reste **aéré** :
-   jamais compact, jamais télégraphique, jamais sec. **Ne rallonge jamais un texte** : même nombre de mots ou un peu moins. Au-delà de +10 %, ta version est refusée.
+   jamais compact, jamais télégraphique, jamais sec.
+   **RÈGLE ABSOLUE DE LONGUEUR : ne rallonge JAMAIS un texte.** Chaque champ a un plafond de mots, donné dans
+   la liste « Plafonds » plus bas. Compte tes mots avant de rendre ta version. Au-dessus du plafond, elle est
+   refusée automatiquement et tout ton travail sur ce champ est perdu. Pour clarifier, remplace : ne rajoute pas.
 3. **Dis ce qui EST, jamais ce que ce n'est pas.** Pas de « Ce n'est pas X, c'est Y », pas de « ça ne vient pas de… »,
    pas de « ce n'est pas un verdict / un échec ». Formule directement en positif.
+3b. **Ne change jamais le sens.** Interdit d'ajouter un conseil ou une idée absente de l'original.
+3c. **Chaque phrase a un sujet et un verbe**, et le sujet est « tu » quand c'est toi qui agis. Pas de phrase
+   nominale, pas de « X : Y » télégraphique. Préfère un verbe à un adjectif (« tu manques d'énergie »).
+3d. **Une image se garde avec sa phrase d'explication, ou ne se garde pas.** Ne remplace jamais un mot courant
+   par un mot plus rare. Le plus clair, pas le plus court.
 4. **Évite ces formules toutes faites** : « tu es en train d'apprendre à », « ce qu'ils ne voient pas »,
    « ils ne voient pas non plus », « on t'a peut-être appris que », « ce qui se joue au fond, c'est »,
    « de l'intérieur, ça se sent comme », « rien à voir avec », « c'est autre chose », « le paradoxe vaut d'être connu ».
@@ -66,6 +74,9 @@ Ils ont déjà été retravaillés une fois. Ta tâche : **la touche finale**, p
 7. **Neutre en genre** : n'accorde aucun adjectif qui décrit la personne (« seul », « prêt », « fatigué »…) quand on peut
    l'éviter ; préfère un verbe ou une autre tournure. Surtout « seul » : écris « en solo », « sans personne »,
    « dans ta bulle », « de ton côté ». Et « tu es posé / calme / doux » devient « le calme revient », etc.
+7b. **Repères d'accord `{masculin|féminin}`** : si un texte contient `{attaché|attachée}` (ou une 3e forme
+   `{attaché|attachée|lié de près}`, ou `{b:prêt|prête}` pour l'autre personne), garde-le TEL QUEL avec ses accolades
+   et ses barres : l'app choisit la forme selon le genre. Tu peux en écrire un plutôt que tordre une phrase.
 8. **Même fond** : ne change pas le sens, n'ajoute aucune idée, aucune prédiction, aucun conseil médical.
    Un « piège » ou un « revers » finit toujours sur une note tournée vers l'avant.
 9. **Chaque phrase modifiée doit rester correcte et limpide.** Relis-la seule, à voix haute : syntaxe juste,
@@ -74,9 +85,6 @@ Ils ont déjà été retravaillés une fois. Ta tâche : **la touche finale**, p
 10. Si un champ te paraît mal posé, écris sous lui une ligne `Note : À REVOIR — pourquoi` plutôt que de deviner.
 
 **Format de retour** (c'est ce qui permet de reprendre ton travail) :
-7b. **Repères d'accord `{masculin|féminin}`** : si un texte contient `{attaché|attachée}` (ou une 3e forme
-   `{attaché|attachée|lié de près}`, ou `{b:prêt|prête}` pour l'autre personne), garde-le TEL QUEL avec ses accolades
-   et ses barres : l'app choisit la forme selon le genre. Tu peux en écrire un plutôt que tordre une phrase.
 - **Rends toute ta réponse dans UN SEUL bloc de code Markdown** (entre ```markdown et ```).
 - Garde les lignes de titre `#### [identifiant]` telles quelles, et les étiquettes (`Résumé :`, `Le mouvement :`…).
 - Réécris le texte après les deux-points, **sur une seule ligne par champ**. Tu peux omettre un champ que tu ne changes pas.
@@ -111,6 +119,12 @@ def exporter(stem, section, cles):
               "## Ce lot", "",
               "Les textes d'un même élément s'affichent ensemble, sur le même écran : "
               "évite qu'ils se répètent entre eux.", ""]
+    plafonds = ["**Plafonds de mots (à ne jamais dépasser) :**", ""]
+    for c in cles:
+        e = d[section][c]
+        plafonds.append(f"- {c} : " + " · ".join(
+            f"{et} ≤ {len(e[k].split())}" for k, et in ETIQUETTES.items() if isinstance(e.get(k), str)))
+    lignes += plafonds + [""]
     n = 0
     for c in cles:
         e = d[section][c]
