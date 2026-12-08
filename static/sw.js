@@ -81,7 +81,7 @@ self.addEventListener("activate", (event) => {
 // v14 → v15 (pages) le 2026-12-07 : le guide de lecture (static/guide.js)
 // est appelé par la page — sans purge, la page gardée ne le chargeait pas.
 // v15 → v16 (pages) le 2026-12-07 : le guide passe aux bouchées de 2 min.
-const CACHE_PAGES = "tatrame-pages-v16";     // la page elle-même (SWR)
+const CACHE_PAGES = "tatrame-pages-v17";     // la page elle-même (SWR)
 const CACHE_STATIQUE = "tatrame-statique-v4"; // ?v= — immuable, cache-d'abord
 const CACHE_JOUR = "tatrame-jour-v5";       // le bundle du jour (repli hors-ligne)
 

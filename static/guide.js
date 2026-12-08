@@ -400,11 +400,17 @@ function rosace(B, opts = {}) {
 function styles() {
   if (document.getElementById('gd-styles')) return;
   const css = `
-.gd-carte{position:relative;border-color:#5a4a26;background:linear-gradient(180deg,#221d15,#1b1713);margin-top:14px}
-.gd-carte .chapo{padding-right:92px}
-.gd-carte .gd-q{font-family:var(--serif);font-size:23px;line-height:1.3;color:var(--encre);padding-right:70px;margin-top:2px}
-.gd-carte .gd-pourquoi{font-size:14.5px;color:var(--encre2);line-height:1.55;margin-top:8px}
-.gd-carte .gd-medaillon{position:absolute;top:10px;right:8px;width:92px;height:86px;opacity:.95;pointer-events:none}
+/* Carte discrète du Jour (2026-12-08, Martin) : une rangée, rosace touchable = bulle d'explication. */
+.gd-carte{position:relative;z-index:5;overflow:visible;display:flex;align-items:center;gap:12px;padding:12px 14px;margin-top:14px}
+.gd-rose{position:relative;flex:none;width:48px;height:46px;background:none;border:0;padding:0;cursor:pointer;border-radius:50%}
+.gd-rose .gd-medaillon{width:48px;height:46px;display:block;pointer-events:none}
+.gd-rose .gd-i{position:absolute;right:-3px;bottom:-2px;width:15px;height:15px;border-radius:50%;background:var(--papier);border:1px solid var(--bord);color:var(--encre3);font:italic 600 10px/13px var(--serif);text-align:center}
+.gd-rose:focus-visible{outline:1px solid var(--accent);outline-offset:3px}
+.gd-corps{flex:1;min-width:0;cursor:pointer}
+.gd-carte .gd-q{font-family:var(--serif);font-size:17px;line-height:1.3;color:var(--encre)}
+.gd-carte .gd-sous{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;margin-top:4px;font-size:12.5px;color:var(--encre3)}
+.gd-carte .gd-sous b{font-weight:500;color:var(--accent-doux)}
+.gd-carte .bulle-place{top:68px;left:4px;--fleche:28px}
 .gd-puces{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
 .gd-puce{font-size:12px;color:var(--encre2);border:1px solid var(--bord);border-radius:999px;padding:3px 10px 3px 8px;display:inline-flex;align-items:center;gap:6px}
 .gd-puce i{width:14px;height:3px;border-radius:2px;display:block}
@@ -481,22 +487,37 @@ function carteJour() {
   if (!MODELE.length) { hote.innerHTML = ''; return; }
   const { q, pourquoi, fini } = questionDuJour(B), nom = prenom(B);
   const p = prochaine(q);
-  const bouchee = p ? `<div class="gd-bouchee"><span class="gd-pt" style="background:${COUL[p.v.sys]}"></span>
-      <span>Aujourd'hui : <b>${esc(court(p.v))}</b>${p.v.bouchees.length > 1 ? ` · partie ${p.i + 1} sur ${p.v.bouchees.length}` : ''}</span></div>` : '';
   hote.innerHTML = `<div class="carte gd-carte">
-    ${rosace(B, { classe: 'gd-medaillon' })}
-    <div class="chapo">${nom ? esc(nom) + ', une' : 'Une'} question pour toi aujourd'hui</div>
-    <div class="gd-q">${esc(typo(q.q))}</div>
-    <p class="gd-pourquoi">${esc(pourquoi)}</p>
-    <div class="gd-puces">${puces(q)}</div>
-    ${bouchee}
-    <div class="gd-rangee">
-      <button class="gd-bouton" type="button" data-gd="lire">${fini ? 'Relire' : `Lire · ${minutes(p.v.bouchees[p.i].mots)} min`}</button>
-      <button class="gd-lien" type="button" data-gd="trame">${nom ? 'En apprendre plus sur ' + esc(nom) : 'Toutes tes questions'}</button>
+    <button class="gd-rose" type="button" data-gd="aide" aria-expanded="false" aria-label="À quoi sert cette carte ?">
+      ${rosace(B, { classe: 'gd-medaillon' })}<span class="gd-i" aria-hidden="true">i</span></button>
+    <div class="gd-corps" data-gd="lire" role="button" tabindex="0" title="${esc(pourquoi)}">
+      <div class="gd-q">${esc(typo(q.q))}</div>
+      <div class="gd-sous"><b>${fini ? 'Relire ›' : `Lire · ${minutes(p.v.bouchees[p.i].mots)} min ›`}</b>
+        <button class="gd-lien" type="button" data-gd="trame">${nom ? 'En apprendre plus sur ' + esc(nom) : 'Toutes tes questions'}</button></div>
     </div>
   </div>`;
-  hote.querySelector('[data-gd="lire"]').onclick = () => ouvrir({ question: q.id });
-  hote.querySelector('[data-gd="trame"]').onclick = () => ouvrir({});
+  const carte = hote.querySelector('.gd-carte'), corps = hote.querySelector('[data-gd="lire"]'), rose = hote.querySelector('[data-gd="aide"]');
+  corps.onclick = e => { if (!e.target.closest('[data-gd="trame"]')) ouvrir({ question: q.id }); };
+  corps.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); ouvrir({ question: q.id }); } };
+  hote.querySelector('[data-gd="trame"]').onclick = e => { e.stopPropagation(); ouvrir({}); };
+  rose.onclick = e => { e.stopPropagation(); basculerAide(carte, rose); };
+}
+
+/* Bulle « Ta rosace » : même bulle que celles du Jour (bulle-trame + bulle-place). */
+function basculerAide(carte, rose) {
+  const ouverte = carte.querySelector('.bulle-place');
+  if (ouverte) { ouverte.remove(); rose.setAttribute('aria-expanded', 'false'); return; }
+  const b = document.createElement('div');
+  b.className = 'bulle-trame bulle-place'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'Ta rosace');
+  b.innerHTML = `<h3>Ta rosace</h3><p>Chaque point est un texte écrit pour toi : ton thème, tes nombres, tes cartes. Chaque jour, une question t'en propose une petite partie, choisie selon le ciel du moment. Les points s'allument à mesure que tu lis.</p>`;
+  carte.appendChild(b); rose.setAttribute('aria-expanded', 'true');
+  const fermer = ev => {
+    if (ev.type === 'keydown' && ev.key !== 'Escape') return;
+    if (ev.type === 'click' && b.contains(ev.target)) return;
+    b.remove(); rose.setAttribute('aria-expanded', 'false');
+    document.removeEventListener('click', fermer); document.removeEventListener('keydown', fermer);
+  };
+  setTimeout(() => { document.addEventListener('click', fermer); document.addEventListener('keydown', fermer); });
 }
 
 /* ── ② et ③ : le plein écran ───────────────────────────────────── */
