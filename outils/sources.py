@@ -71,8 +71,11 @@ def _cueillir(noeud, table, sortie, parent=None):
                         sortie.append({"table": table, "champ": "geste", "texte": g,
                                        "source": s, "idee": " ".join(re.findall(r"§\d+\.\d+", s)) or idee})
             elif isinstance(v, str) and k in CHAMPS_CONSEIL and parent != "image":
+                # une entrée à deux textes (invitation + invitation_personnelle
+                # des arcanes) peut sourcer chaque champ à part (Lot 10)
                 sortie.append({"table": table, "champ": k, "texte": v,
-                               "source": src, "idee": idee})
+                               "source": noeud.get(f"source_livre_{k}", src),
+                               "idee": noeud.get(f"source_idee_{k}", idee)})
             elif isinstance(v, (dict, list)):
                 # une sous-entrée sans source hérite de celle de son parent (phases)
                 if isinstance(v, dict) and src and "source_livre" not in v:

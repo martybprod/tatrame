@@ -1,0 +1,17 @@
+1. Il y a en toi quelque chose de neuf, encore fragile, qui demande à être montré. Fais-le, même si tu ne sais pas encore où cela te mène. La coque s'ouvre petit à petit, à ton propre rythme.
+2. Beaucoup avancent en silence aujourd'hui, chacun avec sa petite lumière. Le climat favorise les chemins que tu prends sans avoir besoin de suivre les autres.
+3. Un bout de chemin se fait en solitaire aujourd'hui, et c'est une bonne chose. Ta lumière vient de l'intérieur et brille davantage dans le calme. Avance tranquillement, même dans l'obscurité.
+4. Prends ton problème et retourne-le complètement, comme si tu le tenais par les pieds. Vu d'en bas, son poids se répartit autrement. Certaines réponses apparaissent quand tu regardes le monde à l'envers.
+5. Il existe en toi un endroit silencieux auquel tu peux accéder aujourd'hui. Quelques respirations t'aident à le retrouver. L'eau reflète clairement ce qui l'entoure quand elle est calme.
+6. Aujourd'hui, ta présence éclaire les lieux que tu traverses. Les regards se tournent vers toi, et c'est une belle occasion de partager cette clarté. Accueille cette lumière et laisse-la rayonner.
+7. Ton soleil intérieur est éveillé et sa lumière porte plus loin que tu ne le crois. Partage-la aujourd'hui dans ce que tu fais et dans ce que tu donnes. La lumière partagée garde toute sa force.
+8. Une partie de ta vie vient de trouver sa place, même si elle est petite. Prends une minute pour regarder l'ensemble avant de passer à la suite. Accorde-toi le plaisir de reconnaître ce qui est accompli.
+9. Si quelque chose d'important reste à dire, exprime-le aujourd'hui en une phrase courte. Choisis quelques mots clairs, sans longues explications. Une demande précise se comprend mieux qu'un long discours.
+10. Si les choses ne suivent pas ton rythme, laisse-les avancer à leur façon. Respire profondément, laisse passer la vague et reviens plus tard. Un peu de recul aide souvent à retrouver l'équilibre.
+11. Quand tu sens que la situation s'emballe, prends une pause avant de répondre, le temps de boire un verre d'eau ou de faire une courte marche. Tu peux garder ta conviction tout en choisissant des mots plus faciles à recevoir.
+12. Si tu as quelque chose de clair à dire, exprime-le aujourd'hui. Remercie par exemple une personne pour une aide précise, en nommant ce qui t'a aidé. Un merci sincère et précis laisse une trace durable.
+13. Mets en marche quelque chose que tu gardes en attente, même à petite échelle, comme écrire les premiers mots, passer un appel ou sortir prendre l'air. Ce début peut prendre forme et se poursuivre dans les jours qui viennent.
+14. Garde ton plan de départ tout en lui laissant une certaine souplesse. Décide ce qui doit vraiment rester fixe aujourd'hui et permets au reste de s'ajuster. Cette flexibilité aide ton projet à avancer.
+15. Quand quelque chose t'irrite, prends quelques secondes avant de répondre et détends tes épaules pendant ce temps. La plupart des petites tensions diminuent quand tu leur laisses un peu d'espace.
+16. Si tu sens que les émotions prennent trop de place, accorde-toi un moment tranquille, dans un endroit calme ou avec une personne qui t'apaise. Écrire deux lignes peut aussi t'aider à retrouver ton calme.
+17. Laisse sortir ce qui fait du bien aujourd'hui, comme un compliment, un souvenir drôle ou une invitation. Ta présence apporte de la joie autour de toi, souvent plus que tu ne le crois.
