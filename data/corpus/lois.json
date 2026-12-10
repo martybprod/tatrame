@@ -17,7 +17,7 @@
     "nom": "La loi des limites",
     "en_un_mot": "ta part, pas plus",
     "le_principe": "Tu prends parfois en charge des choses qui reviennent à quelqu'un d'autre, par habitude ou par peur de décevoir. Sur la durée, ça t'épuise, et ça empêche l'autre personne d'apprendre à porter ce qui lui appartient. Dire jusqu'où va ta part n'a rien d'une froideur. C'est ce qui rend l'entraide possible longtemps, au lieu qu'elle craque d'un coup, un jour, sans prévenir.",
-    "le_pas": "Repère une tâche ou un souci que tu portes seul en ce moment, alors qu'il concerne aussi quelqu'un d'autre. Dis-le simplement, sans t'excuser. Tu n'as pas à tout régler tout seul."
+    "le_pas": "Repère une tâche ou un souci que tu portes {seul|seule} en ce moment, alors qu'il concerne aussi quelqu'un d'autre. Dis-le simplement, sans t'excuser. Tu n'as pas à tout régler tout {seul|seule}."
   },
   "equilibre": {
     "nom": "La loi de la mesure",
@@ -94,8 +94,8 @@
   "action": {
     "nom": "La loi d'agir",
     "en_un_mot": "agir avant d'être prêt",
-    "le_principe": "Tu attends parfois d'être certain, ou d'avoir moins peur, avant de commencer quelque chose d'important. Cette certitude n'arrive presque jamais avant le premier pas. Elle arrive après, une fois que tu as bougé. Faire un petit geste, même maladroit, en dit souvent plus long que réfléchir une fois de plus. La peur reste présente, elle n'empêche pas vraiment d'avancer, elle accompagne simplement le trajet.",
-    "le_pas": "Choisis une chose que tu remets à plus tard parce que tu ne te sens pas encore prêt. Fais-en une toute petite partie aujourd'hui, sans attendre de te sentir prêt."
+    "le_principe": "Tu attends parfois d'être {certain|certaine}, ou d'avoir moins peur, avant de commencer quelque chose d'important. Cette certitude n'arrive presque jamais avant le premier pas. Elle arrive après, une fois que tu as bougé. Faire un petit geste, même maladroit, en dit souvent plus long que réfléchir une fois de plus. La peur reste présente, elle n'empêche pas vraiment d'avancer, elle accompagne simplement le trajet.",
+    "le_pas": "Choisis une chose que tu remets à plus tard parce que tu ne te sens pas encore {prêt|prête}. Fais-en une toute petite partie aujourd'hui, sans attendre de te sentir {prêt|prête}."
   },
   "cycles": {
     "nom": "La loi du bon moment",

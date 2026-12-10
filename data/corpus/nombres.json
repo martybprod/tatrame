@@ -4,7 +4,7 @@
   "cap": {
     "1": {
       "anime": "Quelque chose en toi part avant que le groupe ait fini de délibérer. Ce n'est pas de l'impatience. Tu comprends les choses en les commençant, c'est ta manière de penser. Le Cap 1 pousse à ouvrir des routes plutôt qu'à les emprunter.",
-      "alimenter": "Ce canal a besoin d'un territoire à toi. Un projet, un coin, une décision dont tu réponds seul et entièrement. Pas pour la gloire. Pour avoir un endroit où ton oui et ton non pèsent leur poids réel.",
+      "alimenter": "Ce canal a besoin d'un territoire à toi. Un projet, un coin, une décision dont tu réponds {seul|seule} et entièrement. Pas pour la gloire. Pour avoir un endroit où ton oui et ton non pèsent leur poids réel.",
       "contrarie": "Sans ce territoire, la poussée se retourne. Tu discutes tout, tu tranches sur des broutilles, tu t'irrites contre des gens qui n'ont rien fait. On t'a peut-être appris que vouloir passer devant était impoli. Ce n'était pas une leçon de morale, c'était une consigne de silence."
     },
     "2": {
@@ -77,7 +77,7 @@
     "3": {
       "anime": "Au-dedans, ça tend vers la joie. Pas l'amusement, la joie. Ce moment où quelque chose sort de toi tel quel et te ressemble sans retouche. Le Foyer 3 se reconnaît là, et nulle part ailleurs, quel que soit le succès du reste.",
       "alimenter": "Ça se nourrit d'une pratique où tu produis sans être évalué. Un carnet, un instrument, une cuisine, un jardin. Quelque chose que personne ne note, dont personne n'attend rien, et que tu ne montres pas.",
-      "contrarie": "Non alimenté, le centre confond joie et attention. Il faut que ça plaise, sinon ça n'a pas eu lieu. Tu deviens drôle en permanence et de plus en plus seul dedans. On a beaucoup ri de tes blagues. On t'a rarement demandé de te taire pour t'écouter."
+      "contrarie": "Non alimenté, le centre confond joie et attention. Il faut que ça plaise, sinon ça n'a pas eu lieu. Tu deviens drôle en permanence et de plus en plus {seul|seule} dedans. On a beaucoup ri de tes blagues. On t'a rarement demandé de te taire pour t'écouter."
     },
     "4": {
       "anime": "Au-dedans, ça tend vers la solidité. Un endroit qui ne bouge pas, un cadre où poser les pieds. Le Foyer 4 a besoin de savoir sur quoi il est assis, et il le vérifie plus souvent qu'il ne l'avoue.",
@@ -92,7 +92,7 @@
     "6": {
       "anime": "Au-dedans, ça tend vers l'appartenance. Un cercle où ta place est nette, où les gens vont bien parce que tu es là et où tu n'as pas à le prouver chaque semaine.",
       "alimenter": "Ça se nourrit d'un foyer réel où tu reçois aussi. Le centre du 6 ne s'apaise pas en donnant davantage. Il s'apaise en étant tenu à son tour, ne serait-ce que de temps en temps. Se laisser aider n'est pas un repos. C'est l'exercice difficile.",
-      "contrarie": "Non alimenté, l'appartenance s'achète. Tu deviens indispensable pour être sûr de rester, et le prix monte tous les ans sans que personne le renégocie. On t'a aimé quand tu étais utile. C'est ce que tu as observé, et tu en as tiré la conclusion logique. Elle était fausse."
+      "contrarie": "Non alimenté, l'appartenance s'achète. Tu deviens indispensable pour être {sûr|sûre} de rester, et le prix monte tous les ans sans que personne le renégocie. On t'a aimé quand tu étais utile. C'est ce que tu as observé, et tu en as tiré la conclusion logique. Elle était fausse."
     },
     "7": {
       "anime": "Au-dedans, ça tend vers le vrai. Pas la vérité en majuscules, la sensation nette de ne pas se raconter d'histoires. Le Foyer 7 tolère mal l'à-peu-près, surtout le sien.",
@@ -112,7 +112,7 @@
     "11": {
       "anime": "C'est un 2, sous tension. Au-dedans, ça tend vers l'accord. Mais l'antenne reste branchée en permanence et capte les états d'âme de la pièce comme s'ils étaient les tiens.",
       "alimenter": "Ça se nourrit de savoir trier ce qui est à toi et ce qui est à l'autre. La question « est-ce que cette angoisse est la mienne ? » n'est pas une coquetterie, c'est de l'hygiène. Et le corps compte aussi. Marcher, dormir, manger. La mise à la terre passe par là.",
-      "contrarie": "Non alimenté, le centre est habité par tout le monde sauf par toi. Tu vibres à la moindre humeur et tu es épuisé sans avoir rien fait. Rien de supérieur là-dedans, c'est un volume. Le 2 a un filtre. Toi, non. C'est tout ce que ça veut dire."
+      "contrarie": "Non alimenté, le centre est habité par tout le monde sauf par toi. Tu vibres à la moindre humeur et tu es {épuisé|épuisée} sans avoir rien fait. Rien de supérieur là-dedans, c'est un volume. Le 2 a un filtre. Toi, non. C'est tout ce que ça veut dire."
     },
     "22": {
       "anime": "C'est un 4, avec une exigence hors norme. Au-dedans, ça tend vers la solidité. Mais rien de ce que tu construis ne semble jamais à la hauteur de ce que tu vois. Le 4 est content d'un mur droit. Toi, tu compares le mur à la cathédrale.",
@@ -213,7 +213,7 @@
     },
     "6": {
       "miroir": "Les liens rattrapent. Quelqu'un a besoin de toi, un engagement se resserre, une porte se referme doucement. L'année ne demande pas de tout porter. Elle pose une question précise. Lesquels sont à toi ?",
-      "geste": "Nomme, pour toi seul, une responsabilité que tu portes sans l'avoir choisie. Ne la lâche pas aujourd'hui. Écris juste son nom. C'est déjà beaucoup.",
+      "geste": "Nomme, pour toi {seul|seule}, une responsabilité que tu portes sans l'avoir choisie. Ne la lâche pas aujourd'hui. Écris juste son nom. C'est déjà beaucoup.",
       "gestes_variantes": [
         "Cette semaine, offre-toi un vrai moment de soin, même court. Ce temps pour toi te donne l'énergie nécessaire pour prendre soin des autres sur la durée. Un réservoir bien rempli t'accompagne tout au long de l'année.",
         "Cette semaine, propose une marche à une personne qui compte sur toi. Bouger ensemble fait du bien à l'humeur. On se parle aussi autrement quand on avance côte à côte, au fil du chemin.",

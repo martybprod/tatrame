@@ -125,7 +125,7 @@
   },
   "6": {
    "nom": "Lien",
-   "quoi": "Te reconnaître dans tes liens proches — amoureux, familiaux, amicaux — demande du travail. Tu attends beaucoup de l'autre, ou tu contrôles pour éviter d'être blessé. Lâcher un peu, sans tout lâcher : voilà le chantier."
+   "quoi": "Te reconnaître dans tes liens proches — amoureux, familiaux, amicaux — demande du travail. Tu attends beaucoup de l'autre, ou tu contrôles pour éviter d'être {blessé|blessée}. Lâcher un peu, sans tout lâcher : voilà le chantier."
   },
   "7": {
    "nom": "Confiance",
@@ -267,7 +267,7 @@
   },
   "noeud_moyen": {
    "nom": "le Nœud lunaire",
-   "quoi": "la direction vers laquelle tu es poussé"
+   "quoi": "la direction vers laquelle tu es {poussé|poussée}"
   },
   "asc": {
    "nom": "l'Ascendant",

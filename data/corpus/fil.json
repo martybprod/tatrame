@@ -264,7 +264,7 @@
    "regard"
   ],
   "miroir": "Une dépense ces jours-ci vise plus le regard des autres que ton propre confort. Tu crois qu'un bel objet force l'admiration. Mais les gens ne t'admirent pas, toi : ils s'imaginent eux-mêmes à ta place.",
-  "geste": "Avant d'acheter pour être vu, demande-toi si la même somme te ferait plus de bien en restant invisible. Choisis en le sachant, pas en pilote automatique."
+  "geste": "Avant d'acheter pour être {vu|vue}, demande-toi si la même somme te ferait plus de bien en restant invisible. Choisis en le sachant, pas en pilote automatique."
  },
  "ressources_transit_venus_sextile-trigone": {
   "source_livre": "d'après Sonja Lyubomirsky",
@@ -640,7 +640,7 @@
    "peur"
   ],
   "miroir": "Le premier obstacle a une voix, et elle habite chez toi. Elle dit que c'est raté, trop tard, déjà fait mieux ailleurs. On t'a appris à l'écouter en premier. Elle n'est pas un juge, c'est une habitude.",
-  "geste": "Repère cette voix la prochaine fois qu'elle parle aujourd'hui, et nomme-la, à voix haute si tu es seul. Observation ou insulte ? Si c'est une insulte, elle attendra que tu aies fini."
+  "geste": "Repère cette voix la prochaine fois qu'elle parle aujourd'hui, et nomme-la, à voix haute si tu es {seul|seule}. Observation ou insulte ? Si c'est une insulte, elle attendra que tu aies fini."
  },
  "creation_phase_gibbeuse": {
   "source_livre": "d'après Julia Cameron (produit",
@@ -759,7 +759,7 @@
    "commencement",
    "action"
   ],
-  "miroir": "Tu as l'énergie pour commencer, et tu attends quand même d'être prêt. Personne ne l'est jamais. Un début n'a pas à être bon, il a à exister. Les bons viennent après, par-dessus les ratés.",
+  "miroir": "Tu as l'énergie pour commencer, et tu attends quand même d'être {prêt|prête}. Personne ne l'est jamais. Un début n'a pas à être bon, il a à exister. Les bons viennent après, par-dessus les ratés.",
   "geste": "Commence aujourd'hui la version ratée de ce que tu repousses. Un brouillon volontairement moche, dix minutes. Tu montreras plus tard, ou jamais. L'acte compte, pas le résultat."
  },
  "creation_transit_mars_carre-opposition": {
@@ -989,7 +989,7 @@
    "habitude",
    "depart"
   ],
-  "miroir": "Tu as de l'énergie en trop aujourd'hui, et l'occasion de la mettre dans un geste que tu remets depuis un moment. L'élan du jour ouvre une porte qui se referme vite si tu attends d'être prêt.",
+  "miroir": "Tu as de l'énergie en trop aujourd'hui, et l'occasion de la mettre dans un geste que tu remets depuis un moment. L'élan du jour ouvre une porte qui se referme vite si tu attends d'être {prêt|prête}.",
   "geste": "Lance aujourd'hui, tout de suite, une version brute du geste que tu repousses. Dix minutes, sans chercher la bonne méthode. L'énergie du jour porte le début, pas la suite."
  },
  "quotidien_transit_mars_sextile-trigone": {
@@ -1433,7 +1433,7 @@
    "honte",
    "fragilite"
   ],
-  "miroir": "Tu te sens à vif aujourd'hui, prêt à te juger plus durement que d'habitude pour un rien. C'est le moment où la honte parle le plus fort, pas celui où elle dit vrai.",
+  "miroir": "Tu te sens à vif aujourd'hui, {prêt|prête} à te juger plus durement que d'habitude pour un rien. C'est le moment où la honte parle le plus fort, pas celui où elle dit vrai.",
   "geste": "Avant de te critiquer, demande-toi ce que tu dirais à un ami dans la même situation. Puis dis-toi la même chose."
  },
  "sens": {
@@ -1545,7 +1545,7 @@
    "desillusion"
   ],
   "miroir": "Aujourd'hui, une idée que tu t'étais faite se dégonfle : sur une personne, une cause, un chemin. Ce qui te déçoit, ce n'est pas eux. C'est l'image que tu leur avais prêtée.",
-  "geste": "Aujourd'hui, mets un mot sur ce que tu avais idéalisé, pour toi seul. Sans chercher tout de suite à qui la faute."
+  "geste": "Aujourd'hui, mets un mot sur ce que tu avais idéalisé, pour toi {seul|seule}. Sans chercher tout de suite à qui la faute."
  },
  "sens_transit_uranus_conjonction": {
   "source_livre": "d'après Chödrön",
@@ -1592,7 +1592,7 @@
    "concentration",
    "elan"
   ],
-  "miroir": "Le travail avance sans que tu aies à te forcer aujourd'hui. Tu es entré dedans presque tout seul, et le temps a filé sans que tu comptes les minutes.",
+  "miroir": "Le travail avance sans que tu aies à te forcer aujourd'hui. Tu es {entré|entrée} dedans presque tout {seul|seule}, et le temps a filé sans que tu comptes les minutes.",
   "geste": "Profite de cette entrée facile pour attaquer la tâche que tu remets depuis des jours. Elle passera mieux maintenant qu'un autre jour."
  },
  "metier_tension": {
@@ -2029,7 +2029,7 @@
    "solitude",
    "bienveillance"
   ],
-  "miroir": "Aujourd'hui, tu as besoin de te retirer, de rester seul avec ce qui te pèse. Traite cette solitude comme une alliée. Et il n'est jamais trop tard pour commencer à te traiter comme quelqu'un que tu aimerais connaître.",
+  "miroir": "Aujourd'hui, tu as besoin de te retirer, de rester {seul|seule} avec ce qui te pèse. Traite cette solitude comme une alliée. Et il n'est jamais trop tard pour commencer à te traiter comme quelqu'un que tu aimerais connaître.",
   "geste": "Traite-toi aujourd'hui avec la douceur que tu offrirais à un ami en peine. Se regarder en clair ne suffit pas, l'honnêteté sans la gentillesse devient une autre façon de se maltraiter."
  },
  "retrait_transit_saturne_carre-opposition": {
@@ -2093,7 +2093,7 @@
    "repos"
   ],
   "miroir": "Aujourd'hui, tu te sens peu vu, en retrait du monde, et l'envie de disparaître un peu monte. Ce repli n'est pas une punition. C'est le signe qu'il est temps d'arrêter de forcer.",
-  "geste": "Accorde-toi ce retrait sans culpabilité, comme une recharge et non une fuite. Un moment seul, choisi, te rend au reste des jours plus disponible, pas plus petit."
+  "geste": "Accorde-toi ce retrait sans culpabilité, comme une recharge et non une fuite. Un moment seul, choisi, te rend au reste des jours plus disponible, pas plus {petit|petite}."
  },
  "autre_transit_jupiter_conjonction": {
   "source_livre": "d'après Sue Johnson",
@@ -2739,7 +2739,7 @@
    "sens"
   ],
   "miroir": "Aujourd'hui, ce que tu fais et qui tu es se rejoignent, sans écart entre les deux. Tu le sens avant même de pouvoir l'expliquer : tu es à ta place.",
-  "geste": "Nomme ce soir un moment où tu t'es senti pleinement à ta place aujourd'hui, même bref."
+  "geste": "Nomme ce soir un moment où tu t'es {senti|sentie} pleinement à ta place aujourd'hui, même bref."
  },
  "sens_transit_soleil_carre-opposition": {
   "source_livre": "d'après Carol Dweck",
@@ -2938,7 +2938,7 @@
    "amour",
    "reconnaissance"
   ],
-  "miroir": "Aujourd'hui tu as envie d'être vu tel que tu es dans ce lien, pas juste toléré. Une parole qui reconnaît vraiment ce que tu fais ou qui tu es reste dans la tête longtemps après avoir été dite.",
+  "miroir": "Aujourd'hui tu as envie d'être {vu|vue} {tel que|telle que} tu es dans ce lien, pas juste {toléré|tolérée}. Une parole qui reconnaît vraiment ce que tu fais ou qui tu es reste dans la tête longtemps après avoir été dite.",
   "geste": "Dis à quelqu'un que tu aimes une chose précise que tu remarques chez lui, pas un compliment vague. Nomme le détail exact."
  },
  "autre_transit_soleil_carre-opposition": {
@@ -2956,7 +2956,7 @@
    "amour",
    "reconnaissance"
   ],
-  "miroir": "Tu te sens vu par l'autre aujourd'hui, et lui aussi par toi, sans effort particulier. Encourager quelqu'un, c'est lui donner le courage de faire ce qu'il désire déjà, pas le pousser vers ce que toi tu veux.",
+  "miroir": "Tu te sens {vu|vue} par l'autre aujourd'hui, et lui aussi par toi, sans effort particulier. Encourager quelqu'un, c'est lui donner le courage de faire ce qu'il désire déjà, pas le pousser vers ce que toi tu veux.",
   "geste": "Encourage aujourd'hui un projet ou une envie de l'autre, même petit. Une parole qui pousse dans son sens à lui compte plus qu'un conseil."
  },
  "autre_transit_lune_sextile-trigone": {
@@ -2983,7 +2983,7 @@
    "amour",
    "elan"
   ],
-  "miroir": "Un lien qui te convient te rend plus audacieux, pas plus petit. Aujourd'hui cette énergie-là se sent, une envie d'agir vers l'autre qui ne demande pas d'effort particulier.",
+  "miroir": "Un lien qui te convient te rend plus {audacieux|audacieuse}, pas plus {petit|petite}. Aujourd'hui cette énergie-là se sent, une envie d'agir vers l'autre qui ne demande pas d'effort particulier.",
   "geste": "Prends aujourd'hui une initiative simple vers quelqu'un, propose, invite, avance le premier. L'élan est déjà là, il suffit de le suivre."
  },
  "autre_transit_saturne_sextile-trigone": {
@@ -3121,7 +3121,7 @@
    "metier",
    "attachement"
   ],
-  "miroir": "Ce que tu fais aujourd'hui te touche plus que d'habitude, presque personnellement. Un test simple aide à savoir pourquoi : si tu étais seul au monde, ferais-tu encore ce travail-là.",
+  "miroir": "Ce que tu fais aujourd'hui te touche plus que d'habitude, presque personnellement. Un test simple aide à savoir pourquoi : si tu étais {seul|seule} au monde, ferais-tu encore ce travail-là.",
   "geste": "Note ce qui, dans ta tâche du jour, te tiendrait à cœur même si personne ne le voyait jamais."
  },
  "metier_transit_venus_sextile-trigone": {
@@ -3260,7 +3260,7 @@
    "authenticite"
   ],
   "miroir": "Une facette de toi que tu montrais peu se laisse voir plus facilement aujourd'hui. L'authenticité n'est pas un trait qu'on a ou pas, c'est une pratique, et aujourd'hui elle demande peu d'effort.",
-  "geste": "Montre aujourd'hui un détail de toi que tu gardes d'habitude pour toi seul, à quelqu'un en qui tu as confiance."
+  "geste": "Montre aujourd'hui un détail de toi que tu gardes d'habitude pour toi {seul|seule}, à quelqu'un en qui tu as confiance."
  },
  "soi_transit_neptune_conjonction": {
   "source_livre": "d'après les concepts de Brown — The Gifts of Imperfection",
@@ -3268,7 +3268,7 @@
    "soi",
    "flou"
   ],
-  "miroir": "Tu ne sais plus très bien aujourd'hui qui tu es censé être, tiraillé entre les attentes des autres et ce que tu ressens vraiment. Ce flou n'est pas une confusion à corriger tout de suite, juste un moment à traverser.",
+  "miroir": "Tu ne sais plus très bien aujourd'hui qui tu es {censé|censée} être, {tiraillé|tiraillée} entre les attentes des autres et ce que tu ressens vraiment. Ce flou n'est pas une confusion à corriger tout de suite, juste un moment à traverser.",
   "geste": "Laisse cette question sans réponse aujourd'hui plutôt que de forcer une définition rapide de toi-même."
  },
  "soi_transit_neptune_carre-opposition": {
@@ -3277,8 +3277,8 @@
    "soi",
    "conformisme"
   ],
-  "miroir": "Une image de qui tu es supposé être prend le pas aujourd'hui sur qui tu es réellement. Cette voix du je suis supposé est celle du conformisme, pas la tienne, même si elle en a l'air.",
-  "geste": "Repère aujourd'hui une chose que tu fais parce que tu es censé la faire, et demande-toi si tu la ferais sans ce mot."
+  "miroir": "Une image de qui tu es {supposé|supposée} être prend le pas aujourd'hui sur qui tu es réellement. Cette voix du je suis supposé est celle du conformisme, pas la tienne, même si elle en a l'air.",
+  "geste": "Repère aujourd'hui une chose que tu fais parce que tu es {censé|censée} la faire, et demande-toi si tu la ferais sans ce mot."
  },
  "soi_transit_neptune_sextile-trigone": {
   "source_livre": "d'après les concepts de Brown — The Gifts of Imperfection",
@@ -3409,7 +3409,7 @@
    "racines",
    "reconnaissance"
   ],
-  "miroir": "Tu te sens vu à la maison aujourd'hui, reconnu pour ce que tu apportes. Une relation riche en moments agréables encaisse mieux les jours plus durs, et aujourd'hui en fait partie.",
+  "miroir": "Tu te sens {vu|vue} à la maison aujourd'hui, {reconnu|reconnue} pour ce que tu apportes. Une relation riche en moments agréables encaisse mieux les jours plus durs, et aujourd'hui en fait partie.",
   "geste": "Nomme aujourd'hui à voix haute une chose que tu apprécies chez quelqu'un de ta maisonnée."
  },
  "racines_transit_mercure_sextile-trigone": {
@@ -3464,7 +3464,7 @@
    "ressources",
    "identite"
   ],
-  "miroir": "Ce que tu as construit financièrement se remarque un peu plus aujourd'hui. Le respect vient plus de l'humilité que du chrome et du cheval-vapeur, alors ce que tu montres compte moins que ce que tu es devenu.",
+  "miroir": "Ce que tu as construit financièrement se remarque un peu plus aujourd'hui. Le respect vient plus de l'humilité que du chrome et du cheval-vapeur, alors ce que tu montres compte moins que ce que tu es {devenu|devenue}.",
   "geste": "Nomme aujourd'hui une chose que ton rapport à l'argent t'a appris sur toi, pas sur ton compte en banque."
  },
  "ressources_transit_soleil_carre-opposition": {
@@ -3474,7 +3474,7 @@
    "apparence"
   ],
   "miroir": "Une envie de paraître à l'aise financièrement tire aujourd'hui contre ce que tu es vraiment en train de vivre. Être riche se voit, être fortuné ne se voit presque jamais, et le second compte plus que le premier.",
-  "geste": "Repère aujourd'hui une dépense faite pour être vu plutôt que pour toi, et laisse-la de côté cette fois."
+  "geste": "Repère aujourd'hui une dépense faite pour être {vu|vue} plutôt que pour toi, et laisse-la de côté cette fois."
  },
  "ressources_transit_soleil_sextile-trigone": {
   "source_livre": "d'après les concepts de Housel — la richesse invisible",
@@ -3645,7 +3645,7 @@
    "communaute",
    "rupture"
   ],
-  "miroir": "Une envie de rompre avec les habitudes du groupe monte aujourd'hui, presque d'un coup. S'intégrer, c'est se changer pour être accepté, et cette envie de rupture dit peut-être que tu t'es trop plié.",
+  "miroir": "Une envie de rompre avec les habitudes du groupe monte aujourd'hui, presque d'un coup. S'intégrer, c'est se changer pour être accepté, et cette envie de rupture dit peut-être que tu t'es trop {plié|pliée}.",
   "geste": "Va découvrir un groupe qui se réunit autour d'une cause ou d'une activité qui te ressemble. En retrouvant les mêmes visages semaine après semaine, tu peux peu à peu développer un sentiment d'appartenance.",
   "source_idee": "§26.60"
  },
@@ -3801,7 +3801,7 @@
    "retrait",
    "identite"
   ],
-  "miroir": "Être seul aujourd'hui ne demande aucun effort, tu te sens bien tel quel, sans public. Le contentement, c'est être seul sans plan B, et aujourd'hui ça se ressent facilement.",
+  "miroir": "Être seul aujourd'hui ne demande aucun effort, tu te sens bien {tel quel|telle quelle}, sans public. Le contentement, c'est être seul sans plan B, et aujourd'hui ça se ressent facilement.",
   "geste": "Profite aujourd'hui de ce moment seul sans avoir besoin de le justifier à personne."
  },
  "retrait_transit_lune_sextile-trigone": {
@@ -3828,7 +3828,7 @@
    "retrait",
    "tiraillement"
   ],
-  "miroir": "Tu hésites aujourd'hui entre l'envie d'être seul et celle d'être entouré, sans trancher. On n'a pas besoin de tout résoudre, rester un moment sans réponse fait partie du chemin.",
+  "miroir": "Tu hésites aujourd'hui entre l'envie d'être {seul|seule} et celle d'être {entouré|entourée}, sans trancher. On n'a pas besoin de tout résoudre, rester un moment sans réponse fait partie du chemin.",
   "geste": "Laisse aujourd'hui ce tiraillement exister, sans forcer ni la solitude ni la compagnie."
  },
  "retrait_transit_mars_conjonction": {
@@ -3883,7 +3883,7 @@
    "retrait",
    "acceptation"
   ],
-  "miroir": "Tu n'as pas besoin de tout définir aujourd'hui pour te sentir bien seul. Tout change, toujours, et se détendre avec ce flou plutôt que de le combattre est déjà un repos.",
+  "miroir": "Tu n'as pas besoin de tout définir aujourd'hui pour te sentir bien {seul|seule}. Tout change, toujours, et se détendre avec ce flou plutôt que de le combattre est déjà un repos.",
   "geste": "Laisse aujourd'hui ce moment de flou tranquille se dérouler sans lui donner de forme précise."
  },
  "creation_transit_soleil_sextile-trigone": {
@@ -3975,7 +3975,7 @@
    "creation",
    "inspiration"
   ],
-  "miroir": "Une inspiration diffuse circule aujourd'hui autour de toi, difficile à saisir clairement. Le matériau ne vient pas de l'intérieur, il circule autour, et son heure arrive quand tu es ouvert.",
+  "miroir": "Une inspiration diffuse circule aujourd'hui autour de toi, difficile à saisir clairement. Le matériau ne vient pas de l'intérieur, il circule autour, et son heure arrive quand tu es {ouvert|ouverte}.",
   "geste": "Reste aujourd'hui attentif aux petits indices, une phrase, une image, sans chercher à tout comprendre tout de suite."
  },
  "creation_transit_pluton_conjonction": {

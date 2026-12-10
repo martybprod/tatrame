@@ -20,7 +20,7 @@
   "lumiere": "C'est le moment où tu rends à l'eau quelque chose que tu as aimé. Ta main s'ouvre et le geste est volontaire, précis, accompli en pleine conscience, dans le calme. Ce que tu rends conserve un instant son éclat, puis l'eau l'emporte doucement. Ta main, désormais libre, peut accueillir autre chose. C'est toute la promesse de cette carte.",
   "ombre": {
     "mode": "retourne",
-    "texte": "Le geste prend le sens inverse. Au lieu de laisser partir, tu t'accroches. Ce que tu devrais rendre reste dans ta main fermée, non plus parce que tu y tiens vraiment, mais parce que tu as pris l'habitude de le garder. Tu regardes l'eau sans croire que quelque chose pourra revenir. Tu es convaincu qu'une fois cette chose partie, rien ne pourra prendre sa place.",
+    "texte": "Le geste prend le sens inverse. Au lieu de laisser partir, tu t'accroches. Ce que tu devrais rendre reste dans ta main fermée, non plus parce que tu y tiens vraiment, mais parce que tu as pris l'habitude de le garder. Tu regardes l'eau sans croire que quelque chose pourra revenir. Tu as la conviction qu'une fois cette chose partie, rien ne pourra prendre sa place.",
     "issue": "Ton corps sait faire le premier pas.\n\nLaisse tes épaules tomber et ouvre ta main à plat, comme une main tendue au-dessus de l'eau. Souffle lentement en pensant à ce que tu acceptes de laisser partir.\n\nUne main ouverte laisse passer ce qui doit passer."
   },
   "questions": [

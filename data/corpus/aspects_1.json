@@ -32,7 +32,7 @@
   },
   "soleil_pluton_carre-opposition": {
    "en_bref": "Une part de toi veut juste être, l'autre veut tout transformer, un bras de fer qui t'aguerrit.",
-   "texte": "Il y a en toi quelqu'un qui veut simplement être, tranquille, et quelqu'un qui pousse à creuser, à contrôler, à ne rien laisser en l'état. Le bras de fer se joue à l'intérieur, et il déborde parfois sur les autres, en méfiance ou en rapport de force. Tu te sens fort et menacé à la fois, sans toujours savoir pourquoi. Tu n'es pas dur pour le plaisir de l'être. On t'a appris tôt que la place ne se donnait pas, qu'il fallait la tenir. Ce combat intérieur est exigeant, et c'est précisément lui qui te façonne. Il forge quelqu'un que le fond des choses n'effraie pas, une fois que tu cesses de te le livrer à toi-même et que tu le tournes vers ce qui compte vraiment."
+   "texte": "Il y a en toi quelqu'un qui veut simplement être, tranquille, et quelqu'un qui pousse à creuser, à contrôler, à ne rien laisser en l'état. Le bras de fer se joue à l'intérieur, et il déborde parfois sur les autres, en méfiance ou en rapport de force. Tu te sens {fort|forte} et {menacé|menacée} à la fois, sans toujours savoir pourquoi. Tu n'es pas dur pour le plaisir de l'être. On t'a appris tôt que la place ne se donnait pas, qu'il fallait la tenir. Ce combat intérieur est exigeant, et c'est précisément lui qui te façonne. Il forge quelqu'un que le fond des choses n'effraie pas, une fois que tu cesses de te le livrer à toi-même et que tu le tournes vers ce qui compte vraiment."
   },
   "soleil_pluton_sextile-trigone": {
    "en_bref": "Tu peux te transformer en profondeur sans te briser, un pouvoir à oser employer.",
@@ -68,7 +68,7 @@
   },
   "mercure_saturne_carre-opposition": {
    "en_bref": "Ta tête veut avancer, ta prudence exige des preuves, un contrôleur zélé qui affûte ta pensée.",
-   "texte": "Ta tête veut penser vite, dire, échanger, et ta prudence exige des preuves avant de laisser passer. Alors tu réfléchis contre toi-même. Une idée arrive, la censure tombe aussitôt, pas assez mûre, pas assez juste. Tu peux te vivre comme lent ou pas assez brillant, alors que tu es surtout très exigeant. Tu ne manques pas d'intelligence pour autant. On t'a fait sentir tôt qu'une erreur se paierait, et ta tête a engagé un contrôleur zélé. La bonne nouvelle, c'est que ce contrôleur est un allié mal employé. Apprivoisé, il forge une pensée si mûrie qu'à sa sortie elle a déjà désarmé toutes les objections, une rigueur que beaucoup t'envieront."
+   "texte": "Ta tête veut penser vite, dire, échanger, et ta prudence exige des preuves avant de laisser passer. Alors tu réfléchis contre toi-même. Une idée arrive, la censure tombe aussitôt, pas assez mûre, pas assez juste. Tu peux te vivre comme lent ou pas assez brillant, alors que tu es surtout très {exigeant|exigeante}. Tu ne manques pas d'intelligence pour autant. On t'a fait sentir tôt qu'une erreur se paierait, et ta tête a engagé un contrôleur zélé. La bonne nouvelle, c'est que ce contrôleur est un allié mal employé. Apprivoisé, il forge une pensée si mûrie qu'à sa sortie elle a déjà désarmé toutes les objections, une rigueur que beaucoup t'envieront."
   },
   "mercure_saturne_sextile-trigone": {
    "en_bref": "Ta tête structure toute seule, une clarté posée qui n'attend qu'un vrai défi.",

@@ -19,7 +19,7 @@
   "lumiere": "Il existe en toi plusieurs façons de regarder le monde, et elles n'ont pas nécessairement besoin de se ressembler. La carte présente deux mains qui se rejoignent doucement, l'une baignée de lumière dorée, l'autre teintée par le lilas du soir. Elles ne se retiennent pas prisonnières : elles se rencontrent simplement. Tu peux accueillir des désirs différents sans obliger l'un à faire taire l'autre. L'équilibre commence parfois par cette rencontre intérieure.",
   "ombre": {
     "mode": "retourne",
-    "texte": "Tu te retrouves partagé entre deux directions qui semblent incompatibles. Chaque fois que tu avances vers l'une, l'autre revient réclamer sa place. Tu cherches une réponse définitive alors que les deux voix ont peut-être quelque chose d'important à te dire. À force de vouloir supprimer cette contradiction, tu transformes une richesse intérieure en conflit permanent.",
+    "texte": "Deux directions qui semblent incompatibles te tiraillent. Chaque fois que tu avances vers l'une, l'autre revient réclamer sa place. Tu cherches une réponse définitive alors que les deux voix ont peut-être quelque chose d'important à te dire. À force de vouloir supprimer cette contradiction, tu transformes une richesse intérieure en conflit permanent.",
     "issue": "Prends le temps de laisser parler séparément les deux parties de toi. Écris ce que chacune désire, ce qu'elle cherche à préserver et ce qu'elle redoute. Ne cherche pas immédiatement à les réconcilier. Commence par leur accorder la même écoute."
   },
   "questions": [

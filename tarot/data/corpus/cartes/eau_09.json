@@ -26,7 +26,7 @@
   "questions": [
     "De quoi as-tu réellement besoin en ce moment : de récupération ou d'un nouvel élan ?",
     "Quelle action repousses-tu régulièrement pendant que tu prolonges ta pause ?",
-    "Quel appui pourrait t'aider à reprendre sans avoir à tout porter seul ?"
+    "Quel appui pourrait t'aider à reprendre sans avoir à tout porter sans aide ?"
   ],
   "lecon": "Le repos nourrit le mouvement lorsqu'il permet de retrouver ses forces. Il devient immobilité lorsqu'on oublie complètement le chemin qui nous attend.",
   "image": {
@@ -50,8 +50,8 @@
   },
   "croix": {
     "eloigne": "Tu commences à accepter que tu as le droit de te reposer sans culpabiliser. Avant, lorsque tu t'arrêtais pour souffler, tu avais tendance à te justifier ou à préciser que tu reprendrais rapidement tes activités. Tu avais du mal à rester tranquille sans penser à ce que tu aurais encore dû faire. Peu à peu, tu comprends que le repos est nécessaire et qu'il ne signifie pas que tu manques de volonté. Tu peux laisser ton corps récupérer et retrouver de l'énergie sans avoir à justifier chaque moment d'inactivité.",
-    "image_soi": "Tu as peur d'être considérée comme une personne paresseuse lorsque tu prends du repos. Tu as l'impression que tu dois d'abord avoir beaucoup travaillé ou accompli quelque chose d'important pour mériter de t'arrêter. Alors, même lorsque tu es fatiguée, tu continues à faire des choses ou tu te trouves des occupations. Tu peux même culpabiliser lorsque tu ne fais rien. Tu t'imposes ainsi une pression constante, alors que tu aurais simplement besoin de te reposer sans avoir à te justifier.",
-    "entourage": "Certaines personnes de ton entourage ont l'impression que tu prends ton temps ou que tu ne sembles pas pressée d'agir. Elles peuvent te voir tranquille, assise ou moins active qu'auparavant, et penser que tu n'as aucune difficulté particulière. D'autres remarquent que tu es moins présente ou que tu participes moins aux activités habituelles. Mais elles ne savent pas forcément que tu luttes intérieurement contre la culpabilité de te reposer. Elles ne voient pas toujours les efforts que tu fais pour accepter de ralentir et de prendre soin de toi."
+    "image_soi": "Tu as peur de passer pour une personne paresseuse lorsque tu prends du repos. Tu as l'impression que tu dois d'abord avoir beaucoup travaillé ou accompli quelque chose d'important pour mériter de t'arrêter. Alors, même lorsque la fatigue se fait sentir, tu continues à faire des choses ou tu te trouves des occupations. Tu peux même culpabiliser lorsque tu ne fais rien. Tu t'imposes ainsi une pression constante, alors que tu aurais simplement besoin de te reposer sans avoir à te justifier.",
+    "entourage": "Certaines personnes de ton entourage ont l'impression que tu prends ton temps ou que rien ne te presse d'agir. Elles peuvent te voir calme et immobile, et penser que tu n'as aucune difficulté particulière. D'autres remarquent que tu es moins disponible ou que tu participes moins aux activités habituelles. Mais elles ne savent pas forcément que tu luttes intérieurement contre la culpabilité de te reposer. Elles ne voient pas toujours les efforts que tu fais pour accepter de ralentir et de prendre soin de toi."
   },
   "source_livre": "Walker",
   "source_idee": "§23.27"

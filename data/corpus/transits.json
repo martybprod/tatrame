@@ -6,7 +6,7 @@
    "amorce": "Sois toi-même, sans chercher à plaire à tout le monde. Ce que tu fais reflète qui tu es, et les autres le remarquent.",
    "miroir": "Il y a beaucoup de toi dans la pièce aujourd'hui. Ce que tu fais te ressemble, et ça se voit davantage que tu ne le crois.",
    "geste": "Dis aujourd'hui ce que tu veux, en commençant par « je », sans le présenter comme un besoin collectif. Dire clairement ce que tu veux, sans t'excuser, aide l'autre à te comprendre et à te répondre.",
-   "pensee_soir": "Repense au moment où tu t'es montré tel quel aujourd'hui, sans l'ajuster pour qu'on t'aime davantage. C'est celui-là qui compte, pas les autres.",
+   "pensee_soir": "Repense au moment où tu t'es {montré|montrée} {tel quel|telle quelle} aujourd'hui, sans l'ajuster pour qu'on t'aime davantage. C'est celui-là qui compte, pas les autres.",
    "source_livre": "d'après Amir Levine & Rachel Heller",
    "source_idee": "§11.27"
   },
@@ -76,9 +76,9 @@
   },
   "venus_conjonction": {
    "amorce": "Aujourd'hui, offre-toi un petit plaisir, juste pour toi. Tu n'as pas besoin d'une occasion spéciale ni d'une raison particulière pour profiter d'un bon moment.",
-   "miroir": "Tu as besoin d'être aimé aujourd'hui, et ça ne se présente pas sous ce nom-là. Ça ressemble à une envie d'arranger, de plaire, d'acheter quelque chose de joli.",
+   "miroir": "Tu as besoin d'être {aimé|aimée} aujourd'hui, et ça ne se présente pas sous ce nom-là. Ça ressemble à une envie d'arranger, de plaire, d'acheter quelque chose de joli.",
    "geste": "Offre-toi une petite chose sans témoin, comme un détour, une saveur ou dix minutes de calme. Tu as le droit de vouloir qu'on prenne soin de toi. Tu peux commencer par t'accorder cette attention.",
-   "pensee_soir": "Ce petit geste sans témoin que tu t'es offert aujourd'hui, remarque-le. Ce n'était pas un luxe, c'était une réponse à un vrai besoin.",
+   "pensee_soir": "Ce petit geste sans témoin que tu t'es {offert|offerte} aujourd'hui, remarque-le. Ce n'était pas un luxe, c'était une réponse à un vrai besoin.",
    "source_livre": "d'après Amir Levine & Rachel Heller",
    "source_idee": "§11.4"
   },
@@ -283,7 +283,7 @@
     "source_idee": "§13.31"
    },
    "coeur": {
-    "miroir": "Aujourd'hui, ton humeur et ta vitalité sont naturellement alignées, ce qui est rare. Tu te sens plein, disponible, et ce que tu entreprends te redonne de l'énergie au lieu de t'en demander.",
+    "miroir": "Aujourd'hui, ton humeur et ta vitalité sont naturellement alignées, ce qui est rare. Tu te sens {plein|pleine}, disponible, et ce que tu entreprends te redonne de l'énergie au lieu de t'en demander.",
     "geste": "Commence ce que tu repousses par manque d'élan. Les bons élans, comme les moins bons, vont et viennent. Profite de celui-ci pendant qu'il est là, sans attendre qu'il dure.",
     "source_livre": "d'après Pema Chödrön",
     "source_idee": "§9.21"
@@ -352,7 +352,7 @@
    "amorce": "Fais quelque chose uniquement parce que cela te plaît, même si personne d'autre n'en profite. Ton plaisir compte aussi lorsqu'il ne sert à rien d'autre.",
    "miroir": "Tu t'aimes bien aujourd'hui, tel que tu es là, sans avoir besoin qu'on te le confirme. Ce goût pour toi-même se mélange à ton identité au point de devenir difficile à distinguer de la confiance.",
    "geste": "Fais aujourd'hui une chose simplement parce qu'elle te plaît, sans chercher à être utile à qui que ce soit, comme porter un vêtement que tu aimes, faire un détour ou prendre un moment pour toi. Ce plaisir te rappelle ce que tu aimes vraiment.",
-   "pensee_soir": "Tu t'es aimé aujourd'hui sans qu'on te le confirme. Repense à ce moment précis, avant qu'il ne se dilue dans le doute habituel.",
+   "pensee_soir": "Tu t'es {aimé|aimée} aujourd'hui sans qu'on te le confirme. Repense à ce moment précis, avant qu'il ne se dilue dans le doute habituel.",
    "source_livre": "d'après Morgan Housel",
    "source_idee": "§21.10"
   },
@@ -533,7 +533,7 @@
     "source_idee": "§9.27"
    },
    "coeur": {
-    "miroir": "Aujourd'hui, ce que tu aimes et ce dont tu as besoin ne font qu'un. Tu te sens nourri par des choses simples, un repas, une présence, une chaleur, sans exigence ni manque.",
+    "miroir": "Aujourd'hui, ce que tu aimes et ce dont tu as besoin ne font qu'un. Tu te sens {nourri|nourrie} par des choses simples, un repas, une présence, une chaleur, sans exigence ni manque.",
     "geste": "Accorde-toi le petit confort que tu te refuses d'habitude par « pas le moment ». Aujourd'hui c'est exactement le moment.",
     "source_livre": "d'après Daniel J. Siegel & Tina Payne Bryson",
     "source_idee": "§22.13"
@@ -555,7 +555,7 @@
     "source_idee": "§16.8"
    },
    "coeur": {
-    "miroir": "Aujourd'hui, le conflit est net : ce qui te plaît ne te nourrit pas vraiment. Tu peux être tenté de combler un manque affectif par quelque chose de superficiel, un achat, une flatterie, une gâterie. Mais cela ne fonctionne pas.",
+    "miroir": "Aujourd'hui, le conflit est net : ce qui te plaît ne te nourrit pas vraiment. Tu peux être {tenté|tentée} de combler un manque affectif par quelque chose de superficiel, un achat, une flatterie, une gâterie. Mais cela ne fonctionne pas.",
     "geste": "Avant de céder, demande-toi si cette tentation répond à un vrai goût ou à un manque. Un plaisir qui te correspond apporte de la satisfaction, tandis qu'un manque réclame rapidement autre chose.",
     "source_livre": "d'après Pema Chödrön",
     "source_idee": "§9.22"
@@ -593,7 +593,7 @@
     "source_idee": "§10.12"
    },
    "coeur": {
-    "miroir": "Le rôle qu'on attend de toi et ton besoin de sécurité tirent chacun de leur côté aujourd'hui. Tu te sens un peu écartelé entre les deux exigences, sans savoir laquelle honorer.",
+    "miroir": "Le rôle qu'on attend de toi et ton besoin de sécurité tirent chacun de leur côté aujourd'hui. Tu te sens un peu {écartelé|écartelée} entre les deux exigences, sans savoir laquelle honorer.",
     "geste": "Accorde aujourd'hui une vraie place à ton besoin, même face au rôle qu'on attend de toi. Prends une pause, garde le silence ou exprime un refus avec douceur. Une limite posée calmement protège ton énergie sans créer de conflit.",
     "source_livre": "d'après Greg McKeown",
     "source_idee": "§14.29"
@@ -772,7 +772,7 @@
   },
   "mars_carre-opposition_venus": {
    "amorce": "Attends une heure avant de faire un achat qui te tente sur le moment. Tu peux prendre le temps de vérifier si cette envie compte encore pour toi.",
-   "miroir": "Tu as envie d'agir tout de suite pour ce qui te plaît. Mais quelque chose freine : le prix, le bon sens, une contrainte. Cette envie contrariée te rend plus impatient que d'habitude.",
+   "miroir": "Tu as envie d'agir tout de suite pour ce qui te plaît. Mais quelque chose freine : le prix, le bon sens, une contrainte. Cette envie contrariée te rend plus {impatient|impatiente} que d'habitude.",
    "geste": "Attends une heure avant de céder à une envie d'achat ou de dépense aujourd'hui. Si l'envie tient encore après, elle est vraie. Sinon, c'est juste l'impatience du moment qui parlait.",
    "pensee_soir": "Quelque chose a freiné aujourd'hui une envie que tu voulais suivre tout de suite. Cette impatience-là, d'où venait-elle vraiment ?",
    "source_livre": "d'après Brené Brown",
@@ -851,7 +851,7 @@
   "venus_conjonction_mars": {
    "amorce": "Fais un geste pour une personne ou un projet qui compte vraiment pour toi, simplement parce que tu en as envie. Pas besoin d'attendre qu'on te le demande.",
    "miroir": "Ton envie d'agir se met au service de ce qui te plaît, ou de quelqu'un que tu apprécies. Foncer et séduire se ressemblent beaucoup aujourd'hui, presque sans distinction.",
-   "geste": "Fais un geste pour la personne ou le projet qui te tient à coeur, sans attendre d'y être obligé. Choisis-le toi-même, maintenant, plutôt que de le remettre plus tard.",
+   "geste": "Fais un geste pour la personne ou le projet qui te tient à coeur, sans attendre d'y être {obligé|obligée}. Choisis-le toi-même, maintenant, plutôt que de le remettre plus tard.",
    "pensee_soir": "Foncer et séduire se sont ressemblés aujourd'hui, presque sans distinction. Repense à ce que tu poursuivais vraiment derrière l'élan.",
    "source_livre": "d'après Steven Pressfield",
    "source_idee": "§8.30"
@@ -1178,7 +1178,7 @@
    "amorce": "Note cette idée généreuse et laisse-la reposer une heure avant de prendre un engagement. L'enthousiasme mérite d'être accueilli sans te demander de tout promettre immédiatement.",
    "miroir": "Ce matin, ton humeur et ta confiance ne font plus qu'un. Tu te sens capable de beaucoup, peut-être un peu plus que ce que la journée peut vraiment tenir.",
    "geste": "Note l'idée généreuse qui te traverse là, sans l'annoncer à personne encore. Laisse-la respirer une heure avant de t'engager, pour voir si elle tient toujours debout.",
-   "pensee_soir": "Tu t'es senti capable de beaucoup aujourd'hui, peut-être un peu plus que ce que la journée pouvait vraiment tenir. Repense à l'écart, sans le juger.",
+   "pensee_soir": "Tu t'es {senti|sentie} capable de beaucoup aujourd'hui, peut-être un peu plus que ce que la journée pouvait vraiment tenir. Repense à l'écart, sans le juger.",
    "source_livre": "d'après Greg McKeown",
    "source_idee": "§14.26"
   },
@@ -1256,9 +1256,9 @@
   },
   "soleil_carre-opposition_jupiter": {
    "amorce": "Présente clairement ce que tu peux offrir ou prendre en charge, sans ajouter de promesses pour impressionner. Mieux vaut un engagement réaliste qu'une attente difficile à tenir.",
-   "miroir": "On te regarde justement là où ta confiance vacille un peu. L'attention du jour tombe sur une promesse que tu n'es pas certain de pouvoir tenir.",
+   "miroir": "On te regarde justement là où ta confiance vacille un peu. L'attention du jour tombe sur une promesse que tu n'es pas {certain|certaine} de pouvoir tenir.",
    "geste": "Dis clairement ce que tu peux offrir maintenant, sans en rajouter pour paraître à la hauteur. Une ambition honnête tient mieux qu'une grande annoncée trop vite.",
-   "pensee_soir": "L'attention est tombée aujourd'hui sur une promesse que tu n'es pas certain de pouvoir tenir. Repense à ce doute — il ne mérite pas d'être caché.",
+   "pensee_soir": "L'attention est tombée aujourd'hui sur une promesse que tu n'es pas {certain|certaine} de pouvoir tenir. Repense à ce doute — il ne mérite pas d'être caché.",
    "source_livre": "d'après Morgan Housel",
    "source_idee": "§21.16"
   },
@@ -1382,7 +1382,7 @@
     "source_livre": "d'après Rick Rubin",
     "source_idee": "§6.26"
    },
-   "pensee_soir": "Tu t'es présenté aujourd'hui sans préparation, et ça a sonné juste. Repense à ce moment où les mots ont épousé l'idée sans effort."
+   "pensee_soir": "Tu t'es {présenté|présentée} aujourd'hui sans préparation, et ça a sonné juste. Repense à ce moment où les mots ont épousé l'idée sans effort."
   },
   "venus_conjonction_asc": {
    "amorce": "Ose aujourd'hui la démarche ou la rencontre que tu évitais par pudeur : elle se fera presque toute seule.",
@@ -1426,7 +1426,7 @@
    "amorce": "Entre dans la pièce sans t'excuser de ta présence et prends l'initiative de saluer. Tu peux te faire remarquer, sans rien ajouter.",
    "miroir": "On te remarque dès que tu entres quelque part aujourd'hui. Ta façon de te présenter prend toute la place, et tu n'as même pas besoin de faire un effort pour ça.",
    "geste": "Entre dans la pièce ou la réunion sans t'excuser d'y être. Dis bonjour en premier, avant qu'on ne te salue. Aujourd'hui, la place se prend facilement, alors prends la.",
-   "pensee_soir": "On t'a remarqué dès que tu es entré quelque part aujourd'hui, sans effort de ta part. Repense à ce que ça fait de prendre la place sans la demander.",
+   "pensee_soir": "On t'a remarqué dès que tu es {entré|entrée} quelque part aujourd'hui, sans effort de ta part. Repense à ce que ça fait de prendre la place sans la demander.",
    "source_livre": "d'après Steven Pressfield",
    "source_idee": "§8.2"
   },
@@ -1545,7 +1545,7 @@
    "source_idee": "§4.15"
   },
   "mercure_carre-opposition_mc": {
-   "amorce": "Dis à voix haute, même seul, ce que tu cherches à exprimer au sujet de ta direction ou de tes projets. Une formulation imparfaite vaut mieux que des mots jamais prononcés.",
+   "amorce": "Dis à voix haute, même {seul|seule}, ce que tu cherches à exprimer au sujet de ta direction ou de tes projets. Une formulation imparfaite vaut mieux que des mots jamais prononcés.",
    "miroir": "Une phrase sur ton travail ou ta direction de vie revient sans arrêt, et pourtant rien ne sonne juste. Les mots butent contre l'image que tu voudrais donner de toi.",
    "geste": "Dis à voix haute, chez toi, ce que tu penses vraiment de ta carrière, sans chercher la formule parfaite. Une pensée gardée trop longtemps en tête prend parfois plus de place que la situation ne le demande.",
    "pensee_soir": "Une phrase sur ton travail est revenue aujourd'hui sans jamais sonner tout à fait juste. Repense à ce que tu voulais vraiment dire, derrière les mots qui butaient.",
@@ -1588,7 +1588,7 @@
    "amorce": "Montre à une personne qui compte le projet sur lequel tu avances, même s'il reste des choses à terminer. Tu peux partager ton cheminement sans attendre le résultat final.",
    "miroir": "Aujourd'hui, tout ce qui touche ton travail ou ta trajectoire de vie prend de la lumière. Ce que tu fais se voit davantage, et ce que tu es devient plus visible que d'habitude.",
    "geste": "Montre à quelqu'un qui compte pour toi un projet en cours, même inachevé. La lumière est de ton côté aujourd'hui, et un projet montré maintenant marque plus qu'un autre jour ne le ferait.",
-   "pensee_soir": "Ce que tu fais s'est vu davantage aujourd'hui, sans que tu forces rien. Repense à ce que cette visibilité a changé dans la façon dont tu t'es senti.",
+   "pensee_soir": "Ce que tu fais s'est vu davantage aujourd'hui, sans que tu forces rien. Repense à ce que cette visibilité a changé dans la façon dont tu t'es {senti|sentie}.",
    "source_livre": "d'après Elizabeth Gilbert",
    "source_idee": "§2.26"
   },
@@ -1601,7 +1601,7 @@
     "source_idee": "§4.18"
    },
    "coeur": {
-    "miroir": "Aujourd'hui, la tension est nette. Ton ambition tire d'un côté, l'image que tu dois incarner de l'autre. Tu te sens exposé sur une scène que tu n'as pas tout à fait choisie.",
+    "miroir": "Aujourd'hui, la tension est nette. Ton ambition tire d'un côté, l'image que tu dois incarner de l'autre. Tu te sens {exposé|exposée} sur une scène que tu n'as pas tout à fait choisie.",
     "geste": "Aujourd'hui, mène une tâche visible à ton propre rythme, sans te presser pour impressionner les autres. La course pour attirer les regards n'a pas de ligne d'arrivée. En respectant ton rythme, tu avances vers quelque chose qui compte vraiment pour toi.",
     "source_livre": "d'après Kristin Neff",
     "source_idee": "§25.27"
@@ -1612,7 +1612,7 @@
     "source_livre": "d'après Stephen R. Covey",
     "source_idee": "§4.17"
    },
-   "pensee_soir": "Tu t'es senti exposé aujourd'hui sur une scène que tu n'avais pas tout à fait choisie. Repense à ce que l'ambition et l'image attendue ont chacune réclamé de toi."
+   "pensee_soir": "Tu t'es {senti|sentie} {exposé|exposée} aujourd'hui sur une scène que tu n'avais pas tout à fait choisie. Repense à ce que l'ambition et l'image attendue ont chacune réclamé de toi."
   },
   "soleil_sextile-trigone_mc": {
    "amorce": "Accueille les marques de reconnaissance pour ce que tu accomplis sans les repousser par modestie. Tu peux entendre ce qu'on apprécie dans ta contribution sans en faire trop.",
@@ -1722,7 +1722,7 @@
    "amorce": "Laisse apparaître ce qui te rend unique, dans tes idées, ton style ou tes choix, sans le rendre plus conventionnel. Ta singularité mérite sa place.",
    "miroir": "On te remarque précisément pour ce qui ne ressemble à personne d'autre chez toi. Ton besoin d'être libre attire l'attention plutôt que de te faire passer pour bizarre.",
    "geste": "Aujourd'hui, montre ta façon personnelle de faire ou de voir les choses : par un vêtement, une opinion ou une méthode. Présente-la telle qu'elle est, sans chercher à la rendre plus acceptable. Ce qui te distingue des autres peut devenir une vraie force.",
-   "pensee_soir": "On t'a remarqué aujourd'hui précisément pour ce qui ne ressemble à personne d'autre chez toi. Repense à ce que ça fait d'être vu pour ta différence, pas malgré elle.",
+   "pensee_soir": "On t'a remarqué aujourd'hui précisément pour ce qui ne ressemble à personne d'autre chez toi. Repense à ce que ça fait d'être {vu|vue} pour ta différence, pas malgré elle.",
    "source_livre": "d'après Twyla Tharp",
    "source_idee": "§7.10"
   },
@@ -1994,7 +1994,7 @@
    "amorce": "Concentre tes efforts sur un seul changement que tu peux faire avancer aujourd'hui, plutôt que de vouloir tout régler en même temps. Tu peux choisir tes priorités sans entrer dans un bras de fer.",
    "miroir": "Tu as envie de forcer un changement aujourd'hui, et quelque chose en face résiste juste autant, une personne, une règle, une habitude. Le bras de fer te tente, plus qu'il ne t'aide vraiment.",
    "geste": "Avant d'insister, laisse ta colère redescendre naturellement. Donne-lui le temps de s'apaiser sans l'alimenter ni chercher à la repousser. Une émotion monte, atteint un sommet, puis diminue. Attendre ce moment plus calme t'aide à agir avec moins de risques de regretter ta réaction.",
-   "pensee_soir": "Un bras de fer t'a tenté aujourd'hui plus qu'il n'était utile. Repense à ce que la résistance en face essayait vraiment de protéger.",
+   "pensee_soir": "Un bras de fer t'a {tenté|tentée} aujourd'hui plus qu'il n'était utile. Repense à ce que la résistance en face essayait vraiment de protéger.",
    "source_livre": "d'après Kristin Neff",
    "source_idee": "§25.44"
   },

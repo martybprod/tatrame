@@ -19,7 +19,7 @@
  "belier_3": {
   "nom": "La flamme qui rassemble",
   "essence": "L'élan individuel commence à vouloir entraîner quelqu'un d'autre avec lui.",
-  "texte": "Vers la fin du signe, le feu cesse d'être seulement personnel. Il cherche à convaincre, à embarquer, à faire de sa cause celle du groupe. Tu deviens plus généreux de ton énergie qu'au début du signe. Capable de te battre pour quelqu'un d'autre avec la même intensité que pour toi-même. Cette générosité a un prix discret. Tu prêtes ta force sans toujours vérifier si elle est vraiment demandée. Et l'aide non sollicitée peut se lire comme une intrusion plutôt qu'un cadeau. Le mouvement le plus utile ici est une question simple posée avant l'élan. Est-ce qu'on m'a demandé de me battre, ou est-ce que je me bats pour ne pas rester sur le côté à regarder."
+  "texte": "Vers la fin du signe, le feu cesse d'être seulement personnel. Il cherche à convaincre, à embarquer, à faire de sa cause celle du groupe. Tu deviens plus {généreux|généreuse} de ton énergie qu'au début du signe. Capable de te battre pour quelqu'un d'autre avec la même intensité que pour toi-même. Cette générosité a un prix discret. Tu prêtes ta force sans toujours vérifier si elle est vraiment demandée. Et l'aide non sollicitée peut se lire comme une intrusion plutôt qu'un cadeau. Le mouvement le plus utile ici est une question simple posée avant l'élan. Est-ce qu'on m'a demandé de me battre, ou est-ce que je me bats pour ne pas rester sur le côté à regarder."
  },
  "cuspe_belier_taureau": {
   "nom": "Le feu qui se pose",
@@ -84,7 +84,7 @@
  "cuspe_cancer_lion": {
   "nom": "L'intime qui veut être vu",
   "essence": "Ce qui se protégeait en silence commence à vouloir se montrer au grand jour.",
-  "texte": "Tu tiens ensemble un besoin de protection et un besoin de rayonner. Deux mouvements qui semblent opposés et qui, chez toi, se nourrissent l'un l'autre. Ta chaleur touche parce qu'elle vient d'un endroit vulnérable, pas d'une posture apprise. Le risque est de vouloir protéger ton image autant que tes proches. Et de confondre à l'occasion la fierté légitime avec la peur d'être vu imparfait. Ce qui aide ce cran est de te rappeler une chose. Le rayonnement le plus durable vient justement de ce qu'on croyait devoir cacher. Ta part sensible est un atout, pas une faille à couvrir."
+  "texte": "Tu tiens ensemble un besoin de protection et un besoin de rayonner. Deux mouvements qui semblent opposés et qui, chez toi, se nourrissent l'un l'autre. Ta chaleur touche parce qu'elle vient d'un endroit vulnérable, pas d'une posture apprise. Le risque est de vouloir protéger ton image autant que tes proches. Et de confondre à l'occasion la fierté légitime avec la peur d'être {vu|vue} {imparfait|imparfaite}. Ce qui aide ce cran est de te rappeler une chose. Le rayonnement le plus durable vient justement de ce qu'on croyait devoir cacher. Ta part sensible est un atout, pas une faille à couvrir."
  },
  "lion_1": {
   "nom": "Le premier éclat sans calcul",
@@ -99,12 +99,12 @@
  "lion_3": {
   "nom": "La lumière qui éclaire les autres",
   "essence": "Vers la fin du signe, briller sert surtout à faire briller quelqu'un d'autre.",
-  "texte": "En sortant de ce signe, ton énergie change de cible. Elle se tourne vers ceux que tu peux mettre en valeur, plus que vers ta propre visibilité. Tu deviens généreux de ta lumière, capable de pousser quelqu'un d'autre sur le devant de la scène avec un plaisir sincère. Ce mouvement te grandit sans que tu aies besoin de rester au centre. Le piège serait de croire que cette générosité doit rester invisible. Rendre service en silence use, à la longue, sans qu'on s'en aperçoive tout de suite. Ce qui aide est de nommer clairement ce que tu donnes, sans en réclamer les honneurs, mais sans le taire non plus."
+  "texte": "En sortant de ce signe, ton énergie change de cible. Elle se tourne vers ceux que tu peux mettre en valeur, plus que vers ta propre visibilité. Tu deviens {généreux|généreuse} de ta lumière, capable de pousser quelqu'un d'autre sur le devant de la scène avec un plaisir sincère. Ce mouvement te grandit sans que tu aies besoin de rester au centre. Le piège serait de croire que cette générosité doit rester invisible. Rendre service en silence use, à la longue, sans qu'on s'en aperçoive tout de suite. Ce qui aide est de nommer clairement ce que tu donnes, sans en réclamer les honneurs, mais sans le taire non plus."
  },
  "cuspe_lion_vierge": {
   "nom": "L'éclat qui se met au travail",
   "essence": "La fierté d'exister rencontre l'exigence de bien faire.",
-  "texte": "Tu tiens ensemble le désir d'être remarqué et l'exigence, presque sévère, de mériter cette attention par un travail réellement soigné. Cette combinaison donne une fiabilité rare. Ce que tu montres a toujours été vérifié, poli, pensé jusqu'au détail. Le risque est un perfectionnisme qui retarde le moment de te montrer, par peur qu'un détail imparfait éclipse tout le reste. Ce qui aide ce cran est de distinguer deux choses. Le soin porté au travail, précieux, et l'attente d'une perfection totale avant de l'exposer, coûteuse. Le travail fini et imparfait vaut mieux que le travail parfait jamais montré."
+  "texte": "Tu tiens ensemble le désir d'être {remarqué|remarquée} et l'exigence, presque sévère, de mériter cette attention par un travail réellement soigné. Cette combinaison donne une fiabilité rare. Ce que tu montres a toujours été vérifié, poli, pensé jusqu'au détail. Le risque est un perfectionnisme qui retarde le moment de te montrer, par peur qu'un détail imparfait éclipse tout le reste. Ce qui aide ce cran est de distinguer deux choses. Le soin porté au travail, précieux, et l'attente d'une perfection totale avant de l'exposer, coûteuse. Le travail fini et imparfait vaut mieux que le travail parfait jamais montré."
  },
  "vierge_1": {
   "nom": "Le premier détail qui compte",
@@ -124,17 +124,17 @@
  "cuspe_vierge_balance": {
   "nom": "Le soin qui cherche l'équilibre",
   "essence": "L'exigence du détail rencontre le besoin d'harmonie entre les personnes.",
-  "texte": "Tu portes à la fois un œil critique sur ce qui pourrait être mieux fait. Et un désir sincère que tout le monde reparte satisfait de l'échange. Cette combinaison te rend précieux dans la médiation. Tu vois ce qui cloche et tu sais, en général, comment le dire sans casser l'harmonie. Le risque est de lisser un désaccord réel par peur de perturber l'équilibre. Au point que le problème identifié ne soit jamais vraiment traité. Ce qui aide ce cran est d'accepter qu'un vrai équilibre inclut parfois un moment de friction assumée. L'harmonie construite sur un silence n'est qu'un calme provisoire."
+  "texte": "Tu portes à la fois un œil critique sur ce qui pourrait être mieux fait. Et un désir sincère que tout le monde reparte satisfait de l'échange. Cette combinaison te rend {précieux|précieuse} dans la médiation. Tu vois ce qui cloche et tu sais, en général, comment le dire sans casser l'harmonie. Le risque est de lisser un désaccord réel par peur de perturber l'équilibre. Au point que le problème identifié ne soit jamais vraiment traité. Ce qui aide ce cran est d'accepter qu'un vrai équilibre inclut parfois un moment de friction assumée. L'harmonie construite sur un silence n'est qu'un calme provisoire."
  },
  "balance_1": {
   "nom": "Le premier regard qui compare",
   "essence": "Ici, comprendre une chose passe d'abord par la mettre en face d'une autre.",
-  "texte": "Au début de ce signe, ton esprit fonctionne par comparaison. Tu vois une option en te demandant ce que l'autre proposait à côté. Et cette mise en perspective t'aide à juger avec justesse. Cette habileté te rend bon dans le choix éclairé, dans la capacité à peser réellement le pour et le contre. Le revers, c'est une peur de trancher qui vient de vouloir tenir compte de trop d'angles à la fois. Ce qui peut retarder une décision simple. Ce qui aide ici est de fixer une limite de temps à la comparaison. Au-delà, une décision imparfaite mais prise vaut mieux qu'une balance qui pèse indéfiniment."
+  "texte": "Au début de ce signe, ton esprit fonctionne par comparaison. Tu vois une option en te demandant ce que l'autre proposait à côté. Et cette mise en perspective t'aide à juger avec justesse. Cette habileté te rend {bon|bonne} dans le choix éclairé, dans la capacité à peser réellement le pour et le contre. Le revers, c'est une peur de trancher qui vient de vouloir tenir compte de trop d'angles à la fois. Ce qui peut retarder une décision simple. Ce qui aide ici est de fixer une limite de temps à la comparaison. Au-delà, une décision imparfaite mais prise vaut mieux qu'une balance qui pèse indéfiniment."
  },
  "balance_2": {
   "nom": "Le pont qui tient les deux rives",
   "essence": "Au cœur du signe, relier des personnes devient un talent presque naturel.",
-  "texte": "Ce cran du milieu excelle à tenir ensemble deux points de vue qui semblaient inconciliables. À trouver le mot qui permet à chacun de se sentir entendu. Tu deviens souvent celui ou celle qu'on appelle pour calmer un différend. Non parce que tu prends parti, mais parce que tu sais nommer ce que chaque camp voulait vraiment dire. Cette qualité s'épuise si tu portes seul le poids de tous les désaccords autour de toi. Sans jamais exprimer ton propre avis dans l'histoire. Ce qui aide est de te donner le droit d'avoir une position, même en tant que médiateur. Relier n'oblige pas à disparaître."
+  "texte": "Ce cran du milieu excelle à tenir ensemble deux points de vue qui semblaient inconciliables. À trouver le mot qui permet à chacun de se sentir entendu. Tu deviens souvent celui ou celle qu'on appelle pour calmer un différend. Non parce que tu prends parti, mais parce que tu sais nommer ce que chaque camp voulait vraiment dire. Cette qualité s'épuise si tu portes {seul|seule} le poids de tous les désaccords autour de toi. Sans jamais exprimer ton propre avis dans l'histoire. Ce qui aide est de te donner le droit d'avoir une position, même en tant que médiateur. Relier n'oblige pas à disparaître."
  },
  "balance_3": {
   "nom": "L'élégance qui inspire",
@@ -159,7 +159,7 @@
  "scorpion_3": {
   "nom": "Le secret qui devient force partagée",
   "essence": "Vers la fin du signe, ce qui était gardé caché commence à servir de guide pour d'autres.",
-  "texte": "En sortant de ce signe, ta profondeur cesse d'être une chose que tu protèges seul. Elle devient une ressource que tu peux offrir. Une expérience de traversée qui aide quelqu'un d'autre à ne pas se perdre dans la sienne. Tu deviens capable d'accompagner sans minimiser la difficulté, parce que tu sais de première main ce qu'elle coûte. Le piège serait de garder cette connaissance pour toi, par habitude du secret. En pensant qu'elle perdrait de sa valeur à être partagée. Ce qui aide est de comprendre une chose. Ce que tu as traversé prend justement tout son sens quand il éclaire le chemin de quelqu'un d'autre."
+  "texte": "En sortant de ce signe, ta profondeur cesse d'être une chose que tu protèges {seul|seule}. Elle devient une ressource que tu peux offrir. Une expérience de traversée qui aide quelqu'un d'autre à ne pas se perdre dans la sienne. Tu deviens capable d'accompagner sans minimiser la difficulté, parce que tu sais de première main ce qu'elle coûte. Le piège serait de garder cette connaissance pour toi, par habitude du secret. En pensant qu'elle perdrait de sa valeur à être partagée. Ce qui aide est de comprendre une chose. Ce que tu as traversé prend justement tout son sens quand il éclaire le chemin de quelqu'un d'autre."
  },
  "cuspe_scorpion_sagittaire": {
   "nom": "L'intensité qui prend le large",
@@ -189,7 +189,7 @@
  "capricorne_1": {
   "nom": "La première pierre posée",
   "essence": "Ici, construire commence tôt, souvent avant que d'autres n'aient fini de réfléchir.",
-  "texte": "Au début de ce signe, le sérieux s'installe précocement. Tu prends des responsabilités avant qu'on te les demande. Tu poses les fondations d'un projet pendant que d'autres discutent encore de sa faisabilité. Cette maturité anticipée te vaut une confiance rapide, on te confie facilement des tâches qui comptent. Le revers est de porter cette charge trop tôt, trop seul, en te privant d'une légèreté qui aurait pourtant sa place. Ce qui aide ici est de te rappeler que construire sérieusement n'oblige pas à porter chaque pierre seul. Demander de l'aide n'annule rien de ce que tu as déjà bâti."
+  "texte": "Au début de ce signe, le sérieux s'installe précocement. Tu prends des responsabilités avant qu'on te les demande. Tu poses les fondations d'un projet pendant que d'autres discutent encore de sa faisabilité. Cette maturité anticipée te vaut une confiance rapide, on te confie facilement des tâches qui comptent. Le revers est de porter cette charge trop tôt, trop {seul|seule}, en te privant d'une légèreté qui aurait pourtant sa place. Ce qui aide ici est de te rappeler que construire sérieusement n'oblige pas à porter chaque pierre seul. Demander de l'aide n'annule rien de ce que tu as déjà bâti."
  },
  "capricorne_2": {
   "nom": "L'édifice qui monte pierre par pierre",
