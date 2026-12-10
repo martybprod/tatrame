@@ -10,9 +10,13 @@
 
    100 % déterministe : AUCUN nouvel appel réseau. Le guide relit le
    bundle déjà chargé au démarrage (window.TRAME_BUNDLE) et n'utilise
-   que des textes du corpus. La question du jour suit trois règles
-   fixes (saison qui commence → maison de la Lune → première question
-   non terminée).
+   que des textes du corpus. La question du jour suit le ciel AVANT
+   tout (Martin, 2026-12-10 : « le ciel est toujours prioritaire, ça
+   ne me bloque jamais ») : passage lent neuf → nouvelle saison → la
+   Lune, qui REDIRIGE à chaque changement de maison, même au milieu
+   d'une lecture (la lecture entamée est mise en pause, pas perdue) ;
+   même maison qu'à la dernière visite → continuité ; en dernier
+   recours, la première question non lue.
 
    Mémoire : localStorage `trame.guide.<profil>`. Chaque voix lue garde
    l'EMPREINTE de son texte : une mise à jour de l'app ne remet rien à
@@ -249,7 +253,7 @@ function charger() {
   ETAT_PROFIL = profilId;
   let d = null;
   try { d = JSON.parse(localStorage.getItem(CLE + profilId) || 'null'); } catch (e) {}
-  ETAT = (d && typeof d.lus === 'object') ? d : { lus: {}, pos: null, saison: null, vue: null };
+  ETAT = (d && typeof d.lus === 'object') ? d : { lus: {}, pos: null, saison: null, vue: null, lune: null };
 }
 function sauver() { try { localStorage.setItem(CLE + profilId, JSON.stringify(ETAT)); } catch (e) {} }
 
@@ -324,7 +328,7 @@ function prochaine(q) {
   return null;
 }
 
-/* La question du jour — trois règles, la première qui s'applique gagne. */
+/* La question du jour — le ciel d'abord, la mémoire ensuite. */
 function questionDuJour(B) {
   const j = B.jour?.jour || {};
   const saisonCle = `${j.annee_personnelle}-${j.mois_personnel}`;
@@ -332,6 +336,14 @@ function questionDuJour(B) {
   // 1. Une saison commence : mois ou année personnelle a changé depuis la dernière visite.
   if (ETAT.saison && ETAT.saison.cle !== saisonCle) ETAT.saison = { cle: saisonCle, depuis: B.jour?.date };
   if (!ETAT.saison) ETAT.saison = { cle: saisonCle, depuis: null };   // première fois : pas de « nouveau »
+  // 2. LA LUNE — le ciel ne se bloque jamais (Martin, 2026-12-10) : à chaque
+  //    changement de maison, elle redirige la question du jour, même si une
+  //    lecture est entamée (elle est mise en pause, elle reprendra). Même
+  //    maison qu'à la dernière visite → continuité, pas de saut sans raison.
+  const m = j.lune?.maison;
+  const qLune = m && MODELE.find(q => q.id === MAISON_QUESTION[m]);
+  const memeLune = ETAT.lune != null && ETAT.lune === m;
+  ETAT.lune = m ?? ETAT.lune;
   sauver();
   const recente = ETAT.saison.depuis && B.jour?.date &&
     (new Date(B.jour.date) - new Date(ETAT.saison.depuis)) / 864e5 < 3;
@@ -341,17 +353,20 @@ function questionDuJour(B) {
   if (vNeuve) return { q: qPassage, pourquoi: `Un passage commence : ${vNeuve.titre}, ${vNeuve.de.split(' · ').pop()}.` };
   if (recente && qSaison && !finie(qSaison))
     return { q: qSaison, pourquoi: `Ton mois ${j.mois_personnel} commence : voici ce que cette nouvelle saison t'apporte.` };
-  // 2. Une question déjà entamée passe avant une nouvelle : on finit ce qu'on a commencé.
-  const commencee = MODELE.find(q => entamee(q) && !finie(q));
-  // 3. La maison que la Lune éclaire aujourd'hui.
-  const m = j.lune?.maison;
-  const qLune = m && MODELE.find(q => q.id === MAISON_QUESTION[m]);
-  if (qLune && !finie(qLune) && (!commencee || commencee.id === qLune.id)) {
-    const quoi = LEX?.maisons?.[m]?.quoi;
-    return { q: qLune, pourquoi: `Aujourd'hui, la Lune éclaire ta maison ${m}${quoi ? ' : ' + quoi : ''}. Un bon moment pour lire cette question.` };
+  // 3. La maison que la Lune éclaire aujourd'hui — elle redirige même au
+  //    milieu d'une lecture entamée : la lecture reprendra plus tard.
+  const quoiLune = m && LEX?.maisons?.[m]?.quoi;
+  if (qLune && !finie(qLune) && !memeLune) {
+    return { q: qLune, pourquoi: `Aujourd'hui, la Lune éclaire ta maison ${m}${quoiLune ? ' : ' + quoiLune : ''}. Le ciel passe devant ta lecture en cours — elle t'attend là où tu l'as laissée.` };
   }
+  // 4. Continuité : une question entamée reprend avant d'en ouvrir une neuve.
+  const commencee = MODELE.find(q => entamee(q) && !finie(q));
   if (commencee) return { q: commencee, pourquoi: "Tu avais commencé cette question : la suite t'attend là où tu l'as laissée." };
-  // 4. La première question pas encore terminée.
+  // 5. Même maison, rien d'entamé : la question du ciel reste la bonne.
+  if (qLune && !finie(qLune)) {
+    return { q: qLune, pourquoi: `Aujourd'hui, la Lune éclaire ta maison ${m}${quoiLune ? ' : ' + quoiLune : ''}. Un bon moment pour lire cette question.` };
+  }
+  // 6. La première question pas encore terminée.
   const suite = MODELE.find(q => !finie(q));
   if (suite) return { q: suite, pourquoi: 'La suite de ta lecture.' };
   return { q: qLune || MODELE[0], fini: true, pourquoi: 'Toutes tes questions sont lues. Ta rosace est complète : relis celle que tu veux.' };
@@ -381,6 +396,13 @@ function rosace(B, opts = {}) {
       tout += seg;
       const ok = estLue(v);
       if (ok && continu) lu += seg; else continu = false;
+      // Les passages partiels (2026-12-10) : une voix entamée mais coupée
+      // par le ciel allume SON segment au prorata des bouchées lues — la
+      // lecture en pause reste visible sur la rosace, elle n'attend plus.
+      if (enCours(v)) {
+        const frac = Math.min(1, nbBLues(v) / Math.max(1, v.bouchees.length));
+        fils += `<path d="M${px.toFixed(1)},${py.toFixed(1)}${seg}" pathLength="1" fill="none" stroke="${COUL[v.sys]}" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="${frac.toFixed(2)} 1" stroke-opacity=".5"/>`;
+      }
       points += enCours(v)
         ? `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.6" fill="${COUL[v.sys]}" fill-opacity=".4" stroke="${COUL[v.sys]}" stroke-width="1"/>`
         : ok
@@ -393,7 +415,8 @@ function rosace(B, opts = {}) {
       + `${opts.neuve === q.id && !MOUVEMENT_REDUIT.matches ? ' class="gd-neuf" pathLength="1"' : ''}/>`;
   });
   const total = MODELE.reduce((a, q) => a + q.voix.length, 0), nbLus = MODELE.reduce((a, q) => a + lusDe(q), 0);
-  return `<svg class="${opts.classe || 'gd-rosace'}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Ta rosace : ${nbLus} voix lues sur ${total}">${fond}${fils}${points}</svg>`;
+  const enCoursTotal = MODELE.reduce((a, q) => a + q.voix.filter(enCours).length, 0);
+  return `<svg class="${opts.classe || 'gd-rosace'}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Ta rosace : ${nbLus} voix lues sur ${total}${enCoursTotal ? `, ${enCoursTotal} en cours` : ''}">${fond}${fils}${points}</svg>`;
 }
 
 /* ── Styles (injectés une fois) ────────────────────────────────── */
