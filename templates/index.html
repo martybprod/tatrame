@@ -545,6 +545,18 @@ nav button.actif::after{content:'';position:absolute;left:0;right:0;bottom:0;hei
    ton du chapo. (L'amorce n'y a plus sa classe depuis le 2026-12-10 : elle n'est
    plus répétée en plein écran.) */
 .sous-rubrique{font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--encre3);margin:18px 0 8px}
+/* La piste de fond (2026-12-10) : le pas du jour garde le bord doré plein ;
+   la piste des couches longues (Lune, phase, mois, année) a son encadré
+   (papier2), l'icône cycle — la même que la bannière « Nouveau mois
+   personnel » — et une pastille d'horizon. Le poids visuel suit la durée du
+   geste, qui peut tenir plus qu'un jour. */
+.piste-fond{margin-top:12px;background:var(--papier2);border:1px solid var(--bord);border-radius:12px;padding:14px 14px 16px}
+.piste-fond-tete{display:flex;align-items:center;gap:8px}
+.piste-fond-ico{display:inline-flex;color:var(--accent-doux)}
+.piste-fond-titre{font-family:var(--serif);font-size:16px;color:var(--encre)}
+.piste-fond-horizon{margin-left:auto;font:600 9.5px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent-doux);border:1px solid var(--accent);border-radius:12px;padding:3px 9px;white-space:nowrap}
+.piste-fond-origine{font-size:13px;color:var(--encre3);margin:2px 0 10px 22px}
+.piste-fond .geste{border-left-style:dotted;border-left-color:var(--accent);font-size:14.5px}
 details.geste-plie .geste{margin-top:10px}
 /* Le crayon du journal — pastille sombre à contour, crayon doré, en bas à
    droite du bloc « En action » (Martin, 2026-08-30 : l'ancien crayon inline de
@@ -3032,6 +3044,16 @@ function conseilAujourdhui(titre) {
   return (titre && (titre.amorce || titre.geste)) || '';
 }
 
+/* La pastille d'horizon de la piste de fond (2026-12-10) : elle dit la durée
+   de la couche d'origine, pas une date de fin — le geste lu peut durer plus
+   qu'un jour, et c'est normal qu'il revienne. */
+const HORIZON_PISTE = {
+  "La Lune aujourd'hui": "Aujourd'hui",
+  "Le moment du cycle": "Cette phase",
+  "Ton mois": "Ce mois-ci",
+  "Ton année": "Cette année",
+};
+
 /* Un seul pas du jour (Martin, 2026-12-07) : seul « Aujourd'hui » montre son
    conseil d'office. Les autres messages gardent leur miroir et replient le leur
    dans « Une idée pour aller plus loin », fermé par défaut — le crayon du
@@ -3541,12 +3563,22 @@ async function chargerJour(donnees) {
       <div class="miroir">${T(titre.miroir)}</div>
       ${titre.geste ? `<p class="sous-rubrique">Comment faire</p>` : ''}
       ${blocGeste(titre.geste, "Aujourd'hui", titre.miroir)}
-      ${/* Autre piste (2026-12-07) : un pas des couches de fond, d'une autre
-         famille que le pas du jour — une option, pas un second devoir. Sa
-         source est nommée pour qu'on la retrouve dans sa couche. */''}
-      ${j.autre_piste && j.autre_piste.texte ? `<p class="sous-rubrique">Autre piste pour aujourd'hui</p>
-        <p class="quoi" style="margin:-4px 0 8px">${T(j.autre_piste.origine)}</p>
-        ${blocGeste(j.autre_piste.texte, j.autre_piste.origine, '')}` : ''}
+      ${/* La piste de fond (2026-12-10) : un pas des couches longues (Lune,
+         phase, mois, année), dans une autre famille que le pas du jour.
+         Son PROPRE encadré, avec icône cycle (la même que la bannière
+         « Nouveau mois personnel ») et pastille d'horizon : le poids visuel
+         suit la durée — ce n'est pas un second « aujourd'hui ». Le libellé
+         ne promet plus « aujourd'hui » pour un geste qui dit « cette
+         semaine ». */''}
+      ${j.autre_piste && j.autre_piste.texte ? `<div class="piste-fond">
+        <div class="piste-fond-tete">
+          <span class="piste-fond-ico">${icono(ICONES_JOUR.cycle, 14)}</span>
+          <span class="piste-fond-titre">Une piste de fond</span>
+          ${HORIZON_PISTE[j.autre_piste.origine] ? `<span class="piste-fond-horizon">${HORIZON_PISTE[j.autre_piste.origine]}</span>` : ''}
+        </div>
+        <p class="piste-fond-origine">${T(j.autre_piste.origine)}</p>
+        ${blocGeste(j.autre_piste.texte, j.autre_piste.origine, '')}
+      </div>` : ''}
       ${cielMene && dom ? domCalc : aide("D'où vient ce message ?", "Chaque jour, plusieurs voix se disputent la place : le ciel du jour (une planète qui touche ton thème de naissance), ta numérologie (le changement d'année ou de mois personnel), la Lune (Nouvelle ou Pleine) et ton signe chinois (la relation entre l'animal du jour et le tien). Ta Trame calcule laquelle est la plus marquante aujourd'hui et retient son message, différent pour chacun selon ton thème.")}
       ${cielMene ? domRetourAide : ''}`;
     const idAuj = 'ac-aujourdhui';
