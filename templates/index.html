@@ -541,9 +541,9 @@ nav button.actif::after{content:'';position:absolute;left:0;right:0;bottom:0;hei
 .miroir{font-family:var(--serif);font-size:21px;line-height:1.5;margin-bottom:18px}
 .geste{position:relative;border-left:2px solid var(--accent-doux);padding-left:16px;color:var(--encre2);font-size:15px}
 .geste strong{color:var(--encre);font-weight:600}
-/* Le plein écran « Aujourd'hui » (2026-12-07) : le pas du jour en tête, puis
-   deux sous-rubriques discrètes au ton du chapo. */
-.pas-du-jour{font-family:var(--serif);font-size:19px;line-height:1.5;color:var(--encre);margin:0 0 18px}
+/* Le plein écran « Aujourd'hui » (2026-12-07) : deux sous-rubriques discrètes au
+   ton du chapo. (L'amorce n'y a plus sa classe depuis le 2026-12-10 : elle n'est
+   plus répétée en plein écran.) */
 .sous-rubrique{font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--encre3);margin:18px 0 8px}
 details.geste-plie .geste{margin-top:10px}
 /* Le crayon du journal — pastille sombre à contour, crayon doré, en bas à
@@ -3025,8 +3025,9 @@ const ICONE_CRAYON = `<path d="M4 20l0.9-4.1L15.6 5.5a1.8 1.8 0 0 1 2.5 0l0.5 0.
    la carte d'accueil). Un seul endroit pour ajouter le crayon du journal —
    discret, à côté du texte, jamais un bouton séparé qui surchargerait. */
 /* Le pas du jour, dit en une phrase : l'amorce (le conseil court) ; à défaut,
-   le geste lui-même. Le même texte sur la carte du matin, la carte
-   « Aujourd'hui » et le haut de son plein écran (2026-12-07). */
+   le geste lui-même. Le même texte sur la carte du matin et la carte
+   « Aujourd'hui » (2026-12-07). Le plein écran ne le répète plus (2026-12-10) :
+   l'amorce s'y lisait deux fois, face au même conseil dans « En action ». */
 function conseilAujourdhui(titre) {
   return (titre && (titre.amorce || titre.geste)) || '';
 }
@@ -3533,10 +3534,9 @@ async function chargerJour(donnees) {
         <p style="font-size:15px;color:var(--encre2);margin:8px 0 4px">${domPhrase}</p>
         <p class="quoi" style="margin:4px 0 12px">${domTempo}</p></details>` : ''}
       ${cielMene ? noteRepTransit : ''}
-      ${/* Une seule phrase, trois profondeurs (2026-12-07) : le pas du jour en
-         tête — la même phrase que la carte du matin et la carte « Aujourd'hui »
-         —, puis pourquoi, puis comment faire. */''}
-      ${titre.amorce ? `<p class="pas-du-jour">${T(titre.amorce)}</p>` : ''}
+      ${/* Pourquoi, puis comment faire. L'amorce n'est plus répétée ici (Martin,
+         2026-12-10) : elle est déjà lue en entier sur la carte « Aujourd'hui »,
+         et le bloc « En action » plus bas dit presque la même chose. */''}
       <p class="sous-rubrique">Pourquoi aujourd'hui</p>
       <div class="miroir">${T(titre.miroir)}</div>
       ${titre.geste ? `<p class="sous-rubrique">Comment faire</p>` : ''}
@@ -3825,9 +3825,10 @@ async function chargerJour(donnees) {
       carteAccueil.dataset.periode = 'jour';
       /* Un seul message « Aujourd'hui », du matin au plein écran (Martin,
          2026-12-07, option A) : la carte du matin montre TOUJOURS l'amorce du
-         message du jour — la même phrase que la carte « Aujourd'hui » et que le
-         haut de son plein écran. (La rotation vers d'autres couches, essayée le
-         2026-12-06, montrait un conseil introuvable ensuite dans le Jour.) */
+         message du jour — la même phrase que la carte « Aujourd'hui ». (La
+         rotation vers d'autres couches, essayée le 2026-12-06, montrait un
+         conseil introuvable ensuite dans le Jour. Le plein écran, lui, ne la
+         répète plus depuis le 2026-12-10.) */
       carteAccueil.innerHTML = `<div class="carte">
         <div class="chapo">Aujourd'hui</div>
         ${titre.sous_titre ? `<p class="quoi" style="margin:-4px 0 12px">${T(titre.sous_titre)}</p>` : ''}
