@@ -42,10 +42,16 @@ ETIQUETTES = {
     # transits_lents (2026-12-07)
     "en_bref": "En bref",
     "ce_qui_se_passe": "Ce qui se passe",
+    "de_quoi_il_s_agit": "De quoi il s'agit",
+    "ce_qui_arrive_souvent": "Ce qui arrive souvent",
     "ce_qui_aide": "Ce qui aide",
     "quand_ca_se_termine": "Quand ça se termine",
     # aspects_1 à aspects_4 (2026-12-18)
     "texte": "Texte",
+    # annees_detail (2026-12-18)
+    "ce_qui_nuit": "Ce qui nuit",
+    "la_place_dans_le_cycle": "Ta place dans le cycle",
+    "comment_savoir_que_c_est_reussi": "Comment savoir que ça a marché",
 }
 CLES = {v: k for k, v in ETIQUETTES.items()}
 
@@ -158,20 +164,25 @@ def _lire_retour(chemin):
         txt = "\n".join(lignes[bornes[0] + 1:bornes[-1]])
     txt = txt.replace("\\####", "####")
     elements = {}
-    courant = None
+    courant = champ = None
     for ligne in txt.splitlines():
         # Le « #### » se perd parfois au copier-coller : on accepte « [id] » seul en début de ligne.
         t = re.match(r"(?:#+\s*)?\[([a-z_0-9]+:[a-z_0-9]+:[a-z_0-9-]+)\]", ligne.strip())
         if t:
-            courant = elements.setdefault(t.group(1), {})
+            courant, champ = elements.setdefault(t.group(1), {}), None
             continue
         if courant is None:
             continue
         c = re.match(r"\s*([^:]{3,40}?)\s*:\s+(.+)$", ligne)
         if c and c.group(1) in CLES:
-            courant[CLES[c.group(1)]] = c.group(2).strip()
+            champ = CLES[c.group(1)]
+            courant[champ] = c.group(2).strip()
         elif c and c.group(1).lower() == "note":
+            champ = None
             courant.setdefault("_notes", []).append(c.group(2).strip())
+        elif champ and ligne.strip() and not re.match(r"\s*(?:---+|#+\s)", ligne):
+            # Un champ peut compter plusieurs paragraphes (annees_detail).
+            courant[champ] += "\n\n" + ligne.strip()
     return elements
 
 

@@ -6,10 +6,10 @@
   "echos": 240
  },
  "annees_detail": {
-  "formules": 1,
-  "mots": 39,
-  "negatives": 18,
-  "echos": 663
+  "formules": 0,
+  "mots": 23,
+  "negatives": 0,
+  "echos": 293
  },
  "arcanes": {
   "formules": 3,
@@ -141,7 +141,7 @@
   "formules": 0,
   "mots": 25,
   "negatives": 11,
-  "echos": 680
+  "echos": 418
  },
  "noeuds": {
   "formules": 26,
