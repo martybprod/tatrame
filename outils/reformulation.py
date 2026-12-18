@@ -44,6 +44,8 @@ ETIQUETTES = {
     "ce_qui_se_passe": "Ce qui se passe",
     "ce_qui_aide": "Ce qui aide",
     "quand_ca_se_termine": "Quand ça se termine",
+    # aspects_1 à aspects_4 (2026-12-18)
+    "texte": "Texte",
 }
 CLES = {v: k for k, v in ETIQUETTES.items()}
 
@@ -140,6 +142,8 @@ def exporter(stem, section, cles):
                 lignes += [f"{et} : {e[k]}", ""]
                 n += 1
     f = DOSSIER / f"{nom}.md"
+    if len(f.name) > 120:   # neuf clés d'aspects dépassent la limite du système
+        f = f.with_name(f"{stem}-{cles[0]}-et-{len(cles) - 1}-autres.md")
     f.write_text("\n".join(lignes))
     print(f"{f.relative_to(RACINE)} — {len(cles)} éléments, {n} champs")
 
@@ -213,6 +217,8 @@ def _phrases_changees(ident, etiquette, avant, apres):
 
 
 def integrer(chemin, appliquer=False):
+    if not str(chemin).endswith(".reformule.md"):   # sinon le rapport écraserait le lot
+        sys.exit("Le fichier à intégrer doit finir par .reformule.md")
     chemin = pathlib.Path(chemin)
     retour = _lire_retour(chemin)
     if not retour:

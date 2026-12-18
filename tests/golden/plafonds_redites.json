@@ -18,32 +18,32 @@
   "echos": 0
  },
  "aspects_1": {
-  "formules": 15,
-  "mots": 4,
-  "negatives": 1,
-  "echos": 96
+  "formules": 0,
+  "mots": 1,
+  "negatives": 0,
+  "echos": 23
  },
  "aspects_2": {
   "formules": 11,
   "mots": 7,
   "negatives": 3,
-  "echos": 90
+  "echos": 76
  },
  "aspects_3": {
   "formules": 16,
   "mots": 4,
   "negatives": 0,
-  "echos": 145
+  "echos": 142
  },
  "aspects_4": {
   "formules": 13,
   "mots": 1,
   "negatives": 0,
-  "echos": 311
+  "echos": 306
  },
  "chinois_detail": {
   "formules": 0,
-  "mots": 2,
+  "mots": 0,
   "negatives": 0,
   "echos": 0
  },
@@ -66,28 +66,28 @@
   "echos": 29
  },
  "ciel_maison_1": {
-  "formules": 33,
+  "formules": 0,
   "mots": 14,
-  "negatives": 29,
-  "echos": 571
+  "negatives": 0,
+  "echos": 17
  },
  "ciel_maison_2": {
   "formules": 0,
-  "mots": 24,
-  "negatives": 30,
-  "echos": 247
+  "mots": 14,
+  "negatives": 1,
+  "echos": 9
  },
  "ciel_maison_3": {
-  "formules": 11,
+  "formules": 1,
   "mots": 12,
-  "negatives": 35,
-  "echos": 766
+  "negatives": 1,
+  "echos": 152
  },
  "ciel_signe_1": {
   "formules": 0,
   "mots": 0,
   "negatives": 0,
-  "echos": 6
+  "echos": 4
  },
  "ciel_signe_2": {
   "formules": 0,
@@ -99,7 +99,7 @@
   "formules": 0,
   "mots": 5,
   "negatives": 2,
-  "echos": 209
+  "echos": 198
  },
  "fil": {
   "formules": 2,
@@ -159,7 +159,7 @@
   "formules": 0,
   "mots": 11,
   "negatives": 0,
-  "echos": 143
+  "echos": 132
  },
  "periodes": {
   "formules": 0,
@@ -248,13 +248,13 @@
  "transits": {
   "formules": 0,
   "mots": 0,
-  "negatives": 10,
+  "negatives": 9,
   "echos": 0
  },
  "transits_lents": {
   "formules": 1,
-  "mots": 55,
-  "negatives": 13,
+  "mots": 29,
+  "negatives": 1,
   "echos": 0
  },
  "univers_detail": {
