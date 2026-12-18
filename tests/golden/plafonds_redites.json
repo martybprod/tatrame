@@ -21,13 +21,13 @@
   "formules": 0,
   "mots": 1,
   "negatives": 0,
-  "echos": 15
+  "echos": 14
  },
  "aspects_2": {
   "formules": 0,
   "mots": 4,
   "negatives": 0,
-  "echos": 4
+  "echos": 2
  },
  "aspects_3": {
   "formules": 0,
@@ -36,10 +36,10 @@
   "echos": 0
  },
  "aspects_4": {
-  "formules": 13,
-  "mots": 1,
+  "formules": 0,
+  "mots": 0,
   "negatives": 0,
-  "echos": 282
+  "echos": 0
  },
  "chinois_detail": {
   "formules": 0,
