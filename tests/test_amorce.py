@@ -310,3 +310,13 @@ def test_l_amorce_se_dit_a_voix_haute():
                for t in famille.values() if isinstance(t, dict) and isinstance(t.get("amorce"), str)]
     assert len(amorces) > 100
     assert not [a for a in amorces if "—" in a or re.search(r"\bprends (\w+ )?lignes?\b", a, re.I)]
+
+
+def test_l_amorce_ouvre_la_journee_sur_du_positif():
+    """Lue au réveil, elle ne part jamais d'un poids, d'un agacement, d'un doute ou d'un
+    manque (Martin, 2026-12-29 : « ça oriente la journée vers le négatif »)."""
+    sombre = re.compile(r"te pèse|pesait|pèserait|t'agace|agacement|t'ennuie|te déplaît|te dérange|te contrarie|"
+                        r"te déçoit|décevant|te préoccupe|te fait (douter|hésiter)|tu évites (de|dans)|ce qui te manque\b|"
+                        r"cette peur|ce qui bloque|frustration|bras de fer|remonter le moral|poids du doute|austère", re.I)
+    trouvees = [(famille, k, m.group()) for famille, k, e, _ in _amorces() if (m := sombre.search(e["amorce"]))]
+    assert not trouvees

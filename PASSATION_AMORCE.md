@@ -58,6 +58,14 @@ L'amorce est le conseil qui **désamorce le piège** ou **ouvre le cadeau**.
 8. **Ouvertures variées** : « Rappelle-toi que » ≤ ~40 % du corpus.
 9. **Anti-recopie** : 0 suite de 8 mots commune avec le `miroir` / `geste` de l'entrée.
 
+10. **D'abord un bon conseil** (Martin, 2026-12-29 : « il ne s'agit pas d'être bisounours ou négatif, mais simplement
+    de donner un bon conseil (basé sur le corpus) en tenant compte du contexte du ciel, de la numérologie, etc. »).
+    Il vient du `miroir`, du `geste` et de l'idée source de l'entrée ; deux questions à poser : de quelle idée vient-il,
+    et convient-il à CE transit ou à CE nombre ?
+11. **Première pensée de la journée** : il ne part pas de « ce qui te pèse », d'un agacement ou d'un doute.
+    Un transit difficile se dit par le conseil qui aide à le traverser. La chaleur est bienvenue
+    (« te regarder avec tendresse », « les vieux coups de cœur font encore du bien » : approuvés par Martin).
+
 ### 3.4 Repère de temps (optionnel, ~1 sur 3)
 - **Transits rapides** (Lune, Mercure, Vénus, Mars, Soleil) : « aujourd'hui »,
   « ce matin », « pour cette journée », « dès maintenant ».
