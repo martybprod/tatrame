@@ -275,3 +275,29 @@ def test_la_bascule_d_annee_utilise_l_amorce_du_numero():
     assert titre["amorce"] == variante["amorce"]
     assert titre["miroir"] == voix["numero"]["annee"]["miroir"]
     assert titre["geste"] == voix["numero"]["annee"]["geste"]
+
+
+def test_l_amorce_se_lit_au_reveil():
+    """Elle s'affiche jusqu'à 13 h : jamais comme si la journée était derrière soi
+    (Martin, 2026-12-29 : « après une bonne nuit de sommeil », lu en se levant)."""
+    import json
+    import pathlib
+    import re
+    corpus = pathlib.Path(__file__).resolve().parents[1] / "data" / "corpus"
+    hors_moment = re.compile(r"nuit de sommeil|ce soir|cette nuit|depuis ce matin|avant de dormir|"
+                             r"espérais [^.]*journée|fin de (ta|la|cette) journée", re.I)
+    trouvees = []
+
+    def lire(x):
+        if isinstance(x, dict):
+            if isinstance(x.get("amorce"), str) and hors_moment.search(x["amorce"]):
+                trouvees.append(x["amorce"])
+            for v in x.values():
+                lire(v)
+        elif isinstance(x, list):
+            for v in x:
+                lire(v)
+
+    for f in sorted(corpus.glob("*.json")):
+        lire(json.loads(f.read_text(encoding="utf-8")))
+    assert not trouvees
