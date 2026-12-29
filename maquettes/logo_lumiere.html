@@ -68,7 +68,7 @@ nav .actif{color:#fbf4e2} nav .actif::after{content:'';position:absolute;left:0;
  <button class="choix" data-v="ecriture" aria-pressed="true"><b>L’écriture</b><span>Le logo attend dans la pénombre. La lumière le réécrit, trait par trait.</span></button>
  <button class="choix" data-v="reflet" aria-pressed="false"><b>Le reflet</b><span>Le logo est déjà écrit. La lumière suit ses traits, et ils s’éclairent un instant.</span></button>
  <div class="bas"><button id="rejouer">Rejouer</button></div>
- <div class="rythmes" role="group" aria-label="Rythme"><button data-r="14000" aria-pressed="false">14 secondes</button><button data-r="20000" aria-pressed="false">20 secondes</button><button data-r="30000" aria-pressed="true">30 secondes</button></div>
+ <div class="rythmes" role="group" aria-label="Rythme"><button data-r="20000" aria-pressed="false">20 secondes</button><button data-r="30000" aria-pressed="false">30 secondes</button><button data-r="40000" aria-pressed="true">40 secondes</button></div>
  <p class="boucle">La lumière revient après 20 secondes de repos. Touche le logo pour l’arrêter.</p>
  <p id="avis" role="status"></p>
 </main></div>
@@ -146,18 +146,18 @@ function monter(){
   el('circle',{r:.3*em,fill:'url(#lum-halo)'},point); el('circle',{r:.038*em,fill:'#fffdf6'},point);
 
   /* La partition : la lumière va d'un pas égal, et passe plus vite d'un trait à l'autre. */
-  let t=0, fin=null; const vols=[];
+  let t=0, fin=null, avant=null; const vols=[];
   traits.forEach((s,i)=>{ s.long=s.froid.getTotalLength(); s.pas=s.long*s.px/em;
     if(s.seul!==undefined){const p=traits.slice(0,i).reverse().find(q=>q.seul===undefined);s.de=p.de+s.seul*(p.a-p.de);s.a=s.de+Math.max(.7,s.pas);return}
     if(s.avec){s.de=traits[i-1].de;s.a=traits[i-1].a;return}
     const deb=s.vers(s.froid.getPointAtLength(0));
-    if(fin){const d=Math.hypot(deb[0]-fin[0],deb[1]-fin[1])/em; if(d>.05){const v={de:t,a:t+d*.55+.06,p:fin,q:deb};vols.push(v);t=v.a}}
-    s.de=t; s.a=t+=s.pas*(s.coeur?1.25:s.fil?.85:1); fin=s.vers(s.froid.getPointAtLength(s.long)); });
+    if(fin){const d=Math.hypot(deb[0]-fin[0],deb[1]-fin[1])/em; if(d>.05){const v={de:t,a:t+d*.55+.06,p:fin,q:deb};vols.push(v);t=v.a;avant.sort=s.entre=true}}
+    s.de=t; s.a=t+=s.pas*(s.coeur?1.25:s.fil?.85:1); fin=s.vers(s.froid.getPointAtLength(s.long)); avant=s; });
   traits.forEach(s=>{for(const x of [s.froid,s.vif]) x.setAttribute('stroke-dasharray',`${s.long} ${s.long+9}`)});
   return {svg,traits,vols,point,disque,disqueVif,total:t,fin};
 }
 
-const TEMPS={ecriture:30000,reflet:30000}, ENTREE=1200, SORTIE=2400;   // durée du tracé, en ms
+const TEMPS={ecriture:40000,reflet:40000}, ENTREE=1200, SORTIE=2400;   // durée du tracé, en ms
 /* Une image de la scène, à l'instant ms. Tout vient de la même horloge. */
 function peindre(s,ms,mode){
   const T=TEMPS[mode], u=borne((ms-ENTREE)/T), t=s.total*(u+ .06*Math.sin(Math.PI*2*u)*-1), refroidi=s.total*.17;
@@ -172,9 +172,10 @@ function peindre(s,ms,mode){
   s.disque.style.opacity=mode==='ecriture'?arr:0; s.disqueVif.style.opacity=arr*(1-doux(ref));
   /* où est la lumière */
   let xy=s.fin, a=1; const v=s.vols.find(v=>t>=v.de&&t<v.a);
-  if(v){const p=(t-v.de)/(v.a-v.de), e=doux(p);xy=[v.p[0]+(v.q[0]-v.p[0])*e,v.p[1]+(v.q[1]-v.p[1])*e];a=1-.6*Math.sin(Math.PI*p)}
+  if(v){const p=(t-v.de)/(v.a-v.de), e=doux(p);xy=[v.p[0]+(v.q[0]-v.p[0])*e,v.p[1]+(v.q[1]-v.p[1])*e];a=0}   // hors des lettres et du logo, le point est éteint
   else{const q=s.traits.find(q=>q.seul===undefined&&!q.avec&&t>=q.de&&t<q.a);
-    if(q){const p=(t-q.de)/(q.a-q.de);xy=q.vers(q.froid.getPointAtLength(q.long*(.72*p+.28*doux(p))))}else if(t<=0){const q=s.traits[0];xy=q.vers(q.froid.getPointAtLength(0))}}
+    if(q){const p=(t-q.de)/(q.a-q.de);xy=q.vers(q.froid.getPointAtLength(q.long*(.72*p+.28*doux(p))));
+      if(q.entre)a*=doux(borne((t-q.de)/.2)); if(q.sort)a*=doux(borne((q.a-t)/.2))}else if(t<=0){const q=s.traits[0];xy=q.vers(q.froid.getPointAtLength(0))}}
   s.point.setAttribute('transform',`translate(${xy[0]} ${xy[1]})`);
   s.point.style.opacity=a*doux(borne(ms/ENTREE))*(1-doux(borne(apres*2)));
   /* le vrai logo revient sous le calque, puis le calque s'efface */
@@ -200,7 +201,9 @@ function jouer(mode,{ouverture=false}={}){
 }
 /* Toucher le logo arrête la lumière pour de bon, jusqu'à la prochaine ouverture.
    Un changement de taille d'écran interrompt seulement le passage en cours. */
-marque.addEventListener('click',finir); addEventListener('resize',()=>{if(scene){const m=scene.mode;finir();programmer(m)}}); calme.addEventListener('change',finir);
+marque.addEventListener('click',finir); let largeur=innerWidth, mesure=0;
+addEventListener('resize',()=>{clearTimeout(mesure);mesure=setTimeout(()=>{
+  if(innerWidth===largeur) return; largeur=innerWidth; if(scene){const m=scene.mode;finir();programmer(m,1000)}},250)}); calme.addEventListener('change',finir);
 
 /* commandes de la maquette */
 let mode='ecriture'; const avis=document.getElementById('avis'), choix=[...document.querySelectorAll('.choix')];

@@ -1904,9 +1904,11 @@ function jouer(ouverture=false){
 }
 /* Toucher le logo (ce qui ouvre aussi sa bulle) arrête la lumière jusqu'à la prochaine ouverture.
    Seul un changement de LARGEUR interrompt un passage : sur iPhone, la barre d'adresse qui se
-   replie change la hauteur à chaque défilement. */
+   replie change la hauteur à chaque défilement. On attend que la largeur soit stable. */
 marque.addEventListener('click',finir);
-addEventListener('resize',()=>{if(innerWidth===largeur) return; largeur=innerWidth; if(scene){finir();programmer(1000)}});
+let mesure=0;
+addEventListener('resize',()=>{clearTimeout(mesure);mesure=setTimeout(()=>{
+  if(innerWidth===largeur) return; largeur=innerWidth; if(scene){finir();programmer(1000)}},250)});
 calme.addEventListener('change',finir);
 jouer(true);
 })();
