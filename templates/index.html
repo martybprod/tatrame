@@ -1865,7 +1865,8 @@ function peindre(s,ms){
     q.froid.setAttribute('stroke-dashoffset',off); q.froid.style.opacity=vu;
     q.vif.setAttribute('stroke-dashoffset',off); q.vif.style.opacity=vu*(1-doux(age))*.95;
   }
-  const c=s.traits.find(q=>q.coeur), arr=borne((t-c.de+.25)/.25), ref=borne((t-c.de)/(s.total*.3)+apres);
+  /* le rond s'allume quand la lumière le traverse, au milieu de la barre (de bord à bord : 2,2 sur 16) */
+  const c=s.traits.find(q=>q.fil), mi=(c.de+c.a)/2, bord=(c.a-c.de)*.07, arr=doux(borne((t-mi+bord)/(2*bord))), ref=borne((t-mi-bord)/(s.total*.3)+apres);
   s.disque.style.opacity=arr; s.disqueVif.style.opacity=arr*(1-doux(ref));
   /* où est la lumière */
   let xy=s.fin, a=1; const v=s.vols.find(v=>t>=v.de&&t<v.a);
