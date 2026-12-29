@@ -214,7 +214,7 @@ def test_une_idee_ne_sert_pas_plus_de_trois_fois_dans_l_app():
     sys.path.insert(0, str(application.RACINE / "outils"))
     import sources
     ailleurs = sources.usages_idees()
-    ici = Counter(q["source_idee"] for q in QUESTIONS + DU_MOIS)
+    ici = Counter(q["source_idee"] for q in QUESTIONS + DU_MOIS + DE_L_ANNEE)
     trop = [i for i, n in ici.items() if ailleurs[i] + n > sources.MAX_USAGES_IDEE]
     assert not trop
 
@@ -289,3 +289,80 @@ def test_les_pages_du_mois(date, ouvert, relu):
     ecrits = {f"{a}-{m:02d}-01": f"{a}-{m:02d}-01" for a in (2027, 2028) for m in range(1, 13)}
     premier, a_relire = O.pages_du_mois(dt.date.fromisoformat(date), ecrits)
     assert (premier.isoformat(), a_relire) == (ouvert, relu)
+
+
+# -------------------------------------------------------------------- l'année
+
+DE_L_ANNEE = [f["annee"] for n in TABLE["nombres"].values() for f in n.values()] + [
+    q for s in TABLE["annee"].values() for q in s.values()]
+
+
+def _annee(annee, theme=None, aujourdhui=None, naissance=(JOUR, MOIS)):
+    premier = dt.date(annee, 1, 1)
+    return O.inspirations_de_l_annee(EPH, CORPUS, premier, aujourdhui or premier, *naissance, theme)
+
+
+def test_les_questions_de_l_annee_sont_completes_et_uniques():
+    a = TABLE["annee"]
+    assert set(a) == {"cartes", "jupiter"} and set(a["jupiter"]) == {str(m) for m in range(1, 13)}
+    textes = [q["question"] for q in QUESTIONS + DU_MOIS + DE_L_ANNEE]
+    assert len(DE_L_ANNEE) == 98 and len(set(textes)) == 168 + 96 + 98
+    assert all(q["question"].endswith(" ?") and len(q["question"].split()) <= 20 for q in DE_L_ANNEE)
+    assert max(Counter(q["source_livre"] for q in DE_L_ANNEE).values()) <= 0.15 * len(DE_L_ANNEE)
+
+
+def test_chaque_carte_de_l_annee_a_sa_question_jusqu_en_2044():
+    from moteur.tarot import carte_de_l_annee
+    jours = [dt.date(2024, 1, 1) + dt.timedelta(days=i) for i in range(366)]
+    cartes = {carte_de_l_annee(j.day, j.month, a)["numero"] for a in range(2026, 2045) for j in jours}
+    assert {str(c) for c in cartes} <= set(TABLE["annee"]["cartes"])
+
+
+def test_l_annee_de_la_maquette(theme):
+    """2027 pour un 3 juillet : année 3, Perspective, Jupiter dans le quotidien puis les relations."""
+    a = _annee(2027, theme)
+    assert (a["du"], a["au"], a["carte"]["nom"]) == ("2027-01-01", "2027-12-31", "Perspective")
+    nombre, carte, jupiter = a["inspirations"]
+    assert nombre["nombre"] == 3 and nombre["contexte"].startswith("2027 est pour toi un temps ")
+    assert carte["contexte"] == "Ta carte de l'année est Perspective, celle d'un autre regard."
+    assert jupiter["contexte"] == "Jusqu'à la mi-août, Jupiter passe dans ton quotidien et ta santé."
+
+
+def test_en_cours_d_annee_jupiter_parle_du_temps_qui_reste(theme):
+    debut, automne = _annee(2027, theme), _annee(2027, theme, dt.date(2027, 9, 10))
+    assert automne["inspirations"][:2] == debut["inspirations"][:2]
+    assert automne["inspirations"][2]["contexte"] == "D'ici la fin de l'année, Jupiter passe dans tes liens à deux."
+
+
+def test_jupiter_est_au_meme_endroit_que_dans_le_reste_de_l_app():
+    jour = EPH.ts.utc(2027, 8, 14, 12)
+    assert O._jupiter(EPH, 2027)[225] == pytest.approx(EPH.longitude("jupiter", jour)[0], abs=1e-6)
+    assert (len(O._jupiter(EPH, 2027)), len(O._jupiter(EPH, 2028))) == (365, 366)
+
+
+def test_l_annee_sans_theme_complet_et_sans_source_visible(theme):
+    assert [i["source"] for i in _annee(2027)["inspirations"]] == ["nombre", "carte"]
+    sortie = json.dumps(_annee(2027, theme), ensure_ascii=False)
+    assert "source_livre" not in sortie and "§" not in sortie
+
+
+@pytest.mark.parametrize("date, ouvert, relu", [
+    ("2026-12-25", "2026-01-01", None),
+    ("2026-12-26", "2027-01-01", "2026-01-01"),
+    ("2027-01-01", "2027-01-01", "2026-01-01"),
+    ("2027-01-15", "2027-01-01", "2026-01-01"),
+    ("2027-01-16", "2027-01-01", None),
+])
+def test_les_pages_de_l_annee(date, ouvert, relu):
+    ecrits = {f"{a}-01-01": f"{a}-01-01" for a in (2025, 2026, 2027)}
+    premier, a_relire = O.pages_de_l_annee(dt.date.fromisoformat(date), ecrits)
+    assert (premier.isoformat(), a_relire) == (ouvert, relu)
+
+
+def test_le_ciel_choisit_la_facette_de_l_annee(theme):
+    """Des personnes de la même année personnelle ne reçoivent pas toutes la même question."""
+    choix = Counter(O.planete_de_l_annee(EPH, CORPUS, theme, n, a) for n in range(1, 10) for a in range(2026, 2032))
+    assert len(choix) >= 5
+    autre = application.moteur.theme_natal(1988, MOIS, JOUR, 6, 30, 45.5, -73.6, "America/Toronto")
+    assert any(O.planete_de_l_annee(EPH, CORPUS, theme, 3, a) != O.planete_de_l_annee(EPH, CORPUS, autre, 3, a)
+               for a in range(2026, 2032))

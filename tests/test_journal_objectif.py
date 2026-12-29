@@ -258,3 +258,27 @@ def test_la_page_du_mois_est_fermee_a_cle_et_refuse_l_inconnu(carnet):
     assert _client("un-autre").get(f"/api/journal/{PID}/objectif/mois").status_code == 401
     assert carnet.get(f"/api/journal/{PID}/objectif/decennie").status_code == 404
     assert carnet.get(f"/api/journal/{PID}/objectif/mois?date=hier").status_code == 400
+
+
+# -------------------------------------------------------------- la page de l'année
+
+def test_l_annee_a_son_objectif_et_rassemble_ses_mois(carnet, espace):
+    fichier = espace / "journal" / f"{PID}.json"
+    entrees = _sur_disque(espace) + [
+        {"id": f"objectif-{d}-{p}", "texte": f"{d} {p}", "cree_le": f"{p}T08:00:00-05:00",
+         "objectif": {"duree": d, "periode": p, "pas": [], "bilan": None}}
+        for d, p in (("mois", "2027-02-01"), ("mois", "2027-01-01"), ("annee", "2026-01-01"))]
+    fichier.write_text(json.dumps(entrees), encoding="utf-8")
+    p = carnet.get(f"/api/journal/{PID}/objectif/annee?date=2027-01-02").get_json()
+    assert p["du"] == "2027-01-01" and p["entree"] is None
+    assert p["a_relire"]["objectif"]["periode"] == "2026-01-01"
+    assert [m["objectif"]["periode"] for m in p["mois"]] == ["2027-01-01", "2027-02-01"]
+    assert [i["source"] for i in p["inspirations"]] == ["nombre", "carte"]     # sans heure : pas de Jupiter
+    assert p["autre_chemin"]["question"].endswith(" ?")
+
+
+def test_ecrire_l_annee(espace, client):
+    e = _ecrire(client, "Montrer ce que je crée", "annee").get_json()
+    premier = _aujourdhui().replace(month=1, day=1).isoformat()
+    assert e["id"] == f"objectif-annee-{premier}" and e["objectif"]["duree"] == "annee"
+    assert _ecrire(_client("autre-compte"), duree="annee").status_code == 401

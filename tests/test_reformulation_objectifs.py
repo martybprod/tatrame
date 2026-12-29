@@ -108,3 +108,20 @@ def test_un_retour_du_mois_arrive_au_bon_endroit(atelier):
     neuf = json.loads(RO.CORPUS.read_text())
     assert neuf["nombres"]["1"]["mars"] == {**f, "mois": {**f["mois"], "question": "Quel projet te ferait plaisir ?"}}
     assert neuf["maisons"]["7"]["mois"][1]["question"] == "Quels mots voudrais-tu offrir ?"
+
+
+def test_les_lots_de_l_annee_font_l_aller_retour(atelier):
+    RO.exporter(atelier, lots=[7, 8])
+    d = json.loads(RO.CORPUS.read_text())
+    consignes, textes = (atelier / "objectifs-lot7.md").read_text().split("## Les textes")
+    for mot in ("Chaque lundi", "Au début du mois", "Domaine", "nouvelle Lune", "ce mois-ci"):
+        assert mot not in consignes
+    assert textes.count("Question : ") == 40
+    assert (atelier / "objectifs-lot8.md").read_text().split("## Les textes")[1].count("Question : ") == 32 + 14 + 12
+    f, c = d["nombres"]["3"]["mercure"]["annee"], d["annee"]["cartes"]["12"]
+    r7 = RO.integrer(_retour(atelier, 7, lambda t: t.replace(f["question"], "Qu'as-tu envie de dire au monde ?")), appliquer=True)
+    r8 = RO.integrer(_retour(atelier, 8, lambda t: t.replace(c["celle"], "d'un nouveau regard")), appliquer=True)
+    assert all((r["changes"], r["refuses"], r["manquants"]) == (1, 0, 0) for r in (r7, r8))
+    neuf = json.loads(RO.CORPUS.read_text())
+    assert neuf["nombres"]["3"]["mercure"]["annee"]["question"] == "Qu'as-tu envie de dire au monde ?"
+    assert neuf["annee"]["cartes"]["12"] == {**c, "celle": "d'un nouveau regard"}

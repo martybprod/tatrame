@@ -1,6 +1,6 @@
 {
  "_charte": "data/corpus/CHARTE.md",
- "_note": "Les questions de la semaine (objectifs). Chaque nombre a huit facettes, chacune reliée à une planète. L'app écrit « Ton mois est un temps » ou « Ton année est un temps » devant `temps`. Chaque maison a un `lieu` (« La pleine Lune passe mardi dans … ») et deux questions par phase, servies en alternance. `facette` et les sources sont internes, jamais affichées. Le choix : moteur/objectifs.py. Ton : inviter, ne rien supposer, ne jamais donner de tâche. `taille` : une question facultative, une fois l'objectif écrit, choisie par la planète du mois. `autre_chemin` : la question du bilan quand la semaine a pris une autre direction. Les questions du mois : la clé `mois` de chaque facette, et deux par maison pour la pleine Lune.",
+ "_note": "Les questions de la semaine (objectifs). Chaque nombre a huit facettes, chacune reliée à une planète. L'app écrit « Ton mois est un temps » ou « Ton année est un temps » devant `temps`. Chaque maison a un `lieu` (« La pleine Lune passe mardi dans … ») et deux questions par phase, servies en alternance. `facette` et les sources sont internes, jamais affichées. Le choix : moteur/objectifs.py. Ton : inviter, ne rien supposer, ne jamais donner de tâche. `taille` : une question facultative, une fois l'objectif écrit, choisie par la planète du mois. `autre_chemin` : la question du bilan quand la semaine a pris une autre direction. Les questions du mois : la clé `mois` de chaque facette, et deux par maison pour la pleine Lune. Les questions de l'année : la clé `annee` de chaque facette. À la racine, `annee` porte celles des cartes (« Ta carte de l'année est Perspective, celle » devant `celle` ; seules les cartes 5 à 18 sortent d'ici 2044) et de `jupiter`, par maison.",
  "nombres": {
   "1": {
    "mars": {
@@ -13,6 +13,11 @@
      "question": "Quel projet aimerais-tu voir prendre forme d'ici la fin du mois ?",
      "source_livre": "d'après Robert M. Sapolsky",
      "source_idee": "§24.39"
+    },
+    "annee": {
+     "question": "Quelle nouvelle histoire aimerais-tu commencer ?",
+     "source_livre": "d'après Robert Emmons",
+     "source_idee": "§30.56"
     }
    },
    "jupiter": {
@@ -23,6 +28,11 @@
     "source_idee": "§6.16",
     "mois": {
      "question": "À quoi as-tu envie de consacrer ton énergie, tout au long du mois ?",
+     "source_livre": "d'après Rick Rubin",
+     "source_idee": "§6.16"
+    },
+    "annee": {
+     "question": "Qu'est-ce qui pourrait te donner de l'élan toute l'année ?",
      "source_livre": "d'après Rick Rubin",
      "source_idee": "§6.16"
     }
@@ -37,6 +47,11 @@
      "question": "Qu'est-ce qui rendrait ce mois vraiment à ton image ?",
      "source_livre": "d'après Stephen R. Covey",
      "source_idee": "§4.17"
+    },
+    "annee": {
+     "question": "À quoi reconnaîtrais-tu une année qui te ressemble ?",
+     "source_livre": "d'après Twyla Tharp",
+     "source_idee": "§7.11"
     }
    },
    "mercure": {
@@ -49,6 +64,11 @@
      "question": "Quelle décision voudrais-tu avoir prise à la fin du mois ?",
      "source_livre": "d'après Patrice Ras",
      "source_idee": "§10.35"
+    },
+    "annee": {
+     "question": "Quel choix aimerais-tu pouvoir regarder avec fierté, l'an prochain ?",
+     "source_livre": "d'après Greg McKeown",
+     "source_idee": "§14.19"
     }
    },
    "pluton": {
@@ -61,6 +81,11 @@
      "question": "Qu'est-ce que tu oserais tenter, si tu pouvais y aller à tout petits pas ?",
      "source_livre": "d'après Elizabeth Gilbert",
      "source_idee": "§2.2"
+    },
+    "annee": {
+     "question": "Qu'est-ce que tu aimerais oser, cette année ?",
+     "source_livre": "d'après Pema Chödrön",
+     "source_idee": "§9.1"
     }
    },
    "uranus": {
@@ -73,6 +98,11 @@
      "question": "Qu'est-ce que tu ferais de quelques heures rien qu'à toi, chaque semaine ?",
      "source_livre": "d'après Steven Pressfield",
      "source_idee": "§8.27"
+    },
+    "annee": {
+     "question": "Si tu pouvais réaliser une envie personnelle cette année, laquelle choisirais-tu ?",
+     "source_livre": "d'après Elizabeth Gilbert",
+     "source_idee": "§2.30"
     }
    },
    "saturne": {
@@ -85,6 +115,11 @@
      "question": "Quelle qualité aimerais-tu cultiver au fil du mois ?",
      "source_livre": "d'après James Clear",
      "source_idee": "§1.9"
+    },
+    "annee": {
+     "question": "Quelle force aimerais-tu voir grandir en toi au fil de l'année ?",
+     "source_livre": "d'après Carol Dweck",
+     "source_idee": "§19.22"
     }
    },
    "neptune": {
@@ -97,6 +132,11 @@
      "question": "Quelle petite envie mériterait un peu de place dans ton mois ?",
      "source_livre": "d'après Rick Rubin",
      "source_idee": "§6.14"
+    },
+    "annee": {
+     "question": "Quelle idée aimerais-tu garder près de toi jusqu'à ce qu'elle prenne forme ?",
+     "source_livre": "d'après Elizabeth Gilbert",
+     "source_idee": "§2.7"
     }
    }
   },
@@ -111,6 +151,11 @@
      "question": "Quel projet ou quelle relation voudrais-tu laisser grandir sans te presser ?",
      "source_livre": "d'après James Clear",
      "source_idee": "§1.2"
+    },
+    "annee": {
+     "question": "Qu'aimerais-tu voir grandir, même si cela prend toute l'année ?",
+     "source_livre": "d'après James Clear",
+     "source_idee": "§1.2"
     }
    },
    "jupiter": {
@@ -121,6 +166,11 @@
     "source_idee": "§20.22",
     "mois": {
      "question": "Sur qui peux-tu compter au fil du mois ?",
+     "source_livre": "d'après Brené Brown",
+     "source_idee": "§20.22"
+    },
+    "annee": {
+     "question": "Qui aimerais-tu avoir à tes côtés, cette année ?",
      "source_livre": "d'après Brené Brown",
      "source_idee": "§20.22"
     }
@@ -135,6 +185,11 @@
      "question": "Qui aurais-tu envie d'entendre raconter sa vie ?",
      "source_livre": "d'après Stephen R. Covey",
      "source_idee": "§4.33"
+    },
+    "annee": {
+     "question": "Quelles histoires aimerais-tu prendre le temps d'entendre ?",
+     "source_livre": "d'après Stephen R. Covey",
+     "source_idee": "§4.33"
     }
    },
    "lune": {
@@ -145,6 +200,11 @@
     "source_idee": "§6.2",
     "mois": {
      "question": "Qu'est-ce qui rendrait ce mois plus doux pour toi ?",
+     "source_livre": "d'après Rick Rubin",
+     "source_idee": "§6.2"
+    },
+    "annee": {
+     "question": "Avec qui aimerais-tu partager ce que tu ressens ?",
      "source_livre": "d'après Rick Rubin",
      "source_idee": "§6.2"
     }
@@ -159,6 +219,11 @@
      "question": "Avec qui aimerais-tu que les choses soient plus simples ?",
      "source_livre": "d'après Stephen R. Covey",
      "source_idee": "§4.31"
+    },
+    "annee": {
+     "question": "Y a-t-il un désaccord que tu aimerais voir s'apaiser ?",
+     "source_livre": "d'après Stephen R. Covey",
+     "source_idee": "§4.31"
     }
    },
    "mercure": {
@@ -171,6 +236,11 @@
      "question": "Quelle conversation as-tu envie de préparer tranquillement ?",
      "source_livre": "d'après Gary Chapman",
      "source_idee": "§18.21"
+    },
+    "annee": {
+     "question": "Qu'est-ce que tu aimerais réussir à dire, cette année ?",
+     "source_livre": "d'après Daniel J. Siegel & Tina Payne Bryson",
+     "source_idee": "§22.7"
     }
    },
    "mars": {
@@ -181,6 +251,11 @@
     "source_idee": "§4.37",
     "mois": {
      "question": "Qu'est-ce qui serait plus agréable à faire avec quelqu'un ?",
+     "source_livre": "d'après Stephen R. Covey",
+     "source_idee": "§4.37"
+    },
+    "annee": {
+     "question": "Quelle aventure aimerais-tu partager avec quelqu'un ?",
      "source_livre": "d'après Stephen R. Covey",
      "source_idee": "§4.37"
     }
@@ -195,6 +270,11 @@
      "question": "À la fin du mois, quels petits changements te feraient sourire ?",
      "source_livre": "d'après James Clear",
      "source_idee": "§1.36"
+    },
+    "annee": {
+     "question": "Comment aimerais-tu garder une trace des belles choses de ton année ?",
+     "source_livre": "d'après Robert Emmons",
+     "source_idee": "§30.8"
     }
    }
   },
@@ -209,6 +289,11 @@
      "question": "Qu'est-ce que tu aimerais que les autres connaissent mieux de toi ?",
      "source_livre": "d'après Rick Rubin",
      "source_idee": "§6.31"
+    },
+    "annee": {
+     "question": "Y a-t-il quelque chose qui te tient à cœur et que tu aimerais faire connaître ?",
+     "source_livre": "d'après Brené Brown",
+     "source_idee": "§28.1"
     }
    },
    "soleil": {
@@ -219,6 +304,11 @@
     "source_idee": "§12.29",
     "mois": {
      "question": "Quel moment joyeux voudrais-tu inscrire dans ton mois ?",
+     "source_livre": "d'après Brené Brown",
+     "source_idee": "§12.29"
+    },
+    "annee": {
+     "question": "Qu'est-ce que tu aimerais fêter souvent, cette année ?",
      "source_livre": "d'après Brené Brown",
      "source_idee": "§12.29"
     }
@@ -233,6 +323,11 @@
      "question": "Quels projets as-tu envie de garder pour ce mois-ci ?",
      "source_livre": "d'après Greg McKeown",
      "source_idee": "§14.17"
+    },
+    "annee": {
+     "question": "Si tu gardais une seule envie pour l'année, laquelle serait-ce ?",
+     "source_livre": "d'après Greg McKeown",
+     "source_idee": "§14.17"
     }
    },
    "neptune": {
@@ -245,6 +340,11 @@
      "question": "Quelle création aimerais-tu voir avancer ce mois-ci ?",
      "source_livre": "d'après Brené Brown",
      "source_idee": "§20.33"
+    },
+    "annee": {
+     "question": "Quelle œuvre, petite ou grande, aimerais-tu voir naître cette année ?",
+     "source_livre": "d'après Twyla Tharp",
+     "source_idee": "§7.39"
     }
    },
    "venus": {
@@ -257,6 +357,11 @@
      "question": "Qui aimerais-tu voir plus souvent ?",
      "source_livre": "d'après Sonja Lyubomirsky",
      "source_idee": "§26.37"
+    },
+    "annee": {
+     "question": "Avec qui aimerais-tu rire, cette année ?",
+     "source_livre": "d'après Adele Faber & Elaine Mazlish",
+     "source_idee": "§17.16"
     }
    },
    "pluton": {
@@ -269,6 +374,11 @@
      "question": "Dans quel projet as-tu envie de t'affirmer un peu plus ?",
      "source_livre": "d'après Elizabeth Gilbert",
      "source_idee": "§2.16"
+    },
+    "annee": {
+     "question": "Dans quelle situation aimerais-tu te montrer davantage ?",
+     "source_livre": "d'après Elizabeth Gilbert",
+     "source_idee": "§2.39"
     }
    },
    "mars": {
@@ -281,6 +391,11 @@
      "question": "Qu'est-ce qui te soulagerait, une fois terminé ?",
      "source_livre": "d'après Elizabeth Gilbert",
      "source_idee": "§2.29"
+    },
+    "annee": {
+     "question": "Qu'est-ce que tu aimerais avoir terminé quand l'année finira ?",
+     "source_livre": "d'après Elizabeth Gilbert",
+     "source_idee": "§2.29"
     }
    },
    "uranus": {
@@ -291,6 +406,11 @@
     "source_idee": "§6.35",
     "mois": {
      "question": "Quel passe-temps as-tu envie de retrouver ?",
+     "source_livre": "d'après Rick Rubin",
+     "source_idee": "§6.35"
+    },
+    "annee": {
+     "question": "Quelle passion mériterait une plus grande place dans ta vie ?",
      "source_livre": "d'après Rick Rubin",
      "source_idee": "§6.35"
     }
@@ -307,6 +427,11 @@
      "question": "Quelle partie de ta vie voudrais-tu voir plus claire à la fin du mois ?",
      "source_livre": "d'après Steven Pressfield",
      "source_idee": "§8.23"
+    },
+    "annee": {
+     "question": "Qu'est-ce que tu aimerais avoir réglé une fois pour toutes ?",
+     "source_livre": "d'après Steven Pressfield",
+     "source_idee": "§8.23"
     }
    },
    "saturne": {
@@ -317,6 +442,11 @@
     "source_idee": "§21.14",
     "mois": {
      "question": "Qu'est-ce que tu aimerais bâtir, un peu à la fois ?",
+     "source_livre": "d'après Morgan Housel",
+     "source_idee": "§21.14"
+    },
+    "annee": {
+     "question": "Qu'est-ce qui mériterait ta patience, tout au long de l'année ?",
      "source_livre": "d'après Morgan Housel",
      "source_idee": "§21.14"
     }
@@ -331,6 +461,11 @@
      "question": "À quoi ressemblerait un mois qui avance à ta vitesse ?",
      "source_livre": "d'après James Clear",
      "source_idee": "§1.29"
+    },
+    "annee": {
+     "question": "À quoi aimerais-tu que tes semaines ressemblent, cette année ?",
+     "source_livre": "d'après James Clear",
+     "source_idee": "§1.29"
     }
    },
    "mars": {
@@ -343,6 +478,11 @@
      "question": "Comment aimerais-tu te sentir physiquement à la fin du mois ?",
      "source_livre": "d'après Christophe André",
      "source_idee": "§27.13"
+    },
+    "annee": {
+     "question": "Qu'est-ce qui pourrait te donner de la vitalité, en toute saison ?",
+     "source_livre": "d'après Christophe André",
+     "source_idee": "§27.11"
     }
    },
    "venus": {
@@ -355,6 +495,11 @@
      "question": "Qu'est-ce qui rendrait ton chez-toi plus accueillant ?",
      "source_livre": "d'après Twyla Tharp",
      "source_idee": "§7.6"
+    },
+    "annee": {
+     "question": "Comment imagines-tu ton chez-toi dans un an ?",
+     "source_livre": "d'après Christophe André",
+     "source_idee": "§27.31"
     }
    },
    "pluton": {
@@ -365,6 +510,11 @@
     "source_idee": "§14.1",
     "mois": {
      "question": "De quoi voudrais-tu alléger ton mois ?",
+     "source_livre": "d'après Greg McKeown",
+     "source_idee": "§14.1"
+    },
+    "annee": {
+     "question": "Quelles sont les deux ou trois choses que tu tiens vraiment à garder ?",
      "source_livre": "d'après Greg McKeown",
      "source_idee": "§14.1"
     }
@@ -379,6 +529,11 @@
      "question": "Pour qui, ou pour quoi, as-tu envie de faire des efforts ?",
      "source_livre": "d'après Viktor E. Frankl",
      "source_idee": "§5.7"
+    },
+    "annee": {
+     "question": "Quelle vie aimerais-tu préparer, un jour après l'autre ?",
+     "source_livre": "d'après Pema Chödrön",
+     "source_idee": "§9.38"
     }
    },
    "neptune": {
@@ -391,6 +546,11 @@
      "question": "Quand pourrais-tu t'offrir de vraies pauses, ce mois-ci ?",
      "source_livre": "d'après Brené Brown",
      "source_idee": "§20.35"
+    },
+    "annee": {
+     "question": "Quelle place aimerais-tu donner au repos dans ton année ?",
+     "source_livre": "d'après Stephen R. Covey",
+     "source_idee": "§4.39"
     }
    }
   },
@@ -405,6 +565,11 @@
      "question": "Quel sujet as-tu envie d'explorer pendant quelques semaines ?",
      "source_livre": "d'après James Clear",
      "source_idee": "§1.50"
+    },
+    "annee": {
+     "question": "Qu'est-ce que tu aimerais savoir faire dans un an ?",
+     "source_livre": "d'après Carol Dweck",
+     "source_idee": "§19.2"
     }
    },
    "jupiter": {
@@ -417,6 +582,11 @@
      "question": "Où as-tu envie d'aller ce mois-ci, même tout près de chez toi ?",
      "source_livre": "d'après Greg McKeown",
      "source_idee": "§14.10"
+    },
+    "annee": {
+     "question": "Vers quoi as-tu envie d'aller, même sans connaître tout le chemin ?",
+     "source_livre": "d'après Pema Chödrön",
+     "source_idee": "§9.36"
     }
    },
    "uranus": {
@@ -427,6 +597,11 @@
     "source_idee": "§24.35",
     "mois": {
      "question": "Quelle place veux-tu laisser à l'improvisation, ce mois-ci ?",
+     "source_livre": "d'après Robert M. Sapolsky",
+     "source_idee": "§24.35"
+    },
+    "annee": {
+     "question": "Quelle belle surprise aimerais-tu que l'année te réserve ?",
      "source_livre": "d'après Robert M. Sapolsky",
      "source_idee": "§24.35"
     }
@@ -441,6 +616,11 @@
      "question": "Qu'est-ce que tu tiens à garder, même quand le reste change ?",
      "source_livre": "d'après Amir Levine & Rachel Heller",
      "source_idee": "§11.3"
+    },
+    "annee": {
+     "question": "Quel rendez-vous aimerais-tu garder toute l'année, quoi qu'il arrive ?",
+     "source_livre": "d'après James Clear",
+     "source_idee": "§29.59"
     }
    },
    "soleil": {
@@ -451,6 +631,11 @@
     "source_idee": "§10.28",
     "mois": {
      "question": "Quelle expérience te tenterait pour un mois seulement ?",
+     "source_livre": "d'après Patrice Ras",
+     "source_idee": "§10.28"
+    },
+    "annee": {
+     "question": "Quelle autre façon de vivre aimerais-tu connaître, juste un temps ?",
      "source_livre": "d'après Patrice Ras",
      "source_idee": "§10.28"
     }
@@ -465,6 +650,11 @@
      "question": "Quelle activité te donnerait envie de sortir plus souvent ?",
      "source_livre": "d'après Sonja Lyubomirsky",
      "source_idee": "§26.55"
+    },
+    "annee": {
+     "question": "Quel paysage aimerais-tu parcourir, à ton rythme ?",
+     "source_livre": "d'après Sonja Lyubomirsky",
+     "source_idee": "§26.56"
     }
    },
    "pluton": {
@@ -477,6 +667,11 @@
      "question": "Sur quoi voudrais-tu poser un regard neuf ?",
      "source_livre": "d'après Rick Rubin",
      "source_idee": "§6.5"
+    },
+    "annee": {
+     "question": "Qu'est-ce qui te paraît figé et que tu aimerais voir bouger ?",
+     "source_livre": "d'après Rick Rubin",
+     "source_idee": "§6.5"
     }
    },
    "neptune": {
@@ -487,6 +682,11 @@
     "source_idee": "§1.26",
     "mois": {
      "question": "Quel petit changement te ferait déjà du bien ?",
+     "source_livre": "d'après James Clear",
+     "source_idee": "§1.26"
+    },
+    "annee": {
+     "question": "Si tu pouvais changer une seule chose dans ta vie, laquelle te ferait le plus de bien ?",
      "source_livre": "d'après James Clear",
      "source_idee": "§1.26"
     }
@@ -503,6 +703,11 @@
      "question": "Pour qui voudrais-tu avoir plus de temps ?",
      "source_livre": "d'après Robert M. Sapolsky",
      "source_idee": "§24.22"
+    },
+    "annee": {
+     "question": "Quels souvenirs aimerais-tu créer avec les gens que tu aimes ?",
+     "source_livre": "d'après Brené Brown",
+     "source_idee": "§28.61"
     }
    },
    "saturne": {
@@ -515,6 +720,11 @@
      "question": "Quelle tâche pourrais-tu partager avec quelqu'un ?",
      "source_livre": "d'après Greg McKeown",
      "source_idee": "§14.30"
+    },
+    "annee": {
+     "question": "Qu'est-ce que tu aimerais ne plus porter à la place de quelqu'un ?",
+     "source_livre": "d'après Viktor E. Frankl",
+     "source_idee": "§5.12"
     }
    },
    "jupiter": {
@@ -527,6 +737,11 @@
      "question": "Quelle aide te serait précieuse au fil du mois ?",
      "source_livre": "d'après Robert Emmons",
      "source_idee": "§30.55"
+    },
+    "annee": {
+     "question": "Dans quels moments aimerais-tu qu'on prenne soin de toi ?",
+     "source_livre": "d'après Gary Chapman",
+     "source_idee": "§18.2"
     }
    },
    "mars": {
@@ -539,6 +754,11 @@
      "question": "Quels moments aimerais-tu consacrer à ce qui te fait du bien ?",
      "source_livre": "d'après Kristin Neff",
      "source_idee": "§25.52"
+    },
+    "annee": {
+     "question": "Comment aimerais-tu partager ton temps entre les autres et toi ?",
+     "source_livre": "d'après Stephen R. Covey",
+     "source_idee": "§4.21"
     }
    },
    "lune": {
@@ -551,6 +771,11 @@
      "question": "Quelle ambiance as-tu envie de créer à la maison ?",
      "source_livre": "d'après Sonja Lyubomirsky",
      "source_idee": "§26.9"
+    },
+    "annee": {
+     "question": "Qu'est-ce qui ferait de ta maison un vrai refuge ?",
+     "source_livre": "d'après Daniel J. Siegel & Tina Payne Bryson",
+     "source_idee": "§22.40"
     }
    },
    "pluton": {
@@ -561,6 +786,11 @@
     "source_idee": "§15.20",
     "mois": {
      "question": "Y a-t-il quelqu'un avec qui tu voudrais repartir du bon pied ?",
+     "source_livre": "d'après Dr. Sue Johnson",
+     "source_idee": "§15.20"
+    },
+    "annee": {
+     "question": "Y a-t-il une relation à laquelle tu aimerais donner une seconde chance ?",
      "source_livre": "d'après Dr. Sue Johnson",
      "source_idee": "§15.20"
     }
@@ -575,6 +805,11 @@
      "question": "Avec quel groupe aimerais-tu tisser des liens au fil du mois ?",
      "source_livre": "d'après Brené Brown",
      "source_idee": "§12.19"
+    },
+    "annee": {
+     "question": "Où pourrais-tu trouver des gens qui te ressemblent ?",
+     "source_livre": "d'après Brené Brown",
+     "source_idee": "§28.30"
     }
    },
    "mercure": {
@@ -585,6 +820,11 @@
     "source_idee": "§18.16",
     "mois": {
      "question": "Quelle promesse aurais-tu du plaisir à tenir ce mois-ci ?",
+     "source_livre": "d'après Gary Chapman",
+     "source_idee": "§18.16"
+    },
+    "annee": {
+     "question": "Qu'est-ce que tu aimerais te promettre pour cette année ?",
      "source_livre": "d'après Gary Chapman",
      "source_idee": "§18.16"
     }
@@ -601,6 +841,11 @@
      "question": "Qu'est-ce que tu as envie d'améliorer, tranquillement ?",
      "source_livre": "d'après Rick Rubin",
      "source_idee": "§6.27"
+    },
+    "annee": {
+     "question": "Quand tu repenses à ton parcours, de quoi as-tu envie de prendre soin ?",
+     "source_livre": "d'après Rick Rubin",
+     "source_idee": "§6.27"
     }
    },
    "mercure": {
@@ -611,6 +856,11 @@
     "source_idee": "§13.6",
     "mois": {
      "question": "Qu'est-ce que tu voudrais comprendre un peu mieux à la fin du mois ?",
+     "source_livre": "d'après Cal Newport",
+     "source_idee": "§13.6"
+    },
+    "annee": {
+     "question": "Quel sujet mériterait une année entière de curiosité ?",
      "source_livre": "d'après Cal Newport",
      "source_idee": "§13.6"
     }
@@ -625,6 +875,11 @@
      "question": "À quoi ressemblerait ton mois si tu pouvais suivre tes propres envies ?",
      "source_livre": "d'après James Clear",
      "source_idee": "§1.47"
+    },
+    "annee": {
+     "question": "Qu'est-ce que tu aimerais t'avouer, tout doucement ?",
+     "source_livre": "d'après Eckhart Tolle",
+     "source_idee": "§3.17"
     }
    },
    "lune": {
@@ -637,6 +892,11 @@
      "question": "Quels moments de silence voudrais-tu te réserver ?",
      "source_livre": "d'après Rick Rubin",
      "source_idee": "§6.24"
+    },
+    "annee": {
+     "question": "Comment sais-tu qu'une décision est la bonne pour toi ?",
+     "source_livre": "d'après Twyla Tharp",
+     "source_idee": "§7.11"
     }
    },
    "uranus": {
@@ -649,6 +909,11 @@
      "question": "Quelle question pourrait t'accompagner tout au long du mois ?",
      "source_livre": "d'après Christophe André",
      "source_idee": "§27.54"
+    },
+    "annee": {
+     "question": "Quelle question aimerais-tu continuer à te poser, même sans réponse ?",
+     "source_livre": "d'après Pema Chödrön",
+     "source_idee": "§9.5"
     }
    },
    "venus": {
@@ -661,6 +926,11 @@
      "question": "Avec qui aimerais-tu passer des moments tout simples ?",
      "source_livre": "d'après Brené Brown",
      "source_idee": "§20.31"
+    },
+    "annee": {
+     "question": "Quelles amitiés aimerais-tu approfondir ?",
+     "source_livre": "d'après Carol Dweck",
+     "source_idee": "§19.38"
     }
    },
    "neptune": {
@@ -673,6 +943,11 @@
      "question": "Dans quels lieux te sens-tu en lien avec le monde ?",
      "source_livre": "d'après Sonja Lyubomirsky",
      "source_idee": "§26.58"
+    },
+    "annee": {
+     "question": "Qu'est-ce qui t'émerveille encore ?",
+     "source_livre": "d'après Robert Emmons",
+     "source_idee": "§30.52"
     }
    },
    "jupiter": {
@@ -683,6 +958,11 @@
     "source_idee": "§14.11",
     "mois": {
      "question": "À quels moments aimerais-tu prendre les choses avec plus de calme ?",
+     "source_livre": "d'après Robert M. Sapolsky",
+     "source_idee": "§24.3"
+    },
+    "annee": {
+     "question": "Qu'est-ce que tu aimerais mieux comprendre de toi ?",
      "source_livre": "d'après Robert M. Sapolsky",
      "source_idee": "§24.3"
     }
@@ -699,6 +979,11 @@
      "question": "Quelle nouvelle façon de gérer ton argent aimerais-tu essayer ?",
      "source_livre": "d'après Morgan Housel",
      "source_idee": "§21.2"
+    },
+    "annee": {
+     "question": "Qu'aimerais-tu pouvoir offrir ou vivre grâce à ton argent ?",
+     "source_livre": "d'après Morgan Housel",
+     "source_idee": "§21.2"
     }
    },
    "saturne": {
@@ -711,6 +996,11 @@
      "question": "Si ton mois te laissait plus de temps libre, qu'est-ce que tu en ferais ?",
      "source_livre": "d'après Stephen R. Covey",
      "source_idee": "§4.19"
+    },
+    "annee": {
+     "question": "Dans un an, à quoi aimerais-tu avoir donné du temps ?",
+     "source_livre": "d'après Greg McKeown",
+     "source_idee": "§14.40"
     }
    },
    "mercure": {
@@ -723,6 +1013,11 @@
      "question": "De quoi aurais-tu besoin pour oser une demande importante ?",
      "source_livre": "d'après Amir Levine & Rachel Heller",
      "source_idee": "§11.24"
+    },
+    "annee": {
+     "question": "Quelle reconnaissance te ferait vraiment plaisir ?",
+     "source_livre": "d'après Brené Brown",
+     "source_idee": "§28.50"
     }
    },
    "jupiter": {
@@ -733,6 +1028,11 @@
     "source_idee": "§4.16",
     "mois": {
      "question": "Quelle réussite aurais-tu envie de fêter à la fin du mois ?",
+     "source_livre": "d'après Stephen R. Covey",
+     "source_idee": "§4.16"
+    },
+    "annee": {
+     "question": "À quoi ressemblerait une année réussie, selon toi ?",
      "source_livre": "d'après Stephen R. Covey",
      "source_idee": "§4.16"
     }
@@ -747,6 +1047,11 @@
      "question": "Qu'est-ce qui suffirait à faire de ce mois un bon mois ?",
      "source_livre": "d'après Brené Brown",
      "source_idee": "§20.28"
+    },
+    "annee": {
+     "question": "À quel moment pourrais-tu te dire que tu en as fait assez ?",
+     "source_livre": "d'après Brené Brown",
+     "source_idee": "§28.9"
     }
    },
    "mars": {
@@ -757,6 +1062,11 @@
     "source_idee": "§24.38",
     "mois": {
      "question": "Où aimerais-tu faire une différence, à ta mesure ?",
+     "source_livre": "d'après Robert M. Sapolsky",
+     "source_idee": "§24.38"
+    },
+    "annee": {
+     "question": "Quel petit changement pourrait améliorer la vie autour de toi ?",
      "source_livre": "d'après Robert M. Sapolsky",
      "source_idee": "§24.38"
     }
@@ -771,6 +1081,11 @@
      "question": "Parmi tout ce que tu as entrepris, qu'est-ce que tu aimerais voir aboutir ?",
      "source_livre": "d'après Kristin Neff",
      "source_idee": "§25.57"
+    },
+    "annee": {
+     "question": "Quel accomplissement aimerais-tu fêter, et avec qui ?",
+     "source_livre": "d'après Kristin Neff",
+     "source_idee": "§25.24"
     }
    },
    "neptune": {
@@ -783,6 +1098,11 @@
      "question": "À quoi donnerais-tu du temps avec plaisir, sans penser au résultat ?",
      "source_livre": "d'après Sonja Lyubomirsky",
      "source_idee": "§26.29"
+    },
+    "annee": {
+     "question": "Quel temps aimerais-tu garder sans but ni horaire ?",
+     "source_livre": "d'après Viktor E. Frankl",
+     "source_idee": "§5.32"
     }
    }
   },
@@ -797,6 +1117,11 @@
      "question": "Qu'est-ce que tu voudrais voir se terminer en douceur ?",
      "source_livre": "d'après Greg McKeown",
      "source_idee": "§14.25"
+    },
+    "annee": {
+     "question": "De quoi aimerais-tu te détacher, sans rien brusquer ?",
+     "source_livre": "d'après Eckhart Tolle",
+     "source_idee": "§3.35"
     }
    },
    "saturne": {
@@ -809,6 +1134,11 @@
      "question": "Quel souvenir aimerais-tu regarder avec plus de douceur ?",
      "source_livre": "d'après Greg McKeown",
      "source_idee": "§14.13"
+    },
+    "annee": {
+     "question": "Quel titre donnerais-tu à ces dernières années ?",
+     "source_livre": "d'après Brené Brown",
+     "source_idee": "§28.60"
     }
    },
    "jupiter": {
@@ -819,6 +1149,11 @@
     "source_idee": "§20.37",
     "mois": {
      "question": "À qui pourrais-tu apprendre quelque chose ce mois-ci ?",
+     "source_livre": "d'après Brené Brown",
+     "source_idee": "§20.37"
+    },
+    "annee": {
+     "question": "Qui aimerais-tu accompagner dans ses apprentissages ?",
      "source_livre": "d'après Brené Brown",
      "source_idee": "§20.37"
     }
@@ -833,6 +1168,11 @@
      "question": "Qu'est-ce qui te donnerait le cœur plus léger à la fin du mois ?",
      "source_livre": "d'après Kristin Neff",
      "source_idee": "§25.54"
+    },
+    "annee": {
+     "question": "Avec qui ou avec quoi aimerais-tu faire la paix ?",
+     "source_livre": "d'après Kristin Neff",
+     "source_idee": "§25.54"
     }
    },
    "lune": {
@@ -843,6 +1183,11 @@
     "source_idee": "§26.43",
     "mois": {
      "question": "Quelles petites douceurs te feraient du bien en ce moment ?",
+     "source_livre": "d'après Sonja Lyubomirsky",
+     "source_idee": "§26.43"
+    },
+    "annee": {
+     "question": "Y a-t-il une personne absente à qui tu penses souvent ?",
      "source_livre": "d'après Sonja Lyubomirsky",
      "source_idee": "§26.43"
     }
@@ -857,6 +1202,11 @@
      "question": "Comment aimerais-tu montrer ta reconnaissance ?",
      "source_livre": "d'après Sonja Lyubomirsky",
      "source_idee": "§26.17"
+    },
+    "annee": {
+     "question": "Qui a contribué à faire de toi la personne que tu es aujourd'hui ?",
+     "source_livre": "d'après Sonja Lyubomirsky",
+     "source_idee": "§26.17"
     }
    },
    "neptune": {
@@ -869,6 +1219,11 @@
      "question": "À quoi as-tu envie de contribuer, même modestement ?",
      "source_livre": "d'après Viktor E. Frankl",
      "source_idee": "§5.23"
+    },
+    "annee": {
+     "question": "Quelle trace aimerais-tu laisser autour de toi ?",
+     "source_livre": "d'après Viktor E. Frankl",
+     "source_idee": "§5.13"
     }
    },
    "uranus": {
@@ -881,6 +1236,11 @@
      "question": "Quelles idées as-tu envie de recueillir au fil du mois ?",
      "source_livre": "d'après Twyla Tharp",
      "source_idee": "§7.15"
+    },
+    "annee": {
+     "question": "Qu'est-ce que tu aimerais emporter avec toi vers la suite ?",
+     "source_livre": "d'après Sonja Lyubomirsky",
+     "source_idee": "§26.45"
     }
    }
   }
@@ -1657,6 +2017,157 @@
  "autre_chemin": {
   "contexte": "Parfois, on attend, on résiste ou on passe à autre chose. C'est souvent une façon de se protéger.",
   "question": "De quoi avais-tu besoin, cette semaine ?",
-  "question_mois": "De quoi avais-tu besoin, ce mois-ci ?"
+  "question_mois": "De quoi avais-tu besoin, ce mois-ci ?",
+  "question_annee": "De quoi avais-tu besoin, cette année ?"
+ },
+ "annee": {
+  "cartes": {
+   "5": {
+    "celle": "des moments sans programme",
+    "question": "Qu'est-ce qui pourrait naître, si tu laissais un peu de place libre dans ton année ?",
+    "source_livre": "d'après Rick Rubin",
+    "source_idee": "§6.4"
+   },
+   "6": {
+    "celle": "des liens qui comptent",
+    "question": "Avec qui aimerais-tu vivre des moments plus vrais ?",
+    "source_livre": "d'après Viktor E. Frankl",
+    "source_idee": "§5.8"
+   },
+   "7": {
+    "celle": "d'une direction choisie",
+    "question": "Où aimerais-tu mettre ton énergie en premier ?",
+    "source_livre": "d'après Greg McKeown",
+    "source_idee": "§14.20"
+   },
+   "8": {
+    "celle": "des premiers essais",
+    "question": "Qu'est-ce que tu aimerais montrer, même si c'est encore imparfait ?",
+    "source_livre": "d'après Twyla Tharp",
+    "source_idee": "§7.8"
+   },
+   "9": {
+    "celle": "du temps passé avec toi-même",
+    "question": "À quoi aimerais-tu réfléchir longuement, en toute tranquillité ?",
+    "source_livre": "d'après Cal Newport",
+    "source_idee": "§13.25"
+   },
+   "10": {
+    "celle": "des saisons qui se succèdent",
+    "question": "Quel changement accueillerais-tu avec plaisir, cette année ?",
+    "source_livre": "d'après Eckhart Tolle",
+    "source_idee": "§3.35"
+   },
+   "11": {
+    "celle": "du geste précis",
+    "question": "Qu'est-ce qui pourrait devenir plus facile, avec un peu moins d'efforts ?",
+    "source_livre": "d'après Greg McKeown",
+    "source_idee": "§14.35"
+   },
+   "12": {
+    "celle": "d'un autre regard",
+    "question": "Qu'est-ce que tu aimerais découvrir sous un jour nouveau ?",
+    "source_livre": "d'après Twyla Tharp",
+    "source_idee": "§7.33"
+   },
+   "13": {
+    "celle": "d'une page qui se tourne",
+    "question": "Quelle partie de toi a envie de changer ?",
+    "source_livre": "d'après James Clear",
+    "source_idee": "§1.12"
+   },
+   "14": {
+    "celle": "des contraires qui s'accordent",
+    "question": "Quels côtés de toi aimerais-tu réconcilier ?",
+    "source_livre": "d'après James Clear",
+    "source_idee": "§29.57"
+   },
+   "15": {
+    "celle": "des habitudes qui nous tiennent",
+    "question": "De quelle habitude aimerais-tu te libérer, tranquillement ?",
+    "source_livre": "d'après James Clear",
+    "source_idee": "§29.18"
+   },
+   "16": {
+    "celle": "de l'espace qui se libère",
+    "question": "Qu'est-ce que tu ferais autrement, si tu pouvais repartir à neuf ?",
+    "source_livre": "d'après Twyla Tharp",
+    "source_idee": "§7.37"
+   },
+   "17": {
+    "celle": "du calme retrouvé",
+    "question": "Qu'est-ce qui t'apaise, même dans une année bien remplie ?",
+    "source_livre": "d'après Daniel J. Siegel & Tina Payne Bryson",
+    "source_idee": "§22.31"
+   },
+   "18": {
+    "celle": "des racines et des souvenirs",
+    "question": "Y a-t-il une histoire de famille que tu aimerais mieux connaître ?",
+    "source_livre": "d'après Stephen R. Covey",
+    "source_idee": "§4.41"
+   }
+  },
+  "jupiter": {
+   "1": {
+    "question": "Qu'est-ce qui te donnerait confiance en toi, cette année ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§12.21"
+   },
+   "2": {
+    "question": "Quelle richesse aimerais-tu cultiver, avec ou sans argent ?",
+    "source_livre": "d'après Morgan Housel",
+    "source_idee": "§21.27"
+   },
+   "3": {
+    "question": "Qu'est-ce que tu aimerais lire, apprendre ou raconter, cette année ?",
+    "source_livre": "d'après Carol Dweck",
+    "source_idee": "§19.2"
+   },
+   "4": {
+    "question": "Dans quel genre de lieu te sens-tu vraiment chez toi ?",
+    "source_livre": "d'après James Clear",
+    "source_idee": "§1.20"
+   },
+   "5": {
+    "question": "Où aimerais-tu mettre plus de plaisir dans ta vie ?",
+    "source_livre": "d'après Elizabeth Gilbert",
+    "source_idee": "§2.32"
+   },
+   "6": {
+    "question": "Qu'est-ce qui rendrait tes journées ordinaires plus agréables ?",
+    "source_livre": "d'après Robert Emmons",
+    "source_idee": "§30.52"
+   },
+   "7": {
+    "question": "Quelle relation aimerais-tu voir grandir au fil de l'année ?",
+    "source_livre": "d'après Amir Levine & Rachel Heller",
+    "source_idee": "§11.18"
+   },
+   "8": {
+    "question": "Avec qui la confiance pourrait-elle grandir, cette année ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§28.41"
+   },
+   "9": {
+    "question": "Quel endroit, proche ou lointain, te fait rêver ?",
+    "source_livre": "d'après Viktor E. Frankl",
+    "source_idee": "§5.27"
+   },
+   "10": {
+    "question": "Dans quoi as-tu l'impression de donner le meilleur de toi ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§20.39"
+   },
+   "11": {
+    "question": "Qui aimerais-tu rencontrer ou retrouver, cette année ?",
+    "source_livre": "d'après James Clear",
+    "source_idee": "§29.34"
+   },
+   "12": {
+    "question": "Qu'est-ce qui te ressource, loin du bruit ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§28.65"
+   }
+  }
  }
 }

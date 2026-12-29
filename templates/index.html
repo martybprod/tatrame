@@ -628,6 +628,12 @@ details.geste-plie .geste{margin-top:10px}
 .carnet-tranche:has(.carnet-onglets)::before{top:51px}
 .carnet-tranche:has(.carnet-onglets)::after{top:47px}
 .carnet-lien-mois{display:block;margin:-6px 0 14px 56px}
+.carnet-lien-mois + .carnet-lien-mois{margin-top:-14px}
+.carnet-carte{display:block;width:104px;height:auto;margin:0 auto 18px;border-radius:8px;border:1px solid var(--bord)}
+.carnet-plies{margin-bottom:20px}
+.carnet-plies summary{list-style:none;padding-top:10px;color:var(--accent-doux)}
+.carnet-plies summary::-webkit-details-marker{display:none}
+.carnet-plies summary:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px}
 .carnet-pas p{font-size:16px;line-height:30px;padding:10px 0;margin:0;border-top:1px solid var(--bord)}
 .carnet-lu{margin:0 0 10px}
 .carnet-pied{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:10px}
@@ -2935,7 +2941,7 @@ function dateDuJourJournal() {
   return `${momentDuJour()} · ${JOURS[d.getDay()]} ${d.getDate()} ${MOIS[d.getMonth()]}`;
 }
 
-const MOTS_OBJECTIF = {semaine: 'Objectif', mois: 'Objectif du mois'};
+const MOTS_OBJECTIF = {semaine: 'Objectif', mois: 'Objectif du mois', annee: "Objectif de l'année"};
 function rangeeJournal(e) {
   const objectif = !!MOTS_OBJECTIF[e.objectif?.duree];
   const source = e.source_nom ? `<button type="button" class="journal-source"

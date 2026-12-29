@@ -1,6 +1,6 @@
-"""Les inspirations de la semaine et du mois : quelles questions poser, et pourquoi.
+"""Les inspirations de la semaine, du mois et de l'année : quelles questions poser, et pourquoi.
 
-Une fois par semaine, et une fois par mois, l'app invite la personne à écrire son propre objectif.
+Une fois par semaine, par mois et par année, l'app invite la personne à écrire son propre objectif.
 Elle l'aide avec deux ou trois questions du corpus (data/corpus/objectifs.json).
 Rien n'est tiré au hasard et rien ne défile dans l'ordre (Martin, 2026-12-28) :
 
@@ -26,6 +26,10 @@ Rien n'est tiré au hasard et rien ne défile dans l'ordre (Martin, 2026-12-28) 
   - Le mois suit les mêmes règles à son échelle : chaque facette a sa question du
     mois, l'activité d'une planète est la moyenne des semaines du mois, et la
     Lune du mois est la pleine Lune.
+  - L'année a trois questions : son nombre, sa carte, et le domaine où passe
+    Jupiter. Le nombre a ses huit facettes : la planète la plus active, comparée
+    à son habitude des cinq années voisines, désigne la facette. Aucune mémoire : un nombre et une carte ne reviennent qu'après
+    neuf ans, Jupiter après douze.
 
 Ce module CALCULE et assemble. Les textes viennent tous du corpus.
 """
@@ -35,6 +39,7 @@ from functools import lru_cache
 from moteur import aspects as A
 from moteur import jour as J
 from moteur.numerologie import annee_personnelle, mois_personnel
+from moteur.tarot import carte_de_l_annee
 
 PLANETES = ("soleil", "lune", "mercure", "venus", "mars", "jupiter",
             "saturne", "uranus", "neptune", "pluton")
@@ -83,9 +88,13 @@ def mois_suivant(date):
     return premier_du_mois(premier_du_mois(date) + dt.timedelta(days=31))
 
 
+def premier_de_l_annee(date):
+    return date.replace(month=1, day=1)
+
+
 # ------------------------------------------------------------------- le ciel
 
-@lru_cache(maxsize=4)
+@lru_cache(maxsize=12)
 def _ciel_annee(eph, annee):
     """Positions et vitesses à midi UTC, chaque jour des semaines de l'année.
 
@@ -359,6 +368,119 @@ def inspirations_du_mois(eph, corpus, premier, aujourdhui, jour, mois, fuseau, t
             "inspirations": sortie}
 
 
+# --------------------------------------------------------------------- l'année
+
+#: Deux ans avant, deux ans après : assez pour savoir ce qui est habituel chez
+#: quelqu'un, et le même calcul quel que soit le jour où l'on ouvre la page.
+VOISINES = 2
+
+
+def planete_de_l_annee(eph, corpus, theme, nombre, annee):
+    """La facette du nombre de l'année, désignée par le ciel de l'année.
+
+    Un jour par semaine suffit : l'année se joue sur les passages qui durent.
+    """
+    totaux = {}
+    for a in range(annee - VOISINES, annee + VOISINES + 1):
+        total = totaux[a] = dict.fromkeys(PLANETES, 0.0)
+        jours = _ciel_annee(eph, a)[3::7]
+        for positions, vitesses in jours:
+            for corps, force in _contacts(theme, positions, vitesses):
+                for c in corps & total.keys():
+                    total[c] += force / len(jours)
+    facettes = corpus.lire("objectifs", "nombres", nombre, defaut={})
+    habitude = {p: sum(t[p] for t in totaux.values()) for p in PLANETES}
+    return max((p for p in PLANETES if p in facettes), default=None,
+               key=lambda p: totaux[annee][p] / habitude[p] if habitude[p] else 0.0)
+
+
+@lru_cache(maxsize=8)
+def _jupiter(eph, annee):
+    """La longitude de Jupiter à midi UTC, chaque jour de l'année."""
+    from skyfield.framelib import ecliptic_frame
+    from moteur.ephemerides import CORPS
+    jours = (dt.date(annee + 1, 1, 1) - dt.date(annee, 1, 1)).days
+    midi = eph.ts.utc(annee, 1, range(1, jours + 1), 12)
+    pos = eph.terre.at(midi).observe(eph.eph[CORPS["jupiter"]]).apparent()
+    return [float(l) % 360.0 for l in pos.frame_latlon(ecliptic_frame)[1].degrees]
+
+
+def _moment_du_mois(date):
+    """« mi-mars », « fin de juillet » : Jupiter avance lentement, le jour exact n'apporte rien."""
+    nom = MOIS[date.month - 1]
+    de = "d'" if nom[0] in "ao" else "de "
+    return (f"début {de}{nom}" if date.day <= 10 else f"mi-{nom}" if date.day <= 20
+            else f"fin {de}{nom}")
+
+
+def jupiter_dans_l_annee(eph, theme, depuis):
+    """La maison où Jupiter passe le plus de temps, de `depuis` au 31 décembre.
+
+    Rend {"maison", "quand"} : `quand` ouvre la phrase de l'app.
+    """
+    premier = premier_de_l_annee(depuis)
+    jours = [(premier + dt.timedelta(days=i), J.lune_du_jour(theme, lon)["maison"])
+             for i, lon in enumerate(_jupiter(eph, depuis.year))]
+    reste = [(j, m) for j, m in jours if j >= depuis]
+    durees = {}
+    for _, m in reste:                              # à égalité, la première visitée
+        durees[m] = durees.get(m, 0) + 1
+    maison = max(durees, key=durees.get)
+    dedans = [j for j, m in reste if m == maison]
+    debut, fin = dedans[0], dedans[-1]
+    d_un_trait = (fin - debut).days + 1 == len(dedans)
+    depuis_le_debut, jusqu_a_la_fin = debut == depuis, fin == reste[-1][0]
+    if len(durees) == 1:
+        quand = f"En {depuis.year}, " if depuis == premier else "D'ici la fin de l'année, "
+    elif d_un_trait and depuis_le_debut:
+        moment = _moment_du_mois(fin)
+        quand = f"Jusqu'{'au' if moment.startswith('début') else 'à la'} {moment}, "
+    elif d_un_trait and jusqu_a_la_fin:
+        moment = _moment_du_mois(debut)
+        quand = f"À partir {'du' if moment.startswith('début') else 'de la'} {moment}, "
+    else:
+        quand = None                                # il y revient : « passe surtout »
+    return {"maison": maison, "quand": quand}
+
+
+def inspirations_de_l_annee(eph, corpus, premier, aujourdhui, jour, mois, theme=None):
+    """Les inspirations de l'année qui commence le `premier`.
+
+    Le nombre et la carte valent toute l'année. Pour Jupiter, une personne qui
+    arrive en cours de route reçoit le domaine du temps qui reste.
+    """
+    annee, sortie = premier.year, []
+    nombre = annee_personnelle(jour, mois, annee)
+    planete = planete_de_l_annee(eph, corpus, theme, nombre, annee)
+    if planete:
+        f = corpus.lire("objectifs", "nombres", nombre, planete)
+        sortie.append({
+            "source": "nombre", "nombre": nombre, "planete": planete,
+            "contexte": f"{annee} est pour toi un temps {f['temps']}.",
+            "question": f["annee"]["question"],
+            "pourquoi": f"En {annee}, {NOMS_PLANETES[planete]} est plus "
+                        f"{'active' if planete in ('lune', 'venus') else 'actif'} que d'habitude dans "
+                        f"{'ton ciel' if theme is not None else 'le ciel'}.",
+        })
+    carte = carte_de_l_annee(jour, mois, annee)
+    c = corpus.lire("objectifs", "annee", "cartes", carte["numero"])
+    if c:
+        sortie.append({"source": "carte", "carte": carte["numero"],
+                       "contexte": f"Ta carte de l'année est {carte['nom']}, celle {c['celle']}.",
+                       "question": c["question"]})
+    if theme is not None:
+        jup = jupiter_dans_l_annee(eph, theme, max(premier, aujourdhui))
+        lieu = corpus.lire("objectifs", "maisons", jup["maison"], "lieu")
+        q = corpus.lire("objectifs", "annee", "jupiter", jup["maison"])
+        if lieu and q:
+            sortie.append({"source": "jupiter", "maison": jup["maison"],
+                           "contexte": f"{jup['quand']}Jupiter passe dans {lieu}." if jup["quand"]
+                                       else f"En {annee}, Jupiter passe surtout dans {lieu}.",
+                           "question": q["question"]})
+    return {"du": premier.isoformat(), "au": f"{annee}-12-31",
+            "carte": {"numero": carte["numero"], "nom": carte["nom"]}, "inspirations": sortie}
+
+
 # Une fois l'objectif écrit, une seule question aide à lui trouver sa taille.
 # La planète du mois la choisit : les liens (Lune, Vénus, Neptune) demandent un
 # appui, le temps et l'organisation (Mercure, Saturne) un moment, l'élan des
@@ -405,4 +527,20 @@ def pages_du_mois(date, objectifs):
     if date.day <= RELIRE_LE_MOIS:
         avant = premier_du_mois(premier - dt.timedelta(days=1))
         return premier, objectifs.get(avant.isoformat())
+    return premier, None
+
+
+#: Entre Noël et le jour de l'An, on a le temps de relire son année et d'ouvrir
+#: la suivante ; jusqu'à la mi-janvier, on peut encore relire celle d'avant.
+OUVRIR_L_ANNEE = 26
+RELIRE_L_ANNEE = 15
+
+
+def pages_de_l_annee(date, objectifs):
+    """Comme pages_du_mois, pour l'année. `objectifs` : par premier janvier."""
+    premier = premier_de_l_annee(date)
+    if date.month == 12 and date.day >= OUVRIR_L_ANNEE:
+        return dt.date(date.year + 1, 1, 1), objectifs.get(premier.isoformat())
+    if date.month == 1 and date.day <= RELIRE_L_ANNEE:
+        return premier, objectifs.get(dt.date(date.year - 1, 1, 1).isoformat())
     return premier, None

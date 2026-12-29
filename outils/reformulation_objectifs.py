@@ -1,11 +1,11 @@
-"""La reformulation des questions de la semaine (data/corpus/objectifs.json).
+"""La reformulation des questions de la semaine, du mois et de l'année (data/corpus/objectifs.json).
 
 Même recette que outils/reformulation.py, pour des textes très courts : une
 question se juge sur son ton, pas sur son nombre de mots.
 
     python outils/reformulation_objectifs.py exporter [5 6]
-        → reformulation/objectifs-lot1.md à objectifs-lot6.md, à coller dans ChatGPT
-        (1 à 4 : la semaine ; 5 et 6 : le mois ; sans numéro, tous)
+        → reformulation/objectifs-lot1.md à objectifs-lot8.md, à coller dans ChatGPT
+        (1 à 4 : la semaine ; 5 et 6 : le mois ; 7 et 8 : l'année ; sans numéro, tous)
     Le retour va dans reformulation/objectifs-lot1.reformule.md (même nom).
     python outils/reformulation_objectifs.py integrer reformulation/objectifs-lot1.reformule.md
         → contrôles et rapport ; rien n'est écrit dans le corpus
@@ -33,6 +33,7 @@ CARTES = RACINE.parent / "_distillation" / "cartes_de_concepts.md"
 #: une phrase entière, puis on les retire au retour.
 DEBUT_TEMPS = "Ton mois est un temps "
 DEBUT_LIEU = "La nouvelle Lune passe jeudi dans "
+DEBUT_CARTE = "Ta carte de l'année porte un nom, celle "
 
 PHASES = {"nouvelle": "Nouvelle Lune, ce qui pourrait commencer",
           "premier_quartier": "Premier quartier, ce qui aiderait à avancer",
@@ -41,7 +42,9 @@ PHASES = {"nouvelle": "Nouvelle Lune, ce qui pourrait commencer",
 LOTS = (("nombres", "12345"), ("nombres", "6789"),
         ("maisons", [str(m) for m in range(1, 7)]),
         ("maisons", [str(m) for m in range(7, 13)]),
-        ("mois", "12345"), ("mois", "6789L"))      # L : la pleine Lune du mois
+        ("mois", "12345"), ("mois", "6789L"),      # L : la pleine Lune du mois
+        ("annee", "12345"), ("annee", "6789CJ"))   # C : les cartes ; J : Jupiter
+DUREES = {"mois": "du mois", "annee": "de l'année"}
 MOTS_QUESTION, MOTS_TEMPS, MOTS_LIEU = 18, 14, 14
 
 CONSIGNES = f"""## Consignes, à lire avant tout
@@ -90,6 +93,10 @@ personne attentive les posait à voix haute.** Laisse un texte tel quel s'il est
 """
 
 
+def _nom_de_carte(numero):
+    return json.loads((RACINE / "data/corpus/arcanes.json").read_text())["arcanes"][numero]["nom"]
+
+
 def _elements(d, section, cles):
     """(identifiant, titre, [(étiquette, début, objet, clé)]) dans l'ordre de lecture."""
     for c in cles:
@@ -102,6 +109,20 @@ def _elements(d, section, cles):
                 for i, q in enumerate(m["mois"], 1):
                     yield (f"objectifs:mois:lune-{maison}-{i}",
                            f"« La pleine Lune du 22 passe dans {m['lieu']}. »", [("Question", "", q, "question")])
+        elif section == "annee" and c == "C":
+            for carte, q in d["annee"]["cartes"].items():
+                yield (f"objectifs:annee:carte-{carte}", _nom_de_carte(carte),
+                       [("Contexte", DEBUT_CARTE, q, "celle"), ("Question", "", q, "question")])
+        elif section == "annee" and c == "J":
+            for maison, q in d["annee"]["jupiter"].items():
+                yield (f"objectifs:annee:jupiter-{maison}",
+                       f"« En 2027, Jupiter passe dans {d['maisons'][maison]['lieu']}. »",
+                       [("Question", "", q, "question")])
+        elif section == "annee":
+            for planete, f in d["nombres"][c].items():
+                yield (f"objectifs:annee:{c}-{planete}",
+                       f"{f['facette']}. « 2027 est pour toi un temps {f['temps']}. »",
+                       [("Question", "", f["annee"], "question")])
         elif section == "mois":
             for planete, f in d["nombres"][c].items():
                 yield (f"objectifs:mois:{c}-{planete}",
@@ -143,9 +164,28 @@ semaine. Seule la question est à reformuler."""),
 )
 
 
-def _consignes_du_mois():
+#: Et pour l'année, on repart de celles du mois.
+DE_L_ANNEE = (
+    ("""Au début du mois, l'app en montre deux ou trois. Elles aident la personne à trouver **son propre objectif** du
+mois, qu'elle écrit ensuite avec ses mots. Les questions parlent d'un mois entier, pas d'une journée.""",
+     """Au début de l'année, l'app en montre deux ou trois. Elles aident la personne à trouver **son propre objectif** de
+l'année, qu'elle écrit ensuite avec ses mots. Les questions parlent d'une année entière : elles peuvent voir plus loin."""),
+    ("""ce que l'app demande sur le même sujet pendant la
+semaine. Seule la question est à reformuler.""",
+     """ce que l'app demande sur le même sujet pendant la
+semaine et le mois. Seule la question est à reformuler. Les cartes ont aussi une ligne « Contexte » : garde exactement
+son début, « Ta carte de l'année porte un nom, celle », et change la suite seulement si elle manque de clarté."""),
+    ("La question du mois regarde plus loin que celle de la semaine.",
+     "La question de l'année regarde plus loin que celles de la semaine et du mois."),
+    ("**N'écris pas « ce mois-ci » partout.**", "**N'écris pas « cette année » partout.**"),
+    ("et l'étiquette `Question :`.", "et les étiquettes `Contexte :` et `Question :`."),
+)
+
+
+def _consignes_pour(section):
+    changements = {"mois": DU_MOIS, "annee": DU_MOIS + DE_L_ANNEE}.get(section, ())
     texte = CONSIGNES
-    for avant, apres in DU_MOIS:
+    for avant, apres in changements:
         neuf = avant.sub(lambda _: apres, texte) if isinstance(avant, re.Pattern) else texte.replace(avant, apres)
         assert neuf != texte, f"passage introuvable dans les consignes : {avant}"
         texte = neuf
@@ -153,14 +193,18 @@ def _consignes_du_mois():
 
 
 def _deja_posees(d, ident):
-    """Les questions de la semaine sur le même sujet, pour que le mois ne les répète pas."""
+    """Les questions plus courtes sur le même sujet, pour que le mois et l'année ne les répètent pas."""
     _, section, cle = ident.split(":")
-    if section != "mois":
+    if section not in ("mois", "annee") or cle.startswith("carte-"):
         return []
+    if cle.startswith("jupiter-"):
+        m = d["maisons"][cle.split("-")[1]]
+        return [q["question"] for q in m["nouvelle"] + m["mois"]]
     if cle.startswith("lune-"):
         return [q["question"] for q in d["maisons"][cle.split("-")[1]]["pleine"]]
     nombre, planete = cle.split("-")
-    return [d["nombres"][nombre][planete]["question"]]
+    f = d["nombres"][nombre][planete]
+    return [f["question"]] + ([f["mois"]["question"]] if section == "annee" else [])
 
 
 def _tous(d):
@@ -181,9 +225,8 @@ def exporter(dossier=DOSSIER, lots=None):
         if lots and n not in lots:
             continue
         elements = list(_elements(d, section, cles))
-        du_mois = section == "mois"
-        consignes = _consignes_du_mois() if du_mois else CONSIGNES
-        lignes = [f"# Ta Trame, les questions {'du mois' if du_mois else 'de la semaine'}, lot {n} sur {len(LOTS)}",
+        consignes = _consignes_pour(section)
+        lignes = [f"# Ta Trame, les questions {DUREES.get(section, 'de la semaine')}, lot {n} sur {len(LOTS)}",
                   "", consignes, "## Les textes", ""]
         for ident, titre, champs in elements:
             lignes += [f"#### [{ident}] {titre}", ""]

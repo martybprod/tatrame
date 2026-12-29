@@ -83,7 +83,8 @@ self.addEventListener("activate", (event) => {
 // v15 → v16 (pages) le 2026-12-07 : le guide passe aux bouchées de 2 min.
 // v17 → v18 (pages) le 2026-12-28 : la page de la semaine (static/carnet.js).
 // v18 → v19 (pages) le 2026-12-28 : la page du mois.
-const CACHE_PAGES = "tatrame-pages-v19";     // la page elle-même (SWR)
+// v19 → v20 (pages) le 2026-12-28 : la page de l'année.
+const CACHE_PAGES = "tatrame-pages-v20";     // la page elle-même (SWR)
 const CACHE_STATIQUE = "tatrame-statique-v4"; // ?v= — immuable, cache-d'abord
 const CACHE_JOUR = "tatrame-jour-v5";       // le bundle du jour (repli hors-ligne)
 
