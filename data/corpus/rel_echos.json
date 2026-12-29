@@ -1,0 +1,36 @@
+{
+ "_charte": "data/corpus/CHARTE.md",
+ "_note": "Les phrases d'écho (GRAMMAIRE_RELATIONS §5.2) : un même domaine touché par au moins deux couches différentes (ciel, éléments, nombres, chinois). 8 domaines × 2 pôles. Posée en tête de la position « rapproche » (lumiere) ou « noeud » (ombre).",
+ "identite": {
+  "lumiere": "Plusieurs couches de votre lecture le disent. Vous vous reconnaissez sur l'essentiel, sur ce qui fait que chacun est soi.",
+  "ombre": "Ça revient à plus d'un endroit. La place de chacun dans le lien est un sujet vivant entre vous."
+ },
+ "securite": {
+  "lumiere": "Ça ressort de plusieurs côtés à la fois. Vous savez vous rassurer, et c'est une vraie base.",
+  "ombre": "Ce point revient sous plusieurs formes. Le besoin de se sentir en sécurité est l'endroit le plus sensible de votre lien."
+ },
+ "parole": {
+  "lumiere": "Plusieurs couches de votre lecture se rejoignent ici. Vous vous parlez facilement, et vous vous comprenez vite.",
+  "ombre": "Plus d'un calcul pointe vers la même chose. La façon de vous parler demande de l'attention entre vous."
+ },
+ "tendresse": {
+  "lumiere": "Ça ressort de plusieurs côtés. La tendresse circule bien entre vous, presque sans effort.",
+  "ombre": "Le même sujet revient plusieurs fois. Vous n'aimez pas tout à fait de la même façon, et ça mérite qu'on s'y arrête."
+ },
+ "initiative": {
+  "lumiere": "Plusieurs couches disent la même chose. Quand il faut agir, vous avancez bien ensemble.",
+  "ombre": "Ce sujet revient à plusieurs endroits de votre lecture. Votre façon d'agir, et le moment choisi pour le faire, est l'endroit le plus vivant de votre lien."
+ },
+ "contact": {
+  "lumiere": "Ça ressort de plusieurs côtés. Ensemble, vous mettez les gens à l'aise sans y penser.",
+  "ombre": "Ça revient plus d'une fois. La façon dont chacun se présente aux autres peut créer des malentendus entre vous."
+ },
+ "direction": {
+  "lumiere": "Plusieurs calculs se rejoignent. Vous avancez dans des directions qui se complètent.",
+  "ombre": "Le même point revient de plusieurs côtés. Vous ne visez pas la même chose dans la vie, et ça demande de vous en parler."
+ },
+ "rythme": {
+  "lumiere": "Ça ressort de plusieurs côtés. Vous avez un bon tempo à deux, qui tient dans la durée.",
+  "ombre": "Ça revient à plusieurs endroits. Vos rythmes de vie ne sont pas les mêmes, et l'accord se construit avec le temps."
+ }
+}

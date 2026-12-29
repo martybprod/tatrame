@@ -1,0 +1,37 @@
+{
+ "_charte": "data/corpus/CHARTE.md",
+ "_note": "La page Relations en vieux carnet (maquettes/relations_carnet.html). Trois choses : des mots qui remplacent ceux de rel_lecture.json et rel_pouls.json (jamais d'avertissement), le nom des domaines de « Vos deux fils », et ce qui change quand le lien n'est pas amoureux. Les fiches de rel_paires.json et plusieurs textes ont été écrits pour un couple : `sans_fiches` dit lesquelles ne sortent pas pour un type de lien.",
+ "garde_fou": {
+  "terrain": "Le climat de fond, celui qu'on finit par ne plus remarquer.",
+  "rapproche": "Une facilité que vous avez déjà, et qu'on oublie parfois de voir.",
+  "essayer": "Un petit geste, à votre mesure."
+ },
+ "pouls_pied": "Ce point change chaque jour avec le ciel. Il te montre où poser un peu d'attention aujourd'hui.",
+ "domaines": {
+  "identite": "Être soi",
+  "securite": "Se sentir en sécurité",
+  "parole": "Se parler",
+  "tendresse": "S'aimer",
+  "initiative": "Agir",
+  "contact": "Aller vers les autres",
+  "direction": "Choisir une direction",
+  "rythme": "Trouver son rythme"
+ },
+ "hors_amour": {
+  "pouls_mars": "l'élan de votre lien",
+  "cadrage_composite": "Un lien, c'est un peu un trio : toi, l'autre, et ce que vous formez ensemble. Voici le portrait de cette troisième présence. Pas toi, pas l'autre, mais votre lien lui-même, avec ses besoins propres."
+ },
+ "sans_fiches": {
+  "travail": ["venus-mars", "venus-venus"],
+  "ami": ["venus-mars", "venus-venus"],
+  "famille": ["venus-mars"],
+  "parent_enfant": ["venus-mars"]
+ },
+ "attention": {
+  "types": ["travail", "ami"],
+  "coeur_intro": "Chez {moi}, ce lien passe surtout par l'attention qu'on porte aux gens.",
+  "domaine": "Se porter attention",
+  "lumiere": "Ça ressort de plusieurs côtés. Vous savez vous montrer que l'autre compte, presque sans effort.",
+  "ombre": "Le même sujet revient plusieurs fois. Vous ne montrez pas votre attention de la même façon, et ça mérite qu'on s'y arrête."
+ }
+}

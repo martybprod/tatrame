@@ -39,6 +39,7 @@ from moteur import chinois
 from moteur import notifications as notif
 from moteur import noeuds as N
 from moteur import periodes as PER
+from moteur import lecture_relations as LR
 from moteur import relations as REL
 from moteur import routeur
 from moteur import croisement as X
@@ -998,6 +999,13 @@ def _origine_valide(brut):
     """{astre, signe, vers} ou {accord, signes} si la question existe au corpus, sinon None."""
     if not isinstance(brut, dict):
         return None
+    if "relation" in brut:                 # {relation: "contact:<id>", page}
+        ou, page = brut["relation"], brut.get("page")
+        genre, _, id_ = ou.partition(":") if isinstance(ou, str) else ("", "", "")
+        if genre not in ("profil", "contact") or page not in ("essayer", "portrait") \
+                or not id_.replace("-", "").replace("_", "").isalnum() or not _charger_entite(genre, id_):
+            return None
+        return {"relation": ou, "page": page}
     if "accord" in brut:
         lien, signes = brut["accord"], brut.get("signes")
         if not (isinstance(lien, str) and lien in synthese.ACCORDS and isinstance(signes, list)
@@ -1494,8 +1502,18 @@ def _construire_contact(d):
         "naissance": naissance,
         "fold": int(d.get("fold", 0)),
         "contact": True,
+        **_lien_valide(d),
         "complet": complet,
     }
+
+
+def _lien_valide(d):
+    """Ce qui relie la personne à ce contact : {lien, role}, ou rien."""
+    lien = d.get("lien")
+    if lien not in REL.LENTILLES:
+        return {}
+    role = d.get("role") if d.get("role") in ("parent", "enfant") else "parent"
+    return {"lien": lien, **({"role": role} if lien == "parent_enfant" else {})}
 
 
 @app.post("/api/contact")
@@ -1510,8 +1528,31 @@ def api_creer_contact():
     except (ValueError, KeyError, TypeError) as e:
         return jsonify({"erreur": str(e) or "Saisie incomplète."}), 400
     c["proprietaire"] = session["deverrouilles"][-1]
+    # Compléter une personne déjà notée : seulement par le compte qui l'a créée.
+    avant = _charger_contact(c["id"])
+    if avant and avant.get("proprietaire"):
+        if avant["proprietaire"] not in session["deverrouilles"]:
+            return jsonify({"erreur": "verrouille"}), 401
+        c["proprietaire"] = avant["proprietaire"]
     _ecrire(_chemin_contact(c["id"]), c)
     return jsonify({"ok": True, "contact": c})
+
+
+@app.post("/api/contact/<contact_id>/lien")
+def api_lien_contact(contact_id):
+    """Changer ce qui relie la personne à ce contact (l'amour, l'amitié…)."""
+    c = _charger_contact(contact_id)
+    if not c:
+        return jsonify({"erreur": "Contact inconnu."}), 404
+    if c.get("proprietaire") not in (session.get("deverrouilles") or []):
+        return jsonify({"erreur": "verrouille"}), 401
+    lien = _lien_valide(request.get_json(silent=True) or {})
+    if not lien:
+        return jsonify({"erreur": "Type de relation inconnu."}), 400
+    c.pop("role", None)
+    c.update(lien)
+    _ecrire(_chemin_contact(c["id"]), c)
+    return jsonify({"ok": True})
 
 
 @app.delete("/api/contact/<contact_id>")
@@ -1557,6 +1598,9 @@ def api_contacts():
             "nom_affiche": d.get("nom_affiche") or " ".join(d.get("prenoms_nom") or ["Sans nom"]),
             "naissance": f"{n['jour']:02d}/{n['mois']:02d}/{n['annee']}",
             "complet": bool(d.get("complet")),
+            "prenoms_nom": d.get("prenoms_nom") or [],
+            "genre": d.get("genre", "x"),
+            "lien": d.get("lien"), "role": d.get("role"),
         })
     return jsonify(out)
 
@@ -1837,6 +1881,8 @@ def _texte_pouls(pouls):
     return {
         "cadre": cadre.get("cadre", ""),
         "pied": cadre.get("pied", ""),
+        "astre": pouls["transit"],
+        "touche": pouls["natal"],
         "planete_jour": LABEL_ASTRE.get(pouls["transit"], pouls["transit"]),
         "point": corpus.lire("rel_pouls", "point", pouls["natal"]) or "",
         "climat": corpus.lire("rel_pouls", "classe", pouls["classe"]) or "",
@@ -2150,6 +2196,102 @@ def _textes_relations(resultat, nom_a, nom_b, pouls=None, parent=None,
     return textes
 
 
+def _sans_tiret(x):
+    """Les anciens textes de liens portent des tirets longs ; la page n'en met pas."""
+    x = re.sub(r" — (et|ces|deux|juste|un|celui|chacun)\b", r", \1", x)
+    return x.replace(" — ", " : ")
+
+
+def _lecture_relations(resultat, textes, nom_a, nom_b):
+    """La lecture en six questions (moteur/lecture_relations.py), prête pour la page.
+
+    Le corpus a été écrit pour un couple : hors de l'amour, rel_page.json dit
+    quelles fiches se taisent et quels mots changent. Une rencontre sans fiche
+    garde le texte de sa famille d'aspect, sans vocabulaire technique.
+    """
+    page = corpus.lire("rel_page")
+    type_ = resultat["type"]
+    amour = type_ == "amour"
+    a, b = _prenom(nom_a), _prenom(nom_b)
+    attention = page["attention"] if type_ in page["attention"]["types"] else None
+
+    # Les textes communs, accordés au type de lien.
+    if not amour:
+        hors = page["hors_amour"]
+        for ligne, pt in zip(textes["elements"], resultat["axes"]["elements"]["par_point"]):
+            if ligne["point"] == "venus":         # écrit « En amour, … »
+                vieux = corpus.lire("rel_elements", pt["cle"]) or {}
+                ligne["texte"] = f"{vieux.get('en_bref', '')} {vieux.get('texte', '')}".strip()
+        paire = textes["nombres"]["paire"]
+        if paire:
+            textes["nombres"]["paire"] = {
+                k: v.replace("Une forte attirance", "Une forte affinité") if isinstance(v, str) else v
+                for k, v in paire.items()}
+        if textes["composite"]:
+            textes["composite"]["luminaires"] = [
+                x for x in textes["composite"]["luminaires"]
+                if x["point"] != "mars" and not (attention and x["point"] == "venus")]
+        if textes["pouls"] and textes["pouls"]["touche"] == "mars":
+            textes["pouls"]["point"] = hors["pouls_mars"]
+    if textes["pouls"]:
+        textes["pouls"]["pied"] = page["pouls_pied"]
+    cadrage = (corpus.lire("rel_composite") or {}).get("cadrage", "")
+    textes["cadrage_lien"] = cadrage if amour else page["hors_amour"]["cadrage_composite"]
+
+    # Le corpus de la lecture : les tables, puis les remplacements de rel_page.
+    muettes = set(page["sans_fiches"].get(type_, []))
+    lect = dict(corpus.lire("rel_lecture"))
+    lect["positions"] = {k: {**v, "garde_fou": page["garde_fou"].get(k, v["garde_fou"])}
+                         for k, v in lect["positions"].items()}
+    ech = dict(corpus.lire("rel_echos"))
+    domaines = dict(page["domaines"])
+    if attention:
+        lect["coeur_intro"] = {**lect["coeur_intro"], "venus": attention["coeur_intro"]}
+        ech["tendresse"] = {"lumiere": attention["lumiere"], "ombre": attention["ombre"]}
+        domaines["tendresse"] = attention["domaine"]
+    par_point = {x["point"]: x["texte"] for x in textes["elements"] or []}
+
+    def repli(c):
+        if c["source"] == "elements":
+            return par_point.get(c["points"]["a"], "")
+        texte = _texte_synastrie([c["detail"]], nom_a, nom_b)[0]["texte"]
+        return re.sub(r" \([^)]*\)", "", texte)
+
+    tables = {n: corpus.lire(n) for n in
+              ("rel_nombres", "rel_chinois", "rel_composite_nombre", "rel_types")}
+    if textes["nombres"]["paire"]:
+        cle = resultat["axes"]["nombres"]["cle"]
+        tables["rel_nombres"] = {**tables["rel_nombres"], cle: textes["nombres"]["paire"]}
+    if not amour:
+        tables["rel_composite_nombre"] = {
+            k: {**v, "l_atout": v["l_atout"].replace("bien au-delà du couple", "bien au-delà de vous deux")}
+            if isinstance(v, dict) and "l_atout" in v else v
+            for k, v in tables["rel_composite_nombre"].items()}
+    tables["rel_types"] = {**tables["rel_types"], type_: textes["type"]}
+    tables.update(rel_lecture=lect, rel_echos=ech, repli=repli, rel_paires={
+        k: v for k, v in corpus.lire("rel_paires").items() if k not in muettes})
+    lecture = LR.lecture(resultat, tables, a, b)
+
+    for pos in lecture["positions"]:
+        for champ in ("texte", "resume"):
+            pos[champ] = _sans_tiret(pos[champ])
+        # Chaque côté porte son prénom, la personne qui lit d'abord.
+        if pos.get("perspectives"):
+            pa, pb = pos["constat"].split(":")[1], pos["constat"].split(":")[-1]
+            noms = [a, b] if LR.cle_paire(pa, pb).split("-")[0] == pa else [b, a]
+            cotes = sorted(zip(noms, pos["perspectives"]), key=lambda x: x[0] != a)
+            pos["perspectives"] = [{"nom": n, "texte": x} for n, x in cotes]
+        # Sans fiche, le résumé dit l'essentiel : la phrase d'écho sans son
+        # amorce, sinon la première phrase.
+        if pos["cle"] in ("rapproche", "noeud") and pos.get("domaine") and (
+                pos["repli"] or not pos["constat"].startswith(("syn:", "elt:"))):
+            phrases = re.split(r"(?<=[.!?]) ", pos["texte"])
+            pos["resume"] = phrases[1] if len(pos["sources"]) > 1 and len(phrases) > 1 else phrases[0]
+    lecture["domaines"] = domaines
+    lecture["phrases"] = {d: v for d, v in ech.items() if not d.startswith("_")}
+    return lecture
+
+
 @app.get("/api/relations/<profil_id>/<b_genre>/<b_id>")
 def api_relations(profil_id, b_genre, b_id):
     if b_genre not in ("profil", "contact"):
@@ -2202,11 +2344,17 @@ def api_relations(profil_id, b_genre, b_id):
         vitesses = {c: p["vitesse_lon"] for c, p in ciel.items()}
         pouls = REL.pouls_composite(resultat["composite"], positions, vitesses)
 
+    textes = _textes_relations(resultat, nom_a, nom_b, pouls, parent, genre_a, genre_b)
+    lecture = _lecture_relations(resultat, textes, nom_a, nom_b)
     return jsonify({
         "nom_a": nom_a, "nom_b": nom_b,
         "complet_a": complet_a, "complet_b": complet_b,
         "resultat": resultat,
-        "textes": _textes_relations(resultat, nom_a, nom_b, pouls, parent, genre_a, genre_b),
+        "textes": textes,
+        "lecture": lecture,
+        "prenom_a": _prenom(nom_a), "prenom_b": _prenom(nom_b),
+        "personnes": {c: {"cap": p["cap"], "elements": p["elements"], "positions": p["positions"]}
+                      for c, p in (("a", pers_a), ("b", pers_b))},
         "types": sorted(REL.LENTILLES),
     })
 

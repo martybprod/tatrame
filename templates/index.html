@@ -1666,6 +1666,26 @@ button.jour-lune{cursor:pointer} button.jour-lune:hover{color:var(--accent-doux)
 .trace{border-top:1px solid rgba(179,166,138,.16);padding-top:14px} .trace:empty{display:none} .trace .carnet-but{margin:4px 0 14px}
 @media (max-width:350px){.table .signe{left:-41px}}
 
+/* ═══ Relations : un répertoire, puis une page par lien (maquettes/relations_carnet.html) ═══ */
+.main{font-family:'Homemade Apple',var(--serif)}
+.pers .main{font-size:20px;line-height:44px;color:var(--encre)} .pers .petit{margin-top:-4px} .table .pers .signe{top:26px} #vue-relations .table{margin-top:8px} #vue-relations .ajout{margin-top:14px}
+.lecture section{margin-top:44px} .lecture section h2{font-size:22px;line-height:30px;letter-spacing:0} .lecture .table{margin-top:8px}
+.num{opacity:.5} .num.vue{opacity:1}
+.debut{display:block;width:100%;margin-top:24px;min-height:52px;padding:12px 18px;background:none;border:1px solid rgba(217,185,92,.45);border-radius:6px;font:inherit;text-align:left;font-size:18px;color:var(--accent-doux);cursor:pointer} .debut::after{content:'›';float:right}
+.garde{margin-top:10px} .lecture h3+.texte.aere{margin-top:0} .garde+.texte.aere{margin-top:26px}
+.tisse{position:relative;margin:14px 0 0 -12px;padding-left:76px} .tisse svg{position:absolute;left:0;top:-14px;width:60px;fill:none;stroke-width:1.6;overflow:visible} .fa{stroke:var(--accent)} .fb{stroke:#c9bfa8} .tisse circle{stroke:none} .tisse .lumiere{fill:#9db383} .tisse .ombre{fill:#dfa277}
+.tisse ul,.vient{list-style:none;margin:0;padding:0} .tisse button{display:block;width:100%;height:56px;padding:0;background:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer} .tisse b{display:block;font-weight:400;font-size:18px;line-height:24px} .tisse .petit{display:block;line-height:20px} .vient li{padding:5px 0;font-size:17px;line-height:26px}
+.qui{display:flex;justify-content:center;flex-wrap:wrap;gap:0 24px;font-size:15px;line-height:24px;font-style:italic;margin-top:8px} .gauche{justify-content:flex-start;margin:10px 0 18px} .qa{color:var(--accent)} .qb{color:var(--encre)}
+.leg{margin:12px 16px 0 10px;min-height:76px} .leg b{display:block;font-weight:400;font-size:18px;line-height:26px} .leg .petit{display:block}
+.deux>svg .li{stroke-width:1} .deux .uni{stroke:var(--accent)} .deux .a{stroke:var(--accent);color:var(--accent);stroke-width:1.8} .deux .b{stroke:#ece0bd;color:#ece0bd;stroke-width:1.7}
+.elts{width:100%;border-collapse:collapse;font-size:17px;line-height:26px} .elts th{font-weight:400;font-style:italic;text-align:left;color:var(--encre2);padding:9px 0} .elts tr+tr{border-top:1px solid rgba(179,166,138,.16)}
+.lecture label,.lab{display:block;font:17px/26px var(--serif);font-style:normal;color:var(--encre);margin:26px 0 0}
+.lecture input.main{width:100%;min-height:52px;background:none;border:0;border-bottom:1px solid rgba(179,166,138,.4);border-radius:0;padding:4px 0;outline-offset:4px;color:var(--encre);font-family:'Homemade Apple',var(--serif);font-size:18px} .lecture input.main::placeholder{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--encre2);opacity:1}
+.genres{display:flex;flex-wrap:wrap;gap:4px 22px;margin:6px 0 24px} .genres button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0;background:none;border:0;border-bottom:1px solid transparent;font:18px var(--serif);color:var(--encre2);cursor:pointer} .genres [aria-pressed=true]{color:var(--accent-doux);border-color:var(--accent)}
+.role[hidden]{display:none} .role .lab{margin-top:0} .lecture .suggestions button{display:block;width:100%;min-height:48px;padding:8px 12px;background:none;border:0;border-bottom:1px solid rgba(179,166,138,.16);font:17px/24px var(--serif);color:var(--encre);text-align:left;cursor:pointer} .suggestions button small{font-size:14px;line-height:20px;color:var(--encre2)}
+.debut:focus-visible,.genres button:focus-visible,.tisse button:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px;border-radius:3px}
+@media (max-width:350px){.tisse{padding-left:66px}}
+
 /* ═══ La page de lecture : la marge se dore à mesure qu'on lit ═══ */
 .lecture{position:fixed;inset:0;z-index:60;overflow-y:auto;overscroll-behavior:contain;padding:14px 18px 48px 12px;animation:page-tourne .35s ease-out;
   background:linear-gradient(rgba(20,17,16,.6),rgba(20,17,16,.45)),url('/static/img/metierAtisser1_mobile.webp?v={{ vstat }}') center/cover}
@@ -2010,9 +2030,9 @@ const deNom = nom => (/^[aeiouyàâäéèêëîïôöùûü]/i.test(nom) ? 'd’
 /* Le lexique ponctue au tiret long ; la page, elle, prend des parenthèses ou un deux-points. */
 const sansTiret = x => String(x || '').replace(/ — ([^—]+?) — /g, ' ($1) ').replace(/ — /g, ' : ');
 
-/* Une page de lecture. `pages` : {id: () => {sur, titre, corps, suite, ensuite, pret}} ; la
+/* Une page de lecture. `pages` : {id: () => {sur, titre, corps, suite, ensuite, parent, pret}} ; la
    suite mène à une autre page du même groupe. Fermer ramène là où on était. */
-let lectureOu = null;
+let lectureOu = null, lectureId = '';
 function ouvrirLecture(pages, id, retour) {
   let e = $('#lecture');
   if (!e) {
@@ -2025,16 +2045,22 @@ function ouvrirLecture(pages, id, retour) {
     e.addEventListener('toggle', lectureFil, true);
   }
   if (e.hidden) lectureOu = document.activeElement;
+  else if (lectureId && pages[lectureId]) pages[lectureId].haut = e.scrollTop;   // remonter ramène où on était
+  lectureId = id;
   const p = pages[id](), s = p.suite && pages[p.suite] ? pages[p.suite]() : null;
   e.setAttribute('aria-label', p.titre);
   e.innerHTML = `<div class="feuille"><span class="fil-lu"></span>
-    <div class="retour"><button type="button" class="lien-page" id="lecture-fermer">‹\u00a0 ${T(retour)}</button></div>
+    <div class="retour"><button type="button" class="lien-page" id="lecture-fermer">‹\u00a0 ${TY(p.parent ? p.parent.nom : retour)}</button></div>
     <p class="petit ital">${TY(p.sur)}</p><h2>${TY(maj(p.titre))}</h2>${p.corps}
     ${s ? `<div class="ensuite"><p class="petit ital">${p.ensuite || 'Ensuite'}</p><button type="button" class="entree" id="lecture-suite">
       <span class="rang"><b>${TY(maj(s.titre))}</b></span><span class="petit">${TY(maj(s.sous || s.sur))}</span></button></div>` : ''}</div>`;
   e.hidden = false; e.scrollTop = 0;
   document.body.style.overflow = 'hidden';
-  $('#lecture-fermer').onclick = fermerLecture;
+  $('#lecture-fermer').onclick = !p.parent ? fermerLecture : () => {
+    const haut = pages[p.parent.id].haut || 0;
+    ouvrirLecture(pages, p.parent.id, retour); e.scrollTop = haut;
+  };
+  e.querySelectorAll('[data-lire]').forEach(b => { b.onclick = () => ouvrirLecture(pages, b.dataset.lire, retour); });
   e.querySelectorAll('[data-en-grand]').forEach(b => b.onclick = () => carteEnGrand());
   if (s) $('#lecture-suite').onclick = () => ouvrirLecture(pages, p.suite, retour);
   p.pret?.(e);
@@ -2054,7 +2080,7 @@ function fermerLecture() {
   document.body.style.overflow = '';
   lectureOu?.focus({ preventScroll: true });
 }
-document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#carte-plein')?.classList.contains('ouvert') && !$('#angle-plein')?.classList.contains('ouvert')) fermerLecture(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#carte-plein')?.classList.contains('ouvert') && !$('#angle-plein')?.classList.contains('ouvert') && $('#lecture') && !$('#lecture').hidden) $('#lecture-fermer').click(); });
 const sectionsLecture = (d, liste) => liste.filter(([k]) => d?.[k])
   .map(([k, nom]) => `<h3>${TY(nom)}</h3><div class="texte">${enParagraphes(d[k])}</div>`).join('');
 const chapeau = x => x ? `<p class="chapeau">${TY(x)}</p>` : '';
@@ -4969,7 +4995,7 @@ function signetInstaller(fig, nb, titres, ouvrir) {
     if (!k) return ['Tes nombres, tissés ensemble', 'Touche un fil ou un motif pour savoir de quoi il parle.'];
     if (SIG_NOMS[k]) {
       const a = pareils(n[k].base).filter(x => x !== k);
-      return [maj(titres[k] || SIG_NOMS[k]), `${maj(SIG_NOMS[k])}, ton ${n[k].valeur}${k === 'elan' ? ' : le nœud de tes trois fils' : ''}`
+      return [maj(titres[k] || SIG_NOMS[k]), `${maj(SIG_NOMS[k])}, ton ${nombreEcrit(n[k])}${k === 'elan' ? ' : le nœud de tes trois fils' : ''}`
         + (a.length ? `. Un fil ${['voix', 'source', 'trace'].includes(k) ? 'la' : 'le'} relie ${liste(a.map(x => ('à ' + SIG_NOMS[x]).replace('à le ', 'au ')))}.` : '')];
     }
     if (k[0] === 'h') return [maj(titres[k] || 'Un héritage'), `Héritage ${k.slice(1)} : un fil reçu`];
@@ -5000,6 +5026,18 @@ function signetInstaller(fig, nb, titres, ouvrir) {
   voir(null);
 }
 
+/* Le nombre avec tout son calcul, « 28/10/1 ». Un maître venu d'une autre
+   addition ne figure pas dans cette suite : elle le suit alors, « 22 (31/4) ». */
+const nombreEcrit = n => !n.etapes ? String(n.valeur) : n.etapes.includes(n.valeur) ? n.etapes.join('/') : `${n.valeur} (${n.etapes.join('/')})`;
+function calculDuNombre(n, tx) {
+  const dit = h => `le ${h}${tx.heritages?.[h]?.en_un_mot ? ' : ' + tx.heritages[h].en_un_mot : ''}`, her = n.heritages || [];
+  if (!n.etapes) return [n.maitre ? `Ce nombre vibre fort : il se lit ${n.maitre}, et se ramène à ${n.base}.` : '', ...her.map(h => `Il porte aussi un héritage, ${dit(h)}.`)];
+  const [total, ...reste] = n.etapes, dedans = x => n.etapes.includes(x), autre = 'Le jour, le mois et l’année peuvent aussi s’additionner autrement. On trouve alors ';
+  return [`Tous les chiffres de ta date additionnés donnent ${total}${reste.length ? `. On additionne ensuite les chiffres du total, jusqu'au dernier : ${n.etapes.join(', puis ')}` : ''}.`,
+    !n.maitre ? '' : dedans(n.maitre) ? `Le ${n.maitre} est un nombre maître : il se lit tel quel, et se ramène à ${n.base}.` : `${autre}le ${n.maitre}, un nombre maître. C'est lui qui se lit ici, et il se ramène aussi à ${n.base}.`,
+    ...her.map((h, i) => dedans(h) ? `Le ${h} de ce calcul est un héritage, ${dit(h)}.`.replace(`, le ${h} : `, ' : ').replace(`, le ${h}.`, '.') : (n.maitre && !dedans(n.maitre)) || her.slice(0, i).some(x => !dedans(x)) ? `On y trouve aussi un héritage, ${dit(h)}.` : `${autre}un héritage, ${dit(h)}.`)];
+}
+
 async function chargerPortrait(donnees) {
   const p = donnees || await (await fetch(`/api/portrait/${profilId}`)).json();
   const vue = $('#vue-portrait'), tx = p.textes || {};
@@ -5021,12 +5059,11 @@ async function chargerPortrait(donnees) {
   for (const c of CLES) {
     const n = p.nombres[c], k = terme(c), d = tx[c]?.detail, co = tx[c]?.court;
     if (!d && !co) continue;
-    page(c, `${k.nom}, ton ${n.valeur}`, d?.en_un_mot || k.nom, chapeau(d?.resume)
+    page(c, `${k.nom}, ton ${nombreEcrit(n)}`, d?.en_un_mot || k.nom, chapeau(d?.resume)
       + (d ? sectionsLecture(d, ORDRE_DETAIL) : sectionsLecture(co, COURT)),
       (d?.si_tu_ne_te_reconnais_pas ? aideLivre("Et si tu ne t'y reconnais pas ?", d.si_tu_ne_te_reconnais_pas) : '')
       + (d && co ? `<details class="aide"><summary>Le même portrait, en plus court</summary>${COURT.filter(([x]) => co[x]).map(([x, nom]) => `<p><i>${TY(nom)}.</i> ${TY(co[x])}</p>`).join('')}</details>` : '')
-      + aideLivre("D'où vient ce nombre", k.d_ou, n.maitre ? `Ce nombre vibre fort : il se lit ${n.maitre}, et se ramène à ${n.base}.` : '',
-        ...(n.heritages || []).map(h => `Il porte aussi un héritage, le ${h}${tx.heritages?.[h]?.en_un_mot ? ' : ' + tx.heritages[h].en_un_mot : ''}.`)));
+      + aideLivre("D'où vient ce nombre", k.d_ou, ...calculDuNombre(n, tx)));
   }
   for (const h of heritages) {
     const ht = tx.heritages?.[h];
@@ -5059,7 +5096,7 @@ async function chargerPortrait(donnees) {
     ${an ? '<button type="button" class="lien-page" data-lire="carte">Lire la page de ta carte</button>' : ''}
     ${aideLivre("C'est quoi, « ta carte » ?", terme('carte_naissance').quoi, terme('carte_naissance').d_ou)}`);
 
-  chapitre('nombres', 'Tes nombres', table(CLES.map(c => rang(c, tx[c]?.detail?.en_un_mot || terme(c).nom, `${terme(c).nom}. ${sansTiret(terme(c).quoi)}`,
+  chapitre('nombres', 'Tes nombres', table(CLES.map(c => rang(c, tx[c]?.detail?.en_un_mot || terme(c).nom, `${terme(c).nom}${p.nombres[c].etapes ? ', ' + nombreEcrit(p.nombres[c]) : ''}. ${sansTiret(terme(c).quoi)}`,
       p.nombres[c].valeur, etatCiel(p.accords?.[c]?.etat, c))).join(''))
     + aideLivre("C'est quoi, ces nombres ?", "Ils se calculent à partir de ta date de naissance et des lettres de ton nom. Chacun éclaire une facette : ta direction, ta façon de t'exprimer, ton centre, ton énergie d'ensemble."));
 
@@ -5351,11 +5388,6 @@ async function chargerRegles(donnees) {
    Le serveur CALCULE (moteur/relations.py) ; ici on affiche ce qu'il a déjà
    résolu vers le corpus, comme partout ailleurs dans ce fichier.
    ═══════════════════════════════════════════════════════════ */
-let relContacts = null;
-let relB = null;        // {genre:'profil'|'contact', id}
-let relType = 'amour';
-let relRole = 'parent';  // parent-enfant : 'parent' = moi (A) parent, 'enfant' = moi (A) enfant
-let lieuChoisiRC = null;  // le lieu du contact en cours de création (facultatif)
 /* Icônes des types de relation — même grammaire que le reste (trait 1.5,
    currentColor, nœuds = petits disques pleins ; voir icono()). Métaphores
    simples et distinctes, doublées du libellé (l'icône seule reste ambiguë). */
@@ -5377,282 +5409,313 @@ const ICONES_REL = {
     <path d="M5.9 10v9.3h12.2V10"/>
     <path d="M10 19.3v-4.5h4v4.5"/>`,
 };
-const REL_TYPES = [
-  ['amour', 'Amour'], ['travail', 'Travail'], ['parent_enfant', 'Parent-enfant'],
-  ['ami', 'Ami'], ['famille', 'Famille'],
-];
+let relContacts = null, relPages = {};
+const LIENS = { amour: "L'amour", ami: "L'amitié", famille: 'La famille', parent_enfant: 'Parent et enfant', travail: 'Le travail' };
+/* Ce qui relie à une personne se note avec elle : dans son fichier pour un
+   contact, sur cet appareil pour un autre profil. */
+const relGens = () => [
+  ...relContacts.map(c => ({ ...c, genre_b: 'contact' })),
+  ...profils.filter(p => p.id !== profilId).map(p => ({ id: p.id, nom_affiche: p.nom_affiche, genre_b: 'profil', ...lireLocal(`tt-lien-${profilId}-${p.id}`) })),
+].map(x => ({ ...x, cle: `${x.genre_b}:${x.id}`, prenom: String(x.nom_affiche).split(' ')[0] }));
+function lireLocal(cle, sinon = {}) { try { return JSON.parse(localStorage.getItem(cle)) || sinon; } catch (e) { return sinon; } }
+function garderLocal(cle, v) { try { localStorage.setItem(cle, JSON.stringify(v)); } catch (e) { /* navigation privée */ } }
+const rangLien = (nom, dit, id, avant = '') => `<li><button type="button" class="entree" data-lire="${id}">${avant}<span class="rang"><b>${TY(maj(nom))}</b></span><span class="petit">${TY(dit)}</span></button></li>`;
 
+/* Relations suit sa maquette (maquettes/relations_carnet.html) : un petit
+   répertoire de personnes, puis une page par lien. */
 async function vueRelations() {
-  if (relContacts === null) relContacts = await (await fetch('/api/contacts')).json();
-  const autresProfils = profils.filter(p => p.id !== profilId);
-
-  let html = `<div class="carte">
-    <div class="chapo">${icono(ICONES_NAV.relations, 17)}Relations</div>
-    <p class="quoi" style="margin:-2px 0 12px">Compare ton thème à celui d'une autre personne :
-      les nombres, les éléments, le signe chinois, et le ciel entre vous.</p>
-    <label>Avec qui ?</label>
-    <select id="rel-b" style="width:100%">
-      <option value="">— choisir —</option>
-      ${autresProfils.length ? `<optgroup label="Tes profils">${autresProfils.map(p =>
-        `<option value="profil:${T(p.id)}" ${relB && relB.genre==='profil' && relB.id===p.id ? 'selected' : ''}>${T(p.nom_affiche)}</option>`).join('')}</optgroup>` : ''}
-      ${relContacts.length ? `<optgroup label="Tes contacts">${relContacts.map(c =>
-        `<option value="contact:${T(c.id)}" ${relB && relB.genre==='contact' && relB.id===c.id ? 'selected' : ''}>${T(c.nom_affiche)}${c.complet ? '' : ' (date seule)'}</option>`).join('')}</optgroup>` : ''}
-    </select>
-    <button class="bouton discret" id="rel-ajouter-contact" style="margin-top:10px">+ Ajouter un contact</button>
-    <div id="rel-contact-form" class="cacher" style="margin-top:12px;display:flex;flex-wrap:wrap;gap:8px">
-      <input id="rc-prenom" placeholder="Prénom" style="flex:1;min-width:110px">
-      <input id="rc-nom" placeholder="Nom" style="flex:1;min-width:110px">
-      <select id="rc-genre" style="flex:none;width:auto" title="Facultatif — accorde les textes des Relations">
-        <option value="x">Genre (facultatif)</option>
-        <option value="f">Femme</option>
-        <option value="m">Homme</option>
-      </select>
-      <input id="rc-jour" type="number" placeholder="Jour" min="1" max="31" style="width:70px">
-      <input id="rc-mois" type="number" placeholder="Mois" min="1" max="12" style="width:70px">
-      <input id="rc-annee" type="number" placeholder="Année" min="1800" max="2100" style="width:90px">
-      <p class="quoi" style="width:100%;margin:6px 0 0">Le reste est facultatif — sans lui, la lecture s'en tient aux nombres et au signe chinois.</p>
-      <input id="rc-heure" type="number" placeholder="Heure" min="0" max="23" style="width:70px">
-      <input id="rc-minute" type="number" placeholder="Minute" min="0" max="59" style="width:70px">
-      <div style="position:relative;flex:1;min-width:140px">
-        <input id="rc-lieu" placeholder="Lieu de naissance" autocomplete="off" style="width:100%">
-        <div id="rc-suggestions" class="suggestions cacher"></div>
-      </div>
-      <button class="bouton" id="rc-creer" style="flex:none">Créer</button>
-    </div>
-    <label>Quel genre de lien ?</label>
-    <div id="rel-types" style="display:flex;flex-wrap:wrap;gap:8px">
-      ${REL_TYPES.map(([v, l]) => `<button class="chip-choix rel-type-b${v===relType ? ' actif' : ''}" data-type="${v}">${icono(ICONES_REL[v], 16)}${l}</button>`).join('')}
-    </div>
-    <div id="rel-role" class="${relType==='parent_enfant' ? '' : 'cacher'}" style="margin-top:12px">
-      <label>Qui est le parent&#8239;?</label>
-      <div style="display:flex;flex-wrap:wrap;gap:8px">
-        <button class="chip-choix rel-role-b${relRole==='parent' ? ' actif' : ''}" data-role="parent">Je suis le parent</button>
-        <button class="chip-choix rel-role-b${relRole==='enfant' ? ' actif' : ''}" data-role="enfant">Je suis l'enfant</button>
-      </div>
-    </div>
-  </div>
-  <div id="rel-resultat"></div>`;
-  $('#vue-relations').innerHTML = html;
-
-  $('#rel-b').onchange = e => {
-    const v = e.target.value;
-    relB = v ? { genre: v.split(':')[0], id: v.split(':')[1] } : null;
-    chargerRelationsResultat();
-  };
-  $('#rel-ajouter-contact').onclick = () => $('#rel-contact-form').classList.toggle('cacher');
-  $('#rc-creer').onclick = creerContactRelation;
-  câblerLieuContact();
-  document.querySelectorAll('.rel-type-b').forEach(b => b.onclick = () => {
-    relType = b.dataset.type;
-    document.querySelectorAll('.rel-type-b').forEach(x => x.classList.toggle('actif', x === b));
-    $('#rel-role').classList.toggle('cacher', relType !== 'parent_enfant');
-    chargerRelationsResultat();
-  });
-  document.querySelectorAll('.rel-role-b').forEach(b => b.onclick = () => {
-    relRole = b.dataset.role;
-    document.querySelectorAll('.rel-role-b').forEach(x => x.classList.toggle('actif', x === b));
-    chargerRelationsResultat();
-  });
-  if (relB) chargerRelationsResultat();
+  const pid = profilId;
+  relContacts = await (await fetch('/api/contacts')).json();
+  if (pid !== profilId) return;
+  relPages = {};
+  const gens = relGens(), vue = $('#vue-relations');
+  vue.innerHTML = `<h2 class="page-titre">Tes relations</h2>
+    <p class="petit intro">${gens.length ? 'Les personnes que tu as notées ici. Touche un nom pour lire ce qui vous relie.' : 'Note ici une personne qui compte pour toi. Tu liras ce qui vous relie.'}</p>
+    ${gens.length ? `<ul class="table">${gens.map((g, i) => `<li><button type="button" class="entree pers" data-gens="${i}"><span class="signe">${g.lien ? icono(ICONES_REL[g.lien], 20) : ''}</span><span class="rang"><b class="main">${T(g.nom_affiche)}</b></span><span class="petit">${TY(LIENS[g.lien] || "Dis d'abord ce qui vous relie")}</span></button></li>`).join('')}</ul>` : ''}
+    <button type="button" class="lien-page ajout">+\u00a0 Ajouter une personne</button>
+    ${aideLivre('Que faut-il savoir de la personne ?', 'Son prénom et sa date de naissance suffisent pour commencer.', "Avec l'heure et le lieu, la lecture ajoute le ciel entre vous.")}
+    <p class="carnet-msg" role="status"></p>`;
+  vue.querySelectorAll('[data-gens]').forEach(b => { b.onclick = () => { const g = gens[+b.dataset.gens]; g.lien ? ouvrirLien(g) : pageGenre(g); }; });
+  vue.querySelector('.ajout').onclick = () => pagePersonne();
 }
 
-function câblerLieuContact() {
-  lieuChoisiRC = null;
-  let minuteur;
-  $('#rc-lieu').addEventListener('input', e => {
-    clearTimeout(minuteur); lieuChoisiRC = null;
-    const q = e.target.value.trim();
-    if (q.length < 2) { $('#rc-suggestions').classList.add('cacher'); return; }
+const boutonsLien = lien => `<div class="genres" data-choix="lien">${Object.entries(LIENS).map(([k, n]) => `<button type="button" data-v="${k}" aria-pressed="${k === lien}">${icono(ICONES_REL[k], 18)}${TY(n)}</button>`).join('')}</div>`;
+const boutonsRole = role => `<div class="role"><p class="lab">Et toi, dans ce lien ?</p><div class="genres" data-choix="role"><button type="button" data-v="parent" aria-pressed="${role !== 'enfant'}">Je suis le parent</button><button type="button" data-v="enfant" aria-pressed="${role === 'enfant'}">Je suis l’enfant</button></div></div>`;
+function choixInstaller(e, valeurs, change = () => {}) {
+  const role = e.querySelector('.role'), voir = () => { if (role) role.hidden = valeurs.lien !== 'parent_enfant'; };
+  e.querySelectorAll('.genres').forEach(z => z.querySelectorAll('button').forEach(b => { b.onclick = () => {
+    valeurs[z.dataset.choix] = b.dataset.v;
+    z.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    voir(); change(z.dataset.choix);
+  }; }));
+  voir();
+}
+
+/* Changer (ou dire) ce qui relie. */
+function pageGenre(g) {
+  const v = { lien: g.lien || '', role: g.role || 'parent' };
+  relPages.genre = () => ({ sur: g.nom_affiche, titre: "Qu'est-ce qui vous relie ?",
+    parent: g.lien && relPages.lien ? { id: 'lien', nom: relPages.lien().titre } : null,
+    corps: `${boutonsLien(v.lien)}${boutonsRole(v.role)}<button type="button" class="lien-page garder"${v.lien ? '' : ' disabled'}>Lire ce lien</button><p class="carnet-msg" role="status"></p>`,
+    pret: e => {
+      const b = e.querySelector('.garder'), msg = e.querySelector('.carnet-msg');
+      choixInstaller(e, v, () => { b.disabled = !v.lien; });
+      b.onclick = async () => {
+        b.disabled = true;
+        try {
+          if (g.genre_b === 'contact') {
+            const r = await fetch(`/api/contact/${encodeURIComponent(g.id)}/lien`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(v) });
+            if (!r.ok) throw 0;
+          } else garderLocal(`tt-lien-${profilId}-${g.id}`, v);
+        } catch (x) { b.disabled = false; msg.textContent = "Ça n'a pas pu être noté. Réessaie dans un instant."; return; }
+        Object.assign(g, v); vueRelations(); ouvrirLien(g);
+      };
+    } });
+  ouvrirLecture(relPages, 'genre', 'Relations');
+}
+
+/* ── Noter une personne ── */
+const MOIS_ECRITS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+function lireDate(x) {
+  const plat = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const m = plat(x).replace(/(\d)(er|e)\b/g, '$1').match(/^\s*(\d{1,2})[\s,./-]+(\d{1,2}|[a-z]+)\.?[\s,./-]+(\d{4})\s*$/);
+  if (!m) return null;
+  const mois = /\d/.test(m[2]) ? +m[2] : m[2].length > 2 ? MOIS_ECRITS.findIndex(n => plat(n).startsWith(m[2])) + 1 : 0;
+  const d = new Date(2000, 0, 1); d.setFullYear(+m[3], mois - 1, +m[1]);
+  return mois >= 1 && mois <= 12 && +m[3] >= 1800 && d <= new Date() && d.getDate() === +m[1] && d.getMonth() === mois - 1 ? { jour: +m[1], mois, annee: +m[3] } : null;
+}
+function lireHeure(x) {
+  const m = x.trim().toLowerCase().match(/^(\d{1,2})\s*(?:h|:|heures?)?\s*(\d{2})?$/);
+  return m && +m[1] < 24 && +(m[2] || 0) < 60 ? { heure: +m[1], minute: +(m[2] || 0) } : null;
+}
+const dateEcrite = d => `${d.jour === 1 ? '1er' : d.jour} ${MOIS_ECRITS[d.mois - 1]} ${d.annee}`;
+
+function pagePersonne(g = null) {
+  const v = { lien: g?.lien || 'amour', role: g?.role || 'parent', genre: g?.genre || 'x' };
+  const champ = (id, nom, invite, valeur = '') => `<label for="${id}">${TY(nom)}</label><input class="main" id="${id}" type="text" placeholder="${invite}" autocomplete="off" value="${T(valeur)}">`;
+  const [j, m, a] = (g?.naissance || '').split('/').map(Number);
+  relPages.personne = () => ({ sur: 'Relations', titre: g ? `La naissance ${deNom(g.prenom)}` : 'Ajouter une personne',
+    parent: g && relPages.lien ? { id: 'lien', nom: relPages.lien().titre } : null,
+    corps: `${champ('rc-nom', 'Son prénom', 'Écris-le ici', g ? (g.prenoms_nom || []).join(' ') : '')}
+      ${champ('rc-date', 'Sa date de naissance', 'jour, mois, année', j ? dateEcrite({ jour: j, mois: m, annee: a }) : '')}<p class="petit garde" id="rc-date-lue" aria-live="polite"></p>
+      <p class="petit garde">Le reste est facultatif. Avec l’heure et le lieu, tu liras aussi le ciel entre vous.</p>
+      ${champ('rc-heure', 'Son heure de naissance', 'si tu la connais')}
+      ${champ('rc-lieu', 'Son lieu de naissance', 'la ville')}<div id="rc-suggestions" class="suggestions cacher"></div>
+      <p class="lab">Pour parler de cette personne</p><div class="genres" data-choix="genre">${[['f', 'au féminin'], ['m', 'au masculin'], ['x', 'je ne précise pas']].map(([k, n]) => `<button type="button" data-v="${k}" aria-pressed="${k === v.genre}">${n}</button>`).join('')}</div>
+      <p class="lab">Qu’est-ce qui vous relie ?</p>${boutonsLien(v.lien)}${boutonsRole(v.role)}
+      <button type="button" class="lien-page garder">${g ? 'Garder' : 'Noter cette personne'}</button><p class="carnet-msg" role="status"></p>`,
+    pret: e => {
+      const val = id => e.querySelector('#' + id).value.trim(), msg = e.querySelector('.carnet-msg'), b = e.querySelector('.garder');
+      const lieu = lieuInstaller(e);
+      choixInstaller(e, v);
+      e.querySelector('#rc-date').oninput = () => { const d = lireDate(val('rc-date')); e.querySelector('#rc-date-lue').textContent = d && /\d\D+\d+\D+\d/.test(val('rc-date')) ? dateEcrite(d) : ''; };
+      b.onclick = async () => {
+        const d = lireDate(val('rc-date')), h = lireHeure(val('rc-heure'));
+        const manque = !val('rc-nom') ? ['rc-nom', 'Écris au moins son prénom.']
+          : !d ? ['rc-date', 'Écris sa date avec le jour, le mois et l’année, comme « 9 mars 1983 ».']
+          : val('rc-heure') && !h ? ['rc-heure', 'Écris l’heure comme « 14 h 30 ».']
+          : val('rc-lieu') && !lieu() ? ['rc-lieu', 'Choisis la ville dans la liste.']
+          : !!h !== !!lieu() ? [h ? 'rc-lieu' : 'rc-heure', 'L’heure et le lieu vont ensemble : écris les deux, ou laisse les deux vides.'] : null;
+        if (manque) { msg.textContent = manque[1]; e.querySelector('#' + manque[0]).focus(); return; }
+        b.disabled = true; msg.textContent = '';
+        const id = g?.id || 'c-' + Date.now().toString(36);
+        const corps = { id, ...d, prenoms_nom: val('rc-nom').split(/\s+/), ...v, ...(h ? { ...h, lieu_id: lieu().id } : {}) };
+        try {
+          const r = await fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corps) });
+          const rep = await r.json();
+          if (!r.ok) throw rep.erreur === 'verrouille' ? 'Reconnecte-toi à ton compte pour noter cette personne.' : rep.erreur;
+          await vueRelations();
+          ouvrirLien(relGens().find(x => x.cle === 'contact:' + id));
+        } catch (x) { b.disabled = false; msg.textContent = typeof x === 'string' ? x : "Ça n'a pas pu être noté. Réessaie dans un instant."; }
+      };
+    } });
+  ouvrirLecture(relPages, 'personne', 'Relations');
+}
+const PROVINCES = { '01': 'Alberta', '02': 'Colombie-Britannique', '03': 'Manitoba', '04': 'Nouveau-Brunswick', '05': 'Terre-Neuve-et-Labrador', '07': 'Nouvelle-Écosse', '08': 'Ontario', '09': 'Île-du-Prince-Édouard', '10': 'Québec', '11': 'Saskatchewan', '12': 'Yukon', '13': 'Territoires du Nord-Ouest', '14': 'Nunavut' };
+/* Où est cette ville, en mots ; les coordonnées départagent les homonymes. */
+function ouEstLieu(l) {
+  let pays = l.pays;
+  try { pays = new Intl.DisplayNames(['fr'], { type: 'region' }).of(l.pays); } catch (e) { /* vieux navigateur : le code suffit */ }
+  const region = l.pays === 'CA' ? PROVINCES[l.admin1] : /^[A-Z]{2}$/.test(l.admin1 || '') ? l.admin1 : '';
+  return `${[region, pays].filter(Boolean).join(', ')} (${l.lat.toFixed(2).replace('.', ',')} ; ${l.lon.toFixed(2).replace('.', ',')})`;
+}
+function lieuInstaller(e) {
+  const champ = e.querySelector('#rc-lieu'), boite = e.querySelector('#rc-suggestions');
+  let choisi = null, minuteur;
+  champ.oninput = () => {
+    clearTimeout(minuteur); choisi = null;
+    const q = champ.value.trim();
+    if (q.length < 2) { boite.classList.add('cacher'); return; }
     minuteur = setTimeout(async () => {
       const r = await (await fetch('/api/lieux?q=' + encodeURIComponent(q))).json();
-      const boite = $('#rc-suggestions');
-      if (!r.length) { boite.classList.add('cacher'); return; }
-      boite.innerHTML = r.map((l, i) =>
-        `<div data-i="${i}">${T(l.nom)}
-          <small>${T(l.pays)}/${T(l.admin1 || '—')} · ${l.lat.toFixed(2)}, ${l.lon.toFixed(2)}</small>
-        </div>`).join('');
-      boite.classList.remove('cacher');
-      boite.querySelectorAll('div[data-i]').forEach(d => d.onclick = () => {
-        lieuChoisiRC = r[+d.dataset.i];
-        $('#rc-lieu').value = lieuChoisiRC.nom;
-        boite.classList.add('cacher');
-      });
+      if (q !== champ.value.trim()) return;
+      boite.classList.toggle('cacher', !r.length);
+      boite.innerHTML = r.map((l, i) => `<button type="button" data-i="${i}">${T(l.nom)}<small>${T(ouEstLieu(l))}</small></button>`).join('');
+      boite.querySelectorAll('button').forEach(b => { b.onclick = () => { choisi = r[+b.dataset.i]; champ.value = choisi.nom; boite.classList.add('cacher'); champ.focus(); }; });
     }, 180);
-  });
+  };
+  return () => choisi;
 }
 
-async function creerContactRelation() {
-  const jo = parseInt($('#rc-jour').value, 10), mo = parseInt($('#rc-mois').value, 10),
-        an = parseInt($('#rc-annee').value, 10);
-  if (!jo || !mo || !an) { alert('Jour, mois et année sont nécessaires.'); return; }
-  if ($('#rc-lieu').value.trim() && !lieuChoisiRC) {
-    alert('Choisis un lieu dans la liste, ou laisse le champ vide — les homonymes sont fréquents.');
-    return;
-  }
-  const id = 'c-' + Date.now().toString(36);
-  const prenoms_nom = [$('#rc-prenom').value, $('#rc-nom').value].map(s => s.trim()).filter(Boolean);
-  const corps = { id, jour: jo, mois: mo, annee: an, prenoms_nom, genre: $('#rc-genre').value || 'x' };
-  if (lieuChoisiRC) {
-    corps.lieu_id = lieuChoisiRC.id;
-    corps.heure = parseInt($('#rc-heure').value, 10) || 0;
-    corps.minute = parseInt($('#rc-minute').value, 10) || 0;
-  }
-  const r = await fetch('/api/contact', {
-    method: 'POST', headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(corps),
-  });
-  const d = await r.json();
-  if (!r.ok) { alert(d.erreur || 'La création a échoué.'); return; }
-  relContacts = null;
-  relB = { genre: 'contact', id };
-  vueRelations();
+/* ── Le lien : sa page, et toutes celles qu'elle ouvre ── */
+async function ouvrirLien(g) {
+  const pid = profilId, dire = x => { const m = $('#lecture:not([hidden]) .carnet-msg') || $('#vue-relations .carnet-msg'); if (m) m.textContent = x; };
+  let d;
+  try {
+    const r = await fetch(`/api/relations/${encodeURIComponent(pid)}/${g.genre_b}/${encodeURIComponent(g.id)}?type=${g.lien}${g.lien === 'parent_enfant' ? '&role=' + (g.role || 'parent') : ''}`);
+    d = await r.json();
+    if (!r.ok) { dire(d.erreur === 'verrouille' ? 'Reconnecte-toi à ton compte pour lire ce lien.' : "Cette lecture n'est pas disponible."); return; }
+  } catch (e) { dire("Cette lecture s'ouvrira dès que la connexion reviendra."); return; }
+  if (pid !== profilId) return;
+  pagesDuLien(d, g);
+  ouvrirLecture(relPages, 'lien', 'Relations');
 }
 
-async function chargerRelationsResultat() {
-  const zone = $('#rel-resultat');
-  if (!relB) { zone.innerHTML = ''; return; }
-  zone.innerHTML = `<div class="carte"><p class="quoi">Ça se calcule…</p></div>`;
-  const roleParam = relType === 'parent_enfant' ? `&role=${relRole}` : '';
-  const r = await fetch(`/api/relations/${encodeURIComponent(profilId)}/${relB.genre}/${encodeURIComponent(relB.id)}?type=${relType}${roleParam}`);
-  const d = await r.json();
-  if (!r.ok) { zone.innerHTML = `<div class="carte"><p class="quoi">${T(d.erreur || "Cette lecture n'est pas disponible.")}</p></div>`; return; }
+function pagesDuLien(d, g) {
+  const A = d.prenom_a, B = d.prenom_b, deA = deNom(A), deB = deNom(B), nous = `${A} et ${B}`;
+  const tx = d.textes, ax = d.resultat.axes, L = d.lecture, pos = L.positions, co = tx.composite, cn = tx.nombres.composite;
+  const pages = relPages = {}, parent = { id: 'lien', nom: nous };
+  const cleLu = `tt-lu-${profilId}-${g.cle}-${g.lien}`, vues = new Set(lireLocal(cleLu, []));
+  const liste = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' et ' + l.at(-1);
+  const propre = x => sansTiret(String(x || '').replace(/ — (et|ces|deux|juste|un|celui|chacun)(?=\s)/g, ', $1'));
+  const h2 = (t, corps) => `<section><h2>${TY(t)}</h2>${corps}</section>`;
+  const pli = (nom, corps) => `<details class="pli"><summary><span class="rang"><b>${TY(nom)}</b></span></summary><div class="texte">${corps}</div></details>`;
+  const question = (q, qui) => `<button type="button" class="question"><span class="petit ital">${TY(qui)}</span><span class="q">${TY(q)}</span></button><p class="carnet-msg" role="status"></p><div class="trace"></div>`;
+  const versCarnet = (page, q) => e => questionsVersCarnet(e, () => ({ origine: { relation: g.cle, page }, cle: `lien-${g.id}-${page}`,
+    question: q, nom: `Ton lien avec ${B}`, de: `ton lien avec ${B}` }), o => o.relation === g.cle && o.page === page);
 
-  const ax = d.resultat.axes, tx = d.textes, synth = d.resultat.synthese;
-  const LABEL_ETAT_REL = { resonance: 'appui', tension: 'bouscule', neutre: 'neutre', mixte: 'mixte' };
-  const badge = etat => `<span class="etat ${T(etat)}">${T(LABEL_ETAT_REL[etat] || etat)}</span>`;
-
-  /* La synthèse d'intro : l'amorce du climat, puis les points les plus forts
-     NOMMÉS (top appui, top bouscule choisis par le moteur), avec leur contenu
-     précis. Déterministe : rien n'est rédigé à la volée, on cite les en_bref
-     déjà calculés. Étiquettes d'axe dans rel_synthese.json::axes. */
-  const labelsAxe = (tx.synthese || {}).axes || {};
-  const clauseAxe = (nom, etat) => {
-    if (nom === 'nombres') return (tx.nombres.paire || {}).en_bref || '';
-    if (nom === 'chinois') return (tx.chinois.branche || {}).en_bref || '';
-    if (nom === 'synastrie') {
-      const n = (tx.synastrie || []).length;
-      return `${n} lien${n > 1 ? 's' : ''} serré${n > 1 ? 's' : ''} entre vos deux thèmes`;
-    }
-    if (nom === 'elements') {
-      const n = (tx.elements || []).filter(p => p.etat === etat).length;
-      return etat === 'resonance'
-        ? `${n} de vos fonctions vont dans le même sens`
-        : `${n} de vos fonctions tirent chacune de leur côté`;
-    }
-    return '';
+  /* Vos deux fils : ils se rejoignent là où ça circule, ils s'écartent là où il y a à s'accorder. */
+  const ech = L.echos, H = 56, haut = H * ech.length, ouvert = e => e.pole === 'ombre';
+  const fil = c => {
+    const p = [[30, -14], ...ech.map((e, i) => [ouvert(e) ? [12, 48][c] : [29, 31][c], H * i + H / 2]), [30, haut + 14]];
+    return p.slice(1).reduce((s, [x, y], i) => { const [x0, y0] = p[i], m = (y0 + y) / 2; return `${s}C${x0} ${m} ${x} ${m} ${x} ${y}`; }, `M${p[0][0]} ${p[0][1]}`);
   };
-  const pointLigne = (amorce, nom, etat) => {
-    if (!nom || !labelsAxe[nom]) return '';
-    let c = clauseAxe(nom, etat);
-    if (!c) return '';
-    c = c.replace(/\s*\.\s*$/, '');               // pas de double point final
-    c = c.charAt(0).toLowerCase() + c.slice(1);   // s'enchaîne après la virgule
-    return `<p style="margin:2px 0;font-size:15px;color:var(--encre2)"><strong>${amorce} :</strong> ${T(labelsAxe[nom])}, ${T(c)}.</p>`;
+  const noeuds = ech.map((e, i) => (ouvert(e) ? [[12, 3], [48, 3]] : [[30, 4.5]]).map(([x, r]) => `<circle class="${e.pole}" cx="${x}" cy="${H * i + H / 2}" r="${r}"/>`).join('')).join('');
+  const fils = ech.length ? h2('Vos deux fils', `<p class="petit intro">Là où les fils se rejoignent, ça circule entre vous. Là où ils s’écartent, vous avez à vous accorder.</p>
+    <p class="qui gauche"><span class="qa">Le fil ${TY(deA)}</span><span class="qb">Le fil ${TY(deB)}</span></p>
+    <div class="tisse"><svg viewBox="0 -14 60 ${haut + 28}" style="height:${haut + 28}px" aria-hidden="true"><path class="fa" d="${fil(0)}"/><path class="fb" d="${fil(1)}"/>${noeuds}</svg>
+    <ul>${ech.map(e => `<li><button type="button" data-lire="d-${e.domaine}-${e.pole}"><b>${TY(L.domaines[e.domaine])}</b><span class="petit">${ouvert(e) ? 'À accorder ensemble' : 'Ça circule'}</span></button></li>`).join('')}</ul></div>`) : '';
+
+  const pl = tx.pouls, plusLoin = [rangLien('Le portrait de votre lien', 'Le « vous » que vous formez ensemble, comme une troisième personne.', 'portrait')];
+  if (ax.synastrie) plusLoin.push(rangLien('Vos deux ciels', `La carte ${deA} et celle ${deB}, l'une dans l'autre.`, 'ciels'));
+  plusLoin.push(rangLien('Voir le calcul', ax.synastrie ? 'Vos nombres, vos éléments, vos signes chinois.' : 'Vos nombres et vos signes chinois.', 'calcul'));
+  const manque = ax.synastrie ? '' : d.complet_b ? `<p class="petit garde">Avec ton heure et ton lieu de naissance, tu liras aussi le ciel entre vous.</p>`
+    : `<p class="petit garde">Avec l’heure et le lieu de naissance ${TY(deB)}, tu liras aussi le ciel entre vous.</p>${g.genre_b === 'contact' ? '<button type="button" class="lien-page" id="lien-completer">Les ajouter</button>' : ''}`;
+  pages.lien = () => ({ sur: LIENS[g.lien], titre: nous, sous: 'Revenir à votre lien.',
+    corps: `${chapeau(tx.type.cadrage.split('. ')[0].replace(/\.$/, '') + '.')}
+      <button type="button" class="debut"><span></span></button>
+      ${h2('Six questions', `<ul class="table six">${pos.map((p, i) => rangLien(p.libelle, p.resume, p.cle, `<span class="chiffre num${vues.has(p.cle) ? ' vue' : ''}">${i + 1}</span>`)).join('')}</ul>`)}
+      ${fils}
+      ${pl ? h2('Aujourd’hui entre vous', `<p style="margin-top:6px">${TY(`Aujourd'hui, ${nomPlanete(pl.astre)} touche ${pl.point}.`)}</p>${aideLivre("Qu'est-ce que ça veut dire ?", propre(pl.climat), propre(pl.pied))}`) : ''}
+      ${h2('Pour aller plus loin', `<ul class="table">${plusLoin.join('')}</ul>${manque}`)}
+      <button type="button" class="lien-page ital" id="lien-genre" style="margin-top:20px">Changer le genre de lien</button>`,
+    pret: e => {
+      const b = e.querySelector('.debut'), suite = pos.find(p => !vues.has(p.cle));
+      b.firstElementChild.innerHTML = !vues.size ? 'Commencer la lecture' : suite ? 'Continuer : ' + TY(suite.libelle) : 'Relire depuis le début';
+      b.onclick = () => ouvrirLecture(relPages, (suite || pos[0]).cle, 'Relations');
+      e.querySelector('#lien-genre').onclick = () => pageGenre(g);
+      const c = e.querySelector('#lien-completer'); if (c) c.onclick = () => pagePersonne(g);
+    } });
+
+  /* Les six questions, une page chacune. */
+  pos.forEach((p, i) => { pages[p.cle] = () => ({ sur: `${i + 1} sur 6`, titre: p.libelle, sous: p.question, parent,
+    corps: `${chapeau(p.question)}<p class="petit garde">${TY(p.garde_fou)}</p><div class="texte aere">${enParagraphes(p.texte)}</div>
+      ${(p.perspectives || []).map(x => `<h3>Du côté ${TY(deNom(x.nom))}</h3><div class="texte"><p>${TY(x.texte)}</p></div>`).join('')}
+      ${p.micro_geste ? `<h3>Un geste à essayer</h3><div class="texte"><p>${TY(p.micro_geste)}</p></div>
+        <p class="petit ital invite">Si la question te parle, touche-la pour l’emporter dans ton carnet.</p>${question(p.question_a_deux, 'Une question à vous poser')}
+        ${p.conseil ? `<h3>À garder en tête</h3><div class="texte">${enParagraphes(p.conseil)}</div>` : ''}` : ''}`,
+    suite: pos[i + 1]?.cle || 'portrait', ensuite: pos[i + 1] ? '' : 'Pour aller plus loin',
+    pret: e => { vues.add(p.cle); garderLocal(cleLu, [...vues]); if (p.micro_geste) versCarnet('essayer', p.question_a_deux)(e); } }); });
+
+  /* Un sujet de « Vos deux fils ». */
+  const VERBE = { 'carre-opposition': 'se mettent au défi', 'sextile-trigone': "s'entendent", conjonction: 'avancent ensemble' };
+  const perso = ax.synastrie?.perso || [], dit = e => ouvert(e) ? 'Vous avez à vous accorder' : 'Ça circule entre vous';
+  ech.forEach((e, i) => {
+    let texte = '';
+    const vient = e.constats.map(c => {
+      const [k, x, y] = c.split(':'), va = ouvert(e) ? 'se mettent au défi' : "s'entendent";
+      if (k === 'syn') return `${astreCourt(x)} ${deA} et ${astreCourt(y)} ${deB} ${VERBE[perso.find(a => a.de_a === x && a.de_b === y).classe]}.`;
+      if (k === 'elt') { texte = tx.elements.find(t => t.point === x)?.texte || ''; return `${astreCourt(x)} : ${d.personnes.a.elements[x]} pour ${A}, ${d.personnes.b.elements[x]} pour ${B}.`; }
+      return k === 'nb' ? `Vos nombres, ${d.personnes.a.cap} et ${d.personnes.b.cap}, ${va}.` : `Vos signes chinois ${va}.`;
+    });
+    const q = ech[(i + 1) % ech.length], id = x => `d-${x.domaine}-${x.pole}`;
+    pages[id(e)] = () => ({ sur: dit(e), titre: L.domaines[e.domaine], parent,
+      corps: `${chapeau(L.phrases[e.domaine][e.pole])}${texte ? `<div class="texte aere">${enParagraphes(propre(texte))}</div>` : ''}
+        <div class="plis">${pli("D'où ça vient", `<ul class="vient">${vient.map(x => `<li>${TY(x)}</li>`).join('')}</ul>`)}</div>`,
+      suite: q !== e ? id(q) : '' });
+  });
+
+  /* Le portrait du lien. */
+  const [debut, ...reste] = propre(tx.cadrage_lien).split('. ');
+  pages.portrait = () => ({ sur: 'Pour aller plus loin', titre: 'Le portrait de votre lien', sous: 'Le « vous » que vous formez ensemble.', parent,
+    corps: `${chapeau(debut + '.')}<div class="texte aere"><p>${TY(reste.join('. '))}</p></div>
+      ${cn ? `<h3>Votre nombre commun : ${ax.nombres.composite}</h3><div class="texte aere"><p>${TY(propre(cn.le_but))}</p><p>${TY(propre(cn.le_piege))}</p></div>` : ''}
+      ${(co?.luminaires || []).filter(x => x.fond).map(x => `<h3>${TY(x.amorce)}</h3><div class="texte"><p>${TY(propre(x.fond.resume))}</p></div>`).join('')}
+      ${cn?.la_question ? `<div style="margin-top:36px">${question(cn.la_question, 'Une question pour ton carnet')}</div>` : ''}`,
+    suite: ax.synastrie ? 'ciels' : 'calcul', pret: cn?.la_question && versCarnet('portrait', cn.la_question) });
+
+  if (ax.synastrie) pages.ciels = () => ({ sur: 'Pour aller plus loin', titre: 'Vos deux ciels', sous: `La carte ${deA} et celle ${deB}, l'une dans l'autre.`, parent,
+    corps: `<div class="planche deux"><svg viewBox="-2 -2 344 344" role="img" aria-label="${T(`Le ciel ${deA} au centre, celui ${deB} autour, et les liens entre les deux.`)}">${roueDeDeux(d.personnes, perso)}</svg>
+      <p class="qui"><span class="qa">${TY(A)}, au centre</span><span class="qb">${TY(B)}, autour</span></p><div class="leg" aria-live="polite"><b></b><span class="petit"></span></div></div>
+      ${aideLivre('Comment lire cette carte ?', `Les deux cartes de naissance sont posées l'une dans l'autre. Les lignes relient un astre ${deA} à un astre ${deB}.`, "En vert, ils s'entendent. En orangé, ils se mettent au défi. En doré, ils sont au même endroit.")}
+      ${tx.synastrie?.length ? `<h3>Les liens les plus serrés</h3><div class="plis" style="margin-top:0">${tx.synastrie.map(s => pli(s.detail.replace(/ · .*/, '').replace(' — ', ', ').replace(' — ', ' avec '), `<p>${TY(propre(s.texte))}</p>`)).join('')}</div>` : ''}`,
+    suite: 'calcul',
+    pret: e => deuxInstaller(e.querySelector('.deux'), k => {
+      const [c, n] = k.split('-'), moi = c === 'a' ? deA : deB, autre = c === 'a' ? deB : deA;
+      const z = perso.filter(x => x['de_' + c] === n).map(x => nomPlanete(x[c === 'a' ? 'de_b' : 'de_a']));
+      return [`${astreCourt(n)} ${moi}, en ${signeDuPoint(d.personnes[c].positions[n])}`,
+        z.length ? `Touche ${liste(z)} ${autre}.` : ['soleil', 'lune', 'mercure', 'venus', 'mars', 'asc'].includes(n) ? 'Aucun lien serré avec la carte en face.' : 'Cet astre change lentement de signe. La carte relie ici les astres les plus personnels.'];
+    }) });
+
+  const np = tx.nombres.paire || {}, ea = d.personnes.a.elements, eb = d.personnes.b.elements, ch = tx.chinois;
+  pages.calcul = () => ({ sur: 'Pour aller plus loin', titre: 'Voir le calcul', sous: ax.synastrie ? 'Vos nombres, vos éléments, vos signes chinois.' : 'Vos nombres et vos signes chinois.', parent,
+    corps: `<h3>Vos nombres : ${d.personnes.a.cap} et ${d.personnes.b.cap}</h3><div class="texte aere">${['atouts', 'frictions', 'conditions'].filter(k => np[k]).map(k => `<p>${TY(propre(np[k]))}</p>`).join('')}</div>
+      ${ea.soleil && eb.soleil ? `<h3>Vos éléments</h3><table class="elts"><tr><th></th><th>${TY(A)}</th><th>${TY(B)}</th></tr>${['soleil', 'lune', 'venus', 'mars', 'asc'].map(k => `<tr><th>${astreCourt(k)}</th><td>${T(ea[k])}</td><td>${T(eb[k])}</td></tr>`).join('')}</table>` : ''}
+      <h3>Vos signes chinois</h3><div class="texte aere">${[ch.branche, ch.element].filter(x => x?.texte).map(x => `<p>${TY(propre(x.texte))}</p>`).join('')}</div>`,
+    suite: 'lien', ensuite: 'Pour finir' });
+}
+
+const signeDuPoint = lon => SIGNES_ORDRE[Math.floor(((lon % 360) + 360) % 360 / 30)];
+/* La double carte : le ciel de la personne qui lit au centre, l'autre autour. */
+function roueDeDeux(gens, liens) {
+  const pa = gens.a.positions, pb = gens.b.positions, mod = (a, n) => ((a % n) + n) % n;
+  const pt = (lon, r) => { const a = (180 + lon - pa.asc) * Math.PI / 180; return [170 + r * Math.cos(a), 170 - r * Math.sin(a)]; };
+  const f = (lon, r) => pt(lon, r).map(x => x.toFixed(1)).join(' ');
+  const noms = [...Object.keys(ICONES_ASTRES).filter(k => pa[k] != null && pb[k] != null), 'asc'];
+  const places = (ps, ecart) => {
+    const pl = Object.fromEntries(noms.map(k => [k, ps[k]]));
+    for (let t = 0; t < 500; t++) {
+      const o = [...noms].sort((x, y) => pl[x] - pl[y]);
+      o.forEach((x, i) => { const y = o[(i + 1) % o.length], e = mod(pl[y] - pl[x], 360); if (e < ecart) { pl[x] -= (ecart - e) / 2; pl[y] += (ecart - e) / 2; } });
+    }
+    return pl;
   };
-  // Pur appui (aucun relief) : on nomme un second appui pour rester à 2-3 phrases.
-  const secondAppui = (!synth.top_bouscule && (synth.appuis || [])[1]) ? synth.appuis[1] : null;
-
-  let html = `<div class="carte">
-    <div class="chapo">${T(d.nom_a)} — ${T(d.nom_b)}</div>
-    <p style="font-family:var(--serif);font-size:17px;margin-bottom:8px">${T((tx.synthese.dominante || {}).note || tx.synthese.dominante || '')}</p>
-    <div style="margin:0 0 8px">${badge(synth.climat)}</div>
-    ${pointLigne('En appui', synth.top_appui, 'resonance')}
-    ${secondAppui ? pointLigne('Et aussi', secondAppui, 'resonance') : ''}
-    ${pointLigne('Ça bouscule', synth.top_bouscule, 'tension')}
-    ${tx.type ? `<p class="quoi" style="margin-top:10px">${T(tx.type.cadrage)}</p>` : ''}
-    ${!d.complet_b ? `<p class="quoi">Sans heure ni lieu de naissance de ${T(d.nom_b)}, le ciel entre vous n'est pas calculable — cette lecture reste aux nombres et au signe chinois.</p>` : ''}
-  </div>`;
-
-  if (tx.pouls) {
-    const pl = tx.pouls;
-    html += `<div class="carte" style="border-left:3px solid var(--accent-doux)">
-      <div class="chapo">Le pouls du jour</div>
-      <p class="quoi" style="margin:-2px 0 8px">${T(pl.cadre)}</p>
-      <p style="font-family:var(--serif);font-size:17px;margin-bottom:6px">Aujourd'hui, ${T(pl.planete_jour)} touche ${T(pl.point)}.</p>
-      <p style="font-size:15px;color:var(--encre2)">${T(pl.climat)}</p>
-      <p class="quoi">${T(pl.pied)}</p>
-    </div>`;
-  }
-
-  html += `<div class="jour-groupe">${tiroir({
-    nom: 'Vos nombres', resume: (tx.nombres.paire || {}).en_bref || '',
-    corps: `
-      ${ax.nombres.identiques
-        ? `<p>${T((tx.nombres.paire || {}).meme || '')}</p>`
-        : `<p><strong>${T(d.nom_a)} :</strong> ${T((tx.nombres.paire || {}).vers_min || '')}</p>
-           <p><strong>${T(d.nom_b)} :</strong> ${T((tx.nombres.paire || {}).vers_max || '')}</p>`}
-      ${(tx.nombres.paire || {}).atouts ? `<p><strong>Ça porte :</strong> ${T(tx.nombres.paire.atouts)}</p>` : ''}
-      ${(tx.nombres.paire || {}).frictions ? `<p><strong>Ça bouscule :</strong> ${T(tx.nombres.paire.frictions)}</p>` : ''}
-      ${(tx.nombres.paire || {}).conditions ? `<p><strong>Pour que ça marche :</strong> ${T(tx.nombres.paire.conditions)}</p>` : ''}
-      ${(tx.nombres.harmonique || {}).note ? `<p class="quoi">${T(tx.nombres.harmonique.note)}</p>` : ''}`,
-  })}</div>`;
-
-  /* Votre nombre commun — le composé (Millman) : le « vous » vu par les
-     nombres, à côté du croisement. Somme des deux directions de fond, réduite. */
-  if (tx.nombres.composite) {
-    const cn = tx.nombres.composite;
-    html += `<div class="jour-groupe">${tiroir({
-      nom: 'Votre nombre commun', resume: cn.en_bref || '',
-      corps: `
-        <p class="quoi">Votre lien forme une troisième présence, avec son propre
-          chemin. Ce nombre naît de la somme de vos deux directions de fond.</p>
-        ${cn.le_but ? `<p><strong>Ce que ce lien porte :</strong> ${T(cn.le_but)}</p>` : ''}
-        ${cn.l_atout ? `<p><strong>Sa force :</strong> ${T(cn.l_atout)}</p>` : ''}
-        ${cn.le_piege ? `<p><strong>Son piège :</strong> ${T(cn.le_piege)}</p>` : ''}
-        ${cn.la_question ? `<p class="quoi">${T(cn.la_question)}</p>` : ''}`,
-    })}</div>`;
-  }
-
-  if (tx.elements && tx.elements.length) {
-    html += `<div class="jour-groupe">${tiroir({
-      nom: 'Vos éléments',
-      resume: `${tx.elements.filter(p => p.etat === 'resonance').length} appuis, ${tx.elements.filter(p => p.etat === 'tension').length} reliefs`,
-      corps: tx.elements.map(p => `<div class="ligne-rel">${badge(p.etat)} ${T(p.texte)}</div>`).join(''),
-    })}</div>`;
-  }
-
-  html += `<div class="jour-groupe">${tiroir({
-    nom: 'Côté chinois', resume: (tx.chinois.branche || {}).en_bref || '',
-    corps: `
-      <p>${badge(ax.chinois.etat)} ${T((tx.chinois.branche || {}).texte || '')}</p>
-      ${(tx.chinois.element || {}).texte ? `<p class="quoi">${T(tx.chinois.element.texte)}</p>` : ''}`,
-  })}</div>`;
-
-  if (tx.synastrie && tx.synastrie.length) {
-    const provenance = `<details class="aide" style="margin-top:12px"><summary>D'où vient ceci ?</summary>
-      <p>Chaque ligne compare un point du thème de ${T(d.nom_a)} à un point du thème de ${T(d.nom_b)}. Plus l'écart (l'orbe) est petit, plus le lien est net — on montre les plus serrés d'abord.</p>
-      <ul style="margin:6px 0 0;padding-left:18px">${tx.synastrie.map(a => `<li style="margin:3px 0">${T(a.detail)}</li>`).join('')}</ul></details>`;
-    html += `<div class="jour-groupe">${tiroir({
-      nom: 'Entre vos ciels',
-      resume: `${tx.synastrie.length} liens serrés entre vos deux thèmes`,
-      corps: (tx.synastrie_intro ? `<p class="quoi" style="margin:0 0 10px">${T(tx.synastrie_intro)}</p>` : '')
-        + tx.synastrie.map(a => `<div class="ligne-rel">${T(a.texte)}</div>`).join('') + provenance,
-    })}</div>`;
-  }
-
-  if (tx.composite) {
-    const co = tx.composite;
-    html += `<div class="jour-groupe">${tiroir({
-      nom: 'Le vous', resume: 'Le portrait de votre lien comme troisième présence',
-      corps: `
-        <p class="quoi">${T(co.cadrage)}</p>
-        ${co.luminaires.map(l => `<div class="ligne-rel"><strong>${T(l.amorce)} — ${T(l.signe)} :</strong> ${T((l.fond || {}).resume || '')}</div>`).join('')}
-        ${co.aspects.length ? `<p style="margin-top:14px"><strong>${T(co.amorce_aspect)} :</strong></p>
-          ${co.aspects.map(a => `<div class="ligne-rel">${T(a.texte)}</div>`).join('')}
-          <details class="aide" style="margin-top:8px"><summary>D'où vient ceci ?</summary>
-            <p>Le thème du « nous » est le milieu de vos deux thèmes. Ces liens sont ses aspects internes, les plus serrés d'abord.</p>
-            <ul style="margin:6px 0 0;padding-left:18px">${co.aspects.map(a => `<li style="margin:3px 0">${T(a.detail)}</li>`).join('')}</ul></details>` : ''}
-        ${co.diagnostic ? `<p style="margin-top:14px"><strong>${T(co.diagnostic.amorce)} :</strong> ${T(co.diagnostic.texte)}</p>
-          <p class="quoi">${T(co.diagnostic.pied)}</p>` : ''}
-        <p class="quoi" style="margin-top:14px">${T(co.pied)}</p>`,
-    })}</div>`;
-  }
-
-  html += `<div class="carte">
-    ${tx.type && tx.type.conseil ? `<p style="font-family:var(--serif);font-size:16px;margin-bottom:10px">${T(tx.type.conseil)}</p>` : ''}
-    <p class="quoi">${T((tx.synthese.pied || {}).non_verdict || '')}</p>
-  </div>`;
-  zone.innerHTML = html;
+  const W = ['<circle cx="170" cy="170" r="164"/><circle cx="170" cy="170" r="138"/><circle cx="170" cy="170" r="101" class="fin"/><circle cx="170" cy="170" r="64" class="fin"/>'];
+  SIGNES_ORDRE.forEach((n, i) => { const [x, y] = pt(i * 30 + 15, 151);
+    W.push(`<path d="M${f(i * 30, 138)}L${f(i * 30, 164)}"/><g class="sg" transform="translate(${(x - 8).toFixed(1)} ${(y - 8).toFixed(1)}) scale(.667)">${ICONES_ZODIAQUE[n]}</g>`); });
+  liens.forEach(l => W.push(`<path class="li ${l.classe === 'sextile-trigone' ? 'fluide' : l.classe === 'carre-opposition' ? 'tendu' : 'uni'}" data-l="a-${l.de_a} b-${l.de_b}" d="M${f(pa[l.de_a], 64)}L${f(pb[l.de_b], 64)}"/>`));
+  [['a', pa, places(pa, 16), 82, 64, 4], ['b', pb, places(pb, 12), 119, 138, -4]].forEach(([c, ps, q, r, bord, t]) => noms.forEach(k => {
+    const [x, y] = pt(q[k], r);
+    W.push(`<path class="fin" d="M${f(ps[k], bord)}L${f(ps[k], bord + t)}"/><g class="as ${c}" data-a="${c}-${k}" transform="translate(${(x - 9).toFixed(1)} ${(y - 9).toFixed(1)}) scale(.75)"><circle class="halo" cx="12" cy="12" r="13"/>${ICONES_ASTRES[k] || '<text x="12" y="18" text-anchor="middle">As</text>'}</g>`);
+  }));
+  return W.join('');
+}
+function deuxInstaller(fig, info) {
+  const roue = fig.querySelector('svg'), astres = [...roue.querySelectorAll('.as')], fils = [...roue.querySelectorAll('.li')];
+  const pts = astres.map(a => [a.dataset.a, ...a.getAttribute('transform').match(/-?[\d.]+/g).slice(0, 2).map(x => +x + 9)]);
+  const voir = k => {
+    astres.forEach(a => a.classList.toggle('choisi', a.dataset.a === k));
+    fils.forEach(l => l.classList.toggle('vu', l.dataset.l.split(' ').includes(k)));
+    roue.classList.toggle('vise', fils.some(l => l.classList.contains('vu')));
+    const [a, b] = k ? info(k) : ['', 'Touche un astre pour voir qui il rejoint en face.'];
+    fig.querySelector('.leg b').innerHTML = TY(a); fig.querySelector('.leg .petit').innerHTML = TY(b);
+  };
+  roue.onclick = e => {
+    const r = roue.getBoundingClientRect(), x = -2 + (e.clientX - r.left) / r.width * 344, y = -2 + (e.clientY - r.top) / r.height * 344;
+    const [k, z] = pts.map(([n, a, b]) => [n, Math.hypot(a - x, b - y)]).sort((a, b) => a[1] - b[1])[0];
+    voir(z < 26 ? k : null);
+  };
+  voir(null);
 }
 
 /* ═══════════════════════════════════════════════════════════

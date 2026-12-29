@@ -1,0 +1,54 @@
+{
+ "_charte": "data/corpus/CHARTE.md",
+ "_note": "Les libellés, questions et garde-fous des six positions (GRAMMAIRE_RELATIONS §4), et les textes de liaison de la lecture. PILOTE : type amour seulement. Jetons {moi} (la personne de la position cœur) et {autre}.",
+ "positions": {
+  "coeur_a": {
+   "libelle": "Ton cœur dans ce lien",
+   "question": "Qu'est-ce que tu apportes à ce lien, souvent sans le nommer ?",
+   "garde_fou": "Ce que tu y mets, pas ce que tu vaux."
+  },
+  "coeur_b": {
+   "libelle": "Le cœur de {moi}",
+   "question": "Qu'est-ce que {moi} apporte, de son côté ?",
+   "garde_fou": "Ce que {moi} met dans le lien, pas ce que {moi} pense de toi."
+  },
+  "terrain": {
+   "libelle": "Le terrain",
+   "question": "Sur quoi repose ce lien sans que vous l'ayez nommé ?",
+   "garde_fou": "Le climat de fond, pas un verdict sur votre lien."
+  },
+  "rapproche": {
+   "libelle": "Ce qui vous rapproche",
+   "question": "Qu'est-ce qui circule tout seul entre vous ?",
+   "garde_fou": "Une facilité à remarquer, pas une garantie."
+  },
+  "noeud": {
+   "libelle": "Ce qui se joue entre vous",
+   "question": "Où est le nœud, et comment chacun le vit-il ?",
+   "garde_fou": "Un endroit de travail, pas un défaut de l'un ou de l'autre."
+  },
+  "essayer": {
+   "libelle": "Ce que vous pouvez essayer",
+   "question": "Quel geste pouvez-vous faire à deux, dès cette semaine ?",
+   "garde_fou": "Une action, jamais une prédiction."
+  }
+ },
+ "coeur_intro": {
+  "venus": "Chez {moi}, ce lien passe surtout par la façon d'aimer.",
+  "lune": "Chez {moi}, ce lien passe surtout par le besoin de se sentir en sécurité."
+ },
+ "coeur_sans_donnee": "Sans l'heure de naissance, on ne peut pas lire finement le cœur de {moi}. Les autres positions s'appuient sur ce qu'on sait déjà.",
+ "terrain": {
+  "accord": "Vos éléments s'accordent plutôt bien. Le fond de ce lien est accueillant, et l'énergie de chacun nourrit celle de la personne en face.",
+  "contraste": "Vos éléments sont plutôt contrastés. Le fond de ce lien est vivant, et vous vous apprenez beaucoup.",
+  "partage": "Vous partagez plusieurs éléments. Le fond de ce lien est familier, et vous vous comprenez souvent sans parler.",
+  "inconnu": "Sans heures de naissance complètes, le fond de ce lien se lit surtout par vos nombres et vos signes chinois."
+ },
+ "sans_rapproche": "Rien ne ressort fortement de ce côté dans vos calculs. Ce qui vous rapproche se voit sans doute mieux dans la vie que sur papier.",
+ "sans_noeud": "Rien ne coince fort ici. Le risque, c'est plutôt de tenir ce lien pour acquis.",
+ "pont_ressource": "Pour ce nœud, vous avez déjà une ressource.",
+ "pont_sans_noeud": "Votre lien a déjà une belle ressource.",
+ "essayer_generique": "Prenez un moment cette semaine pour vous dire ce qui vous fait du bien dans ce lien. Une phrase chacun suffit.",
+ "question_generique": "Qu'est-ce qui te fait le plus de bien entre nous en ce moment ?",
+ "geste_generique": "Cette semaine, dites-vous chacun une chose qui vous fait du bien dans ce lien."
+}

@@ -423,3 +423,24 @@ def test_martin_court_toujours_un_cran_devant_son_epoque():
     ecarts = {(N.annee_personnelle(6, 4, a) - N.annee_universelle(a)) % 9
               for a in range(2020, 2030)}
     assert ecarts == {1}, "l'avance d'un cran doit être invariante"
+
+
+# ------------------------------------------------- le calcul entier du Cap
+
+@pytest.mark.parametrize("total, attendu", [
+    (4, [4]), (10, [10, 1]), (28, [28, 10, 1]), (29, [29, 11, 2]), (33, [33, 6]),
+    (38, [38, 11, 2]), (44, [44, 8]), (48, [48, 12, 3]),
+])
+def test_le_total_s_ecrit_en_entier(total, attendu):
+    assert N.etapes(total) == attendu
+
+
+def test_montrer_le_calcul_ne_change_pas_le_cap():
+    import datetime
+    d = datetime.date(1940, 1, 1)
+    while d.year < 2012:
+        c = N.cap(d.day, d.month, d.year)
+        assert c["etapes"][0] == sum(map(int, f"{d.day}{d.month}{d.year}"))
+        assert c["etapes"][-1] == c["base"]
+        assert c["maitre"] in (None, 11, 22, 33)
+        d += datetime.timedelta(7)

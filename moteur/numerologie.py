@@ -181,13 +181,30 @@ def _lire(routes, unites=None):
 
 # ------------------------------------------------------- les nombres d'Align
 
+def etapes(n):
+    """Le calcul entier, du total au dernier chiffre : 28 → [28, 10, 1].
+
+    C'est l'écriture d'usage en numérologie (28/10/1, 29/11/2, 33/6). Le total
+    s'écrit tel quel, même au-dessus de 33 : 44 donne 44/8. Il n'en devient pas
+    un maître pour autant (MAITRES reste 11, 22, 33). Rien ici ne change la
+    valeur retenue : on montre le calcul, on ne le refait pas.
+    """
+    suite = [n]
+    while suite[-1] > 9:
+        suite.append(pas(suite[-1]))
+    return suite
+
+
 def cap(jour, mois, annee):
     """LE CAP — la direction de fond (chemin de vie). Depuis la date seule."""
-    return _lire([
+    total = sum(int(c) for c in f"{jour}{mois}{annee}")
+    lu = _lire([
         reduire(jour + mois + annee),                                   # verticale
-        reduire(sum(int(c) for c in f"{jour}{mois}{annee}")),           # horizontale
+        reduire(total),                                                 # horizontale
         reduire(reduire_total(jour) + reduire_total(mois) + reduire_total(annee)),
     ])
+    lu["etapes"] = etapes(total)
+    return lu
 
 
 def _etiquettes(noms):

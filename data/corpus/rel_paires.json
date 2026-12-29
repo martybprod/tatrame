@@ -1,0 +1,146 @@
+{
+ "_charte": "data/corpus/CHARTE.md",
+ "_note": "Les fiches-paires (GRAMMAIRE_RELATIONS §3) — PILOTE, 6 fiches sur 21. Clé = deux points dans l'ordre soleil, lune, mercure, venus, mars, asc. Jetons : {p1} = prénom de la personne qui tient le 1er point, {p2} = le 2e (paire identique : {p1} = A). Gender-safe : aucun adjectif accordé aux personnes. vu_de_* restent valables quelle que soit la facette (ils servent aux positions cœur ET nœud). Lu par moteur/lecture_relations.py::composer.",
+ "soleil-soleil": {
+  "domaines": [
+   "identite"
+  ],
+  "en_bref": "Deux façons d'être soi, côte à côte.",
+  "tension": {
+   "pousse": "s'affirmer",
+   "retient": "reconnaître"
+  },
+  "positions": {
+   "rapproche": "{p1} et {p2} se reconnaissent dans ce qui compte vraiment pour chacun. Vous n'avez pas besoin de longues explications pour comprendre ce qui vous motive. Chacun garde sa place, et vous vous encouragez à rester vous-mêmes. Quand la vie vous bouscule, vous savez vous rappeler qui vous êtes.",
+   "noeud": "{p1} et {p2} ont chacun une idée forte de ce qui compte dans la vie. Les deux veulent qu'on les voie et qu'on les respecte, et ça peut créer une petite rivalité. Qui a raison, qui décide, qui prend la place. Le désaccord porte rarement sur le sujet du jour. Il porte sur la façon dont chacun se sent reconnu par la personne en face.",
+   "essayer": "Vous vous connaissez bien sur l'essentiel. Servez-vous-en pour revenir à ce qui compte. Quand une tension monte, demandez-vous ce que chacun a peur de perdre. Souvent, c'est la même chose des deux côtés, et le dire suffit à baisser le ton."
+  },
+  "ombre_issue": "Ça se calme quand vous prenez le temps de souligner, chacun à votre tour, ce que vous admirez chez la personne en face.",
+  "vu_de_p1": "{p1} apporte ses valeurs et sa façon de prendre sa place. Avec {p2}, {p1} a besoin de sentir que sa personne compte.",
+  "vu_de_p2": "{p2} apporte sa propre façon d'être au monde. Avec {p1}, {p2} a besoin qu'on respecte son chemin.",
+  "questions": [
+   "Qu'est-ce que tu aimerais que je remarque davantage chez toi ?",
+   "Dans quoi est-ce qu'on se ressemble le plus ?"
+  ],
+  "micro_geste": "Cette semaine, dites-vous chacun une chose que vous admirez chez la personne en face."
+ },
+ "lune-mercure": {
+  "domaines": [
+   "securite",
+   "parole"
+  ],
+  "en_bref": "Ce que {p1} ressent rencontre la façon dont {p2} pense et parle.",
+  "tension": {
+   "pousse": "expliquer",
+   "retient": "ressentir"
+  },
+  "positions": {
+   "rapproche": "{p2} trouve souvent les mots pour ce que {p1} ressent. Et {p1} sent ce qui se cache derrière les phrases de {p2}. Vous pouvez parler d'émotions sans vous perdre, et de choses pratiques sans que ça devienne froid. Une bonne conversation suffit souvent à remettre votre lien d'aplomb.",
+   "noeud": "{p1} vit les choses par le ressenti, et {p2} par la réflexion. Quand {p1} partage une émotion, {p2} répond parfois par une explication ou une solution. {p1} a alors l'impression que son émotion n'a pas été reçue. Et {p2} ne comprend pas pourquoi une réponse logique fait de la peine.",
+   "essayer": "Vous savez vous parler de ce qui vous touche. Quand une tension monte, commencez par là. {p1} dit ce qui se passe à l'intérieur, en une phrase. {p2} répète ce qui a été compris, sans rien ajouter. Ça prend deux minutes et ça évite bien des malentendus."
+  },
+  "ombre_issue": "Ça va mieux quand {p2} écoute d'abord sans répondre, et que {p1} précise si c'est une solution qui est demandée ou juste une oreille.",
+  "vu_de_p1": "{p1} apporte sa sensibilité et sa façon de sentir l'ambiance. Avec {p2}, {p1} a besoin que ses émotions soient accueillies avant d'être expliquées.",
+  "vu_de_p2": "{p2} apporte sa façon de réfléchir et de mettre de l'ordre dans les idées. Avec {p1}, {p2} a besoin de comprendre ce qui se passe pour pouvoir aider.",
+  "questions": [
+   "Quand tu me parles d'une émotion, est-ce que tu veux une solution ou juste que j'écoute ?",
+   "Qu'est-ce que je dis qui te rassure le plus ?"
+  ],
+  "micro_geste": "Cette semaine, avant de répondre à une émotion de {p1}, {p2} répète simplement ce qui a été compris."
+ },
+ "lune-mars": {
+  "domaines": [
+   "securite",
+   "initiative"
+  ],
+  "en_bref": "Le besoin de sécurité de {p1} rencontre l'envie d'agir de {p2}.",
+  "tension": {
+   "pousse": "agir",
+   "retient": "rassurer"
+  },
+  "positions": {
+   "rapproche": "Entre {p1} et {p2}, l'action et le réconfort vont ensemble. {p2} donne de l'élan quand {p1} hésite. {p1} sent vite ce qui va et ce qui ne va pas, et ça aide {p2} à viser juste. Vous vous protégez sans vous freiner. Une journée difficile se règle souvent par un geste concret de {p2} et une vraie écoute de {p1}.",
+   "noeud": "Quand {p2} fonce ou hausse le ton, {p1} le vit souvent comme une menace pour la paix du lien. Et quand {p1} se replie pour se protéger, {p2} peut lire ce retrait comme un frein, ou même un reproche. Chacun réagit alors à la réaction en face, et la dispute tourne en rond. Le sujet de départ se perd vite.",
+   "essayer": "{p2} sait passer à l'action, et {p1} sait sentir ce dont votre lien a besoin. Mettez les deux ensemble avant une décision. {p1} dit ce qui rassure, {p2} propose un premier geste. Ça évite d'agir trop vite ou d'attendre trop longtemps."
+  },
+  "ombre_issue": "Ça se dénoue quand {p2} nomme son envie avant d'agir, et que {p1} dit ce qui l'inquiète au lieu de se fermer.",
+  "vu_de_p1": "{p1} apporte le besoin de se sentir en sécurité. Face à la vivacité de {p2}, {p1} a besoin de savoir que le lien tient, même quand le ton monte.",
+  "vu_de_p2": "{p2} apporte l'envie d'agir et de régler les choses vite. Face à la sensibilité de {p1}, {p2} a besoin de sentir que son énergie n'est pas un reproche.",
+  "questions": [
+   "Qu'est-ce qui t'aide à te sentir en sécurité quand je hausse le ton ?",
+   "Qu'est-ce que tu aimerais que je fasse quand tu as envie d'agir et que j'hésite ?"
+  ],
+  "micro_geste": "Cette semaine, avant une décision commune, {p1} dit une chose qui rassure et {p2} propose un premier pas concret."
+ },
+ "mercure-asc": {
+  "domaines": [
+   "parole",
+   "contact"
+  ],
+  "en_bref": "La façon de penser de {p1} rencontre la façon dont {p2} aborde les gens.",
+  "tension": {
+   "pousse": "commenter",
+   "retient": "se présenter"
+  },
+  "positions": {
+   "rapproche": "{p1} comprend vite comment {p2} aborde les gens et les situations. Les mots de {p1} tombent juste, et {p2} s'y reconnaît. Ça donne des conversations faciles, souvent drôles, où personne n'a à se justifier. En public aussi, vous vous complétez bien et vous savez vous relancer.",
+   "noeud": "{p1} pense et parle d'une certaine façon, et {p2} se présente au monde d'une autre. Les remarques de {p1} peuvent viser juste sur les manières de {p2}, et ça pique. De son côté, {p2} peut trouver que {p1} analyse trop au lieu de simplement être là. Les malentendus naissent souvent dans les premières minutes d'une conversation.",
+   "essayer": "Vous savez vous parler. C'est une vraie ressource. Avant de toucher à ce qui coince, prenez dix minutes pour vous dire où chacun en est, sans chercher de solution tout de suite. {p1} met les mots, {p2} dit comment ça se vit de son côté."
+  },
+  "ombre_issue": "Ça s'apaise quand {p1} garde ses commentaires pour plus tard, et que {p2} dit simplement comment une remarque a été reçue.",
+  "vu_de_p1": "{p1} apporte sa façon de comprendre et de mettre des mots sur les choses. Avec {p2}, {p1} a besoin de sentir que ses idées sont écoutées.",
+  "vu_de_p2": "{p2} apporte sa manière d'aborder les gens et les situations nouvelles. Avec {p1}, {p2} a besoin qu'on l'accueille sans tout analyser.",
+  "questions": [
+   "Qu'est-ce que je dis parfois sans me rendre compte que ça te touche ?",
+   "Quand est-ce qu'on se comprend le mieux, toi et moi ?"
+  ],
+  "micro_geste": "Cette semaine, prenez dix minutes pour vous raconter votre journée, sans conseil ni solution."
+ },
+ "venus-venus": {
+  "domaines": [
+   "tendresse"
+  ],
+  "en_bref": "Deux façons d'aimer et d'offrir de l'attention.",
+  "tension": {
+   "pousse": "offrir",
+   "retient": "attendre"
+  },
+  "positions": {
+   "rapproche": "{p1} et {p2} aiment de façon semblable. Vous vous faites plaisir sans avoir à deviner, et les petites attentions passent bien, dans les deux sens. Vous avez souvent les mêmes goûts pour l'essentiel. La douceur vient facilement entre vous, et ce lien sait se faire du bien.",
+   "noeud": "{p1} et {p2} n'aiment pas de la même façon. Ce qui est une preuve d'amour pour {p1} peut passer inaperçu chez {p2}, et c'est vrai dans l'autre sens aussi. Chacun offre ce qui lui ferait plaisir, et attend la même chose en retour. Personne ne manque d'amour. Vous parlez simplement deux langues différentes.",
+   "essayer": "Vous savez vous faire du bien. Gardez cette force bien en vue. Une fois par semaine, offrez un geste choisi pour la personne en face, pas pour vous. C'est simple, et ça nourrit votre lien mieux qu'une grande déclaration."
+  },
+  "ombre_issue": "Ça se réchauffe quand chacun apprend le geste qui compte vraiment pour la personne en face, et le fait de temps en temps.",
+  "vu_de_p1": "{p1} apporte sa façon d'aimer et ses petites attentions. Avec {p2}, {p1} a besoin de sentir que ces gestes sont remarqués.",
+  "vu_de_p2": "{p2} apporte sa propre manière de montrer son affection. Avec {p1}, {p2} a besoin que cette manière soit reconnue comme de l'amour.",
+  "questions": [
+   "Quel geste de ma part te fait le plus sentir que je t'aime ?",
+   "Qu'est-ce que je fais pour toi qui passe peut-être inaperçu ?"
+  ],
+  "micro_geste": "Cette semaine, demandez-vous quel petit geste ferait plaisir à la personne en face, et faites-le."
+ },
+ "venus-mars": {
+  "domaines": [
+   "tendresse",
+   "initiative"
+  ],
+  "en_bref": "La tendresse de {p1} rencontre le désir et l'audace de {p2}.",
+  "tension": {
+   "pousse": "désirer",
+   "retient": "apprivoiser"
+  },
+  "positions": {
+   "rapproche": "Il y a de l'attirance entre {p1} et {p2}, et elle se sent vite. {p2} ose faire le premier pas, et {p1} sait le recevoir avec douceur. Le désir et la tendresse se répondent au lieu de se chercher. Ça donne à votre lien une chaleur facile à retrouver, même après une période plus chargée.",
+   "noeud": "Le désir est là, mais pas toujours au même rythme. {p2} veut souvent aller vite et montrer ce qui se passe par des gestes. {p1} a besoin de douceur, de temps et d'attention aux détails. Si {p2} presse, {p1} peut se fermer. Si {p1} ralentit, {p2} peut croire à un refus.",
+   "essayer": "Vous avez déjà une attirance qui circule bien. Servez-vous-en. Quand ça coince ailleurs, revenez à un moment simple à deux, choisi par {p1} et proposé par {p2}. Un repas, une marche, un geste tendre. Votre lien se répare souvent plus vite par la présence que par une longue discussion."
+  },
+  "ombre_issue": "Ça se réchauffe quand {p1} dit clairement ce qui lui fait plaisir, et que {p2} prend le temps de le demander.",
+  "vu_de_p1": "{p1} apporte la tendresse et le goût des attentions. Ce qui compte pour {p1}, c'est de sentir que {p2} prend soin du lien, pas seulement du désir.",
+  "vu_de_p2": "{p2} apporte le désir et l'audace de faire le premier pas. Ce qui compte pour {p2}, c'est de sentir que cette envie est bienvenue.",
+  "questions": [
+   "Qu'est-ce qui te donne envie de te rapprocher de moi ?",
+   "Quel petit geste de ma part te fait le plus de bien ?"
+  ],
+  "micro_geste": "Cette semaine, {p1} nomme un geste qui lui fait plaisir, et {p2} le fait sans attendre une occasion spéciale."
+ }
+}
