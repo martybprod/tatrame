@@ -614,6 +614,20 @@ details.geste-plie .geste{margin-top:10px}
 .carnet-but{font-size:20px;color:var(--accent-doux);margin:0 0 26px}
 .carnet-titre + .carnet-but{margin-top:18px}
 .carnet-pas{margin-bottom:26px}
+.carnet-du-mois{border-left:2px solid rgba(217,185,92,.28);padding-left:12px;margin:16px 0 22px}
+.carnet-du-mois .carnet-extrait{font-size:15px;line-height:28px;-webkit-line-clamp:2;margin:2px 0 0;color:var(--encre)}
+.carnet-insp li[hidden]{display:none}
+.carnet-autres{margin:-22px 0 14px}
+.carnet-appel .carnet-permis{margin:6px 0 0}
+/* les onglets, comme un répertoire */
+.carnet-onglets{position:relative;z-index:2;display:flex;gap:4px;padding-left:52px}
+.carnet-onglets button{background:#1b1713;border:1px solid var(--bord);border-bottom:0;border-radius:6px 6px 0 0;min-height:44px;padding:6px 14px 2px;font-family:var(--serif);font-size:15px;color:var(--encre2);cursor:pointer}
+.carnet-onglets button[aria-pressed=true]{background:#28221a;color:var(--accent-doux);margin-bottom:-1px}
+.carnet-onglets button:focus-visible{outline:1px solid var(--accent-doux);outline-offset:-4px}
+.carnet-onglets ~ .carnet-feuille{margin-top:0}
+.carnet-tranche:has(.carnet-onglets)::before{top:51px}
+.carnet-tranche:has(.carnet-onglets)::after{top:47px}
+.carnet-lien-mois{display:block;margin:-6px 0 14px 56px}
 .carnet-pas p{font-size:16px;line-height:30px;padding:10px 0;margin:0;border-top:1px solid var(--bord)}
 .carnet-lu{margin:0 0 10px}
 .carnet-pied{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:10px}
@@ -2921,11 +2935,12 @@ function dateDuJourJournal() {
   return `${momentDuJour()} · ${JOURS[d.getDay()]} ${d.getDate()} ${MOIS[d.getMonth()]}`;
 }
 
+const MOTS_OBJECTIF = {semaine: 'Objectif', mois: 'Objectif du mois'};
 function rangeeJournal(e) {
-  const objectif = e.objectif?.duree === 'semaine';
+  const objectif = !!MOTS_OBJECTIF[e.objectif?.duree];
   const source = e.source_nom ? `<button type="button" class="journal-source"
       id="journal-source-${e.id}" title="Le message d'origine">${T(e.source_nom)}</button>`
-    : objectif ? '<span class="journal-source">Objectif</span>' : '';
+    : objectif ? `<span class="journal-source">${MOTS_OBJECTIF[e.objectif.duree]}</span>` : '';
   // La carte ENTIÈRE est un bouton : un clic n'importe où rouvre la note lue —
   // la date, le message d'origine et la note, sur la même carte (demande de
   // Martin, 2026-11-25). Le ✕, lui, reste à part.
@@ -2933,7 +2948,7 @@ function rangeeJournal(e) {
       title="Relire cette note" aria-label="Relire la note du ${formaterDateJournal(e.cree_le)}">
     <button type="button" class="journal-suppr" id="journal-suppr-${e.id}"
       title="Retirer" aria-label="Retirer cette note">✕</button>
-    <div class="journal-date">${objectif ? carnetNomSemaine(e.objectif.periode) : formaterDateJournal(e.cree_le)}</div>
+    <div class="journal-date">${objectif ? carnetNomPeriode(e.objectif) : formaterDateJournal(e.cree_le)}</div>
     ${source}
     <p class="${objectif ? 'carnet-main carnet-extrait' : 'journal-texte-lu'}">${T(e.texte)}</p>
   </div>`;
@@ -2954,13 +2969,14 @@ async function chargerEntreesJournal() {
   entrees.forEach(e => {
     const bouton = document.getElementById(`journal-suppr-${e.id}`);
     if (bouton) bouton.onclick = (ev) => { ev.stopPropagation(); supprimerEntreeJournal(e.id); };
+    const ouvrir = () => e.objectif ? carnetRelire(e, entrees) : ouvrirNoteJournal(e);
     // La carte entière (et la pilule, qui en fait partie) rouvre la note :
     // date + message d'origine + note, dans le même plein écran (2026-11-25).
     const carte = document.getElementById(`journal-entree-${e.id}`);
     if (carte) {
-      carte.onclick = () => ouvrirNoteJournal(e);
+      carte.onclick = ouvrir;
       carte.onkeydown = (ev) => {
-        if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); ouvrirNoteJournal(e); }
+        if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); ouvrir(); }
       };
     }
     const source = document.getElementById(`journal-source-${e.id}`);
@@ -2974,7 +2990,6 @@ async function chargerEntreesJournal() {
    note elle-même, sur la même carte. Pas un lien vers la page du jour, qui
    a changé depuis (voir ouvrirJournal). */
 function ouvrirNoteJournal(e) {
-  if (e.objectif) { carnetRelire(e); return; }   // l'objectif, les mots en route et le bilan ensemble
   const refHTML = e.source_miroir
     ? `<div class="miroir">${T(e.source_miroir)}</div>
        <div class="geste" style="margin-top:12px"><strong>${LBL_ACTION} :</strong> ${T(e.source_texte)}</div>`

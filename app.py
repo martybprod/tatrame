@@ -1048,10 +1048,10 @@ def api_journal_supprimer(profil_id, entree_id):
 # L'OBJECTIF que la personne s'écrit (2026-12-28) : une entrée du journal comme
 # une autre — `texte` porte ses mots, donc l'app d'hier l'affiche déjà — avec en
 # plus un champ `objectif` : {duree, periode, pas: [{texte, le}], bilan}.
-# `periode` est le premier jour de la période (le lundi, pour la semaine).
-# L'identifiant EST la période : deux objectifs pour la même semaine sont
+# `periode` est le premier jour de la période (le lundi, ou le 1er du mois).
+# L'identifiant EST la période : deux objectifs pour la même période sont
 # impossibles, et un double toucher réécrit la même entrée.
-_DEBUT_PERIODE = {"semaine": OBJ.lundi_de}
+_DEBUT_PERIODE = {"semaine": OBJ.lundi_de, "mois": OBJ.premier_du_mois}
 MAX_OBJECTIF_PAS = 60
 
 
@@ -1071,13 +1071,16 @@ def _corps_json():
     return corps if isinstance(corps, dict) else {}
 
 
-@app.get("/api/journal/<profil_id>/objectif/semaine")
-def api_objectif_semaine(profil_id):
-    """La page de la semaine : ses inspirations, l'objectif écrit, et celui à relire.
+@app.get("/api/journal/<profil_id>/objectif/<duree>")
+def api_objectif_page(profil_id, duree):
+    """La page de la semaine ou du mois : ses inspirations, l'objectif écrit, et
+    celui à relire. Le mois rassemble aussi les objectifs de la semaine.
 
     `?date=` : le jour de l'appareil, comme pour l'écriture. Sous /api/journal/
     parce que la page porte les mots de la personne : même verrou.
     """
+    if duree not in _DEBUT_PERIODE:
+        return jsonify({"erreur": "Cette durée n'existe pas."}), 404
     profil = _charger(profil_id)
     if not profil:
         return jsonify({"erreur": "profil inconnu"}), 404
@@ -1085,18 +1088,32 @@ def api_objectif_semaine(profil_id):
         date = _date_demandee()
     except ValueError:
         return jsonify({"erreur": "Date invalide."}), 400
-    ecrits = {e["objectif"]["periode"]: e for e in _lire_journal(profil_id)
-              if (e.get("objectif") or {}).get("duree") == "semaine"}
-    lundi, a_relire = OBJ.pages_du_carnet(date, ecrits)
+    ecrits = {d: {} for d in _DEBUT_PERIODE}
+    for e in _lire_journal(profil_id):
+        o = e.get("objectif") or {}
+        if o.get("duree") in ecrits:
+            ecrits[o["duree"]][o["periode"]] = e
     n = profil["naissance"]
     theme = _theme_pour(profil) if profil.get("complet") else None
-    semaine = OBJ.inspirations(moteur.eph, corpus, lundi, n["jour"], n["mois"],
-                               TEMPS.fuseau(FUSEAU_APP), theme)
+    fuseau = TEMPS.fuseau(FUSEAU_APP)
+    autre = corpus.lire("objectifs", "autre_chemin")
+    if duree == "mois":
+        premier, a_relire = OBJ.pages_du_mois(date, ecrits["mois"])
+        return jsonify({
+            "date": date.isoformat(),
+            **OBJ.inspirations_du_mois(moteur.eph, corpus, premier, date,
+                                       n["jour"], n["mois"], fuseau, theme),
+            "autre_chemin": {"contexte": autre["contexte"], "question": autre["question_mois"]},
+            "entree": ecrits["mois"].get(premier.isoformat()), "a_relire": a_relire,
+            "semaines": [ecrits["semaine"][k] for k in sorted(ecrits["semaine"])],
+        })
+    lundi, a_relire = OBJ.pages_du_carnet(date, ecrits["semaine"])
+    semaine = OBJ.inspirations(moteur.eph, corpus, lundi, n["jour"], n["mois"], fuseau, theme)
     return jsonify({
         "date": date.isoformat(), **semaine,
         "taille": OBJ.question_de_taille(corpus, semaine),
-        "autre_chemin": corpus.lire("objectifs", "autre_chemin"),
-        "entree": ecrits.get(lundi.isoformat()), "a_relire": a_relire,
+        "autre_chemin": {"contexte": autre["contexte"], "question": autre["question"]},
+        "entree": ecrits["semaine"].get(lundi.isoformat()), "a_relire": a_relire,
     })
 
 
@@ -1107,7 +1124,7 @@ def api_objectif_ecrire(profil_id, duree):
     Le changer garde les mots notés en route, le bilan et la date d'origine.
     `date` : le jour de l'appareil (son fuseau n'est pas toujours celui du
     Québec). Une semaine d'avance est permise : on peut poursuivre son objectif
-    dès le dimanche. Jamais le passé, au-delà du décalage horaire.
+    dès le dimanche, ou dès le dernier jour du mois. Jamais le passé, au-delà du décalage horaire.
     """
     if duree not in _DEBUT_PERIODE:
         return jsonify({"erreur": "Cette durée n'existe pas."}), 404
@@ -1121,7 +1138,7 @@ def api_objectif_ecrire(profil_id, duree):
     except (TypeError, ValueError):
         return jsonify({"erreur": "Date invalide."}), 400
     if not -1 <= (date - maintenant.date()).days <= 7:
-        return jsonify({"erreur": "Cette semaine n'est pas ouverte à l'écriture."}), 400
+        return jsonify({"erreur": "Cette page n'est pas ouverte à l'écriture."}), 400
     periode = _DEBUT_PERIODE[duree](date).isoformat()
     ident = f"objectif-{duree}-{periode}"
     with _VERROU_JOURNAL:

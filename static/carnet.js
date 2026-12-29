@@ -1,11 +1,13 @@
 /* ═══════════════════════════════════════════════════════════════════
-   LE CARNET — la page de la semaine (2026-12-28)
-   Maquette approuvée : maquettes/objectif_semaine_carnet.html
+   LE CARNET — les pages de la semaine et du mois (2026-12-28)
+   Maquettes approuvées : maquettes/objectif_semaine_carnet.html et
+   maquettes/objectif_mois_doux.html
 
    Une petite feuille dans « Aujourd'hui », sous le message du jour ;
    touchée, elle ouvre la page de carnet par-dessus le métier à tisser
-   (#angle-plein). Trois moments, choisis par le serveur et par ce qui est
-   déjà écrit : écrire, vivre la semaine, la relire (dimanche et lundi).
+   (#angle-plein). Deux onglets, la semaine et le mois. Chacun a trois moments,
+   choisis par le serveur et par ce qui est déjà écrit : écrire, vivre, relire.
+   L'objectif du mois se voit au-dessus de celui de la semaine.
 
    Les mots de la personne restent dans le champ tant qu'ils ne sont pas
    gardés : ni une coupure de réseau, ni un toucher à côté ne les efface.
@@ -24,67 +26,102 @@ const TRAME = '<path d="M8 4v16M12 4v16M16 4v16M4 8h16M4 12h16M4 16h16"/>';
 /* Jamais un « ? » seul au début d'une ligne. */
 const dire = t => T(t).replace(/ ([?!:;»])/g, '\u00a0$1');
 
-let page = null;        // la réponse du serveur, avec `profil`
-let vue = null;         // un moment choisi par la personne ; null : le moment du jour
-let brouillons = {};    // les mots pas encore gardés, par champ et par semaine
+let pages = null;       // les réponses du serveur : { semaine, mois }, avec `profil` et `date`
+let tome = 'semaine';   // l'onglet ouvert
+let vues = {};          // un moment choisi par la personne, par onglet ; vide : le moment du jour
+let brouillons = {};    // les mots pas encore gardés, par champ et par période
 
 const local = iso => { const [a, m, j] = iso.split('-').map(Number); return new Date(a, m - 1, j); };
 const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 const aujourdhui = () => iso(new Date());
 const jourMois = d => `${d.getDate() === 1 ? '1er' : d.getDate()} ${MOIS[d.getMonth()]}`;
+const nomMois = premier => MOIS[local(premier).getMonth()];
+const deMois = premier => (/^[aeiouâéè]/.test(nomMois(premier)) ? "d'" : 'de ') + nomMois(premier);
+const majuscule = t => t[0].toUpperCase() + t.slice(1);
 
-/* « Semaine du 4 au 10 janvier », « Semaine du 28 décembre au 3 janvier » */
-function nomSemaine(lundi) {
+/* « 4 au 10 janvier », « 28 décembre au 3 janvier » */
+function joursSemaine(lundi) {
   const du = local(lundi), au = new Date(du.getFullYear(), du.getMonth(), du.getDate() + 6);
   const debut = du.getMonth() === au.getMonth() ? (du.getDate() === 1 ? '1er' : du.getDate()) : jourMois(du);
-  return `Semaine du ${debut} au ${jourMois(au)}`;
+  return `${debut} au ${jourMois(au)}`;
 }
+/* « Semaine du 4 au 10 janvier », « Janvier 2027 » */
+const nomPeriode = (duree, debut) => duree === 'mois'
+  ? `${majuscule(nomMois(debut))} ${local(debut).getFullYear()}` : `Semaine du ${joursSemaine(debut)}`;
 
-function momentDuJour() {
-  if (page.a_relire && !page.a_relire.objectif.bilan) return 'bilan';
-  return page.entree ? 'vivre' : 'ecrire';
+/* Le jeudi décide du mois d'une semaine, comme dans moteur/objectifs.py. */
+function moisDe(lundi) {
+  const d = local(lundi);
+  d.setDate(d.getDate() + 3);
+  return iso(new Date(d.getFullYear(), d.getMonth(), 1));
 }
-const moment = () => vue || momentDuJour();
-const aVenir = () => page.du > page.date;
+const semainesDu = (premier, entrees) => entrees
+  .filter(e => e.objectif?.duree === 'semaine' && moisDe(e.objectif.periode) === premier)
+  .sort((a, b) => a.objectif.periode < b.objectif.periode ? -1 : 1);
+
+const page = () => pages[tome];
+function momentDuJour(t = tome) {
+  const p = pages[t];
+  if (p.a_relire && !p.a_relire.objectif.bilan) return 'bilan';
+  return p.entree ? 'vivre' : 'ecrire';
+}
+const moment = () => vues[tome] || momentDuJour();
+/* Relire peut attendre (« Tourner la page ») : l'accueil suit alors la page ouverte. */
+const momentAccueil = t => momentDuJour(t) === 'bilan' && (!vues[t] || vues[t] === 'bilan') ? 'bilan'
+  : pages[t].entree ? 'vivre' : 'ecrire';
+const aVenir = (t = tome) => pages[t].du > pages.date;
+/* Passé la première semaine, on parle du reste du mois. */
+const enChemin = () => !aVenir('mois') && local(pages.date).getDate() > 7;
+/* L'objectif du mois où tombe la semaine ouverte. */
+const butDuMois = () => pages.mois && [pages.mois.entree, pages.mois.a_relire]
+  .find(e => e && e.objectif.periode === moisDe(pages.semaine.du));
 
 async function charger() {
-  const pid = profilId;
-  const r = await fetch(`/api/journal/${pid}/objectif/semaine?date=${aujourdhui()}`);
+  const pid = profilId, date = aujourdhui();
+  const [s, m] = await Promise.all(['semaine', 'mois'].map(d => fetch(`/api/journal/${pid}/objectif/${d}?date=${date}`)));
   if (pid !== profilId) return false;             // changé de profil entre-temps
-  if (!r.ok) { page = null; return false; }
-  if (!page || page.profil !== pid) brouillons = {};
-  page = { ...await r.json(), profil: pid };
-  vue = null;
+  if (!s.ok) { pages = null; return false; }
+  const neuves = { semaine: await s.json(), mois: m.ok ? await m.json() : null, profil: pid, date };
+  if (pid !== profilId) return false;
+  if (!pages || pages.profil !== pid) brouillons = {};
+  pages = neuves;
+  vues = {};
+  if (!pages.mois) tome = 'semaine';
   return true;
 }
 
 /* ─── La petite feuille, dans « Aujourd'hui » ─── */
 function feuilleDuJour() {
   const zone = $('#carnet-jour');
-  if (!zone || !page) return;
-  // Relire peut attendre (« Tourner la page ») : la feuille suit alors la semaine ouverte.
-  const m = momentDuJour() === 'bilan' && (!vue || vue === 'bilan') ? 'bilan' : page.entree ? 'vivre' : 'ecrire';
-  const e = m === 'bilan' ? page.a_relire : page.entree;
-  const annonce = m === 'ecrire' ? (aVenir() ? 'La semaine qui vient' : 'Ta semaine')
-    : m === 'bilan' ? (local(page.date).getDay() === 0 ? "Ta semaine s'achève" : 'Ta semaine dernière')
-    : (aVenir() ? 'Pour la semaine qui vient' : 'Ta semaine');
+  if (!zone || !pages) return;
+  const p = pages.semaine, m = momentAccueil('semaine'), avance = aVenir('semaine');
+  const e = m === 'bilan' ? p.a_relire : p.entree;
+  const annonce = m === 'ecrire' ? (avance ? 'La semaine qui vient' : 'Ta semaine')
+    : m === 'bilan' ? (local(pages.date).getDay() === 0 ? "Ta semaine s'achève" : 'Ta semaine dernière')
+    : (avance ? 'Pour la semaine qui vient' : 'Ta semaine');
+  // Le mois ne s'annonce qu'à son début et à sa fin. Le reste du temps, son onglet suffit.
+  const mm = pages.mois && momentAccueil('mois');
+  const mois = mm === 'bilan' ? `Relire ton mois ${deMois(pages.mois.a_relire.objectif.periode)}`
+    : mm === 'ecrire' && !enChemin() ? `Ouvrir ton mois ${deMois(pages.mois.du)}` : '';
   zone.innerHTML = `<button type="button" class="carnet-feuille carnet-petite" id="carnet-ouvrir">
     <span class="carnet-ctx">${annonce}</span>
     ${m === 'ecrire'
-      ? `<span class="carnet-q">Qu'est-ce qui te ferait envie${aVenir() ? '' : ' cette semaine'}\u00a0?</span>`
+      ? `<span class="carnet-q">Qu'est-ce qui te ferait envie${avance ? '' : ' cette semaine'}\u00a0?</span>`
       : `<span class="carnet-main carnet-extrait">${T(e.texte)}</span>`}
-    <span class="chev-plein" aria-hidden="true">⌄</span></button>`;
-  $('#carnet-ouvrir').onclick = ouvrir;
+    <span class="chev-plein" aria-hidden="true">⌄</span></button>
+    ${mois ? `<button type="button" class="carnet-discret carnet-lien-mois" id="carnet-mois">${mois}</button>` : ''}`;
+  $('#carnet-ouvrir').onclick = () => ouvrir('semaine');
+  if (mois) $('#carnet-mois').onclick = () => ouvrir('mois');
 }
 
 window.carnetRafraichir = async function () {
   const zone = $('#carnet-jour');
   if (!zone) return;
-  if (page && page.profil === profilId && page.date === aujourdhui()) feuilleDuJour();
+  if (pages && pages.profil === profilId && pages.date === aujourdhui()) feuilleDuJour();
   try {
     if (await charger()) feuilleDuJour(); else zone.innerHTML = '';
   } catch (e) {
-    if (!page || page.profil !== profilId)
+    if (!pages || pages.profil !== profilId)
       zone.innerHTML = `<p class="quoi">Ta page de la semaine s'ouvrira dès que la connexion reviendra.</p>`;
   }
 };
@@ -93,87 +130,147 @@ window.carnetRafraichir = async function () {
 const champ = (id, libelle, amorce) => `<div class="carnet-lignes">
   <textarea id="${id}" class="carnet-main" rows="4" aria-label="${libelle}" placeholder="${amorce}"></textarea></div>`;
 const message = '<p class="carnet-msg" id="carnet-msg" role="status"></p>';
-const pasHTML = e => e.objectif.pas.length ? `<div class="carnet-pas">${e.objectif.pas.map(p =>
-  `<p class="carnet-main"><span class="carnet-ctx">${JOURS[new Date(p.le).getDay()]}</span>${T(p.texte)}</p>`).join('')}</div>` : '';
+const liste = lignes => lignes.length ? `<div class="carnet-pas">${lignes.map(([quand, texte]) =>
+  `<p class="carnet-main"><span class="carnet-ctx">${quand}</span>${T(texte)}</p>`).join('')}</div>` : '';
+/* Sous l'objectif : les mots notés en route (la semaine), ou les semaines (le mois). */
+const pasHTML = (e, entrees) => liste(e.objectif.duree === 'mois'
+  ? semainesDu(e.objectif.periode, entrees || pages.mois.semaines).map(s => [joursSemaine(s.objectif.periode), s.texte])
+  : e.objectif.pas.map(p => [JOURS[new Date(p.le).getDay()], p.texte]));
 const butHTML = e => `<p class="carnet-main carnet-but">${T(e.texte)}</p>`;
-const feuille = (lundi, corps) => `<div class="carnet-tranche"><div class="carnet-feuille">
-  <p class="carnet-date">${nomSemaine(lundi)}</p>${corps}</div></div>`;
+const feuille = (titre, corps, onglets = '') => `<div class="carnet-tranche">${onglets}<div class="carnet-feuille">
+  <p class="carnet-date">${titre}</p>${corps}</div></div>`;
+const ongletsHTML = () => pages.mois ? `<div class="carnet-onglets" role="group" aria-label="Pages du carnet">${
+  [['semaine', 'Semaine'], ['mois', 'Mois']].map(([t, nom]) =>
+    `<button type="button" data-tome="${t}" aria-pressed="${t === tome}">${nom}</button>`).join('')}</div>` : '';
+
+/* Ce qui change entre la semaine et le mois. */
+const MOTS = {
+  semaine: {
+    titre: nom => `Bonne semaine${nom}`,
+    accueil: () => aVenir() ? "Voici ce qui t'accompagnera." : "Voici ce qui t'accompagne ces jours-ci.",
+    appel: () => butDuMois() ? "Y a-t-il un petit pas qui te ferait envie cette semaine\u00a0?"
+      : "Et toi, qu'est-ce qui te ferait envie cette semaine\u00a0?",
+    libelle: 'Ton objectif de la semaine', amorce: () => "Cette semaine, j'aimerais…",
+    lune: "L'autre question vient de la Lune, selon la phase de la semaine et le domaine de ta vie où elle passe.",
+    ecrit: () => aVenir() ? 'Pour la semaine qui vient, tu as écrit' : 'Cette semaine, tu as écrit',
+    finit: () => local(pages.date).getDay() === 0 ? "Ta semaine s'achève" : 'Ta semaine dernière',
+    regard: "Qu'est-ce que cette semaine t'a apporté\u00a0?", surLa: 'Ton regard sur la semaine',
+    exemples: 'Une surprise, une fierté, une chose apprise sur toi…',
+    autre: 'Ma semaine a pris un autre chemin', suivre: () => 'Poursuivre cet objectif', neuve: 'Nouvelle semaine',
+    changer: 'Changer mon objectif', fin: 'À la fin de la semaine',
+  },
+  mois: {
+    titre: nom => enChemin() ? `Le reste ${deMois(page().du)}` : `Bon mois ${deMois(page().du)}${nom}`,
+    accueil: () => aVenir() ? "Voici ce qui t'accompagnera." : "Voici ce qui t'accompagne ce mois-ci.",
+    appel: () => `Et toi, qu'est-ce que tu aimerais voir grandir ${enChemin() ? "d'ici la fin du mois" : 'ce mois-ci'}\u00a0?`,
+    libelle: 'Ton objectif du mois',
+    amorce: () => `${enChemin() ? `D'ici la fin ${deMois(page().du)}` : `En ${nomMois(page().du)}`}, j'aimerais…`,
+    lune: "L'autre question vient de la pleine Lune du mois et du domaine de ta vie où elle passe.",
+    ecrit: () => aVenir() ? `Pour ${nomMois(page().du)}, tu as écrit` : 'Ce mois-ci, tu as écrit',
+    finit: () => { const p = page().a_relire.objectif.periode;
+      return p === pages.date.slice(0, 8) + '01' ? `${majuscule(nomMois(p))} s'achève` : `Ton mois ${deMois(p)}`; },
+    regard: "Quand tu regardes ce mois, qu'est-ce qui te touche\u00a0?", surLa: 'Ton regard sur le mois',
+    exemples: 'Un moment, une personne, un changement en toi…',
+    autre: 'Mon mois a pris un autre chemin', suivre: () => `Poursuivre en ${nomMois(page().du)}`, neuve: 'Nouveau mois',
+    changer: 'Changer mon mois', fin: 'À la fin du mois',
+  },
+};
+
+/* L'objectif du mois, au-dessus de celui de la semaine. */
+function rappelDuMois() {
+  const e = tome === 'semaine' && butDuMois();
+  return e ? `<div class="carnet-du-mois"><p class="carnet-ctx">Ton mois ${deMois(e.objectif.periode)}</p>
+    <p class="carnet-main carnet-extrait">${T(e.texte)}</p></div>` : '';
+}
 
 const PAGES = {
   ecrire() {
-    const prenom = ((profils.find(p => p.id === profilId) || {}).nom_affiche || '').trim().split(/\s+/)[0];
+    const p = page(), mots = MOTS[tome], mois = rappelDuMois();
+    const prenom = ((profils.find(x => x.id === profilId) || {}).nom_affiche || '').trim().split(/\s+/)[0];
     const signes = { lune: ICONES_JOUR.phase, mois: TRAME, annee: SOLEIL };
-    const raisons = page.inspirations.filter(i => i.pourquoi).map(i =>
+    const raisons = p.inspirations.filter(i => i.pourquoi).map(i =>
       `<p>${i.source === 'mois' ? 'Pour ton mois' : 'Pour ton année'}, ${T(i.pourquoi[0].toLowerCase() + i.pourquoi.slice(1))}</p>`).join('');
-    // La Lune d'abord : c'est elle qui change le plus vite.
-    const ordre = [...page.inspirations].sort((a, b) => (b.source === 'lune') - (a.source === 'lune'));
-    return feuille(page.du, `
-      <h2 class="carnet-main carnet-titre">Bonne semaine${prenom ? `, ${T(prenom)}` : ''}</h2>
-      <p class="carnet-invite">${aVenir() ? "Voici ce qui t'accompagnera." : "Voici ce qui t'accompagne ces jours-ci."}<br>Prends ce qui te parle.</p>
-      <ul class="carnet-insp">${ordre.map(i => `<li>
+    // La semaine commence par la Lune, qui change le plus vite ; le mois, par son nombre.
+    const ordre = [...p.inspirations].sort((a, b) => tome === 'semaine' ? (b.source === 'lune') - (a.source === 'lune') : 0);
+    // Quand le mois a son objectif, la page de la semaine reste légère : une question, les autres sur demande.
+    const replier = mois && ordre.length > 1;
+    return feuille(nomPeriode(tome, p.du), `
+      <h2 class="carnet-main carnet-titre">${mots.titre(prenom ? `, ${T(prenom)}` : '')}</h2>
+      ${mois || ''}<p class="carnet-invite">${mots.accueil()}<br>Prends ce qui te parle.</p>
+      <ul class="carnet-insp">${ordre.map((i, n) => `<li${replier && n ? ' hidden' : ''}>
         <span class="carnet-signe">${icono(signes[i.source] || '', 20)}</span>
         <p class="carnet-ctx">${dire(i.contexte)}</p><p class="carnet-q">${dire(i.question)}</p></li>`).join('')}</ul>
-      <p class="carnet-appel">Et toi, qu'est-ce qui te ferait envie cette semaine\u00a0?</p>
-      ${champ('carnet-but', 'Ton objectif de la semaine', "Cette semaine, j'aimerais…")}${message}
+      ${replier ? '<button type="button" class="carnet-discret carnet-autres" id="carnet-autres">Voir d\'autres questions</button>' : ''}
+      <p class="carnet-appel">${mots.appel()}${mois ? '<span class="carnet-ctx carnet-permis">Il peut aussi parler de tout autre chose.</span>' : ''}</p>
+      ${champ('carnet-but', mots.libelle, mots.amorce())}${message}
       <div class="carnet-pied">
         <button type="button" class="carnet-discret" id="carnet-pourquoi" aria-expanded="false" aria-controls="carnet-source">D'où viennent ces questions\u00a0?</button>
         <button type="button" class="carnet-garder" id="carnet-garder">Garder ces mots</button></div>
       <div class="carnet-source" id="carnet-source" hidden>
         <p>Les nombres de ton mois et de ton année donnent chacun un thème. Une planète active dans le ciel choisit la question.</p>
-        ${raisons}${page.inspirations.some(i => i.source === 'lune')
-          ? "<p>L'autre question vient de la Lune, selon la phase de la semaine et le domaine de ta vie où elle passe.</p>" : ''}</div>`);
+        ${raisons}${p.inspirations.some(i => i.source === 'lune') ? `<p>${mots.lune}</p>` : ''}</div>`, ongletsHTML());
   },
   vivre() {
-    const e = page.entree, pas = e.objectif.pas;
+    const p = page(), e = p.entree, mots = MOTS[tome];
+    if (tome === 'mois') return feuille(nomPeriode(tome, p.du), `
+      <p class="carnet-invite">${mots.ecrit()}</p>${butHTML(e)}${pasHTML(e)}
+      <div class="carnet-pied"><button type="button" class="carnet-discret" id="carnet-changer">${mots.changer}</button>
+        <button type="button" class="carnet-garder" id="carnet-semaine">Ma semaine</button></div>`, ongletsHTML());
+    const pas = e.objectif.pas;
     // La question de taille ne sert qu'au moment d'écrire ; ensuite, on demande des nouvelles.
-    const nouveau = !pas.length && (aVenir() || iso(new Date(e.cree_le)) === page.date);
+    const nouveau = !pas.length && (aVenir() || iso(new Date(e.cree_le)) === pages.date);
     const suite = aVenir() && pas.length ? '' : `
-      <p class="carnet-appel">${nouveau ? dire(page.taille) : 'Comment ça se passe pour toi\u00a0?'}</p>
+      <p class="carnet-appel">${nouveau ? dire(p.taille) : 'Comment ça se passe pour toi\u00a0?'}</p>
       ${champ('carnet-pas', 'Quelques mots', "Quelques mots, si le cœur t'en dit…")}`;
-    return feuille(page.du, `
-      <p class="carnet-invite">${aVenir() ? 'Pour la semaine qui vient, tu as écrit' : 'Cette semaine, tu as écrit'}</p>
+    return feuille(nomPeriode(tome, p.du), `${rappelDuMois()}
+      <p class="carnet-invite">${mots.ecrit()}</p>
       ${butHTML(e)}${pasHTML(e)}${suite}${message}
       <div class="carnet-pied">
-        <button type="button" class="carnet-discret" id="carnet-changer">Changer mon objectif</button>
-        ${suite ? '<button type="button" class="carnet-garder" id="carnet-garder">Garder</button>' : ''}</div>`);
+        <button type="button" class="carnet-discret" id="carnet-changer">${mots.changer}</button>
+        ${suite ? '<button type="button" class="carnet-garder" id="carnet-garder">Garder</button>' : ''}</div>`, ongletsHTML());
   },
   bilan() {
-    const e = page.a_relire, fin = local(page.date).getDay() === 0;
-    return feuille(e.objectif.periode, `
-      <h2 class="carnet-main carnet-titre">${fin ? "Ta semaine s'achève" : 'Ta semaine dernière'}</h2>
+    const e = page().a_relire, mots = MOTS[tome];
+    return feuille(nomPeriode(tome, e.objectif.periode), `
+      <h2 class="carnet-main carnet-titre">${mots.finit()}</h2>
       <p class="carnet-invite">Tu avais écrit</p>${butHTML(e)}${pasHTML(e)}
-      <div id="carnet-regard"><p class="carnet-appel">Qu'est-ce que cette semaine t'a apporté\u00a0?</p></div>
-      ${champ('carnet-bilan', 'Ton regard sur la semaine', 'Une surprise, une fierté, une chose apprise sur toi…')}
-      <button type="button" class="carnet-discret" id="carnet-autre">Ma semaine a pris un autre chemin</button>${message}
+      <div id="carnet-regard"><p class="carnet-appel">${mots.regard}</p></div>
+      ${champ('carnet-bilan', mots.surLa, mots.exemples)}
+      <button type="button" class="carnet-discret" id="carnet-autre">${mots.autre}</button>${message}
       <div class="carnet-pied">
         <button type="button" class="carnet-discret" id="carnet-tourner">Tourner la page</button>
-        <button type="button" class="carnet-garder" id="carnet-garder">Déposer dans mon journal</button></div>`);
+        <button type="button" class="carnet-garder" id="carnet-garder">Déposer dans mon journal</button></div>`, ongletsHTML());
   },
   depose() {
-    const e = page.a_relire;
-    return feuille(e.objectif.periode, `
+    const e = page().a_relire, mots = MOTS[tome], ouverte = page().entree;
+    return feuille(nomPeriode(tome, e.objectif.periode), `
       <h2 class="carnet-main carnet-titre">C'est dans ton journal</h2>
       ${butHTML(e)}${pasHTML(e)}<p class="carnet-main carnet-lu">${T(e.objectif.bilan.texte)}</p>
       <div class="carnet-pied">
-        ${page.entree ? '' : '<button type="button" class="carnet-discret" id="carnet-suivre">Poursuivre cet objectif</button>'}
-        <button type="button" class="carnet-garder" id="carnet-tourner">${page.entree ? 'Tourner la page' : 'Nouvelle semaine'}</button></div>`);
+        ${ouverte ? '' : `<button type="button" class="carnet-discret" id="carnet-suivre">${mots.suivre()}</button>`}
+        <button type="button" class="carnet-garder" id="carnet-tourner">${ouverte ? 'Tourner la page' : mots.neuve}</button></div>`, ongletsHTML());
   },
 };
 
-async function ouvrir() {
-  if (page.date !== aujourdhui() || page.profil !== profilId) {      // l'app est restée ouverte la nuit
+async function ouvrir(t) {
+  if (pages.date !== aujourdhui() || pages.profil !== profilId) {    // l'app est restée ouverte la nuit
     try { await charger(); } catch (e) { /* hors connexion : la page déjà là reste lisible */ }
   }
-  if (page) dessiner();
+  if (!pages) return;
+  tome = pages.mois ? t : 'semaine';
+  dessiner();
 }
 
-function aller(m) { vue = m; dessiner(); }
+function aller(m) { vues[tome] = m; dessiner(); }
 
 function dessiner() {
-  const m = moment();
+  const m = moment(), p = page();
   ouvrirAnglePlein('', PAGES[m](), 'carnet');
   $('.angle-plein-corps').scrollTop = 0;
   feuilleDuJour();
+  document.querySelectorAll('.carnet-onglets button').forEach(b => {
+    b.onclick = () => { tome = b.dataset.tome; dessiner(); $(`.carnet-onglets [data-tome="${tome}"]`)?.focus({ preventScroll: true }); };
+  });
   const bouton = $('#carnet-garder');
   const lier = (id, cle, garder) => {
     const c = $('#' + id);
@@ -187,35 +284,47 @@ function dessiner() {
     bouton.onclick = () => garder(c.value.trim(), cle);
   };
   const clic = (id, f) => { const b = $('#' + id); if (b) b.onclick = f; };
+  const tourner = () => aller(p.entree ? 'vivre' : 'ecrire');
 
   if (m === 'ecrire') {
-    lier('carnet-but', 'but' + page.du, garderObjectif);
+    lier('carnet-but', cleBut(), garderObjectif);
+    clic('carnet-autres', ev => {
+      document.querySelectorAll('.carnet-insp li').forEach(l => { l.hidden = false; });
+      ev.currentTarget.remove();
+    });
     clic('carnet-pourquoi', ev => {
       const s = $('#carnet-source');
       s.hidden = !s.hidden;
       ev.currentTarget.setAttribute('aria-expanded', !s.hidden);
     });
   } else if (m === 'vivre') {
-    lier('carnet-pas', 'pas' + page.entree.id, garderPas);
-    clic('carnet-changer', () => { reprendre(page.entree.texte); });
+    lier('carnet-pas', 'pas' + p.entree.id, garderPas);
+    clic('carnet-changer', () => { reprendre(p.entree.texte); });
+    clic('carnet-semaine', () => { tome = 'semaine'; dessiner(); });
   } else if (m === 'bilan') {
-    lier('carnet-bilan', 'bilan' + page.a_relire.id, garderBilan);
+    lier('carnet-bilan', 'bilan' + p.a_relire.id, garderBilan);
     clic('carnet-autre', ev => {
-      const a = page.autre_chemin;
+      const a = p.autre_chemin;
       $('#carnet-regard').innerHTML = `<p class="carnet-appel carnet-appel-doux"><span class="carnet-ctx">${dire(a.contexte)}</span>${dire(a.question)}</p>`;
       $('#carnet-bilan').placeholder = 'Du repos, du temps, un coup de main…';
       ev.currentTarget.remove();
       $('#carnet-bilan').focus();
     });
-    clic('carnet-tourner', () => aller(page.entree ? 'vivre' : 'ecrire'));
+    clic('carnet-tourner', tourner);
   } else {
-    clic('carnet-suivre', () => reprendre(page.a_relire.texte));
-    clic('carnet-tourner', () => aller(page.entree ? 'vivre' : 'ecrire'));
+    clic('carnet-suivre', () => {
+      // « En janvier, j'aimerais… » devient « En février, j'aimerais… »
+      const avant = tome === 'mois' && p.a_relire.objectif.periode;
+      reprendre(avant ? p.a_relire.texte.replace(new RegExp(`^(En |D['’]ici la fin d(e |['’]))${nomMois(avant)}(?=[\\s,])`, 'i'),
+        `En ${nomMois(p.du)}`) : p.a_relire.texte);
+    });
+    clic('carnet-tourner', tourner);
   }
 }
 
+const cleBut = () => 'but' + tome + page().du;
 function reprendre(texte) {
-  const cle = 'but' + page.du;
+  const cle = cleBut();
   if (!(brouillons[cle] || '').trim()) brouillons[cle] = texte;
   aller('ecrire');
 }
@@ -226,7 +335,7 @@ async function envoyer(methode, chemin, corps, cle) {
   bouton.disabled = true;
   avertir('');
   try {
-    const r = await fetch(`/api/journal/${page.profil}/${chemin}`, {
+    const r = await fetch(`/api/journal/${pages.profil}/${chemin}`, {
       method: methode, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corps) });
     const d = await r.json().catch(() => ({}));
     if (r.ok) { delete brouillons[cle]; return d; }
@@ -239,25 +348,34 @@ async function envoyer(methode, chemin, corps, cle) {
   return null;
 }
 
+/* La personne a pu changer d'onglet pendant l'envoi : on range la réponse à sa place. */
+function ranger(t, cle, e, m) {
+  pages[t][cle] = e;
+  vues[t] = m;
+  if (e.objectif.duree === 'semaine' && pages.mois)
+    pages.mois.semaines = [...pages.mois.semaines.filter(s => s.id !== e.id), e];
+  if (t === tome && $('#angle-plein.carnet')) dessiner(); else feuilleDuJour();
+}
 async function garderObjectif(texte, cle) {
-  const e = await envoyer('PUT', 'objectif/semaine', { texte, date: page.du > page.date ? page.du : page.date }, cle);
-  if (e) { page.entree = e; aller('vivre'); }
+  const t = tome, p = page();
+  const e = await envoyer('PUT', `objectif/${t}`, { texte, date: p.du > pages.date ? p.du : pages.date }, cle);
+  if (e) ranger(t, 'entree', e, 'vivre');
 }
 async function garderPas(texte, cle) {
-  const e = await envoyer('PATCH', page.entree.id, { pas: texte }, cle);
-  if (e) { page.entree = e; aller('vivre'); }
+  const t = tome, e = await envoyer('PATCH', page().entree.id, { pas: texte }, cle);
+  if (e) ranger(t, 'entree', e, 'vivre');
 }
 async function garderBilan(texte, cle) {
-  const e = await envoyer('PATCH', page.a_relire.id, { bilan: texte }, cle);
-  if (e) { page.a_relire = e; aller('depose'); }
+  const t = tome, e = await envoyer('PATCH', page().a_relire.id, { bilan: texte }, cle);
+  if (e) ranger(t, 'a_relire', e, 'depose');
 }
 
-/* ─── Relire, depuis le journal ─── */
-window.carnetNomSemaine = nomSemaine;
-window.carnetRelire = function (e) {
-  const b = e.objectif.bilan;
-  ouvrirAnglePlein('', feuille(e.objectif.periode, `<p class="carnet-invite">Tu avais écrit</p>
-    ${butHTML(e)}${pasHTML(e)}${b ? `<p class="carnet-ctx carnet-regard-lu">À la fin de la semaine</p>
+/* ─── Relire, depuis le journal ─── `entrees` : tout le journal, pour les semaines du mois. */
+window.carnetNomPeriode = o => nomPeriode(o.duree, o.periode);
+window.carnetRelire = function (e, entrees) {
+  const b = e.objectif.bilan, o = e.objectif;
+  ouvrirAnglePlein('', feuille(nomPeriode(o.duree, o.periode), `<p class="carnet-invite">Tu avais écrit</p>
+    ${butHTML(e)}${pasHTML(e, entrees)}${b ? `<p class="carnet-ctx carnet-regard-lu">${MOTS[o.duree].fin}</p>
     <p class="carnet-main carnet-lu">${T(b.texte)}</p>` : ''}
     <div class="carnet-pied"><button type="button" class="carnet-discret" id="carnet-retour">Revenir au journal</button></div>`), 'carnet');
   $('.angle-plein-corps').scrollTop = 0;

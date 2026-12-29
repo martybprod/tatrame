@@ -3,8 +3,9 @@
 Même recette que outils/reformulation.py, pour des textes très courts : une
 question se juge sur son ton, pas sur son nombre de mots.
 
-    python outils/reformulation_objectifs.py exporter
-        → reformulation/objectifs-lot1.md à objectifs-lot4.md, à coller dans ChatGPT
+    python outils/reformulation_objectifs.py exporter [5 6]
+        → reformulation/objectifs-lot1.md à objectifs-lot6.md, à coller dans ChatGPT
+        (1 à 4 : la semaine ; 5 et 6 : le mois ; sans numéro, tous)
     Le retour va dans reformulation/objectifs-lot1.reformule.md (même nom).
     python outils/reformulation_objectifs.py integrer reformulation/objectifs-lot1.reformule.md
         → contrôles et rapport ; rien n'est écrit dans le corpus
@@ -39,7 +40,8 @@ PHASES = {"nouvelle": "Nouvelle Lune, ce qui pourrait commencer",
           "dernier_quartier": "Dernier quartier, ce qu'on pourrait alléger"}
 LOTS = (("nombres", "12345"), ("nombres", "6789"),
         ("maisons", [str(m) for m in range(1, 7)]),
-        ("maisons", [str(m) for m in range(7, 13)]))
+        ("maisons", [str(m) for m in range(7, 13)]),
+        ("mois", "12345"), ("mois", "6789L"))      # L : la pleine Lune du mois
 MOTS_QUESTION, MOTS_TEMPS, MOTS_LIEU = 18, 14, 14
 
 CONSIGNES = f"""## Consignes, à lire avant tout
@@ -95,6 +97,16 @@ def _elements(d, section, cles):
             for planete, f in d["nombres"][c].items():
                 yield (f"objectifs:nombres:{c}-{planete}", f"Nombre {c}, {f['facette']}",
                        [("Contexte", DEBUT_TEMPS, f, "temps"), ("Question", "", f, "question")])
+        elif section == "mois" and c == "L":
+            for maison, m in d["maisons"].items():
+                for i, q in enumerate(m["mois"], 1):
+                    yield (f"objectifs:mois:lune-{maison}-{i}",
+                           f"« La pleine Lune du 22 passe dans {m['lieu']}. »", [("Question", "", q, "question")])
+        elif section == "mois":
+            for planete, f in d["nombres"][c].items():
+                yield (f"objectifs:mois:{c}-{planete}",
+                       f"{f['facette']}. « Janvier est pour toi un temps {f['temps']}. »",
+                       [("Question", "", f["mois"], "question")])
         else:
             m = d["maisons"][c]
             yield (f"objectifs:maisons:{c}-lieu", f"Maison {c}, le domaine",
@@ -103,6 +115,52 @@ def _elements(d, section, cles):
                 for i, q in enumerate(m[phase], 1):
                     yield (f"objectifs:maisons:{c}-{phase}-{i}", f"Maison {c}, {esprit}",
                            [("Question", "", q, "question")])
+
+
+#: Les consignes parlent de la semaine ; pour le mois, on change ces passages.
+DU_MOIS = (
+    ("""Chaque lundi, l'app en montre deux ou trois. Elles aident la personne à trouver **son propre objectif** de la
+semaine, qu'elle écrit ensuite avec ses mots.""",
+     """Au début du mois, l'app en montre deux ou trois. Elles aident la personne à trouver **son propre objectif** du
+mois, qu'elle écrit ensuite avec ses mots. Les questions parlent d'un mois entier, pas d'une journée.
+
+Pour chaque élément, tu reçois trois choses : entre guillemets, la phrase que l'app affiche juste au-dessus de la
+question ; la question à reformuler ; et, après « Déjà posée », ce que l'app demande sur le même sujet pendant la
+semaine. Seule la question est à reformuler."""),
+    ("reformuler chaque question et chaque phrase de contexte pour qu'elles sonnent juste",
+     "reformuler chaque question pour qu'elle sonne juste"),
+    ("personne attentive les posait à voix haute", "personne attentive la posait à voix haute"),
+    ("""Plus de la moitié des questions contiennent « aimerais ». Garde-le là où il est le plus
+   doux et trouve d'autres façons de dire ailleurs, sans devenir plus directif.""",
+     """« As-tu envie », « voudrais-tu » et « aimerais-tu » reviennent souvent. Garde-les là où ils sont
+   le plus doux et trouve d'autres façons de dire ailleurs, sans devenir plus directif."""),
+    (re.compile(r"13\. \*\*Contexte\*\*.*?(?=15\. )", re.S),
+     """13. **Ne redemande pas ce qui est « Déjà posé ».** La question du mois regarde plus loin que celle de la semaine.
+14. **N'écris pas « ce mois-ci » partout.** Garde-le seulement quand la question en a besoin.
+"""),
+    ("les mots de son contexte", "les mots de la phrase entre guillemets"),
+    ("et les étiquettes `Contexte :`, `Domaine :` et `Question :`", "et l'étiquette `Question :`. Laisse tomber les lignes « Déjà posée »"),
+)
+
+
+def _consignes_du_mois():
+    texte = CONSIGNES
+    for avant, apres in DU_MOIS:
+        neuf = avant.sub(lambda _: apres, texte) if isinstance(avant, re.Pattern) else texte.replace(avant, apres)
+        assert neuf != texte, f"passage introuvable dans les consignes : {avant}"
+        texte = neuf
+    return texte
+
+
+def _deja_posees(d, ident):
+    """Les questions de la semaine sur le même sujet, pour que le mois ne les répète pas."""
+    _, section, cle = ident.split(":")
+    if section != "mois":
+        return []
+    if cle.startswith("lune-"):
+        return [q["question"] for q in d["maisons"][cle.split("-")[1]]["pleine"]]
+    nombre, planete = cle.split("-")
+    return [d["nombres"][nombre][planete]["question"]]
 
 
 def _tous(d):
@@ -115,18 +173,24 @@ def _fin(debut, texte):
     return debut + texte + ("." if debut else "")
 
 
-def exporter(dossier=DOSSIER):
+def exporter(dossier=DOSSIER, lots=None):
     d = json.loads(CORPUS.read_text())
     dossier.mkdir(exist_ok=True)
     faits = []
     for n, (section, cles) in enumerate(LOTS, 1):
+        if lots and n not in lots:
+            continue
         elements = list(_elements(d, section, cles))
-        lignes = [f"# Ta Trame, les questions de la semaine, lot {n} sur {len(LOTS)}", "",
-                  CONSIGNES, "## Les textes", ""]
+        du_mois = section == "mois"
+        consignes = _consignes_du_mois() if du_mois else CONSIGNES
+        lignes = [f"# Ta Trame, les questions {'du mois' if du_mois else 'de la semaine'}, lot {n} sur {len(LOTS)}",
+                  "", consignes, "## Les textes", ""]
         for ident, titre, champs in elements:
             lignes += [f"#### [{ident}] {titre}", ""]
             for etiquette, debut, objet, cle in champs:
                 lignes += [f"{etiquette} : {_fin(debut, objet[cle])}", ""]
+            if deja := _deja_posees(d, ident):
+                lignes += [f"Déjà posée : {' / '.join(deja)}", ""]
         f = dossier / f"objectifs-lot{n}.md"
         f.write_text("\n".join(lignes))
         faits.append(f)
@@ -268,7 +332,7 @@ def integrer(chemin, appliquer=False):
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["exporter"]:
-        exporter()
+        exporter(lots=[int(n) for n in a[1:]])
     elif a[:1] == ["integrer"] and len(a) >= 2:
         integrer(a[1], "--appliquer" in a)
     else:

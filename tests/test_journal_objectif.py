@@ -220,3 +220,41 @@ def test_la_page_porte_ses_questions(carnet):
 def test_la_page_refuse_une_date_folle_et_un_autre_compte(carnet):
     assert _page(carnet, "hier").status_code == 400
     assert _page(_client("un-autre"), LUNDI).status_code == 401
+
+
+# --------------------------------------------------------------- la page du mois
+
+def test_le_mois_a_son_propre_objectif(espace, client):
+    semaine, mois = _ecrire(client).get_json(), _ecrire(client, "Un mois doux", "mois").get_json()
+    premier = _aujourdhui().replace(day=1).isoformat()
+    assert mois["id"] == f"objectif-mois-{premier}" != semaine["id"]
+    assert mois["objectif"] == {"duree": "mois", "periode": premier, "pas": [], "bilan": None}
+    assert _completer(client, mois["id"], bilan="Ça m'a fait du bien.").status_code == 200
+    relu = _ecrire(client, "Un mois plus doux", "mois").get_json()
+    assert relu["objectif"]["bilan"]["texte"] == "Ça m'a fait du bien."
+    assert len(_sur_disque(espace)) == len(ANCIENNES) + 2
+
+
+def test_la_page_du_mois_rassemble_les_semaines(carnet, espace):
+    fichier = espace / "journal" / f"{PID}.json"
+    entrees = _sur_disque(espace) + [
+        {"id": "objectif-mois-2027-01-01", "texte": "janvier", "cree_le": "2027-01-01T08:00:00-05:00",
+         "objectif": {"duree": "mois", "periode": "2027-01-01", "pas": [], "bilan": None}}]
+    fichier.write_text(json.dumps(entrees), encoding="utf-8")
+
+    def page(date):
+        return carnet.get(f"/api/journal/{PID}/objectif/mois?date={date}").get_json()
+    p = page("2027-01-15")
+    assert p["entree"]["texte"] == "janvier" and p["a_relire"] is None
+    assert [s["texte"] for s in p["semaines"]] == ["2026-12-28", "2027-01-04"]
+    assert p["autre_chemin"]["question"].endswith("ce mois-ci ?")
+    fin = page("2027-01-31")
+    assert (fin["du"], fin["entree"], fin["a_relire"]["texte"]) == ("2027-02-01", None, "janvier")
+    # L'objectif du mois ne se mêle pas à celui de la semaine.
+    assert _page(carnet, LUNDI).get_json()["entree"]["texte"] == "2027-01-04"
+
+
+def test_la_page_du_mois_est_fermee_a_cle_et_refuse_l_inconnu(carnet):
+    assert _client("un-autre").get(f"/api/journal/{PID}/objectif/mois").status_code == 401
+    assert carnet.get(f"/api/journal/{PID}/objectif/decennie").status_code == 404
+    assert carnet.get(f"/api/journal/{PID}/objectif/mois?date=hier").status_code == 400

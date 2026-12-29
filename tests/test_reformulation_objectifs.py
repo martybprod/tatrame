@@ -34,11 +34,11 @@ def test_un_aller_retour_sans_changement_ne_change_rien(atelier):
     avant = RO.CORPUS.read_text()
     RO.exporter(atelier)
     total = 0
-    for lot in range(1, 5):
+    for lot in range(1, 7):
         r = RO.integrer(_retour(atelier, lot), appliquer=True)
         assert (r["changes"], r["refuses"], r["manquants"]) == (0, 0, 0)
         total += r["inchanges"]
-    assert total == 72 * 2 + 96 + 12
+    assert total == 72 * 2 + 96 + 12 + 96
     assert RO.CORPUS.read_text() == avant
 
 
@@ -81,3 +81,30 @@ def test_un_doublon_et_un_oubli_sont_signales(atelier):
     r = RO.integrer(_retour(atelier, 1, lambda t: re.sub(
         r"#### \[objectifs:nombres:1-mars\].*?(?=####)", "", t, flags=re.S)))
     assert r["manquants"] == 1
+
+
+def test_les_lots_du_mois_ont_leurs_propres_consignes(atelier):
+    RO.exporter(atelier, lots=[5, 6])
+    assert {f.name for f in atelier.glob("objectifs-lot*.md")} == {"objectifs-lot5.md", "objectifs-lot6.md"}
+    texte = (atelier / "objectifs-lot5.md").read_text()
+    consignes, textes = texte.split("## Les textes")
+    for mot in ("Chaque lundi", "Contexte", "Domaine", "nouvelle Lune"):
+        assert mot not in consignes
+    assert re.findall(r"^(\d+)\. ", consignes, re.M) == [str(n) for n in range(1, 17)]
+    assert textes.count("Question : ") == textes.count("Déjà posée : ") == 40
+
+
+def test_un_retour_du_mois_arrive_au_bon_endroit(atelier):
+    RO.exporter(atelier, lots=[5, 6])
+    d = json.loads(RO.CORPUS.read_text())
+    f, l = d["nombres"]["1"]["mars"], d["maisons"]["7"]["mois"][1]
+    # ChatGPT peut oublier les lignes « Déjà posée » : elles ne comptent pas.
+    sans = lambda t: re.sub(r"Déjà posée : .*\n", "", t)  # noqa: E731
+    r5 = RO.integrer(_retour(atelier, 5, lambda t: sans(t).replace(
+        f["mois"]["question"], "Quel projet te ferait plaisir ?")), appliquer=True)
+    r6 = RO.integrer(_retour(atelier, 6, lambda t: sans(t).replace(
+        l["question"], "Quels mots voudrais-tu offrir ?")), appliquer=True)
+    assert all((r["changes"], r["refuses"], r["manquants"]) == (1, 0, 0) for r in (r5, r6))
+    neuf = json.loads(RO.CORPUS.read_text())
+    assert neuf["nombres"]["1"]["mars"] == {**f, "mois": {**f["mois"], "question": "Quel projet te ferait plaisir ?"}}
+    assert neuf["maisons"]["7"]["mois"][1]["question"] == "Quels mots voudrais-tu offrir ?"

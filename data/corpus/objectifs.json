@@ -1,6 +1,6 @@
 {
  "_charte": "data/corpus/CHARTE.md",
- "_note": "Les questions de la semaine (objectifs). Chaque nombre a huit facettes, chacune reliée à une planète. L'app écrit « Ton mois est un temps » ou « Ton année est un temps » devant `temps`. Chaque maison a un `lieu` (« La pleine Lune passe mardi dans … ») et deux questions par phase, servies en alternance. `facette` et les sources sont internes, jamais affichées. Le choix : moteur/objectifs.py. Ton : inviter, ne rien supposer, ne jamais donner de tâche. `taille` : une question facultative, une fois l'objectif écrit, choisie par la planète du mois. `autre_chemin` : la question du bilan quand la semaine a pris une autre direction.",
+ "_note": "Les questions de la semaine (objectifs). Chaque nombre a huit facettes, chacune reliée à une planète. L'app écrit « Ton mois est un temps » ou « Ton année est un temps » devant `temps`. Chaque maison a un `lieu` (« La pleine Lune passe mardi dans … ») et deux questions par phase, servies en alternance. `facette` et les sources sont internes, jamais affichées. Le choix : moteur/objectifs.py. Ton : inviter, ne rien supposer, ne jamais donner de tâche. `taille` : une question facultative, une fois l'objectif écrit, choisie par la planète du mois. `autre_chemin` : la question du bilan quand la semaine a pris une autre direction. Les questions du mois : la clé `mois` de chaque facette, et deux par maison pour la pleine Lune.",
  "nombres": {
   "1": {
    "mars": {
@@ -8,56 +8,96 @@
     "temps": "pour donner vie à un nouveau projet, même modeste",
     "question": "Qu'est-ce que tu aimerais commencer ?",
     "source_livre": "d'après Robert M. Sapolsky",
-    "source_idee": "§24.39"
+    "source_idee": "§24.39",
+    "mois": {
+     "question": "Quel projet aimerais-tu voir prendre forme d'ici la fin du mois ?",
+     "source_livre": "d'après Robert M. Sapolsky",
+     "source_idee": "§24.39"
+    }
    },
    "jupiter": {
     "facette": "L'élan",
     "temps": "pour suivre ce qui te donne de l'énergie",
     "question": "Qu'est-ce qui te donne envie d'avancer en ce moment ?",
     "source_livre": "d'après Rick Rubin",
-    "source_idee": "§6.16"
+    "source_idee": "§6.16",
+    "mois": {
+     "question": "À quoi as-tu envie de consacrer ton énergie, tout au long du mois ?",
+     "source_livre": "d'après Rick Rubin",
+     "source_idee": "§6.16"
+    }
    },
    "soleil": {
     "facette": "L'accord avec toi",
     "temps": "pour mieux te connaître et respecter ce qui compte pour toi",
     "question": "Dans quelles situations te sens-tu pleinement en accord avec toi-même ?",
     "source_livre": "d'après Stephen R. Covey",
-    "source_idee": "§4.17"
+    "source_idee": "§4.17",
+    "mois": {
+     "question": "Qu'est-ce qui rendrait ce mois vraiment à ton image ?",
+     "source_livre": "d'après Stephen R. Covey",
+     "source_idee": "§4.17"
+    }
    },
    "mercure": {
     "facette": "La décision",
     "temps": "pour décider par toi-même",
     "question": "Y a-t-il un choix que tu aimerais faire selon tes propres envies ?",
     "source_livre": "d'après Patrice Ras",
-    "source_idee": "§10.35"
+    "source_idee": "§10.35",
+    "mois": {
+     "question": "Quelle décision voudrais-tu avoir prise à la fin du mois ?",
+     "source_livre": "d'après Patrice Ras",
+     "source_idee": "§10.35"
+    }
    },
    "pluton": {
     "facette": "Le courage",
     "temps": "pour avancer même avec un peu de peur",
     "question": "Qu'aimerais-tu avoir le courage de faire ?",
     "source_livre": "d'après Elizabeth Gilbert",
-    "source_idee": "§2.2"
+    "source_idee": "§2.2",
+    "mois": {
+     "question": "Qu'est-ce que tu oserais tenter, si tu pouvais y aller à tout petits pas ?",
+     "source_livre": "d'après Elizabeth Gilbert",
+     "source_idee": "§2.2"
+    }
    },
    "uranus": {
     "facette": "Un coin à toi",
     "temps": "pour avoir un projet bien à toi",
     "question": "Quel coin de ta vie aimerais-tu aménager à ta façon ?",
     "source_livre": "d'après Steven Pressfield",
-    "source_idee": "§8.27"
+    "source_idee": "§8.27",
+    "mois": {
+     "question": "Qu'est-ce que tu ferais de quelques heures rien qu'à toi, chaque semaine ?",
+     "source_livre": "d'après Steven Pressfield",
+     "source_idee": "§8.27"
+    }
    },
    "saturne": {
     "facette": "Qui tu deviens",
     "temps": "pour devenir un peu plus toi",
     "question": "Quelle part de toi aimerais-tu développer au fil du temps ?",
     "source_livre": "d'après James Clear",
-    "source_idee": "§1.9"
+    "source_idee": "§1.9",
+    "mois": {
+     "question": "Quelle qualité aimerais-tu cultiver au fil du mois ?",
+     "source_livre": "d'après James Clear",
+     "source_idee": "§1.9"
+    }
    },
    "neptune": {
     "facette": "L'idée fragile",
     "temps": "pour protéger une idée toute neuve",
     "question": "Y a-t-il une idée que tu aimerais explorer davantage ?",
     "source_livre": "d'après Rick Rubin",
-    "source_idee": "§6.14"
+    "source_idee": "§6.14",
+    "mois": {
+     "question": "Quelle petite envie mériterait un peu de place dans ton mois ?",
+     "source_livre": "d'après Rick Rubin",
+     "source_idee": "§6.14"
+    }
    }
   },
   "2": {
@@ -66,56 +106,96 @@
     "temps": "pour laisser mûrir les choses",
     "question": "Qu'est-ce que tu aimerais voir évoluer à son propre rythme ?",
     "source_livre": "d'après James Clear",
-    "source_idee": "§1.2"
+    "source_idee": "§1.2",
+    "mois": {
+     "question": "Quel projet ou quelle relation voudrais-tu laisser grandir sans te presser ?",
+     "source_livre": "d'après James Clear",
+     "source_idee": "§1.2"
+    }
    },
    "jupiter": {
     "facette": "L'appui",
     "temps": "pour trouver du soutien auprès des autres",
     "question": "Pour quoi aimerais-tu un coup de main ?",
     "source_livre": "d'après Brené Brown",
-    "source_idee": "§20.22"
+    "source_idee": "§20.22",
+    "mois": {
+     "question": "Sur qui peux-tu compter au fil du mois ?",
+     "source_livre": "d'après Brené Brown",
+     "source_idee": "§20.22"
+    }
    },
    "neptune": {
     "facette": "L'écoute",
     "temps": "pour écouter vraiment",
     "question": "Y a-t-il une personne que tu aimerais mieux comprendre ?",
     "source_livre": "d'après Stephen R. Covey",
-    "source_idee": "§4.33"
+    "source_idee": "§4.33",
+    "mois": {
+     "question": "Qui aurais-tu envie d'entendre raconter sa vie ?",
+     "source_livre": "d'après Stephen R. Covey",
+     "source_idee": "§4.33"
+    }
    },
    "lune": {
     "facette": "La sensibilité",
     "temps": "pour prendre soin de ta sensibilité",
     "question": "Qu'est-ce qui te touche, ces jours-ci ?",
     "source_livre": "d'après Rick Rubin",
-    "source_idee": "§6.2"
+    "source_idee": "§6.2",
+    "mois": {
+     "question": "Qu'est-ce qui rendrait ce mois plus doux pour toi ?",
+     "source_livre": "d'après Rick Rubin",
+     "source_idee": "§6.2"
+    }
    },
    "venus": {
     "facette": "L'entente",
     "temps": "pour rapprocher des points de vue différents",
     "question": "Y a-t-il une entente que tu aimerais clarifier ?",
     "source_livre": "d'après Stephen R. Covey",
-    "source_idee": "§4.31"
+    "source_idee": "§4.31",
+    "mois": {
+     "question": "Avec qui aimerais-tu que les choses soient plus simples ?",
+     "source_livre": "d'après Stephen R. Covey",
+     "source_idee": "§4.31"
+    }
    },
    "mercure": {
     "facette": "La parole douce",
     "temps": "pour dire les choses avec délicatesse",
     "question": "Y a-t-il quelque chose que tu aimerais exprimer avec douceur ?",
     "source_livre": "d'après Gary Chapman",
-    "source_idee": "§18.21"
+    "source_idee": "§18.21",
+    "mois": {
+     "question": "Quelle conversation as-tu envie de préparer tranquillement ?",
+     "source_livre": "d'après Gary Chapman",
+     "source_idee": "§18.21"
+    }
    },
    "mars": {
     "facette": "Faire équipe",
     "temps": "pour avancer à deux",
     "question": "Avec qui aimerais-tu réaliser un projet qui te tient à cœur ?",
     "source_livre": "d'après Stephen R. Covey",
-    "source_idee": "§4.37"
+    "source_idee": "§4.37",
+    "mois": {
+     "question": "Qu'est-ce qui serait plus agréable à faire avec quelqu'un ?",
+     "source_livre": "d'après Stephen R. Covey",
+     "source_idee": "§4.37"
+    }
    },
    "soleil": {
     "facette": "Les petits progrès",
     "temps": "pour remarquer ce qui avance sans bruit",
     "question": "Quel petit progrès t'a fait du bien récemment ?",
     "source_livre": "d'après James Clear",
-    "source_idee": "§1.36"
+    "source_idee": "§1.36",
+    "mois": {
+     "question": "À la fin du mois, quels petits changements te feraient sourire ?",
+     "source_livre": "d'après James Clear",
+     "source_idee": "§1.36"
+    }
    }
   },
   "3": {
@@ -124,56 +204,96 @@
     "temps": "pour montrer ce qui vit en toi",
     "question": "Y a-t-il quelque chose que tu aimerais partager ?",
     "source_livre": "d'après Rick Rubin",
-    "source_idee": "§6.31"
+    "source_idee": "§6.31",
+    "mois": {
+     "question": "Qu'est-ce que tu aimerais que les autres connaissent mieux de toi ?",
+     "source_livre": "d'après Rick Rubin",
+     "source_idee": "§6.31"
+    }
    },
    "soleil": {
     "facette": "La joie",
     "temps": "pour faire de la place à la joie",
     "question": "Qu'est-ce qui rend tes journées plus belles ?",
     "source_livre": "d'après Brené Brown",
-    "source_idee": "§12.29"
+    "source_idee": "§12.29",
+    "mois": {
+     "question": "Quel moment joyeux voudrais-tu inscrire dans ton mois ?",
+     "source_livre": "d'après Brené Brown",
+     "source_idee": "§12.29"
+    }
    },
    "saturne": {
     "facette": "Le choix",
     "temps": "pour choisir parmi ce qui te plaît",
     "question": "Parmi toutes tes envies, laquelle compte le plus pour toi ?",
     "source_livre": "d'après Greg McKeown",
-    "source_idee": "§14.17"
+    "source_idee": "§14.17",
+    "mois": {
+     "question": "Quels projets as-tu envie de garder pour ce mois-ci ?",
+     "source_livre": "d'après Greg McKeown",
+     "source_idee": "§14.17"
+    }
    },
    "neptune": {
     "facette": "La création",
     "temps": "pour créer avec tes mains, ta voix ou tes mots",
     "question": "Qu'est-ce que tu aimerais fabriquer, écrire ou inventer ?",
     "source_livre": "d'après Brené Brown",
-    "source_idee": "§20.33"
+    "source_idee": "§20.33",
+    "mois": {
+     "question": "Quelle création aimerais-tu voir avancer ce mois-ci ?",
+     "source_livre": "d'après Brené Brown",
+     "source_idee": "§20.33"
+    }
    },
    "venus": {
     "facette": "Les amis",
     "temps": "pour voir du monde et t'amuser",
     "question": "Avec qui aimerais-tu passer un bon moment ?",
     "source_livre": "d'après Sonja Lyubomirsky",
-    "source_idee": "§26.37"
+    "source_idee": "§26.37",
+    "mois": {
+     "question": "Qui aimerais-tu voir plus souvent ?",
+     "source_livre": "d'après Sonja Lyubomirsky",
+     "source_idee": "§26.37"
+    }
    },
    "pluton": {
     "facette": "Ta place",
     "temps": "pour prendre ta place",
     "question": "Où aimerais-tu faire entendre ta voix ?",
     "source_livre": "d'après Elizabeth Gilbert",
-    "source_idee": "§2.16"
+    "source_idee": "§2.16",
+    "mois": {
+     "question": "Dans quel projet as-tu envie de t'affirmer un peu plus ?",
+     "source_livre": "d'après Elizabeth Gilbert",
+     "source_idee": "§2.16"
+    }
    },
    "mars": {
     "facette": "Aller au bout",
     "temps": "pour mener une chose jusqu'au bout",
     "question": "Qu'est-ce que tu aurais du plaisir à terminer ?",
     "source_livre": "d'après Elizabeth Gilbert",
-    "source_idee": "§2.29"
+    "source_idee": "§2.29",
+    "mois": {
+     "question": "Qu'est-ce qui te soulagerait, une fois terminé ?",
+     "source_livre": "d'après Elizabeth Gilbert",
+     "source_idee": "§2.29"
+    }
    },
    "uranus": {
     "facette": "Le plaisir gratuit",
     "temps": "pour faire une chose juste parce qu'elle te plaît",
     "question": "Qu'est-ce que tu aimes faire, même quand personne ne regarde ?",
     "source_livre": "d'après Rick Rubin",
-    "source_idee": "§6.35"
+    "source_idee": "§6.35",
+    "mois": {
+     "question": "Quel passe-temps as-tu envie de retrouver ?",
+     "source_livre": "d'après Rick Rubin",
+     "source_idee": "§6.35"
+    }
    }
   },
   "4": {
@@ -182,56 +302,96 @@
     "temps": "pour remettre les choses à leur place",
     "question": "Qu'est-ce qui te ferait du bien, une fois en ordre ?",
     "source_livre": "d'après Steven Pressfield",
-    "source_idee": "§8.23"
+    "source_idee": "§8.23",
+    "mois": {
+     "question": "Quelle partie de ta vie voudrais-tu voir plus claire à la fin du mois ?",
+     "source_livre": "d'après Steven Pressfield",
+     "source_idee": "§8.23"
+    }
    },
    "saturne": {
     "facette": "Le solide",
     "temps": "pour construire ce qui dure",
     "question": "Qu'est-ce que tu aimerais voir encore debout dans dix ans ?",
     "source_livre": "d'après Morgan Housel",
-    "source_idee": "§21.14"
+    "source_idee": "§21.14",
+    "mois": {
+     "question": "Qu'est-ce que tu aimerais bâtir, un peu à la fois ?",
+     "source_livre": "d'après Morgan Housel",
+     "source_idee": "§21.14"
+    }
    },
    "lune": {
     "facette": "Le rythme",
     "temps": "pour trouver un rythme qui te convient",
     "question": "Quelle petite habitude aimerais-tu installer dans tes journées ?",
     "source_livre": "d'après James Clear",
-    "source_idee": "§1.29"
+    "source_idee": "§1.29",
+    "mois": {
+     "question": "À quoi ressemblerait un mois qui avance à ta vitesse ?",
+     "source_livre": "d'après James Clear",
+     "source_idee": "§1.29"
+    }
    },
    "mars": {
     "facette": "Le corps",
     "temps": "pour prendre soin de ton corps",
     "question": "De quoi ton corps aurait-il envie ?",
     "source_livre": "d'après Christophe André",
-    "source_idee": "§27.13"
+    "source_idee": "§27.13",
+    "mois": {
+     "question": "Comment aimerais-tu te sentir physiquement à la fin du mois ?",
+     "source_livre": "d'après Christophe André",
+     "source_idee": "§27.13"
+    }
    },
    "venus": {
     "facette": "Ton lieu",
     "temps": "pour rendre ton espace de vie plus agréable",
     "question": "Quel endroit de chez toi aimerais-tu transformer pour mieux t'y sentir ?",
     "source_livre": "d'après Twyla Tharp",
-    "source_idee": "§7.6"
+    "source_idee": "§7.6",
+    "mois": {
+     "question": "Qu'est-ce qui rendrait ton chez-toi plus accueillant ?",
+     "source_livre": "d'après Twyla Tharp",
+     "source_idee": "§7.6"
+    }
    },
    "pluton": {
     "facette": "L'essentiel",
     "temps": "pour garder peu de choses, mais les bonnes",
     "question": "Y a-t-il quelque chose dans ton quotidien que tu aimerais simplifier ?",
     "source_livre": "d'après Greg McKeown",
-    "source_idee": "§14.1"
+    "source_idee": "§14.1",
+    "mois": {
+     "question": "De quoi voudrais-tu alléger ton mois ?",
+     "source_livre": "d'après Greg McKeown",
+     "source_idee": "§14.1"
+    }
    },
    "jupiter": {
     "facette": "Le pourquoi",
     "temps": "pour te rappeler ce que tu construis",
     "question": "Quel sens aimerais-tu donner à tes efforts ?",
     "source_livre": "d'après Viktor E. Frankl",
-    "source_idee": "§5.7"
+    "source_idee": "§5.7",
+    "mois": {
+     "question": "Pour qui, ou pour quoi, as-tu envie de faire des efforts ?",
+     "source_livre": "d'après Viktor E. Frankl",
+     "source_idee": "§5.7"
+    }
    },
    "neptune": {
     "facette": "Le repos",
     "temps": "pour trouver un équilibre entre activité et détente",
     "question": "Quelle forme de repos te ferait le plus de bien ?",
     "source_livre": "d'après Brené Brown",
-    "source_idee": "§20.35"
+    "source_idee": "§20.35",
+    "mois": {
+     "question": "Quand pourrais-tu t'offrir de vraies pauses, ce mois-ci ?",
+     "source_livre": "d'après Brené Brown",
+     "source_idee": "§20.35"
+    }
    }
   },
   "5": {
@@ -240,56 +400,96 @@
     "temps": "pour suivre ta curiosité",
     "question": "Qu'est-ce qui éveille ton intérêt ces temps-ci ?",
     "source_livre": "d'après James Clear",
-    "source_idee": "§1.50"
+    "source_idee": "§1.50",
+    "mois": {
+     "question": "Quel sujet as-tu envie d'explorer pendant quelques semaines ?",
+     "source_livre": "d'après James Clear",
+     "source_idee": "§1.50"
+    }
    },
    "jupiter": {
     "facette": "L'air",
     "temps": "pour élargir ton horizon et respirer librement",
     "question": "Où aimerais-tu plus de liberté dans ta vie ?",
     "source_livre": "d'après Greg McKeown",
-    "source_idee": "§14.10"
+    "source_idee": "§14.10",
+    "mois": {
+     "question": "Où as-tu envie d'aller ce mois-ci, même tout près de chez toi ?",
+     "source_livre": "d'après Greg McKeown",
+     "source_idee": "§14.10"
+    }
    },
    "uranus": {
     "facette": "L'imprévu",
     "temps": "pour accueillir l'imprévu",
     "question": "Y a-t-il eu récemment une surprise qui t'a fait sourire ?",
     "source_livre": "d'après Robert M. Sapolsky",
-    "source_idee": "§24.35"
+    "source_idee": "§24.35",
+    "mois": {
+     "question": "Quelle place veux-tu laisser à l'improvisation, ce mois-ci ?",
+     "source_livre": "d'après Robert M. Sapolsky",
+     "source_idee": "§24.35"
+    }
    },
    "lune": {
     "facette": "Le point fixe",
     "temps": "pour garder un point d'ancrage",
     "question": "Vers qui ou vers quoi aimes-tu te tourner quand tu as besoin de retrouver tes repères ?",
     "source_livre": "d'après Amir Levine & Rachel Heller",
-    "source_idee": "§11.3"
+    "source_idee": "§11.3",
+    "mois": {
+     "question": "Qu'est-ce que tu tiens à garder, même quand le reste change ?",
+     "source_livre": "d'après Amir Levine & Rachel Heller",
+     "source_idee": "§11.3"
+    }
    },
    "soleil": {
     "facette": "L'essai",
     "temps": "pour essayer sans rien risquer",
     "question": "Qu'aimerais-tu découvrir, juste pour voir ?",
     "source_livre": "d'après Patrice Ras",
-    "source_idee": "§10.28"
+    "source_idee": "§10.28",
+    "mois": {
+     "question": "Quelle expérience te tenterait pour un mois seulement ?",
+     "source_livre": "d'après Patrice Ras",
+     "source_idee": "§10.28"
+    }
    },
    "mars": {
     "facette": "Le mouvement",
     "temps": "pour bouger et sentir ton corps",
     "question": "Quelle façon de bouger te fait du bien ?",
     "source_livre": "d'après Sonja Lyubomirsky",
-    "source_idee": "§26.55"
+    "source_idee": "§26.55",
+    "mois": {
+     "question": "Quelle activité te donnerait envie de sortir plus souvent ?",
+     "source_livre": "d'après Sonja Lyubomirsky",
+     "source_idee": "§26.55"
+    }
    },
    "pluton": {
     "facette": "L'autre angle",
     "temps": "pour regarder les choses sous un autre angle",
     "question": "Y a-t-il une situation que tu aimerais voir d'une autre façon ?",
     "source_livre": "d'après Rick Rubin",
-    "source_idee": "§6.5"
+    "source_idee": "§6.5",
+    "mois": {
+     "question": "Sur quoi voudrais-tu poser un regard neuf ?",
+     "source_livre": "d'après Rick Rubin",
+     "source_idee": "§6.5"
+    }
    },
    "neptune": {
     "facette": "L'envie d'ailleurs",
     "temps": "pour écouter tes envies de changement",
     "question": "Quand tu imagines une autre vie ou un autre lieu, qu'aimerais-tu y trouver ?",
     "source_livre": "d'après James Clear",
-    "source_idee": "§1.26"
+    "source_idee": "§1.26",
+    "mois": {
+     "question": "Quel petit changement te ferait déjà du bien ?",
+     "source_livre": "d'après James Clear",
+     "source_idee": "§1.26"
+    }
    }
   },
   "6": {
@@ -298,56 +498,96 @@
     "temps": "pour prendre soin des personnes qui comptent pour toi",
     "question": "À qui aimerais-tu apporter un peu de bonheur ?",
     "source_livre": "d'après Robert M. Sapolsky",
-    "source_idee": "§24.22"
+    "source_idee": "§24.22",
+    "mois": {
+     "question": "Pour qui voudrais-tu avoir plus de temps ?",
+     "source_livre": "d'après Robert M. Sapolsky",
+     "source_idee": "§24.22"
+    }
    },
    "saturne": {
     "facette": "Ta part",
     "temps": "pour distinguer tes responsabilités de celles des autres",
     "question": "Parmi tout ce que tu assumes, qu'est-ce qui te revient vraiment ?",
     "source_livre": "d'après Greg McKeown",
-    "source_idee": "§14.30"
+    "source_idee": "§14.30",
+    "mois": {
+     "question": "Quelle tâche pourrais-tu partager avec quelqu'un ?",
+     "source_livre": "d'après Greg McKeown",
+     "source_idee": "§14.30"
+    }
    },
    "jupiter": {
     "facette": "Recevoir",
     "temps": "pour recevoir autant que tu donnes",
     "question": "Qu'est-ce que tu aimerais recevoir, toi aussi ?",
     "source_livre": "d'après Robert Emmons",
-    "source_idee": "§30.55"
+    "source_idee": "§30.55",
+    "mois": {
+     "question": "Quelle aide te serait précieuse au fil du mois ?",
+     "source_livre": "d'après Robert Emmons",
+     "source_idee": "§30.55"
+    }
    },
    "mars": {
     "facette": "La juste mesure",
     "temps": "pour aider sans t'oublier",
     "question": "Jusqu'où as-tu envie d'aller pour les autres, en ce moment ?",
     "source_livre": "d'après Kristin Neff",
-    "source_idee": "§25.52"
+    "source_idee": "§25.52",
+    "mois": {
+     "question": "Quels moments aimerais-tu consacrer à ce qui te fait du bien ?",
+     "source_livre": "d'après Kristin Neff",
+     "source_idee": "§25.52"
+    }
    },
    "lune": {
     "facette": "La maison",
     "temps": "pour te sentir bien chez toi",
     "question": "Qu'est-ce que tu aimes le plus dans l'endroit où tu vis ?",
     "source_livre": "d'après Sonja Lyubomirsky",
-    "source_idee": "§26.9"
+    "source_idee": "§26.9",
+    "mois": {
+     "question": "Quelle ambiance as-tu envie de créer à la maison ?",
+     "source_livre": "d'après Sonja Lyubomirsky",
+     "source_idee": "§26.9"
+    }
    },
    "pluton": {
     "facette": "La réparation",
     "temps": "pour réparer ce qui s'est abîmé",
     "question": "Y a-t-il un lien que tu aimerais apaiser ?",
     "source_livre": "d'après Dr. Sue Johnson",
-    "source_idee": "§15.20"
+    "source_idee": "§15.20",
+    "mois": {
+     "question": "Y a-t-il quelqu'un avec qui tu voudrais repartir du bon pied ?",
+     "source_livre": "d'après Dr. Sue Johnson",
+     "source_idee": "§15.20"
+    }
    },
    "soleil": {
     "facette": "L'appartenance",
     "temps": "pour sentir que tu fais partie d'un groupe",
     "question": "Où as-tu le sentiment d'être à ta place ?",
     "source_livre": "d'après Brené Brown",
-    "source_idee": "§12.19"
+    "source_idee": "§12.19",
+    "mois": {
+     "question": "Avec quel groupe aimerais-tu tisser des liens au fil du mois ?",
+     "source_livre": "d'après Brené Brown",
+     "source_idee": "§12.19"
+    }
    },
    "mercure": {
     "facette": "L'engagement",
     "temps": "pour choisir tes engagements",
     "question": "À quoi aimerais-tu dire oui de tout cœur ?",
     "source_livre": "d'après Gary Chapman",
-    "source_idee": "§18.16"
+    "source_idee": "§18.16",
+    "mois": {
+     "question": "Quelle promesse aurais-tu du plaisir à tenir ce mois-ci ?",
+     "source_livre": "d'après Gary Chapman",
+     "source_idee": "§18.16"
+    }
    }
   },
   "7": {
@@ -356,56 +596,96 @@
     "temps": "pour regarder ce que tu as construit",
     "question": "Parmi tout ce que tu as accompli, qu'aimerais-tu préserver ?",
     "source_livre": "d'après Viktor E. Frankl",
-    "source_idee": "§5.26"
+    "source_idee": "§5.26",
+    "mois": {
+     "question": "Qu'est-ce que tu as envie d'améliorer, tranquillement ?",
+     "source_livre": "d'après Rick Rubin",
+     "source_idee": "§6.27"
+    }
    },
    "mercure": {
     "facette": "Comprendre",
     "temps": "pour creuser, lire, apprendre",
     "question": "Y a-t-il un sujet que tu aimerais mieux connaître ?",
     "source_livre": "d'après Cal Newport",
-    "source_idee": "§13.6"
+    "source_idee": "§13.6",
+    "mois": {
+     "question": "Qu'est-ce que tu voudrais comprendre un peu mieux à la fin du mois ?",
+     "source_livre": "d'après Cal Newport",
+     "source_idee": "§13.6"
+    }
    },
    "mars": {
     "facette": "Le vrai désir",
     "temps": "pour te parler en toute honnêteté",
     "question": "Qu'est-ce que tu désires vraiment, en ce moment ?",
     "source_livre": "d'après James Clear",
-    "source_idee": "§1.47"
+    "source_idee": "§1.47",
+    "mois": {
+     "question": "À quoi ressemblerait ton mois si tu pouvais suivre tes propres envies ?",
+     "source_livre": "d'après James Clear",
+     "source_idee": "§1.47"
+    }
    },
    "lune": {
     "facette": "L'intuition",
     "temps": "pour écouter ce qui vient de l'intérieur",
     "question": "Quand tout devient silencieux, qu'est-ce qui te vient à l'esprit ?",
     "source_livre": "d'après Rick Rubin",
-    "source_idee": "§6.24"
+    "source_idee": "§6.24",
+    "mois": {
+     "question": "Quels moments de silence voudrais-tu te réserver ?",
+     "source_livre": "d'après Rick Rubin",
+     "source_idee": "§6.24"
+    }
    },
    "uranus": {
     "facette": "La question ouverte",
     "temps": "où les questions comptent autant que les réponses",
     "question": "Y a-t-il une question que tu aimerais garder ouverte un moment ?",
     "source_livre": "d'après Christophe André",
-    "source_idee": "§27.54"
+    "source_idee": "§27.54",
+    "mois": {
+     "question": "Quelle question pourrait t'accompagner tout au long du mois ?",
+     "source_livre": "d'après Christophe André",
+     "source_idee": "§27.54"
+    }
    },
    "venus": {
     "facette": "Le lien vrai",
     "temps": "pour les liens où tu n'as rien à prouver",
     "question": "Avec qui peux-tu être pleinement toi-même ?",
     "source_livre": "d'après Brené Brown",
-    "source_idee": "§20.31"
+    "source_idee": "§20.31",
+    "mois": {
+     "question": "Avec qui aimerais-tu passer des moments tout simples ?",
+     "source_livre": "d'après Brené Brown",
+     "source_idee": "§20.31"
+    }
    },
    "neptune": {
     "facette": "Ce qui te dépasse",
     "temps": "pour te relier à plus grand que toi",
     "question": "Qu'est-ce qui te donne le sentiment de faire partie d'un tout ?",
     "source_livre": "d'après Sonja Lyubomirsky",
-    "source_idee": "§26.58"
+    "source_idee": "§26.58",
+    "mois": {
+     "question": "Dans quels lieux te sens-tu en lien avec le monde ?",
+     "source_livre": "d'après Sonja Lyubomirsky",
+     "source_idee": "§26.58"
+    }
    },
    "jupiter": {
     "facette": "Le recul",
     "temps": "pour prendre un peu de distance",
     "question": "Y a-t-il un moment que tu aimerais garder rien que pour toi ?",
     "source_livre": "d'après Greg McKeown",
-    "source_idee": "§14.11"
+    "source_idee": "§14.11",
+    "mois": {
+     "question": "À quels moments aimerais-tu prendre les choses avec plus de calme ?",
+     "source_livre": "d'après Robert M. Sapolsky",
+     "source_idee": "§24.3"
+    }
    }
   },
   "8": {
@@ -414,56 +694,96 @@
     "temps": "pour mieux comprendre ta situation financière",
     "question": "Sur quelle question d'argent aimerais-tu y voir plus clair ?",
     "source_livre": "d'après Morgan Housel",
-    "source_idee": "§21.2"
+    "source_idee": "§21.2",
+    "mois": {
+     "question": "Quelle nouvelle façon de gérer ton argent aimerais-tu essayer ?",
+     "source_livre": "d'après Morgan Housel",
+     "source_idee": "§21.2"
+    }
    },
    "saturne": {
     "facette": "Le temps",
     "temps": "pour choisir comment tu occupes tes journées",
     "question": "À quoi aimerais-tu donner un peu plus de ton temps ?",
     "source_livre": "d'après Stephen R. Covey",
-    "source_idee": "§4.19"
+    "source_idee": "§4.19",
+    "mois": {
+     "question": "Si ton mois te laissait plus de temps libre, qu'est-ce que tu en ferais ?",
+     "source_livre": "d'après Stephen R. Covey",
+     "source_idee": "§4.19"
+    }
    },
    "mercure": {
     "facette": "La demande",
     "temps": "pour demander ce qui te semble juste",
     "question": "Y a-t-il quelque chose que tu aimerais demander à quelqu'un ?",
     "source_livre": "d'après Amir Levine & Rachel Heller",
-    "source_idee": "§11.24"
+    "source_idee": "§11.24",
+    "mois": {
+     "question": "De quoi aurais-tu besoin pour oser une demande importante ?",
+     "source_livre": "d'après Amir Levine & Rachel Heller",
+     "source_idee": "§11.24"
+    }
    },
    "jupiter": {
     "facette": "Le but",
     "temps": "pour vérifier où mènent tes efforts",
     "question": "Qu'aimerais-tu voir changer dans ta vie grâce à ta réussite ?",
     "source_livre": "d'après Stephen R. Covey",
-    "source_idee": "§4.16"
+    "source_idee": "§4.16",
+    "mois": {
+     "question": "Quelle réussite aurais-tu envie de fêter à la fin du mois ?",
+     "source_livre": "d'après Stephen R. Covey",
+     "source_idee": "§4.16"
+    }
    },
    "lune": {
     "facette": "Assez",
     "temps": "pour savoir ce qui te suffit",
     "question": "Qu'est-ce qui te convient déjà, tel que c'est ?",
     "source_livre": "d'après Brené Brown",
-    "source_idee": "§20.28"
+    "source_idee": "§20.28",
+    "mois": {
+     "question": "Qu'est-ce qui suffirait à faire de ce mois un bon mois ?",
+     "source_livre": "d'après Brené Brown",
+     "source_idee": "§20.28"
+    }
    },
    "mars": {
     "facette": "Le pouvoir d'agir",
     "temps": "pour agir là où tu le peux",
     "question": "Qu'est-ce qui dépend vraiment de toi, en ce moment ?",
     "source_livre": "d'après Robert M. Sapolsky",
-    "source_idee": "§24.38"
+    "source_idee": "§24.38",
+    "mois": {
+     "question": "Où aimerais-tu faire une différence, à ta mesure ?",
+     "source_livre": "d'après Robert M. Sapolsky",
+     "source_idee": "§24.38"
+    }
    },
    "soleil": {
     "facette": "La récolte",
     "temps": "pour voir les fruits de tes efforts",
     "question": "De quoi ressens-tu de la fierté ?",
     "source_livre": "d'après Kristin Neff",
-    "source_idee": "§25.57"
+    "source_idee": "§25.57",
+    "mois": {
+     "question": "Parmi tout ce que tu as entrepris, qu'est-ce que tu aimerais voir aboutir ?",
+     "source_livre": "d'après Kristin Neff",
+     "source_idee": "§25.57"
+    }
    },
    "neptune": {
     "facette": "Le gratuit",
     "temps": "pour garder un espace où rien ne se compte",
     "question": "Qu'est-ce que tu aimes offrir sans rien attendre ?",
     "source_livre": "d'après Sonja Lyubomirsky",
-    "source_idee": "§26.29"
+    "source_idee": "§26.29",
+    "mois": {
+     "question": "À quoi donnerais-tu du temps avec plaisir, sans penser au résultat ?",
+     "source_livre": "d'après Sonja Lyubomirsky",
+     "source_idee": "§26.29"
+    }
    }
   },
   "9": {
@@ -472,56 +792,96 @@
     "temps": "pour laisser partir ce qui est fini",
     "question": "Y a-t-il une chose que tu aimerais laisser derrière toi, pour faire un peu de place ?",
     "source_livre": "d'après Greg McKeown",
-    "source_idee": "§14.25"
+    "source_idee": "§14.25",
+    "mois": {
+     "question": "Qu'est-ce que tu voudrais voir se terminer en douceur ?",
+     "source_livre": "d'après Greg McKeown",
+     "source_idee": "§14.25"
+    }
    },
    "saturne": {
     "facette": "Le chemin parcouru",
     "temps": "pour relire ton histoire récente",
     "question": "Qu'est-ce que ces dernières années t'ont appris ?",
     "source_livre": "d'après Greg McKeown",
-    "source_idee": "§14.13"
+    "source_idee": "§14.13",
+    "mois": {
+     "question": "Quel souvenir aimerais-tu regarder avec plus de douceur ?",
+     "source_livre": "d'après Greg McKeown",
+     "source_idee": "§14.13"
+    }
    },
    "jupiter": {
     "facette": "La transmission",
     "temps": "pour transmettre ce que tu sais",
     "question": "Qu'as-tu appris que tu aimerais partager ?",
     "source_livre": "d'après Brené Brown",
-    "source_idee": "§20.37"
+    "source_idee": "§20.37",
+    "mois": {
+     "question": "À qui pourrais-tu apprendre quelque chose ce mois-ci ?",
+     "source_livre": "d'après Brené Brown",
+     "source_idee": "§20.37"
+    }
    },
    "mars": {
     "facette": "Le pardon",
     "temps": "pour déposer ce qui pèse depuis longtemps",
     "question": "Y a-t-il une vieille histoire dont tu aimerais te libérer ?",
     "source_livre": "d'après Kristin Neff",
-    "source_idee": "§25.54"
+    "source_idee": "§25.54",
+    "mois": {
+     "question": "Qu'est-ce qui te donnerait le cœur plus léger à la fin du mois ?",
+     "source_livre": "d'après Kristin Neff",
+     "source_idee": "§25.54"
+    }
    },
    "lune": {
     "facette": "La consolation",
     "temps": "pour laisser à tes peines le temps qu'il leur faut",
     "question": "Qu'est-ce qui te console, dans les moments tristes ?",
     "source_livre": "d'après Sonja Lyubomirsky",
-    "source_idee": "§26.43"
+    "source_idee": "§26.43",
+    "mois": {
+     "question": "Quelles petites douceurs te feraient du bien en ce moment ?",
+     "source_livre": "d'après Sonja Lyubomirsky",
+     "source_idee": "§26.43"
+    }
    },
    "venus": {
     "facette": "Le merci",
     "temps": "pour exprimer ta gratitude",
     "question": "Qui aimerais-tu remercier ?",
     "source_livre": "d'après Sonja Lyubomirsky",
-    "source_idee": "§26.17"
+    "source_idee": "§26.17",
+    "mois": {
+     "question": "Comment aimerais-tu montrer ta reconnaissance ?",
+     "source_livre": "d'après Sonja Lyubomirsky",
+     "source_idee": "§26.17"
+    }
    },
    "neptune": {
     "facette": "Le grand angle",
     "temps": "pour regarder plus loin que ta propre vie",
     "question": "Quelle cause te tient particulièrement à cœur ?",
     "source_livre": "d'après Viktor E. Frankl",
-    "source_idee": "§5.23"
+    "source_idee": "§5.23",
+    "mois": {
+     "question": "À quoi as-tu envie de contribuer, même modestement ?",
+     "source_livre": "d'après Viktor E. Frankl",
+     "source_idee": "§5.23"
+    }
    },
    "uranus": {
     "facette": "L'idée gardée",
     "temps": "pour noter une idée neuve, sans te presser",
     "question": "Y a-t-il un projet que tu aimerais garder en tête pour plus tard ?",
     "source_livre": "d'après Twyla Tharp",
-    "source_idee": "§7.15"
+    "source_idee": "§7.15",
+    "mois": {
+     "question": "Quelles idées as-tu envie de recueillir au fil du mois ?",
+     "source_livre": "d'après Twyla Tharp",
+     "source_idee": "§7.15"
+    }
    }
   }
  },
@@ -575,6 +935,18 @@
      "source_livre": "d'après Patrice Ras",
      "source_idee": "§10.15"
     }
+   ],
+   "mois": [
+    {
+     "question": "Comment aimerais-tu te sentir dans ta peau, ce mois-ci ?",
+     "source_livre": "d'après Eckhart Tolle",
+     "source_idee": "§3.22"
+    },
+    {
+     "question": "Quel côté de toi as-tu envie de montrer un peu plus ?",
+     "source_livre": "d'après Elizabeth Gilbert",
+     "source_idee": "§2.39"
+    }
    ]
   },
   "2": {
@@ -625,6 +997,18 @@
      "question": "De quel objet pourrais-tu te séparer facilement ?",
      "source_livre": "d'après Greg McKeown",
      "source_idee": "§14.16"
+    }
+   ],
+   "mois": [
+    {
+     "question": "De quoi voudrais-tu profiter davantage, parmi ce que tu as déjà ?",
+     "source_livre": "d'après Morgan Housel",
+     "source_idee": "§21.10"
+    },
+    {
+     "question": "Quel achat rendrait ton quotidien plus agréable ?",
+     "source_livre": "d'après Morgan Housel",
+     "source_idee": "§21.37"
     }
    ]
   },
@@ -677,6 +1061,18 @@
      "source_livre": "d'après Eckhart Tolle",
      "source_idee": "§3.3"
     }
+   ],
+   "mois": [
+    {
+     "question": "À qui as-tu envie de donner de tes nouvelles ?",
+     "source_livre": "d'après Dr. Sue Johnson",
+     "source_idee": "§15.23"
+    },
+    {
+     "question": "Quelle conversation voudrais-tu reprendre là où elle s'est arrêtée ?",
+     "source_livre": "d'après Dr. Sue Johnson",
+     "source_idee": "§15.16"
+    }
    ]
   },
   "4": {
@@ -727,6 +1123,18 @@
      "question": "Quel coin de ta maison aimerais-tu libérer ?",
      "source_livre": "d'après James Clear",
      "source_idee": "§1.21"
+    }
+   ],
+   "mois": [
+    {
+     "question": "Quel moment à la maison pourrais-tu attendre avec plaisir ?",
+     "source_livre": "d'après Robert M. Sapolsky",
+     "source_idee": "§24.36"
+    },
+    {
+     "question": "Qu'est-ce qui rendrait ta maison plus inspirante ?",
+     "source_livre": "d'après Twyla Tharp",
+     "source_idee": "§7.40"
     }
    ]
   },
@@ -779,6 +1187,18 @@
      "source_livre": "d'après Robert M. Sapolsky",
      "source_idee": "§24.37"
     }
+   ],
+   "mois": [
+    {
+     "question": "À quoi as-tu envie de t'amuser ce mois-ci ?",
+     "source_livre": "d'après Elizabeth Gilbert",
+     "source_idee": "§2.19"
+    },
+    {
+     "question": "Qu'est-ce que tu aimerais créer, un petit bout à la fois ?",
+     "source_livre": "d'après Elizabeth Gilbert",
+     "source_idee": "§2.27"
+    }
    ]
   },
   "6": {
@@ -830,6 +1250,18 @@
      "source_livre": "d'après James Clear",
      "source_idee": "§1.15"
     }
+   ],
+   "mois": [
+    {
+     "question": "Quelle habitude te ferait du bien ces prochaines semaines ?",
+     "source_livre": "d'après Twyla Tharp",
+     "source_idee": "§7.3"
+    },
+    {
+     "question": "À quoi ressemblerait une journée qui te laisse de l'énergie ?",
+     "source_livre": "d'après Twyla Tharp",
+     "source_idee": "§7.34"
+    }
    ]
   },
   "7": {
@@ -872,7 +1304,7 @@
    ],
    "dernier_quartier": [
     {
-     "question": "Y a-t-il une attente envers l'autre que tu aimerais laisser tomber ?",
+     "question": "Y a-t-il une attente envers quelqu'un que tu aimerais laisser tomber ?",
      "source_livre": "d'après Eckhart Tolle",
      "source_idee": "§3.27"
     },
@@ -880,6 +1312,18 @@
      "question": "Y a-t-il un reproche que tu aimerais laisser de côté ?",
      "source_livre": "d'après Dr. Sue Johnson",
      "source_idee": "§15.8"
+    }
+   ],
+   "mois": [
+    {
+     "question": "Quel moment aimerais-tu vivre avec une personne proche ?",
+     "source_livre": "d'après Dr. Sue Johnson",
+     "source_idee": "§15.40"
+    },
+    {
+     "question": "Qu'est-ce que tu voudrais dire plus souvent à une personne qui compte ?",
+     "source_livre": "d'après Dr. Sue Johnson",
+     "source_idee": "§15.21"
     }
    ]
   },
@@ -932,6 +1376,18 @@
      "source_livre": "d'après Eckhart Tolle",
      "source_idee": "§3.15"
     }
+   ],
+   "mois": [
+    {
+     "question": "Avec qui pourrais-tu parler de ce que tu vis vraiment ?",
+     "source_livre": "d'après Dr. Sue Johnson",
+     "source_idee": "§15.24"
+    },
+    {
+     "question": "Quel changement aimerais-tu voir s'installer à ton rythme ?",
+     "source_livre": "d'après Robert M. Sapolsky",
+     "source_idee": "§24.34"
+    }
    ]
   },
   "9": {
@@ -982,6 +1438,18 @@
      "question": "Sur quel sujet pourrais-tu changer d'avis ?",
      "source_livre": "d'après Patrice Ras",
      "source_idee": "§10.21"
+    }
+   ],
+   "mois": [
+    {
+     "question": "Qu'est-ce que tu aimerais voir ou apprendre pour la première fois ?",
+     "source_livre": "d'après Twyla Tharp",
+     "source_idee": "§7.30"
+    },
+    {
+     "question": "Quelle sortie te changerait les idées ?",
+     "source_livre": "d'après Elizabeth Gilbert",
+     "source_idee": "§2.37"
     }
    ]
   },
@@ -1034,6 +1502,18 @@
      "source_livre": "d'après Brené Brown",
      "source_idee": "§20.2"
     }
+   ],
+   "mois": [
+    {
+     "question": "Qu'est-ce que tu voudrais voir bien avancé à la fin du mois ?",
+     "source_livre": "d'après Elizabeth Gilbert",
+     "source_idee": "§2.13"
+    },
+    {
+     "question": "Quel savoir-faire as-tu envie de mettre en valeur ?",
+     "source_livre": "d'après Twyla Tharp",
+     "source_idee": "§7.28"
+    }
    ]
   },
   "11": {
@@ -1084,6 +1564,18 @@
      "question": "Y a-t-il une comparaison que tu aimerais arrêter de faire ?",
      "source_livre": "d'après Brené Brown",
      "source_idee": "§20.32"
+    }
+   ],
+   "mois": [
+    {
+     "question": "Avec qui aimerais-tu fêter une bonne nouvelle ?",
+     "source_livre": "d'après Kristin Neff",
+     "source_idee": "§25.25"
+    },
+    {
+     "question": "À quel projet commun as-tu envie de participer ?",
+     "source_livre": "d'après Kristin Neff",
+     "source_idee": "§25.3"
     }
    ]
   },
@@ -1136,6 +1628,18 @@
      "source_livre": "d'après Pema Chödrön",
      "source_idee": "§9.10"
     }
+   ],
+   "mois": [
+    {
+     "question": "Où pourrais-tu te retrouver au calme, ce mois-ci ?",
+     "source_livre": "d'après Kristin Neff",
+     "source_idee": "§25.4"
+    },
+    {
+     "question": "Qu'est-ce que tu as envie d'écrire ou de dessiner, juste pour toi ?",
+     "source_livre": "d'après Rick Rubin",
+     "source_idee": "§6.9"
+    }
    ]
   }
  },
@@ -1152,6 +1656,7 @@
  },
  "autre_chemin": {
   "contexte": "Parfois, on attend, on résiste ou on passe à autre chose. C'est souvent une façon de se protéger.",
-  "question": "De quoi avais-tu besoin, cette semaine ?"
+  "question": "De quoi avais-tu besoin, cette semaine ?",
+  "question_mois": "De quoi avais-tu besoin, ce mois-ci ?"
  }
 }

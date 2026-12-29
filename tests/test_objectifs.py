@@ -22,6 +22,8 @@ MONTREAL = T.fuseau("America/Toronto")
 JOUR, MOIS = 3, 7                        # né un 3 juillet : année 3 en 2027
 QUESTIONS = [f for n in TABLE["nombres"].values() for f in n.values()] + [
     q for m in TABLE["maisons"].values() for p in O.NOMS_PHASES for q in m[p]]
+DU_MOIS = [f["mois"] for n in TABLE["nombres"].values() for f in n.values()] + [
+    q for m in TABLE["maisons"].values() for q in m["mois"]]
 
 
 @pytest.fixture(scope="module")
@@ -43,14 +45,15 @@ def test_le_corpus_est_complet():
         assert len(facettes) == 8 and set(facettes) <= set(O.PLANETES), nombre
     assert set(TABLE["maisons"]) == {str(m) for m in range(1, 13)}
     for m in TABLE["maisons"].values():
-        assert m["lieu"] and set(m) == {"lieu", *O.NOMS_PHASES}
+        assert m["lieu"] and set(m) == {"lieu", "mois", *O.NOMS_PHASES}
         assert all(len(m[p]) == 2 for p in O.NOMS_PHASES)
     assert len(QUESTIONS) == 168
+    assert len(DU_MOIS) == 96 and all(len(m["mois"]) == 2 for m in TABLE["maisons"].values())
 
 
 def test_chaque_question_est_unique_courte_et_ouverte():
-    textes = [q["question"] for q in QUESTIONS]
-    assert len(set(textes)) == 168
+    textes = [q["question"] for q in QUESTIONS + DU_MOIS]
+    assert len(set(textes)) == 168 + 96
     for t in textes:
         assert t.endswith(" ?") and len(t.split()) <= 20, t
 
@@ -211,6 +214,78 @@ def test_une_idee_ne_sert_pas_plus_de_trois_fois_dans_l_app():
     sys.path.insert(0, str(application.RACINE / "outils"))
     import sources
     ailleurs = sources.usages_idees()
-    trop = [q["source_idee"] for q in QUESTIONS
-            if ailleurs[q["source_idee"]] + 1 > sources.MAX_USAGES_IDEE]
+    ici = Counter(q["source_idee"] for q in QUESTIONS + DU_MOIS)
+    trop = [i for i, n in ici.items() if ailleurs[i] + n > sources.MAX_USAGES_IDEE]
     assert not trop
+
+
+# --------------------------------------------------------------------- le mois
+
+def _mois(premier, theme=None, aujourdhui=None, naissance=(JOUR, MOIS)):
+    return O.inspirations_du_mois(EPH, CORPUS, premier, aujourdhui or premier, *naissance,
+                                  MONTREAL, theme)
+
+
+def test_les_questions_du_mois_viennent_du_corpus_de_croissance():
+    assert all(re.fullmatch(r"§\d+\.\d+", q["source_idee"]) for q in DU_MOIS)
+    assert max(Counter(q["source_livre"] for q in DU_MOIS).values()) <= 0.15 * len(DU_MOIS)
+
+
+def test_le_mois_de_la_maquette(theme):
+    """Janvier 2027 : mois 4, année 3, pleine Lune du 22 dans le quotidien."""
+    m = _mois(dt.date(2027, 1, 1), theme)
+    assert (m["du"], m["au"]) == ("2027-01-01", "2027-01-31")
+    mois, annee, lune = m["inspirations"]
+    assert (mois["nombre"], annee["nombre"]) == (4, 3)
+    assert mois["contexte"].startswith("Janvier est pour toi un temps ")
+    assert lune["contexte"] == "La pleine Lune du 22 passe dans ton quotidien et ta santé."
+
+
+def test_seul_le_temps_du_verbe_change_au_fil_du_mois(theme):
+    debut, fin = (_mois(dt.date(2027, 1, 1), theme, dt.date(2027, 1, j)) for j in (22, 23))
+    assert " passe dans " in debut["inspirations"][2]["contexte"]
+    assert " est passée dans " in fin["inspirations"][2]["contexte"]
+    assert [i["question"] for i in debut["inspirations"]] == [i["question"] for i in fin["inspirations"]]
+
+
+@pytest.mark.parametrize("avec_theme", [True, False])
+@pytest.mark.parametrize("naissance", [(3, 7), (16, 7), (27, 2)])
+def test_les_mois_ne_se_repetent_pas(theme, avec_theme, naissance):
+    choix = O.facettes_des_mois(EPH, CORPUS, theme if avec_theme else None, *naissance, 2027)
+    assert list(choix) == [dt.date(2027, m, 1) for m in range(1, 13)]
+    suites = defaultdict(list)
+    for c in choix.values():
+        assert set(c) == {"mois", "annee"} and c["mois"][1] != c["annee"][1]
+        for nombre, planete in c.values():
+            assert planete not in suites[nombre][-O.MEMOIRE:]
+            suites[nombre].append(planete)
+
+
+def test_la_pleine_lune_du_mois_change_de_question(theme):
+    """Trois ans : la même question de la Lune ne revient jamais deux mois de suite."""
+    avant, sans = None, []
+    for annee in (2026, 2027, 2028):
+        for m in range(1, 13):
+            lune = [i for i in _mois(dt.date(annee, m, 1), theme)["inspirations"] if i["source"] == "lune"]
+            if not lune:
+                sans.append((annee, m))
+                continue
+            assert lune[0]["date"].startswith(f"{annee}-{m:02d}")
+            assert lune[0]["question"] != avant
+            avant = lune[0]["question"]
+    assert all(m == 2 for _, m in sans)      # seul février peut manquer de pleine Lune
+
+
+@pytest.mark.parametrize("date, ouvert, relu", [
+    ("2027-01-31", "2027-02-01", "2027-01-01"),     # le dernier jour : relire, puis ouvrir
+    ("2027-02-01", "2027-02-01", "2027-01-01"),
+    ("2027-02-03", "2027-02-01", "2027-01-01"),
+    ("2027-02-04", "2027-02-01", None),
+    ("2027-12-31", "2028-01-01", "2027-12-01"),
+    ("2028-01-02", "2028-01-01", "2027-12-01"),
+    ("2028-02-28", "2028-02-01", None),             # année bissextile : il reste un jour
+])
+def test_les_pages_du_mois(date, ouvert, relu):
+    ecrits = {f"{a}-{m:02d}-01": f"{a}-{m:02d}-01" for a in (2027, 2028) for m in range(1, 13)}
+    premier, a_relire = O.pages_du_mois(dt.date.fromisoformat(date), ecrits)
+    assert (premier.isoformat(), a_relire) == (ouvert, relu)

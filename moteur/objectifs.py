@@ -1,6 +1,6 @@
-"""Les inspirations de la semaine : quelles questions poser, et pourquoi.
+"""Les inspirations de la semaine et du mois : quelles questions poser, et pourquoi.
 
-Une fois par semaine, l'app invite la personne à écrire son propre objectif.
+Une fois par semaine, et une fois par mois, l'app invite la personne à écrire son propre objectif.
 Elle l'aide avec deux ou trois questions du corpus (data/corpus/objectifs.json).
 Rien n'est tiré au hasard et rien ne défile dans l'ordre (Martin, 2026-12-28) :
 
@@ -23,6 +23,9 @@ Rien n'est tiré au hasard et rien ne défile dans l'ordre (Martin, 2026-12-28) 
   - La mémoire des nombres repart à neuf avec l'année.
   - La même phase peut tomber dans la même maison deux ou trois mois de suite :
     la question change à chaque passage. Elle change aussi d'une année à l'autre.
+  - Le mois suit les mêmes règles à son échelle : chaque facette a sa question du
+    mois, l'activité d'une planète est la moyenne des semaines du mois, et la
+    Lune du mois est la pleine Lune.
 
 Ce module CALCULE et assemble. Les textes viennent tous du corpus.
 """
@@ -51,6 +54,8 @@ NOMS_PLANETES = {"soleil": "le Soleil", "lune": "la Lune", "mercure": "Mercure",
                  "venus": "Vénus", "mars": "Mars", "jupiter": "Jupiter",
                  "saturne": "Saturne", "uranus": "Uranus", "neptune": "Neptune",
                  "pluton": "Pluton"}
+MOIS = ("janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
+        "septembre", "octobre", "novembre", "décembre")
 JOURS = ("lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche")
 
 
@@ -68,6 +73,14 @@ def semaines_de(annee):
         lundis.append(lundi)
         lundi += dt.timedelta(days=7)
     return lundis
+
+
+def premier_du_mois(date):
+    return date.replace(day=1)
+
+
+def mois_suivant(date):
+    return premier_du_mois(premier_du_mois(date) + dt.timedelta(days=31))
 
 
 # ------------------------------------------------------------------- le ciel
@@ -138,10 +151,34 @@ def facettes_de_l_annee(eph, corpus, theme, jour, mois, annee):
     On rejoue l'année entière, dans l'ordre : c'est ce qui rend la mémoire
     reproductible sans rien enregistrer.
     """
+    return _rejouer(corpus, jour, mois, annee, (
+        (lundi, (lundi + dt.timedelta(days=3)).month, activite)
+        for lundi, activite in zip(semaines_de(annee), activites(eph, theme, annee))))
+
+
+def facettes_des_mois(eph, corpus, theme, jour, mois, annee):
+    """La même chose pour les douze mois : {1er du mois: {"mois": …, "annee": …}}.
+
+    L'activité d'un mois est la moyenne de ses semaines.
+    """
+    par_mois = {}
+    for lundi, activite in zip(semaines_de(annee), activites(eph, theme, annee)):
+        par_mois.setdefault((lundi + dt.timedelta(days=3)).month, []).append(activite)
+    return _rejouer(corpus, jour, mois, annee, (
+        (dt.date(annee, m, 1), m, {p: sum(s[p] for s in semaines) / len(semaines)
+                                   for p in PLANETES})
+        for m, semaines in sorted(par_mois.items())))
+
+
+def _rejouer(corpus, jour, mois, annee, periodes):
+    """Une facette pour le mois et une pour l'année, période après période.
+
+    `periodes` : des (premier jour, mois du calendrier, activité), dans l'ordre.
+    """
     vues, resultat = {}, {}
     n_annee = annee_personnelle(jour, mois, annee)
-    for lundi, activite in zip(semaines_de(annee), activites(eph, theme, annee)):
-        n_mois = mois_personnel(jour, mois, annee, (lundi + dt.timedelta(days=3)).month)
+    for debut, mois_calendrier, activite in periodes:
+        n_mois = mois_personnel(jour, mois, annee, mois_calendrier)
         prises, choix = set(), {}
         for quoi, nombre in (("mois", n_mois), ("annee", n_annee)):
             facettes = corpus.lire("objectifs", "nombres", nombre, defaut={})
@@ -155,7 +192,7 @@ def facettes_de_l_annee(eph, corpus, theme, jour, mois, annee):
             historique.append(planete)
             prises.add(planete)
             choix[quoi] = (nombre, planete)
-        resultat[lundi] = choix
+        resultat[debut] = choix
     return resultat
 
 
@@ -266,6 +303,62 @@ def inspirations(eph, corpus, date, jour, mois, fuseau, theme=None):
             "inspirations": sortie}
 
 
+def pleine_lune_du_mois(eph, theme, premier, fuseau):
+    """Le passage de la pleine Lune du mois, ou None (certains mois de février).
+
+    Deux pleines Lunes dans le même mois : la première, celle qui l'ouvre.
+    """
+    lundi = lundi_de(premier)
+    while lundi < mois_suivant(premier):
+        phase = phase_de_la_semaine(eph, lundi, fuseau)
+        if phase and phase["phase"] == "pleine" and phase["quand"].date().replace(day=1) == premier:
+            return passage_de_la_lune(eph, theme, lundi, fuseau)
+        lundi += dt.timedelta(days=7)
+    return None
+
+
+def inspirations_du_mois(eph, corpus, premier, aujourdhui, jour, mois, fuseau, theme=None):
+    """Les inspirations du mois qui commence le `premier`.
+
+    `aujourdhui` ne change que le temps du verbe : la pleine Lune « passe » ou
+    « est passée ». Les questions restent les mêmes tout le mois.
+    """
+    choix = facettes_des_mois(eph, corpus, theme, jour, mois, premier.year)[premier]
+    ciel = "ton ciel" if theme is not None else "le ciel"
+    nom = MOIS[premier.month - 1]
+
+    sortie = []
+    for quoi, sujet in (("mois", f"{nom.capitalize()} est pour toi"), ("annee", "Ton année est")):
+        if quoi not in choix:
+            continue
+        nombre, planete = choix[quoi]
+        f = corpus.lire("objectifs", "nombres", nombre, planete)
+        sortie.append({
+            "source": quoi, "nombre": nombre, "planete": planete,
+            "contexte": f"{sujet} un temps {f['temps']}.",
+            "question": f["mois"]["question"],
+            "pourquoi": f"Ce mois-ci, {NOMS_PLANETES[planete]} est "
+                        f"{'active' if planete in ('lune', 'venus') else 'actif'} dans {ciel}.",
+        })
+
+    lune = pleine_lune_du_mois(eph, theme, premier, fuseau) if theme is not None else None
+    if lune:
+        lieu = corpus.lire("objectifs", "maisons", lune["maison"], "lieu")
+        questions = corpus.lire("objectifs", "maisons", lune["maison"], "mois", defaut=[])
+        if lieu and questions:
+            quand = lune["quand"].date()
+            sortie.append({
+                "source": "lune", "maison": lune["maison"], "phase": "pleine",
+                "date": quand.isoformat(),
+                "contexte": f"La pleine Lune du {'1er' if quand.day == 1 else quand.day} "
+                            f"{'est passée' if quand < aujourdhui else 'passe'} dans {lieu}.",
+                "question": questions[lune["serie"] % len(questions)]["question"],
+            })
+    return {"du": premier.isoformat(),
+            "au": (mois_suivant(premier) - dt.timedelta(days=1)).isoformat(),
+            "inspirations": sortie}
+
+
 # Une fois l'objectif écrit, une seule question aide à lui trouver sa taille.
 # La planète du mois la choisit : les liens (Lune, Vénus, Neptune) demandent un
 # appui, le temps et l'organisation (Mercure, Saturne) un moment, l'élan des
@@ -294,3 +387,22 @@ def pages_du_carnet(date, objectifs):
     if date.weekday() == 0:
         return lundi, objectifs.get((lundi - semaine).isoformat())
     return lundi, None
+
+
+#: Jusqu'au 3, on peut encore relire le mois d'avant : tout le monde n'ouvre
+#: pas l'app le dernier jour du mois.
+RELIRE_LE_MOIS = 3
+
+
+def pages_du_mois(date, objectifs):
+    """Comme pages_du_carnet, pour le mois. `objectifs` : par premier du mois.
+
+    Le dernier jour, on relit le mois qui finit et on ouvre le suivant.
+    """
+    premier, suivant = premier_du_mois(date), mois_suivant(date)
+    if date + dt.timedelta(days=1) == suivant:
+        return suivant, objectifs.get(premier.isoformat())
+    if date.day <= RELIRE_LE_MOIS:
+        avant = premier_du_mois(premier - dt.timedelta(days=1))
+        return premier, objectifs.get(avant.isoformat())
+    return premier, None
