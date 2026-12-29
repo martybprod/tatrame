@@ -1563,6 +1563,13 @@ button.jour-lune{cursor:pointer} button.jour-lune:hover{color:var(--accent-doux)
 .cycle-nouveau{animation:none;background:none;border:0;border-radius:0;padding:12px 0;font-size:17px;line-height:24px;flex-wrap:wrap;color:var(--accent-doux)}
 .cycle-nouveau:hover{background:none} .cycle-nouveau .cycle-lire{font-style:italic;color:var(--encre2)}
 
+/* L'invitation de janvier (maquettes/janvier_invitation.html) */
+#vue-jour .janvier{margin:34px 0 40px} .janvier .entree{padding:0} .janvier .entree b{font-size:20px;line-height:30px} .janvier .plus-tard{margin-top:2px;min-height:44px}
+.duo{display:flex;gap:18px;align-items:flex-start;margin-top:12px} .duo img{width:72px;border-radius:6px;flex:none;box-shadow:0 3px 10px rgba(0,0,0,.45)} .duo p{font-size:18px;line-height:28px;text-wrap:pretty}
+.janvier .debut{margin-top:22px}
+.pli .rang::after{transform:rotate(90deg);transition:transform .2s} .pli[open] .rang::after{transform:rotate(-90deg)}
+.lecture .duo{display:block} .lecture .duo::after{content:'';display:block;clear:both} .lecture .duo img{float:left;margin:4px 18px 8px 0}
+
 /* Le menu de la maquette : des mots, sans pictogramme ; un trait d'or sous la page ouverte. */
 #nav{gap:4px;padding:0 12px 0 20px;margin:0 -12px} #nav .ico{display:none}
 #nav button{min-height:48px;padding:0 10px;color:var(--encre2);letter-spacing:0;text-shadow:0 1px 6px #000} #nav button.actif{color:var(--encre)}
@@ -2023,6 +2030,7 @@ const sansTiret = x => String(x || '').replace(/ — ([^—]+?) — /g, ' ($1) '
 
 /* Une page de lecture. `pages` : {id: () => {sur, titre, corps, suite, ensuite, parent, pret}} ; la
    suite mène à une autre page du même groupe. Fermer ramène là où on était. */
+let anneeDuJour = null;   // l'année à lire, pour l'invitation de janvier (static/carnet.js)
 let lectureOu = null, lectureId = '';
 function ouvrirLecture(pages, id, retour) {
   let e = $('#lecture');
@@ -3873,6 +3881,8 @@ async function chargerJour(donnees) {
      et mène au détail existant du mois/de l'année. En janvier l'année passe
      avant le mois (le cycle long) : un seul encadré, et le lire règle les
      deux. Rien n'est calculé ici — tout vient déjà de /api/jour. */
+  const enJanvier = d.getMonth() === 0;
+  anneeDuJour = { profil: profilId, an: String(d.getFullYear()), valeur: j.jour?.annee_personnelle, detail: t.annee_perso?.detail, carte: j.carte_annee };
   const cycleNouveau = (() => {
     const an = j.jour && j.jour.annee_personnelle;
     const mo = j.jour && j.jour.mois_personnel;
@@ -3880,7 +3890,8 @@ async function chargerJour(donnees) {
     const cle = 'tt_cycle_' + profilId;
     let lu = null;
     try { lu = JSON.parse(localStorage.getItem(cle) || 'null'); } catch (e) {}
-    if (!lu) {
+    // En janvier, « Ton année 2027 » (static/carnet.js) parle déjà des deux : une seule invitation.
+    if (!lu || enJanvier) {
       try { localStorage.setItem(cle, JSON.stringify({ annee: an, mois: mo })); } catch (e) {}
       return null;
     }
@@ -3897,6 +3908,8 @@ async function chargerJour(donnees) {
       <span class="cycle-lire">lire le message →</span>
     </button>` : '';
   html += banniereCycle;
+  // L'invitation de janvier : remplie par invitationAnnee() (static/carnet.js).
+  html += `<div id="invitation-annee"></div>`;
 
   /* Tes cartes du jour — les TROIS cartes réunies, juste sous l'en-tête, présentées
      CÔTE À CÔTE (le monde vs toi). TOUJOURS affichées, plus de tiroir à

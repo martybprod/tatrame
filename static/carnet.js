@@ -106,6 +106,7 @@ async function charger() {
 
 /* ─── La petite feuille, dans « Aujourd'hui » ─── */
 function feuilleDuJour() {
+  invitationAnnee();
   const zone = $('#carnet-jour');
   if (!zone || !pages) return;
   const p = pages.semaine, m = momentAccueil('semaine'), avance = aVenir('semaine');
@@ -117,11 +118,10 @@ function feuilleDuJour() {
   const mm = pages.mois && momentAccueil('mois');
   const mois = mm === 'bilan' ? `Relire ton mois ${deMois(pages.mois.a_relire.objectif.periode)}`
     : mm === 'ecrire' && !enChemin() ? `Ouvrir ton mois ${deMois(pages.mois.du)}` : '';
-  // L'année non plus : de la fin de décembre au 7 janvier, puis à la relecture.
+  // L'année non plus : à la fin de décembre, puis à la relecture. En janvier, invitationAnnee() s'en charge.
   const ma = pages.annee && momentAccueil('annee');
-  const neuve = pages.annee && (aVenir('annee') || (!anneeEnChemin() && local(pages.date).getDate() <= 7));
   const annee = ma === 'bilan' ? `Relire ton année ${an(pages.annee.a_relire.objectif.periode)}`
-    : ma === 'ecrire' && neuve ? `Ouvrir ton année ${an(pages.annee.du)}` : '';
+    : ma === 'ecrire' && aVenir('annee') ? `Ouvrir ton année ${an(pages.annee.du)}` : '';
   const lien = (id, mots) => mots ? `<button type="button" class="lien-page" id="${id}">${mots}</button><br>` : '';
   zone.innerHTML = `<div class="jour-partie">${signe('<path d="M12 20c-2-1.5-5-2-8-1.6V5.4C7 5 10 5.5 12 7c2-1.5 5-2 8-1.6v13C17 18 14 18.5 12 20zM12 7v13"/>')}
     <h2 class="titre-page">${annonce}</h2>
@@ -132,6 +132,72 @@ function feuilleDuJour() {
   $('#carnet-ouvrir').onclick = () => ouvrir('semaine');
   if (mois) $('#carnet-mois').onclick = () => ouvrir('mois');
   if (annee) $('#carnet-annee').onclick = () => ouvrir('annee');
+}
+
+/* ─── L'invitation de janvier (2026-12-29) ───
+   Maquette approuvée : maquettes/janvier_invitation.html. Sous la date du jour, tout le
+   mois : lire son année ; puis, plus petite, écrire son objectif ; puis plus rien.
+   Ce qui est lu ou remis à plus tard reste sur l'appareil ; l'objectif vient du serveur. */
+const cleAnnee = () => 'tt_annee_' + profilId;
+function anneeLue() {
+  try {
+    const v = JSON.parse(localStorage.getItem(cleAnnee()) || 'null');
+    return v && v.annee === an(pages.date) ? v : null;
+  } catch (e) { return null; }
+}
+function noterAnnee(revenir = '') {
+  try { localStorage.setItem(cleAnnee(), JSON.stringify({ annee: an(pages.date), revenir })); } catch (e) { /* mémoire fermée */ }
+}
+const SPIRALE = () => signe(ICONES_JOUR.cycle);
+function invitationAnnee() {
+  const zone = $('#invitation-annee');
+  if (!zone) return;
+  zone.innerHTML = '';
+  const a = anneeDuJour, p = pages && pages.profil === profilId && pages.annee;
+  // Une page du jour restée au 31 décembre porte encore l'ancienne année : on attend la neuve.
+  if (!p || p.entree || a?.profil !== profilId || a.an !== an(p.du) || aVenir('annee') || anneeEnChemin()) return;
+  const lue = anneeLue();
+  if (lue && lue.revenir > pages.date) return;
+  if (!lue && a.detail) {
+    const mots = ['nombre', 'carte'].map(s => p.inspirations.find(i => i.source === s)?.contexte).filter(Boolean);
+    zone.innerHTML = `<section class="jour-partie janvier">${SPIRALE()}<h2 class="titre-page">Ton année ${an(p.du)}</h2>
+      <div class="duo">${carteAnnee(p.carte)}<p>${dire(mots.join(' '))}</p></div>
+      <button type="button" class="debut" id="annee-lire">Lire mon année</button></section>`;
+    $('#annee-lire').onclick = lireAnnee;
+    return;
+  }
+  zone.innerHTML = `<section class="jour-partie janvier">${SPIRALE()}
+    <button type="button" class="entree" id="annee-ecrire"><span class="petit ital">Ton année ${an(p.du)}</span>
+      <span class="rang"><b>Comment aimerais-tu vivre cette année\u00a0?</b></span></button>
+    <button type="button" class="lien-page petit ital plus-tard" id="annee-plus-tard">Plus tard</button></section>`;
+  $('#annee-ecrire').onclick = () => ouvrir('annee', 'ecrire');
+  $('#annee-plus-tard').onclick = () => {
+    const d = local(pages.date);
+    d.setDate(d.getDate() + 7);
+    noterAnnee(iso(d));
+    zone.innerHTML = `<p class="petit ital" role="status">${d.getMonth() === 0
+      ? "L'invitation reviendra dans une semaine." : "Tu retrouveras cette page dans ton carnet, à l'onglet Année."}</p>`;
+  };
+}
+const carteAnnee = c => c ? `<img src="${miniUrl(urlCarte(c.numero))}" alt="La carte ${T(c.nom)}" onerror="this.remove()">` : '';
+
+const PLIS_ANNEE = [['de_quoi_il_s_agit', "De quoi il s'agit"], ['ce_qui_arrive_souvent', 'Ce qui arrive souvent'],
+  ['ce_qui_aide', 'Ce qui aide'], ['ce_qui_nuit', 'Ce qui nuit'], ['la_place_dans_le_cycle', 'Ta place dans le cycle'],
+  ['comment_savoir_que_c_est_reussi', 'Comment savoir que ça a marché']];
+function lireAnnee() {
+  const a = anneeDuJour, d = a.detail, c = a.carte;
+  const plis = PLIS_ANNEE.filter(([k]) => d[k]).map(([k, nom]) => `<details class="pli"><summary><span class="rang"><b>${TY(nom)}</b></span></summary>
+    <div class="texte">${enParagraphes(d[k])}</div></details>`).join('');
+  ouvrirLecture({ annee: () => ({
+    sur: `Une année ${a.valeur} dans tes nombres`, titre: `Ton année ${an(pages.annee.du)}`,
+    corps: `${chapeau(d.resume)}<div class="plis">${plis}</div>
+      ${c?.message ? `<h3>Ta carte de l'année</h3><div class="duo">${carteAnnee(c)}<p>${TY(c.message)}</p></div>` : ''}
+      <h3>Et toi\u00a0?</h3><div class="texte"><p>Tu peux noter ce que tu aimerais vivre cette année. Quelques mots suffisent, et tu pourras les changer.</p></div>
+      <button type="button" class="debut" id="annee-vers-carnet">Écrire dans mon carnet</button>`,
+    pret: () => { $('#annee-vers-carnet').onclick = () => { fermerLecture(); ouvrir('annee', 'ecrire'); }; },
+  }) }, 'annee', 'Le Jour');
+  noterAnnee();
+  invitationAnnee();
 }
 
 /* Au démarrage, une réponse peut manquer (connexion qui se réveille, serveur occupé).
@@ -315,12 +381,14 @@ const PAGES = {
   },
 };
 
-async function ouvrir(t) {
+/* `m` : le moment voulu, quand on vient écrire alors qu'une page attend sa relecture. */
+async function ouvrir(t, m) {
   if (pages.date !== aujourdhui() || pages.profil !== profilId) {    // l'app est restée ouverte la nuit
     try { await charger(); } catch (e) { /* hors connexion : la page déjà là reste lisible */ }
   }
   if (!pages) return;
   tome = pages[t] ? t : 'semaine';
+  if (m && tome === t && !page().entree) vues[t] = m;
   dessiner();
 }
 
