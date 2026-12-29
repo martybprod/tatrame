@@ -86,7 +86,8 @@ self.addEventListener("activate", (event) => {
 // v19 → v20 (pages) le 2026-12-28 : la page de l'année.
 // v20 → v21 (pages) le 2026-12-29 : « Ce que tu peux travailler », du portrait au carnet.
 // v21 → v22 (pages) le 2026-12-29 : « L'accord de tes trois voix ».
-const CACHE_PAGES = "tatrame-pages-v22";     // la page elle-même (SWR)
+// v22 → v23 (pages) le 2026-12-29 : la question du jour change chaque jour (static/guide.js).
+const CACHE_PAGES = "tatrame-pages-v23";     // la page elle-même (SWR)
 const CACHE_STATIQUE = "tatrame-statique-v4"; // ?v= — immuable, cache-d'abord
 const CACHE_JOUR = "tatrame-jour-v5";       // le bundle du jour (repli hors-ligne)
 

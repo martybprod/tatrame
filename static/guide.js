@@ -10,13 +10,10 @@
 
    100 % déterministe : AUCUN nouvel appel réseau. Le guide relit le
    bundle déjà chargé au démarrage (window.TRAME_BUNDLE) et n'utilise
-   que des textes du corpus. La question du jour suit le ciel AVANT
-   tout (Martin, 2026-12-10 : « le ciel est toujours prioritaire, ça
-   ne me bloque jamais ») : passage lent neuf → nouvelle saison → la
-   Lune, qui REDIRIGE à chaque changement de maison, même au milieu
-   d'une lecture (la lecture entamée est mise en pause, pas perdue) ;
-   même maison qu'à la dernière visite → continuité ; en dernier
-   recours, la première question non lue.
+   que des textes du corpus. La question du jour change
+   CHAQUE jour, lue ou non (Martin, 2026-12-29) : le ciel d'abord (un
+   passage ou une saison qui commence, la Lune qui change de maison),
+   puis le jour personnel. Une lecture entamée garde sa place.
 
    Mémoire : localStorage `trame.guide.<profil>`. Chaque voix lue garde
    l'EMPREINTE de son texte : une mise à jour de l'app ne remet rien à
@@ -328,48 +325,71 @@ function prochaine(q) {
   return null;
 }
 
-/* La question du jour — le ciel d'abord, la mémoire ensuite. */
+/* Le jour personnel (1 à 9) change chaque matin : mois personnel + quantième.
+   Chaque nombre a ses questions, d'après ce que l'app dit déjà de lui. */
+const JOUR_QUESTION = {
+  1: ['les débuts', 'avancer', 'qui'], 2: ["l'écoute et les liens", 'aimer', 'besoin'],
+  3: ['la parole', 'parler', 'unique'], 4: ["ce qui se construit pas à pas", 'temps', 'grandir'],
+  5: ['le changement', 'unique', 'grandir'], 6: ['les proches et le foyer', 'besoin', 'aimer'],
+  7: ['le calme et la réflexion', 'qui', 'vie'], 8: ['ce que tu réalises', 'grandir', 'avancer'],
+  9: ["ce qui s'achève", 'racines', 'vie'],
+};
+const jourPersonnel = j => (((+j.jour?.mois_personnel || 0) + (+String(j.date || '').slice(8, 10) || 0) + 8) % 9) + 1;
+
+/* La question du jour (Martin, 2026-12-29) : elle change CHAQUE jour, que
+   celle de la veille ait été lue ou non, et reste la même toute la journée.
+   Le ciel passe d'abord (un passage ou une saison qui commence, la Lune qui
+   change de maison), puis le jour personnel. Une lecture commencée n'est pas
+   perdue : elle reprend où elle en était quand sa question revient, ou depuis
+   « En apprendre plus ». */
 function questionDuJour(B) {
-  const j = B.jour?.jour || {};
-  const saisonCle = `${j.annee_personnelle}-${j.mois_personnel}`;
-  const qSaison = MODELE.find(q => q.saison);
-  // 1. Une saison commence : mois ou année personnelle a changé depuis la dernière visite.
-  if (ETAT.saison && ETAT.saison.cle !== saisonCle) ETAT.saison = { cle: saisonCle, depuis: B.jour?.date };
-  if (!ETAT.saison) ETAT.saison = { cle: saisonCle, depuis: null };   // première fois : pas de « nouveau »
-  // 2. LA LUNE — le ciel ne se bloque jamais (Martin, 2026-12-10) : à chaque
-  //    changement de maison, elle redirige la question du jour, même si une
-  //    lecture est entamée (elle est mise en pause, elle reprendra). Même
-  //    maison qu'à la dernière visite → continuité, pas de saut sans raison.
-  const m = j.lune?.maison;
-  const qLune = m && MODELE.find(q => q.id === MAISON_QUESTION[m]);
-  const memeLune = ETAT.lune != null && ETAT.lune === m;
+  const jour = B.jour || {}, j = jour.jour || {}, trouver = id => MODELE.find(q => q.id === id);
+  const deja = ETAT.jour && trouver(ETAT.jour.q);
+  let choix = deja && jour.date <= ETAT.jour.date ? { q: deja, pourquoi: ETAT.jour.pourquoi } : null;
+  if (!choix) {
+    // Avant cette règle, une question commencée restait affichée : c'est elle, la veille.
+    const hier = ETAT.jour ? ETAT.jour.q : MODELE.find(q => entamee(q) && !finie(q))?.id;
+    choix = choisirQuestion(jour, j, hier);
+    ETAT.jour = { date: jour.date, q: choix.q.id, pourquoi: choix.pourquoi };
+    sauver();
+  }
+  const { q } = choix;
+  if (MODELE.every(finie)) return { q, fini: true, pourquoi: 'Toutes tes questions sont lues. Ta rosace est complète : relis celle que tu veux.' };
+  if (finie(q)) return { q, fini: true, pourquoi: "Tu l'as déjà lue. Relis-la quand tu veux, ou choisis-en une autre." };
+  return { q, pourquoi: choix.pourquoi + (entamee(q) ? " Tu avais commencé à la lire : la suite t'attend." : '') };
+}
+
+function choisirQuestion(jour, j, hier) {
+  const libre = q => q && q.id !== hier && !finie(q);
+  // La saison : le mois ou l'année personnelle a changé depuis la dernière visite.
+  const cle = `${j.annee_personnelle}-${j.mois_personnel}`;
+  const nouvelleSaison = ETAT.saison && ETAT.saison.cle !== cle;
+  if (nouvelleSaison || !ETAT.saison) ETAT.saison = { cle, depuis: nouvelleSaison ? jour.date : null };
+  const m = j.lune?.maison, luneChange = m != null && ETAT.lune !== m;
   ETAT.lune = m ?? ETAT.lune;
-  sauver();
-  const recente = ETAT.saison.depuis && B.jour?.date &&
-    (new Date(B.jour.date) - new Date(ETAT.saison.depuis)) / 864e5 < 3;
-  // 0. Un passage lent commence (moins de deux semaines) : il passe avant tout.
-  const qPassage = MODELE.find(q => q.passages);
-  const vNeuve = qPassage && !finie(qPassage) && qPassage.voix.find(v => v.nouveau && !estLue(v));
-  if (vNeuve) return { q: qPassage, pourquoi: `Un passage commence : ${vNeuve.titre}, ${vNeuve.de.split(' · ').pop()}.` };
-  if (recente && qSaison && !finie(qSaison))
+
+  // 1. Un passage lent commence : annoncé une fois, puis il reste dans la liste.
+  const qPassage = MODELE.find(q => q.passages), annonces = ETAT.passages || (ETAT.passages = []);
+  const neuf = libre(qPassage) && qPassage.voix.find(v => v.nouveau && !estLue(v) && !annonces.includes(v.id));
+  if (neuf) {
+    annonces.push(neuf.id);
+    return { q: qPassage, pourquoi: `Un passage commence : ${neuf.titre}, ${neuf.de.split(' · ').pop()}.` };
+  }
+  // 2. Une saison commence.
+  const qSaison = MODELE.find(q => q.saison);
+  if (nouvelleSaison && libre(qSaison))
     return { q: qSaison, pourquoi: `Ton mois ${j.mois_personnel} commence : voici ce que cette nouvelle saison t'apporte.` };
-  // 3. La maison que la Lune éclaire aujourd'hui — elle redirige même au
-  //    milieu d'une lecture entamée : la lecture reprendra plus tard.
-  const quoiLune = m && LEX?.maisons?.[m]?.quoi;
-  if (qLune && !finie(qLune) && !memeLune) {
-    return { q: qLune, pourquoi: `Aujourd'hui, la Lune éclaire ta maison ${m}${quoiLune ? ' : ' + quoiLune : ''}. Le ciel passe devant ta lecture en cours — elle t'attend là où tu l'as laissée.` };
-  }
-  // 4. Continuité : une question entamée reprend avant d'en ouvrir une neuve.
-  const commencee = MODELE.find(q => entamee(q) && !finie(q));
-  if (commencee) return { q: commencee, pourquoi: "Tu avais commencé cette question : la suite t'attend là où tu l'as laissée." };
-  // 5. Même maison, rien d'entamé : la question du ciel reste la bonne.
-  if (qLune && !finie(qLune)) {
-    return { q: qLune, pourquoi: `Aujourd'hui, la Lune éclaire ta maison ${m}${quoiLune ? ' : ' + quoiLune : ''}. Un bon moment pour lire cette question.` };
-  }
-  // 6. La première question pas encore terminée.
-  const suite = MODELE.find(q => !finie(q));
-  if (suite) return { q: suite, pourquoi: 'La suite de ta lecture.' };
-  return { q: qLune || MODELE[0], fini: true, pourquoi: 'Toutes tes questions sont lues. Ta rosace est complète : relis celle que tu veux.' };
+  // 3. La Lune entre dans une autre maison.
+  const qLune = m && MODELE.find(q => q.id === MAISON_QUESTION[m]), quoi = m && LEX?.maisons?.[m]?.quoi;
+  if (luneChange && libre(qLune))
+    return { q: qLune, pourquoi: `Aujourd'hui, la Lune éclaire ta maison ${m}${quoi ? ' : ' + quoi : ''}.` };
+  // 4. Le jour personnel.
+  const n = jourPersonnel(jour), [theme, ...ids] = JOUR_QUESTION[n];
+  const qJour = ids.map(id => MODELE.find(q => q.id === id)).find(libre);
+  if (qJour) return { q: qJour, pourquoi: `Dans tes nombres, c'est un jour ${n}, tourné vers ${theme}.` };
+  // 5. La suivante dans la liste : pas encore lue, sinon à relire ; jamais celle de la veille.
+  const i = MODELE.findIndex(q => q.id === hier), suite = [...MODELE.slice(i + 1), ...MODELE.slice(0, Math.max(i, 0))];
+  return { q: suite.find(libre) || suite[0] || MODELE[0], pourquoi: 'La suite de ta lecture.' };
 }
 
 /* ── La rosace brodée ──────────────────────────────────────────── */
