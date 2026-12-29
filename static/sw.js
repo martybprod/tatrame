@@ -95,7 +95,8 @@ self.addEventListener("activate", (event) => {
 // v28 → v29 (pages) le 2026-12-29 : les pages du mot de passe et de connexion.
 // v29 → v30 (pages) le 2026-12-29 : « À la maison » dans Relations.
 // v30 → v31 (pages) le 2026-12-29 : l'écran d'accueil et les rappels en vieux carnet.
-const CACHE_PAGES = "tatrame-pages-v31";     // la page elle-même (SWR)
+// v31 → v32 (pages) le 2026-12-29 : « Comprendre » son parent, dans Relations.
+const CACHE_PAGES = "tatrame-pages-v32";     // la page elle-même (SWR)
 const CACHE_STATIQUE = "tatrame-statique-v4"; // ?v= — immuable, cache-d'abord
 const CACHE_JOUR = "tatrame-jour-v5";       // le bundle du jour (repli hors-ligne)
 
