@@ -1056,9 +1056,9 @@
   },
   "lune_conjonction_saturne": {
    "amorce": "Ce soir, note dans deux colonnes ce qui relève de la fatigue et ce qui relève de tes obligations. Tout n'a pas à porter le même poids.",
-   "miroir": "L'humeur qui te traverse ce matin se confond avec le poids que tu portes d'habitude, sans y penser. Ce que tu tiens au sérieux te retombe dessus d'un coup. Comme si la fatigue et le devoir n'étaient plus qu'une seule chose.",
+   "miroir": "Ce matin, tu as peut-être du mal à savoir ce qui te pèse : tes obligations, ou simplement la fatigue. Quand les deux arrivent ensemble, tout semble plus lourd.",
    "geste": "Ce soir, fais deux colonnes, l'une pour la fatigue et l'autre pour les devoirs. Écris deux mots dans chacune. La fatigue brouille le jugement et alourdit les tâches. Tu verras peut-être que la colonne des devoirs est plus courte que prévu.",
-   "pensee_soir": "Ce que tu portais au sérieux t'est retombé dessus aujourd'hui comme une seule chose avec la fatigue. Repense à ce qui, en dessous, demandait juste du repos.",
+   "pensee_soir": "Aujourd'hui, la fatigue a peut-être rendu tes obligations plus lourdes. Repense à ta journée. Avais-tu surtout besoin d'avancer, ou de te reposer ?",
    "source_livre": "d'après Matthew Walker",
    "source_idee": "§23.5"
   },
@@ -1072,9 +1072,9 @@
   },
   "lune_sextile-trigone_saturne": {
    "amorce": "Consacre un moment à cette tâche qui demande surtout de la régularité et de la patience. Avancer tranquillement, c'est déjà beaucoup.",
-   "miroir": "Il y a une aisance ce matin qui se glisse sans accroc dans ce que tu tiens d'habitude. Le sérieux ne pèse pas, il accompagne, et tu portes ta part sans avoir à te forcer ni à te surveiller.",
+   "miroir": "Ce matin, tes tâches habituelles avancent plus facilement. Tu fais ta part avec sérieux et avec calme, sans avoir à te pousser.",
    "geste": "Profite de cette aisance pour avancer la tâche que tu remets depuis des jours, celle qui demande de la constance. Sur une année, les séances ordinaires comptent plus que les exploits. Aujourd'hui, cette tâche avance plus facilement.",
-   "pensee_soir": "Le sérieux n'a pas pesé aujourd'hui, il a accompagné. Repense à ce moment où porter ta part s'est fait sans te surveiller.",
+   "pensee_soir": "Aujourd'hui, tu as peut-être fait ta part sans avoir à te forcer. Repense à ce moment. Qu'est-ce qui t'a {aidé|aidée} à rester calme ?",
    "source_livre": "d'après Cal Newport",
    "source_idee": "§13.24"
   },
@@ -1120,9 +1120,9 @@
   },
   "venus_sextile-trigone_saturne": {
    "amorce": "Choisis une manière agréable de remplir ton obligation du jour, sans te compliquer la vie. Tu peux prendre les choses au sérieux tout en te faisant du bien.",
-   "miroir": "Ce que tu tiens aujourd'hui te demande moins d'effort que d'habitude, et tu y trouves même un certain agrément. La rigueur et le plaisir marchent côte à côte sans se gêner l'un l'autre.",
+   "miroir": "Aujourd'hui, tes obligations te demandent moins d'effort que d'habitude, et tu y trouves même un certain plaisir. Tu fais les choses avec soin, et tu en profites.",
    "geste": "Accomplis l'obligation du jour de la façon la plus agréable possible, dans un lieu que tu aimes ou en bonne compagnie. Le travail avance aussi bien et demande moins d'efforts.",
-   "pensee_soir": "Ce que tu tiens d'habitude a demandé moins d'effort aujourd'hui, presque avec plaisir. Repense à ce moment où rigueur et douceur ont marché ensemble.",
+   "pensee_soir": "Aujourd'hui, une tâche que tu fais par devoir t'a peut-être demandé moins d'effort, et même fait plaisir. Repense à ce moment. Qu'est-ce qui l'a rendu plus agréable ?",
    "source_livre": "d'après Robert M. Sapolsky",
    "source_idee": "§24.17"
   },
