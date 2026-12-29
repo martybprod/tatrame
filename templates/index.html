@@ -5042,6 +5042,22 @@ function signetTisse(p){
 /* Le signet dans la page : toucher un fil, un rond ou un motif montre ses liens.
    `ouvrir(cle)` rend l'action de la flèche, ou rien si le nombre n'a pas de page. */
 const SIG_NOMS = { cap: 'le Cap', voix: 'la Voix', foyer: 'le Foyer', elan: "l'Élan", source: 'la Source', trace: 'la Trace', reflet: 'le Reflet', geste: 'le Geste' };
+const SIG_TIENS = { cap: 'ton Cap', voix: 'ta Voix', foyer: 'ton Foyer', source: 'ta Source', trace: 'ta Trace' };
+const SIG_LISTE = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' et ' + l.at(-1);
+/* Un héritage dit quel nombre le reçoit et d'où il vient. Celui du Cap naît souvent
+   d'une autre addition de la date : on rappelle alors le vrai total (19 n'est pas 28). */
+const signetPorteurs = (n, v) => Object.keys(SIG_TIENS).filter(k => (n[k].heritages || []).includes(v));
+function signetHeritage(n, v) {
+  const l = signetPorteurs(n, v), date = l.some(k => k === 'cap' || k === 'foyer'), nom = l.some(k => k !== 'cap' && k !== 'foyer'), e = n.cap.etapes || [];
+  const mots = [...new Set(l.flatMap(k => (n[k].heritages_locaux || []).filter(x => x.valeur === v)
+    .map(x => 'de ton ' + x.ou.replace(/^(\d)e /, (m, i) => ({ 2: 'deuxième ', 3: 'troisième ', 4: 'quatrième ' })[i] || m))))];
+  const venu = l.includes('cap') && e.includes(v) ? `On le trouve dans le calcul de ta date, ${e.join('/')}.`
+    : l.includes('cap') && e.length ? `On le trouve en additionnant ta date autrement. Le total de tous ses chiffres est ${e[0]}.`
+    : date && nom ? 'Il vient de ta date de naissance et de ton nom.'
+    : date ? 'Il vient du jour et du mois de ta naissance.'
+    : mots.length ? `Il vient ${SIG_LISTE(mots)}.` : 'Il vient des lettres de ton nom.';
+  return `Héritage ${v}, reçu par ${SIG_LISTE(l.map(k => SIG_TIENS[k]))}. ${venu}`;
+}
 const signetDonnees = n => ({ nombres: { ...n, reflet: { valeur: n.reflet, base: n.reflet, heritages: [] }, geste: { valeur: n.geste, base: n.geste, heritages: [] } } });
 const signetFigure = nb => {
   const n = signetDonnees(nb).nombres;
@@ -5057,18 +5073,18 @@ const signetFigure = nb => {
 function signetInstaller(fig, nb, titres, ouvrir) {
   const P = signetDonnees(nb), n = P.nombres, s = fig.querySelector('svg'), leg = fig.querySelector('.entree'), r = signetTisse(P);
   const NB = ['Aucune', 'Une', 'Deux', 'Trois', 'Quatre', 'Cinq', 'Six', 'Sept', 'Huit', 'Neuf', 'Dix', 'Onze', 'Douze'];
-  const liste = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' et ' + l.at(-1);
+  const liste = SIG_LISTE;
   const pareils = c => Object.keys(SIG_NOMS).filter(k => n[k].base === c);
   s.setAttribute('viewBox', '0 0 340 ' + r.haut); s.innerHTML = r.svg;
   let choix = null;
   const info = k => {
-    if (!k) return ['Tes nombres, tissés ensemble', 'Touche un fil ou un motif pour savoir de quoi il parle.'];
+    if (!k) return ['Tes nombres, tissés ensemble', `Cap ${nombreEcrit(n.cap)}, Voix ${n.voix.valeur}, Foyer ${n.foyer.valeur}, Élan ${n.elan.valeur}. Touche un fil ou un motif pour savoir de quoi il parle.`];
     if (SIG_NOMS[k]) {
       const a = pareils(n[k].base).filter(x => x !== k);
       return [maj(titres[k] || SIG_NOMS[k]), `${maj(SIG_NOMS[k])}, ton ${nombreEcrit(n[k])}${k === 'elan' ? ' : le nœud de tes trois fils' : ''}`
         + (a.length ? `. Un fil ${['voix', 'source', 'trace'].includes(k) ? 'la' : 'le'} relie ${liste(a.map(x => ('à ' + SIG_NOMS[x]).replace('à le ', 'au ')))}.` : '')];
     }
-    if (k[0] === 'h') return [maj(titres[k] || 'Un héritage'), `Héritage ${k.slice(1)} : un fil reçu`];
+    if (k[0] === 'h') return [maj(titres[k] || 'Un héritage'), signetHeritage(n, +k.slice(1))];
     const c = +k.slice(1), l = n.appuis.compte[c], m = pareils(c), nom = LEX.qualites?.[c]?.nom || String(c);
     if (m.length > 1) return [nom, `Le ${c} revient ${m.length} fois : ${liste(m.map(x => SIG_NOMS[x]))}`];
     return [nom, l ? `${NB[l] || l} lettre${l > 1 ? 's' : ''} de ton nom nourri${l > 1 ? 'ssen' : ''}t cette qualité` : 'Un chantier : une place encore à broder'];
@@ -5079,7 +5095,7 @@ function signetInstaller(fig, nb, titres, ouvrir) {
     leg.querySelector('b').innerHTML = TY(a); leg.querySelector('.petit').innerHTML = TY(b);
     leg.disabled = !(k && ouvrir(k));
     s.classList.toggle('vise', !!k);
-    const amis = new Set([k, ...(k === 'elan' ? ['cap', 'voix', 'foyer'] : []), ...(k?.[0] === 'q' ? pareils(+k.slice(1)) : []), ...(base ? pareils(base) : [])]);
+    const amis = new Set([k, ...(k === 'elan' ? ['cap', 'voix', 'foyer'] : []), ...(k?.[0] === 'q' ? pareils(+k.slice(1)) : []), ...(k?.[0] === 'h' ? signetPorteurs(n, +k.slice(1)) : []), ...(base ? pareils(base) : [])]);
     s.querySelectorAll('.el').forEach(e => { const q = e.dataset.k; e.classList.toggle('vu', amis.has(q)
       || (e.classList.contains('lettre') && (k === 'voix' || k === e.dataset.l || (k === 'geste' && q === 'q1')))
       || (e.classList.contains('or') && base === +q.slice(1))); });
