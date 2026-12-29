@@ -37,7 +37,7 @@ PASSES_AU_STYLE = {"transits", "ciel", "nombres", "arcanes", "ciel_global", "moi
                    "aspects_1", "aspects_2", "aspects_3", "aspects_4", "univers_detail",
                    "heritages_detail", "ages_detail", "chinois_detail",
                    "chinois_natal", "fil", "periodes", "noeuds", "mineurs", "lois",
-                   "rel_composite_nombre"}
+                   "rel_composite_nombre", "objectifs"}
 
 CHAMPS_DE_PROSE = {
     "miroir", "geste", "anime", "alimenter", "contrarie", "conditionnement",
@@ -65,6 +65,8 @@ CHAMPS_DE_PROSE = {
     "le_principe", "le_pas",
     # le nombre composé d'une relation (Millman) — le « vous » en nombres
     "le_but", "l_atout", "le_piege", "la_question",
+    # les questions de la semaine
+    "question", "temps",
 }
 
 # Le tic visé : un nom de FONCTION mis en sujet là où « tu » devrait être.
@@ -150,6 +152,8 @@ PASSES_AU_CLAIR = {
     "lois",
     # Millman — le nombre composé d'une relation, né conforme
     "rel_composite_nombre",
+    # Les questions de la semaine — nées conformes
+    "objectifs",
 }
 CLAIRS = [f for f in FICHIERS if f.stem in PASSES_AU_CLAIR]
 

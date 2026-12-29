@@ -1,0 +1,216 @@
+"""Les inspirations de la semaine (moteur/objectifs.py).
+
+Deux promesses : le ciel et les nombres choisissent, jamais le hasard ; et la
+même question ne revient pas trop vite. Le profil est fictif.
+"""
+import datetime as dt
+import json
+import re
+from collections import Counter, defaultdict
+
+import pytest
+from skyfield import almanac
+
+import app as application
+from moteur import objectifs as O
+from moteur import temps as T
+
+EPH = application.moteur.eph
+CORPUS = application.corpus
+TABLE = CORPUS.tables["objectifs"]
+MONTREAL = T.fuseau("America/Toronto")
+JOUR, MOIS = 3, 7                        # né un 3 juillet : année 3 en 2027
+QUESTIONS = [f for n in TABLE["nombres"].values() for f in n.values()] + [
+    q for m in TABLE["maisons"].values() for p in O.NOMS_PHASES for q in m[p]]
+
+
+@pytest.fixture(scope="module")
+def theme():
+    return application.moteur.theme_natal(1975, MOIS, JOUR, 23, 0, 48.12, -69.17,
+                                          "America/Toronto")
+
+
+def _semaine(date, theme=None, **k):
+    return O.inspirations(EPH, CORPUS, date, k.get("jour", JOUR), k.get("mois", MOIS),
+                          MONTREAL, theme)
+
+
+# ------------------------------------------------------------------ le corpus
+
+def test_le_corpus_est_complet():
+    assert set(TABLE["nombres"]) == set("123456789")
+    for nombre, facettes in TABLE["nombres"].items():
+        assert len(facettes) == 8 and set(facettes) <= set(O.PLANETES), nombre
+    assert set(TABLE["maisons"]) == {str(m) for m in range(1, 13)}
+    for m in TABLE["maisons"].values():
+        assert m["lieu"] and set(m) == {"lieu", *O.NOMS_PHASES}
+        assert all(len(m[p]) == 2 for p in O.NOMS_PHASES)
+    assert len(QUESTIONS) == 168
+
+
+def test_chaque_question_est_unique_courte_et_ouverte():
+    textes = [q["question"] for q in QUESTIONS]
+    assert len(set(textes)) == 168
+    for t in textes:
+        assert t.endswith(" ?") and len(t.split()) <= 20, t
+
+
+def test_chaque_question_vient_du_corpus_de_croissance():
+    """Une idée par question, et aucun auteur au-dessus de 15 %."""
+    idees = [q["source_idee"] for q in QUESTIONS]
+    assert all(re.fullmatch(r"§\d+\.\d+", i) for i in idees)
+    assert len(set(idees)) == 168
+    assert max(Counter(q["source_livre"] for q in QUESTIONS).values()) <= 25
+
+
+# ------------------------------------------------------------------ la semaine
+
+def test_la_semaine_de_la_maquette(theme):
+    """Semaine du 4 janvier 2027 : mois 4, année 3, nouvelle Lune dans les amitiés."""
+    s = _semaine(dt.date(2027, 1, 6), theme)
+    assert (s["du"], s["au"]) == ("2027-01-04", "2027-01-10")
+    mois, annee, lune = s["inspirations"]
+    assert (mois["nombre"], annee["nombre"]) == (4, 3)
+    assert mois["contexte"].startswith("Ton mois est un temps ")
+    assert annee["contexte"].startswith("Ton année est un temps ")
+    assert (lune["maison"], lune["phase"], lune["date"]) == (11, "nouvelle", "2027-01-07")
+    assert lune["contexte"] == "La nouvelle Lune passe jeudi dans tes amitiés et tes projets."
+    assert lune["question"] == "Y a-t-il quelqu'un dont tu aimerais te rapprocher ?"
+
+
+def test_toute_la_semaine_donne_les_memes_questions(theme):
+    lundi = dt.date(2027, 5, 10)
+    vues = {json.dumps(_semaine(lundi + dt.timedelta(days=i), theme), sort_keys=True)
+            for i in range(7)}
+    assert len(vues) == 1
+
+
+def test_le_jeudi_decide_du_mois_et_de_l_annee():
+    # Du lundi 31 août au dimanche 6 septembre 2026 : une semaine de septembre.
+    assert _semaine(dt.date(2026, 8, 31))["inspirations"][0]["nombre"] == \
+        application.mois_personnel(JOUR, MOIS, 2026, 9)
+    # Du lundi 28 décembre 2026 au dimanche 3 janvier 2027 : jeudi est en 2026.
+    assert _semaine(dt.date(2027, 1, 2))["inspirations"][1]["nombre"] == \
+        application.annee_personnelle(JOUR, MOIS, 2026)
+
+
+@pytest.mark.parametrize("annee", [2026, 2027, 2028])
+def test_les_semaines_pavent_l_annee(annee):
+    lundis = O.semaines_de(annee)
+    assert len(lundis) in (52, 53)
+    assert lundis[-1] + dt.timedelta(days=7) == O.semaines_de(annee + 1)[0]
+
+
+# ------------------------------------------------------- le ciel et la mémoire
+
+@pytest.mark.parametrize("avec_theme", [True, False])
+@pytest.mark.parametrize("naissance", [(3, 7), (16, 7), (27, 2)])
+def test_la_memoire_evite_les_redites(theme, avec_theme, naissance):
+    choix = O.facettes_de_l_annee(EPH, CORPUS, theme if avec_theme else None,
+                                  *naissance, 2027)
+    suites = defaultdict(list)
+    for semaine in choix.values():
+        assert semaine["mois"][1] != semaine["annee"][1], "deux fois la même planète"
+        for nombre, planete in semaine.values():
+            assert planete not in suites[nombre][-O.MEMOIRE:]
+            suites[nombre].append(planete)
+    # Les huit facettes de l'année sortent toutes.
+    assert len({s["annee"][1] for s in choix.values()}) == 8
+
+
+def test_le_ciel_decide_vraiment(theme):
+    """Le plus souvent, une des trois planètes les plus actives est retenue."""
+    choix = O.facettes_de_l_annee(EPH, CORPUS, theme, JOUR, MOIS, 2027)
+    bons = total = 0
+    for semaine, activite in zip(choix.values(), O.activites(EPH, theme, 2027)):
+        for nombre, planete in semaine.values():
+            facettes = TABLE["nombres"][str(nombre)]
+            tete = sorted(facettes, key=lambda p: -activite[p])[:3]
+            bons, total = bons + (planete in tete), total + 1
+    assert bons / total > 0.7
+
+
+def test_deux_themes_ne_recoivent_pas_les_memes_questions(theme):
+    autre = application.moteur.theme_natal(1988, MOIS, JOUR, 6, 10, 48.12, -69.17,
+                                           "America/Toronto")
+    a, b = (O.facettes_de_l_annee(EPH, CORPUS, t, JOUR, MOIS, 2027) for t in (theme, autre))
+    assert sum(a[l] != b[l] for l in a) > len(a) / 2
+
+
+def test_les_positions_sont_celles_du_reste_de_l_app():
+    positions, vitesses = O._ciel_annee(EPH, 2027)[2]        # mercredi 6 janvier
+    attendu = application._ciel_leger(None, dt.date(2027, 1, 6))
+    for p in O.PLANETES:
+        assert positions[p] == pytest.approx(attendu[p]["lon"], abs=1e-6)
+        assert vitesses[p] == pytest.approx(attendu[p]["vitesse_lon"], abs=1e-4)
+
+
+# --------------------------------------------------------------------- la Lune
+
+def test_les_phases_concordent_avec_skyfield():
+    """Contre-épreuve indépendante sur trois ans : aucune phase inventée, et une
+    absence seulement quand la semaine n'en contient vraiment aucune."""
+    noms = ["nouvelle", "premier_quartier", "pleine", "dernier_quartier"]
+    debut, fin = O.semaines_de(2026)[0], O.semaines_de(2029)[0]
+    t0, t1 = (EPH.ts.from_datetime(dt.datetime.combine(d, dt.time(), tzinfo=MONTREAL))
+              for d in (debut, fin))
+    reelles = defaultdict(dict)
+    for t, y in zip(*almanac.find_discrete(t0, t1, almanac.moon_phases(EPH.eph))):
+        quand = t.astimezone(MONTREAL)
+        reelles[O.lundi_de(quand.date())][noms[y]] = quand
+    for annee in (2026, 2027, 2028):
+        for lundi in O.semaines_de(annee):
+            p = O.phase_de_la_semaine(EPH, lundi, MONTREAL)
+            if p is None:
+                assert not reelles[lundi], lundi
+            else:
+                ecart = abs((p["quand"] - reelles[lundi][p["phase"]]).total_seconds())
+                assert ecart < 60, (lundi, p, ecart)
+                if len(reelles[lundi]) > 1:
+                    assert p["phase"] in ("nouvelle", "pleine")
+
+
+def test_la_question_de_la_lune_change_a_chaque_passage(theme):
+    """Sur deux ans, Nouvel An compris : jamais la même avant deux mois."""
+    vues, retours = {}, 0
+    cases = {}
+    for lundi in O.semaines_de(2027) + O.semaines_de(2028):
+        p = O.passage_de_la_lune(EPH, theme, lundi, MONTREAL)
+        if not p:
+            continue
+        case = (p["maison"], p["phase"])
+        if case in cases and (lundi - cases[case]).days <= 35:
+            retours += 1
+        cases[case] = lundi
+        question = (*case, p["serie"])
+        if question in vues:
+            assert (lundi - vues[question]).days >= 56, (lundi, question)
+        vues[question] = lundi
+    assert retours, "le profil d'essai doit contenir des passages rapprochés"
+
+
+def test_une_semaine_sans_phase_montre_deux_inspirations(theme):
+    s = _semaine(dt.date(2027, 3, 3), theme)
+    assert [i["source"] for i in s["inspirations"]] == ["mois", "annee"]
+
+
+def test_sans_theme_complet_ni_lune_ni_ciel_personnel():
+    s = _semaine(dt.date(2027, 1, 6))
+    assert [i["source"] for i in s["inspirations"]] == ["mois", "annee"]
+    assert all(i["pourquoi"].endswith("dans le ciel.") for i in s["inspirations"])
+
+
+def test_les_sources_restent_internes(theme):
+    sortie = json.dumps(_semaine(dt.date(2027, 1, 6), theme), ensure_ascii=False)
+    assert "source_livre" not in sortie and "§" not in sortie and "facette" not in sortie
+
+
+def test_une_idee_ne_sert_pas_plus_de_trois_fois_dans_l_app():
+    """outils/sources.py compte les conseils ; on y ajoute les questions."""
+    import sys
+    sys.path.insert(0, str(application.RACINE / "outils"))
+    import sources
+    ailleurs = sources.usages_idees()
+    trop = [q["source_idee"] for q in QUESTIONS
+            if ailleurs[q["source_idee"]] + 1 > sources.MAX_USAGES_IDEE]
+    assert not trop

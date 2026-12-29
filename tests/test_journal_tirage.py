@@ -15,9 +15,15 @@ TIRAGE = {"v": 1, "tirage": "croix", "mode": 11, "graine": 1551067239233072,
 
 @pytest.fixture
 def client(tmp_path, monkeypatch):
-    monkeypatch.setattr(application, "JOURNAL", tmp_path)
+    for nom in ("journal", "profils"):
+        (tmp_path / nom).mkdir()
+    monkeypatch.setattr(application, "JOURNAL", tmp_path / "journal")
+    monkeypatch.setattr(application, "PROFILS", tmp_path / "profils")
+    (tmp_path / "profils" / "test-profil.json").write_text('{"id": "test-profil"}', encoding="utf-8")
     application.app.config["TESTING"] = True
     with application.app.test_client() as c:
+        with c.session_transaction() as s:      # le journal est fermé à clé
+            s["deverrouilles"] = ["test-profil"]
         yield c
 
 

@@ -19,6 +19,7 @@ import os
 import pathlib
 import re
 import secrets
+import threading
 import unicodedata
 
 from apscheduler.schedulers.background import BackgroundScheduler
@@ -44,6 +45,7 @@ from moteur import croisement as X
 from moteur import familles as FAMILLES
 from moteur import jour as J
 from moteur import numerologie as NUM
+from moteur import objectifs as OBJ
 from moteur import tarot as TAR
 from moteur import mineurs as MIN
 from moteur import synthese
@@ -422,7 +424,7 @@ def _accorder_genre(reponse):
 # automatiquement (elle porte <profil_id> dans son URL).
 
 _ROUTES_PROTOGEES = re.compile(
-    r"^/api/(profil|portrait|jour|explorer|ciel|apercu|relations|notifications|bundle)"
+    r"^/api/(profil|portrait|jour|journal|explorer|ciel|apercu|relations|notifications|bundle)"
 )
 
 # Routes de gestion du compte : elles portent <profil_id> mais gèrent JUSTE le
@@ -493,6 +495,16 @@ def _verrou_profils():
             break
         if s == "explorer" and i + 1 < len(segments) and segments[i + 1] != "domaines":
             pid = segments[i + 1]
+            break
+        # Le journal a longtemps manqué ici : sans profil trouvé, le verrou
+        # laissait passer, et les notes s'ouvraient sans mot de passe
+        # (corrigé le 2026-12-28, voir tests/test_verrou_profils.py).
+        if s == "journal" and i + 1 < len(segments):
+            pid = segments[i + 1]
+            if _charger(pid) is None:
+                # Les routes du journal ne vérifient pas que le profil existe :
+                # un carnet resté après la suppression du profil reste fermé.
+                return jsonify({"erreur": "Profil inconnu."}), 404
             break
     if pid is None or _charger(pid) is None:
         return None                      # profil inconnu : la route répondra 404
@@ -966,6 +978,12 @@ def _lire_journal(profil_id):
     return json.loads(chemin.read_text(encoding="utf-8"))
 
 
+# Lire, changer, réécrire un carnet : un seul geste à la fois. Sans ce verrou,
+# deux gestes simultanés (double toucher, deux appareils) se croisent et le
+# second efface le premier. En mémoire : l'app tourne sur un seul worker (wsgi.py).
+_VERROU_JOURNAL = threading.Lock()
+
+
 @app.get("/api/journal/<profil_id>")
 def api_journal(profil_id):
     """Les notes du profil, la plus récente d'abord."""
@@ -988,7 +1006,6 @@ def api_journal_ajouter(profil_id):
         return jsonify({"erreur": "La note ne peut pas être vide."}), 400
     if len(texte) > MAX_JOURNAL_TEXTE:
         return jsonify({"erreur": f"Trop long ({MAX_JOURNAL_TEXTE} caractères maximum)."}), 400
-    entrees = _lire_journal(profil_id)
     entree = {
         "id": secrets.token_hex(6),
         "texte": texte,
@@ -1010,19 +1027,146 @@ def api_journal_ajouter(profil_id):
             entree["source_miroir"] = source_miroir
     if tirage:
         entree["tirage"] = tirage
-    entrees.append(entree)
-    _ecrire(_chemin_journal(profil_id), entrees)
+    with _VERROU_JOURNAL:
+        entrees = _lire_journal(profil_id)
+        entrees.append(entree)
+        _ecrire(_chemin_journal(profil_id), entrees)
     return jsonify(entree)
 
 
 @app.delete("/api/journal/<profil_id>/<entree_id>")
 def api_journal_supprimer(profil_id, entree_id):
-    entrees = _lire_journal(profil_id)
-    restantes = [e for e in entrees if e["id"] != entree_id]
-    if len(restantes) == len(entrees):
-        return jsonify({"erreur": "introuvable"}), 404
-    _ecrire(_chemin_journal(profil_id), restantes)
+    with _VERROU_JOURNAL:
+        entrees = _lire_journal(profil_id)
+        restantes = [e for e in entrees if e["id"] != entree_id]
+        if len(restantes) == len(entrees):
+            return jsonify({"erreur": "introuvable"}), 404
+        _ecrire(_chemin_journal(profil_id), restantes)
     return jsonify({"ok": True})
+
+
+# L'OBJECTIF que la personne s'écrit (2026-12-28) : une entrée du journal comme
+# une autre — `texte` porte ses mots, donc l'app d'hier l'affiche déjà — avec en
+# plus un champ `objectif` : {duree, periode, pas: [{texte, le}], bilan}.
+# `periode` est le premier jour de la période (le lundi, pour la semaine).
+# L'identifiant EST la période : deux objectifs pour la même semaine sont
+# impossibles, et un double toucher réécrit la même entrée.
+_DEBUT_PERIODE = {"semaine": OBJ.lundi_de}
+MAX_OBJECTIF_PAS = 60
+
+
+def _mots(corps, cle):
+    """(le texte nettoyé, ou None) et (le message d'erreur, ou None)."""
+    v = corps.get(cle)
+    v = v.strip() if isinstance(v, str) else ""
+    if not v:
+        return None, "Il manque tes mots."
+    if len(v) > MAX_JOURNAL_TEXTE:
+        return None, f"Trop long ({MAX_JOURNAL_TEXTE} caractères maximum)."
+    return v, None
+
+
+def _corps_json():
+    corps = request.get_json(silent=True)
+    return corps if isinstance(corps, dict) else {}
+
+
+@app.get("/api/journal/<profil_id>/objectif/semaine")
+def api_objectif_semaine(profil_id):
+    """La page de la semaine : ses inspirations, l'objectif écrit, et celui à relire.
+
+    `?date=` : le jour de l'appareil, comme pour l'écriture. Sous /api/journal/
+    parce que la page porte les mots de la personne : même verrou.
+    """
+    profil = _charger(profil_id)
+    if not profil:
+        return jsonify({"erreur": "profil inconnu"}), 404
+    try:
+        date = _date_demandee()
+    except ValueError:
+        return jsonify({"erreur": "Date invalide."}), 400
+    ecrits = {e["objectif"]["periode"]: e for e in _lire_journal(profil_id)
+              if (e.get("objectif") or {}).get("duree") == "semaine"}
+    lundi, a_relire = OBJ.pages_du_carnet(date, ecrits)
+    n = profil["naissance"]
+    theme = _theme_pour(profil) if profil.get("complet") else None
+    semaine = OBJ.inspirations(moteur.eph, corpus, lundi, n["jour"], n["mois"],
+                               TEMPS.fuseau(FUSEAU_APP), theme)
+    return jsonify({
+        "date": date.isoformat(), **semaine,
+        "taille": OBJ.question_de_taille(corpus, semaine),
+        "autre_chemin": corpus.lire("objectifs", "autre_chemin"),
+        "entree": ecrits.get(lundi.isoformat()), "a_relire": a_relire,
+    })
+
+
+@app.put("/api/journal/<profil_id>/objectif/<duree>")
+def api_objectif_ecrire(profil_id, duree):
+    """Écrire l'objectif de la période, ou le changer.
+
+    Le changer garde les mots notés en route, le bilan et la date d'origine.
+    `date` : le jour de l'appareil (son fuseau n'est pas toujours celui du
+    Québec). Une semaine d'avance est permise : on peut poursuivre son objectif
+    dès le dimanche. Jamais le passé, au-delà du décalage horaire.
+    """
+    if duree not in _DEBUT_PERIODE:
+        return jsonify({"erreur": "Cette durée n'existe pas."}), 404
+    corps = _corps_json()
+    texte, erreur = _mots(corps, "texte")
+    if erreur:
+        return jsonify({"erreur": erreur}), 400
+    maintenant = dt.datetime.now(TEMPS.fuseau(FUSEAU_APP))
+    try:
+        date = dt.date.fromisoformat(corps.get("date") or maintenant.date().isoformat())
+    except (TypeError, ValueError):
+        return jsonify({"erreur": "Date invalide."}), 400
+    if not -1 <= (date - maintenant.date()).days <= 7:
+        return jsonify({"erreur": "Cette semaine n'est pas ouverte à l'écriture."}), 400
+    periode = _DEBUT_PERIODE[duree](date).isoformat()
+    ident = f"objectif-{duree}-{periode}"
+    with _VERROU_JOURNAL:
+        entrees = _lire_journal(profil_id)
+        entree = next((e for e in entrees if e["id"] == ident), None)
+        if entree is None:
+            entree = {"id": ident, "texte": texte, "cree_le": maintenant.isoformat(),
+                      "objectif": {"duree": duree, "periode": periode, "pas": [], "bilan": None}}
+            entrees.append(entree)
+        else:
+            entree["texte"] = texte
+        _ecrire(_chemin_journal(profil_id), entrees)
+    return jsonify(entree)
+
+
+@app.patch("/api/journal/<profil_id>/<entree_id>")
+def api_objectif_completer(profil_id, entree_id):
+    """Ajouter à un objectif : des mots notés en route (`pas`) ou le `bilan`.
+
+    Un bilan se réécrit ; un mot noté s'ajoute aux autres. Les notes ordinaires
+    et les tirages ne se modifient pas : ils sont l'instantané d'un moment.
+    """
+    corps = _corps_json()
+    presents = [c for c in ("pas", "bilan") if c in corps]
+    if len(presents) != 1:
+        return jsonify({"erreur": "Rien à garder."}), 400
+    quoi = presents[0]
+    texte, erreur = _mots(corps, quoi)
+    if erreur:
+        return jsonify({"erreur": erreur}), 400
+    mots = {"texte": texte, "le": dt.datetime.now(TEMPS.fuseau(FUSEAU_APP)).isoformat()}
+    with _VERROU_JOURNAL:
+        entrees = _lire_journal(profil_id)
+        entree = next((e for e in entrees if e["id"] == entree_id and e.get("objectif")), None)
+        if entree is None:
+            return jsonify({"erreur": "introuvable"}), 404
+        objectif = entree["objectif"]
+        if quoi == "bilan":
+            objectif["bilan"] = mots
+        elif not objectif["pas"] or objectif["pas"][-1]["texte"] != texte:   # double toucher
+            if len(objectif["pas"]) >= MAX_OBJECTIF_PAS:
+                return jsonify({"erreur": "Cet objectif est plein. Continue dans ton journal."}), 400
+            objectif["pas"].append(mots)
+        _ecrire(_chemin_journal(profil_id), entrees)
+    return jsonify(entree)
 
 
 # --- Rattrapage rétroactif du journal -----------------------------------------
@@ -1156,6 +1300,8 @@ def completer_journal_retro(rapport=False):
                 if not isinstance(e, dict):
                     stats["abimes"] += 1
                     continue
+                if e.get("objectif"):
+                    continue                    # les mots de la personne : rien à regreffer
                 if e.get("source_miroir"):
                     stats["deja"] += 1          # déjà complète (ou déjà rattrapée)
                     continue
@@ -4026,8 +4172,8 @@ def admin_journal():
         else:
             profil_etat, profil_classe = "✓", "etat-ok"
         for e in sorted(entrees, key=lambda x: x.get("cree_le", ""), reverse=True):
-            if not isinstance(e, dict):
-                continue
+            if not isinstance(e, dict) or e.get("objectif"):
+                continue                        # un objectif n'a pas de message d'origine
             geste = (e.get("source_texte") or "").strip()
             miroir = (e.get("source_miroir") or "").strip()
             if e.get("tirage"):

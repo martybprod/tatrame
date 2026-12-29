@@ -1,0 +1,296 @@
+"""Les inspirations de la semaine : quelles questions poser, et pourquoi.
+
+Une fois par semaine, l'app invite la personne à écrire son propre objectif.
+Elle l'aide avec deux ou trois questions du corpus (data/corpus/objectifs.json).
+Rien n'est tiré au hasard et rien ne défile dans l'ordre (Martin, 2026-12-28) :
+
+  1. LA NUMÉROLOGIE donne le nombre du mois et celui de l'année.
+  2. LE CIEL donne la facette. Chaque nombre a huit facettes, chacune reliée à
+     une planète. La planète la plus active cette semaine, comparée à son
+     habitude de l'année CHEZ CETTE PERSONNE, désigne la facette. Sans cette
+     comparaison, les planètes lentes gagneraient des mois de suite.
+  3. LA LUNE donne sa question : la maison où tombe la phase de la semaine, et
+     la phase elle-même. Chaque case a deux questions, servies en alternance.
+     Sans thème complet, pas de maison, donc pas de Lune.
+  4. UNE MÉMOIRE évite les redites. Elle ne lit aucun historique enregistré :
+     on rejoue l'année depuis sa première semaine. Même profil, même semaine,
+     mêmes questions, sur tous les appareils.
+
+⚖️ CONVENTIONS ALIGN
+  - La semaine va du lundi au dimanche. Son jeudi décide du mois et de l'année
+    auxquels elle appartient (la règle ISO) : c'est là que tombe la majorité
+    de ses jours.
+  - La mémoire des nombres repart à neuf avec l'année.
+  - La même phase peut tomber dans la même maison deux ou trois mois de suite :
+    la question change à chaque passage. Elle change aussi d'une année à l'autre.
+
+Ce module CALCULE et assemble. Les textes viennent tous du corpus.
+"""
+import datetime as dt
+from functools import lru_cache
+
+from moteur import aspects as A
+from moteur import jour as J
+from moteur.numerologie import annee_personnelle, mois_personnel
+
+PLANETES = ("soleil", "lune", "mercure", "venus", "mars", "jupiter",
+            "saturne", "uranus", "neptune", "pluton")
+
+#: Une facette attend que cinq autres du même nombre soient passées. Il en
+#: reste toujours au moins deux de libres sur huit, donc le ciel garde le choix.
+MEMOIRE = 5
+
+#: Les quatre phases principales, par écart Lune − Soleil. Deux d'entre elles
+#: tombent parfois dans la même semaine : la nouvelle et la pleine passent devant.
+PHASES = ((0.0, "nouvelle"), (180.0, "pleine"),
+          (90.0, "premier_quartier"), (270.0, "dernier_quartier"))
+
+NOMS_PHASES = {"nouvelle": "La nouvelle Lune", "premier_quartier": "La Lune en premier quartier",
+               "pleine": "La pleine Lune", "dernier_quartier": "La Lune en dernier quartier"}
+NOMS_PLANETES = {"soleil": "le Soleil", "lune": "la Lune", "mercure": "Mercure",
+                 "venus": "Vénus", "mars": "Mars", "jupiter": "Jupiter",
+                 "saturne": "Saturne", "uranus": "Uranus", "neptune": "Neptune",
+                 "pluton": "Pluton"}
+JOURS = ("lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche")
+
+
+# ---------------------------------------------------------------- la semaine
+
+def lundi_de(date):
+    return date - dt.timedelta(days=date.weekday())
+
+
+def semaines_de(annee):
+    """Les lundis de toutes les semaines rattachées à une année (52 ou 53)."""
+    lundi = lundi_de(dt.date(annee, 1, 4))      # le 4 janvier est toujours en semaine 1
+    lundis = []
+    while (lundi + dt.timedelta(days=3)).year == annee:
+        lundis.append(lundi)
+        lundi += dt.timedelta(days=7)
+    return lundis
+
+
+# ------------------------------------------------------------------- le ciel
+
+@lru_cache(maxsize=4)
+def _ciel_annee(eph, annee):
+    """Positions et vitesses à midi UTC, chaque jour des semaines de l'année.
+
+    Un seul appel vectorisé par astre : le ciel est le même pour tout le monde,
+    on ne le paie qu'une fois par année.
+    """
+    from skyfield.framelib import ecliptic_frame
+    from moteur.ephemerides import CORPS, PAS_VITESSE
+
+    jours = [l + dt.timedelta(days=i) for l in semaines_de(annee) for i in range(7)]
+    midi = eph.ts.utc([j.year for j in jours], [j.month for j in jours],
+                      [j.day for j in jours], 12)
+
+    def longitudes(corps, t):
+        pos = eph.terre.at(t).observe(eph.eph[CORPS[corps]]).apparent()
+        return pos.frame_latlon(ecliptic_frame)[1].degrees
+
+    ciel = [({}, {}) for _ in jours]
+    for corps in PLANETES:
+        lon = longitudes(corps, midi)
+        avant = longitudes(corps, eph.ts.tt_jd(midi.tt - PAS_VITESSE))
+        apres = longitudes(corps, eph.ts.tt_jd(midi.tt + PAS_VITESSE))
+        for i, (positions, vitesses) in enumerate(ciel):
+            positions[corps] = float(lon[i]) % 360.0
+            vitesses[corps] = float((apres[i] - avant[i] + 180.0) % 360.0 - 180.0) / (2 * PAS_VITESSE)
+    return ciel
+
+
+def _contacts(theme, positions, vitesses):
+    """Les (planètes concernées, force) d'un jour.
+
+    Avec un thème : les transits, comptés pour la planète qui passe ET pour
+    celle qu'elle touche. Sans thème : les aspects des planètes entre elles,
+    les mêmes pour tout le monde.
+    """
+    if theme is not None:
+        return [({t["transit"], t["natal"]}, t["force"])
+                for t in J.transits(theme, positions, vitesses)]
+    return [(set(a["corps"]), a["exactitude"]) for a in A.aspects_entre(positions)]
+
+
+def activites(eph, theme, annee):
+    """Pour chaque semaine : l'activité de chaque planète, 1 = son habitude."""
+    ciel = _ciel_annee(eph, annee)
+    semaines = []
+    for debut in range(0, len(ciel), 7):
+        total = dict.fromkeys(PLANETES, 0.0)
+        for positions, vitesses in ciel[debut:debut + 7]:
+            for corps, force in _contacts(theme, positions, vitesses):
+                for c in corps & total.keys():
+                    total[c] += force
+        semaines.append(total)
+    habitude = {p: sum(s[p] for s in semaines) / len(semaines) for p in PLANETES}
+    return [{p: (s[p] / habitude[p] if habitude[p] else 0.0) for p in PLANETES}
+            for s in semaines]
+
+
+# --------------------------------------------------------------- les facettes
+
+def facettes_de_l_annee(eph, corpus, theme, jour, mois, annee):
+    """{lundi: {"mois": (nombre, planète), "annee": (nombre, planète)}}.
+
+    On rejoue l'année entière, dans l'ordre : c'est ce qui rend la mémoire
+    reproductible sans rien enregistrer.
+    """
+    vues, resultat = {}, {}
+    n_annee = annee_personnelle(jour, mois, annee)
+    for lundi, activite in zip(semaines_de(annee), activites(eph, theme, annee)):
+        n_mois = mois_personnel(jour, mois, annee, (lundi + dt.timedelta(days=3)).month)
+        prises, choix = set(), {}
+        for quoi, nombre in (("mois", n_mois), ("annee", n_annee)):
+            facettes = corpus.lire("objectifs", "nombres", nombre, defaut={})
+            historique = vues.setdefault(nombre, [])
+            # L'ordre de PLANETES départage deux activités égales : jamais de hasard.
+            libres = [p for p in PLANETES if p in facettes
+                      and p not in historique[-MEMOIRE:] and p not in prises]
+            if not libres:
+                continue                        # trou de corpus : on se tait
+            planete = max(libres, key=lambda p: activite[p])
+            historique.append(planete)
+            prises.add(planete)
+            choix[quoi] = (nombre, planete)
+        resultat[lundi] = choix
+    return resultat
+
+
+# -------------------------------------------------------------------- la Lune
+
+@lru_cache(maxsize=512)
+def phase_de_la_semaine(eph, lundi, fuseau):
+    """La phase principale de la semaine et son instant, ou None.
+
+    `fuseau` : le fuseau de la personne (tzinfo). Une pleine Lune à 23 h un
+    dimanche à Montréal tombe déjà le lundi à Paris.
+    """
+    debut = dt.datetime.combine(lundi, dt.time(), tzinfo=fuseau)
+    fin = dt.datetime.combine(lundi + dt.timedelta(days=7), dt.time(), tzinfo=fuseau)
+    a, b = (eph.ts.from_datetime(x).tt for x in (debut, fin))
+
+    def ecart(tt):
+        t = eph.ts.tt_jd(tt)
+        return (eph.longitude("lune", t)[0] - eph.longitude("soleil", t)[0]) % 360.0
+
+    depart = ecart(a)
+    parcouru = (ecart(b) - depart) % 360.0      # environ 85° en sept jours
+    for angle, nom in PHASES:
+        cible = (angle - depart) % 360.0
+        if cible >= parcouru:
+            continue
+        bas, haut = a, b
+        while haut - bas > 1e-5:                # moins d'une seconde
+            milieu = (bas + haut) / 2
+            if (ecart(milieu) - depart) % 360.0 < cible:
+                bas = milieu
+            else:
+                haut = milieu
+        t = eph.ts.tt_jd(haut)
+        return {"phase": nom, "quand": t.astimezone(fuseau),
+                "lon_lune": eph.longitude("lune", t)[0]}
+    return None
+
+
+def passage_de_la_lune(eph, theme, lundi, fuseau):
+    """La phase de la semaine, sa maison, et laquelle des deux questions servir.
+
+    Une phase revient après 29,5 jours, donc quatre ou cinq semaines plus tard.
+    On remonte les passages de proche en proche tant que la maison est la même :
+    aucun historique à garder, et le Nouvel An ne coupe pas la suite.
+    """
+    def case(l):
+        p = phase_de_la_semaine(eph, l, fuseau)
+        return p and (p["phase"], J.lune_du_jour(theme, p["lon_lune"])["maison"])
+
+    ici = case(lundi)
+    if ici is None:
+        return None
+    rang, debut = 0, lundi
+    while True:
+        avant = next((debut - dt.timedelta(weeks=n) for n in (4, 5)
+                      if case(debut - dt.timedelta(weeks=n)) == ici), None)
+        if avant is None:
+            break
+        rang, debut = rang + 1, avant
+    annee = (debut + dt.timedelta(days=3)).year
+    phase = phase_de_la_semaine(eph, lundi, fuseau)
+    return {"phase": ici[0], "maison": ici[1], "quand": phase["quand"],
+            "serie": (annee + rang + 1) % 2}
+
+
+# --------------------------------------------------------------- l'assemblage
+
+def inspirations(eph, corpus, date, jour, mois, fuseau, theme=None):
+    """Les inspirations de la semaine qui contient `date`.
+
+    `jour`, `mois` : la naissance. `theme` : le thème natal, ou None quand
+    l'heure ou le lieu de naissance manque.
+    """
+    lundi = lundi_de(date)
+    annee = (lundi + dt.timedelta(days=3)).year
+    choix = facettes_de_l_annee(eph, corpus, theme, jour, mois, annee)[lundi]
+    ciel = "ton ciel" if theme is not None else "le ciel"
+
+    sortie = []
+    for quoi, sujet in (("mois", "Ton mois"), ("annee", "Ton année")):
+        if quoi not in choix:
+            continue
+        nombre, planete = choix[quoi]
+        f = corpus.lire("objectifs", "nombres", nombre, planete)
+        sortie.append({
+            "source": quoi, "nombre": nombre, "planete": planete,
+            "contexte": f"{sujet} est un temps {f['temps']}.",
+            "question": f["question"],
+            "pourquoi": f"Cette semaine, {NOMS_PLANETES[planete]} est "
+                        f"{'active' if planete in ('lune', 'venus') else 'actif'} dans {ciel}.",
+        })
+
+    phase = passage_de_la_lune(eph, theme, lundi, fuseau) if theme is not None else None
+    if phase:
+        maison = phase["maison"]
+        lieu = corpus.lire("objectifs", "maisons", maison, "lieu")
+        questions = corpus.lire("objectifs", "maisons", maison, phase["phase"], defaut=[])
+        if lieu and questions:
+            sortie.append({
+                "source": "lune", "maison": maison, "phase": phase["phase"],
+                "date": phase["quand"].date().isoformat(),
+                "contexte": f"{NOMS_PHASES[phase['phase']]} passe "
+                            f"{JOURS[phase['quand'].weekday()]} dans {lieu}.",
+                "question": questions[phase["serie"] % len(questions)]["question"],
+            })
+    return {"du": lundi.isoformat(), "au": (lundi + dt.timedelta(days=6)).isoformat(),
+            "inspirations": sortie}
+
+
+# Une fois l'objectif écrit, une seule question aide à lui trouver sa taille.
+# La planète du mois la choisit : les liens (Lune, Vénus, Neptune) demandent un
+# appui, le temps et l'organisation (Mercure, Saturne) un moment, l'élan des
+# autres une version plus petite.
+_TAILLES = {"lune": "appui", "venus": "appui", "neptune": "appui",
+            "mercure": "moment", "saturne": "moment"}
+
+
+def question_de_taille(corpus, semaine):
+    """La question facultative qui suit l'objectif, pour la semaine donnée."""
+    mois = next((i for i in semaine["inspirations"] if i["source"] == "mois"), {})
+    cle = _TAILLES.get(mois.get("planete"), "plus_petit")
+    return corpus.lire("objectifs", "taille", cle, "question")
+
+
+def pages_du_carnet(date, objectifs):
+    """La semaine ouverte à l'écriture et l'objectif à relire, ce jour-là.
+
+    `objectifs` : les objectifs de la semaine, par lundi. Le dimanche, on relit
+    la semaine qui finit et on ouvre la suivante. Le lundi, on peut encore
+    relire celle d'avant. Rend (lundi ouvert, objectif à relire ou None).
+    """
+    lundi, semaine = lundi_de(date), dt.timedelta(days=7)
+    if date.weekday() == 6:
+        return lundi + semaine, objectifs.get(lundi.isoformat())
+    if date.weekday() == 0:
+        return lundi, objectifs.get((lundi - semaine).isoformat())
+    return lundi, None

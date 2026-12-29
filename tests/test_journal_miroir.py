@@ -32,7 +32,10 @@ def espace(tmp_path, monkeypatch):
 @pytest.fixture
 def client(espace):
     application.app.config["TESTING"] = True
+    _ecrire_profil(espace / "profils")
     with application.app.test_client() as c:
+        with c.session_transaction() as s:
+            s["deverrouilles"] = ["jean-journal"]
         yield c
 
 

@@ -574,6 +574,63 @@ details.geste-plie .geste{margin-top:10px}
 .crayon-journal:hover,.crayon-journal:focus-visible{transform:translateY(42%) scale(1.08);background:#241f19;color:var(--accent)}
 .crayon-journal:active{transform:translateY(42%) scale(.96)}
 
+/* ═══ LE CARNET — la page de la semaine (2026-12-28, static/carnet.js).
+   Même palette que le reste ; ce qui fait le carnet, c'est la matière : grain
+   du papier, couture, marge, lignes. Il se pose par-dessus les fonds de l'app
+   (le métier à tisser reste visible autour, demande de Martin). L'écriture à
+   la main est réservée aux titres et aux mots de la personne ; l'app, elle,
+   parle en lettres de livre : on voit tout de suite qui parle. */
+@font-face{font-family:'Homemade Apple';src:url('/static/polices/homemade-apple.woff2?v={{ vstat }}') format('woff2');font-display:swap}
+.carnet-main{font-family:'Homemade Apple',var(--serif);font-size:18px;line-height:36px;font-weight:400;overflow-wrap:anywhere;white-space:pre-wrap}
+#angle-plein.carnet .angle-plein-corps{background:none;border:0;border-radius:0;box-shadow:none;padding:4px 9px 10px 2px}
+.carnet-tranche{position:relative}
+/* l'épaisseur du carnet : les pages d'en dessous */
+.carnet-tranche::before,.carnet-tranche::after{content:'';position:absolute;border-radius:3px 7px 9px 3px;border:1px solid var(--bord)}
+.carnet-tranche::before{inset:7px -7px -7px 5px;background:#17130f}
+.carnet-tranche::after{inset:3px -3px -3px 2px;background:#1b1713}
+.carnet-feuille{position:relative;z-index:1;border-radius:3px 6px 8px 3px;padding:20px 20px 24px 56px;font-family:var(--serif);color:var(--encre);
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8 .5' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .93 0 0 0 0 .85 0 0 0 0 .68 0 0 0 .55 -.2'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)' opacity='.16'/%3E%3C/svg%3E"),linear-gradient(90deg,rgba(0,0,0,.38),transparent 26px),radial-gradient(ellipse 100% 70% at 55% 25%,#2a241b,#1f1a15);
+  box-shadow:inset 0 0 0 1px rgba(233,212,148,.05),inset -14px -18px 34px rgba(0,0,0,.28),inset 0 12px 26px rgba(0,0,0,.18),0 10px 28px rgba(0,0,0,.4)}
+/* la couture de la reliure, puis la marge */
+.carnet-feuille::before{content:'';position:absolute;left:9px;top:16px;bottom:16px;border-left:2px dashed rgba(217,185,92,.28)}
+.carnet-feuille::after{content:'';position:absolute;left:44px;top:0;bottom:0;width:1px;background:rgba(223,162,119,.24)}
+.carnet-date{font-style:italic;font-size:15px;color:var(--encre2);margin-bottom:14px}
+.carnet-titre{font-size:23px;line-height:1.6;margin:0}
+.carnet-invite{font-style:italic;font-size:16px;line-height:1.5;color:var(--encre2);margin:6px 0 24px}
+.carnet-ctx{display:block;font-family:var(--serif);font-style:italic;font-size:15px;line-height:1.5;color:var(--encre2)}
+.carnet-q{display:block;font-size:19px;line-height:1.4;margin-top:3px}
+.carnet-insp{list-style:none;margin:0 0 30px;padding:0}
+.carnet-insp li{position:relative;margin-bottom:22px}
+.carnet-signe{position:absolute;left:-44px;top:1px;color:var(--accent-doux);opacity:.8}
+.carnet-appel{position:relative;font-size:20px;line-height:1.4;margin:0 0 6px;padding-top:22px}
+.carnet-appel::before{content:'';position:absolute;top:0;left:0;width:64px;height:1px;background:linear-gradient(90deg,var(--accent),transparent);opacity:.6}
+.carnet-appel .carnet-ctx{margin-bottom:6px}
+/* on écrit sur les lignes, à même la page */
+.carnet-lignes{margin:0 -4px 0 -8px}   /* la place d'une boucle qui dépasse à gauche */
+.carnet-lignes textarea{display:block;width:100%;min-height:144px;border:0;outline:none;resize:none;padding:0 4px 0 8px;color:var(--encre);overflow:hidden;
+  background:repeating-linear-gradient(transparent 0 34px,rgba(179,166,138,.26) 34px 35px,transparent 35px 36px)}
+.carnet-lignes:focus-within textarea{background-image:repeating-linear-gradient(transparent 0 34px,rgba(217,185,92,.42) 34px 35px,transparent 35px 36px)}
+.carnet-lignes textarea::placeholder{font-family:var(--serif);font-style:italic;color:#978a6e;opacity:1}
+.carnet-but{font-size:20px;color:var(--accent-doux);margin:0 0 26px}
+.carnet-titre + .carnet-but{margin-top:18px}
+.carnet-pas{margin-bottom:26px}
+.carnet-pas p{font-size:16px;line-height:30px;padding:10px 0;margin:0;border-top:1px solid var(--bord)}
+.carnet-lu{margin:0 0 10px}
+.carnet-pied{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:10px}
+.carnet-pied button,.carnet-discret{background:none;border:0;min-height:44px;padding:0;font-family:var(--serif);cursor:pointer}
+.carnet-discret{font-style:italic;font-size:15px;color:var(--encre2);text-align:left}
+.carnet-garder{white-space:nowrap;font-size:17px;color:var(--accent-doux);margin-left:auto;text-align:right}
+.carnet-garder:disabled{opacity:.45;cursor:default}
+.carnet-feuille button:focus-visible,button.carnet-feuille:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px}
+.carnet-msg{font-size:15px;line-height:1.5;color:var(--tension);margin:8px 0 0}
+.carnet-msg:empty{display:none}
+.carnet-source{border-top:1px solid var(--bord);margin-top:12px;padding-top:12px;font-style:italic;font-size:15px;line-height:1.55;color:var(--encre2)}
+.carnet-source p + p{margin-top:8px}
+/* la petite feuille, dans « Aujourd'hui » et dans le journal */
+.carnet-petite{display:block;width:100%;border:0;text-align:left;cursor:pointer;padding:18px 44px 20px 56px;margin-bottom:14px}
+.carnet-petite .chev-plein{position:absolute;right:18px;top:50%}
+.carnet-extrait{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-size:17px;line-height:32px;color:var(--accent-doux);margin-top:4px}
+
 /* ═══ JOURNAL — « un carnet du soir » (Martin, 2026-08-30). Ouvert dans
    #angle-plein, même carte papier2, mais rhabillé pour la douceur : titre
    serif, zone d'écriture « page » à filet doré (pas de bordure dure), bouton
@@ -1565,6 +1622,7 @@ async function precharger_cache() {
       urlMetier().split('?')[0], '/static/favicon-32.png',
       '/static/ta-trame-icone-180.png', '/static/manifest.json', '/static/icone.svg',
       '/static/cartes/mini/dos.webp',
+      '/static/guide.js', '/static/carnet.js', '/static/polices/homemade-apple.woff2',
       ...Array.from({ length: 22 }, (_, i) => `/static/cartes/mini/${String(i).padStart(2, '0')}.webp`),
       ...['batons', 'coupes', 'epees', 'deniers'].flatMap(couleur =>
         rangs.map(r => `/static/cartes/mini/mineurs/${couleur}_${r}.webp`)),
@@ -2791,8 +2849,9 @@ document.addEventListener('keydown', e => {
    ═══════════════════════════════════════════════════════════ */
 let fermetureAnglePleinEnCours = false;
 
-function ouvrirAnglePlein(titre, corpsHTML) {
+function ouvrirAnglePlein(titre, corpsHTML, habit = '') {
   const vue = $('#angle-plein');
+  vue.classList.toggle('carnet', habit === 'carnet');   // la page de carnet (static/carnet.js)
   $('#angle-plein-titre').textContent = titre;
   $('#angle-plein-corps').innerHTML = corpsHTML;
   fermetureAnglePleinEnCours = false;
@@ -2863,8 +2922,10 @@ function dateDuJourJournal() {
 }
 
 function rangeeJournal(e) {
+  const objectif = e.objectif?.duree === 'semaine';
   const source = e.source_nom ? `<button type="button" class="journal-source"
-      id="journal-source-${e.id}" title="Le message d'origine">${T(e.source_nom)}</button>` : '';
+      id="journal-source-${e.id}" title="Le message d'origine">${T(e.source_nom)}</button>`
+    : objectif ? '<span class="journal-source">Objectif</span>' : '';
   // La carte ENTIÈRE est un bouton : un clic n'importe où rouvre la note lue —
   // la date, le message d'origine et la note, sur la même carte (demande de
   // Martin, 2026-11-25). Le ✕, lui, reste à part.
@@ -2872,16 +2933,21 @@ function rangeeJournal(e) {
       title="Relire cette note" aria-label="Relire la note du ${formaterDateJournal(e.cree_le)}">
     <button type="button" class="journal-suppr" id="journal-suppr-${e.id}"
       title="Retirer" aria-label="Retirer cette note">✕</button>
-    <div class="journal-date">${formaterDateJournal(e.cree_le)}</div>
+    <div class="journal-date">${objectif ? carnetNomSemaine(e.objectif.periode) : formaterDateJournal(e.cree_le)}</div>
     ${source}
-    <p class="journal-texte-lu">${T(e.texte)}</p>
+    <p class="${objectif ? 'carnet-main carnet-extrait' : 'journal-texte-lu'}">${T(e.texte)}</p>
   </div>`;
 }
 
+const MSG_JOURNAL_FERME = 'Tes notes sont bien gardées. Reconnecte-toi à ton compte pour ouvrir ton journal.';
 async function chargerEntreesJournal() {
   const liste = $('#journal-liste');
   if (!liste) return;
-  const entrees = await (await fetch(`/api/journal/${profilId}`)).json();
+  const rep = await fetch(`/api/journal/${profilId}`);
+  // Refusé (session finie) : le dire, jamais « Rien encore » — on croirait
+  // ses notes perdues.
+  if (!rep.ok) { liste.innerHTML = `<p class="quoi">${MSG_JOURNAL_FERME}</p>`; return; }
+  const entrees = await rep.json();
   liste.innerHTML = entrees.length
     ? `<div class="journal-pages-titre">tes pages</div>` + entrees.map(rangeeJournal).join('')
     : `<div class="journal-vide"><div class="plume">✎</div><p>Rien encore — le premier mot t'attend.</p></div>`;
@@ -2908,6 +2974,7 @@ async function chargerEntreesJournal() {
    note elle-même, sur la même carte. Pas un lien vers la page du jour, qui
    a changé depuis (voir ouvrirJournal). */
 function ouvrirNoteJournal(e) {
+  if (e.objectif) { carnetRelire(e); return; }   // l'objectif, les mots en route et le bilan ensemble
   const refHTML = e.source_miroir
     ? `<div class="miroir">${T(e.source_miroir)}</div>
        <div class="geste" style="margin-top:12px"><strong>${LBL_ACTION} :</strong> ${T(e.source_texte)}</div>`
@@ -2938,7 +3005,7 @@ async function ajouterEntreeJournal() {
       method: 'POST', headers: {'Content-Type': 'application/json'},
       body: JSON.stringify(corps),
     })).json();
-    if (r.erreur) { alert(r.erreur); return; }
+    if (r.erreur) { alert(r.erreur === 'verrouille' ? 'Reconnecte-toi à ton compte pour garder ces mots.' : r.erreur); return; }
     champ.value = '';
     await chargerEntreesJournal();
   } finally {
@@ -2950,6 +3017,7 @@ async function supprimerEntreeJournal(id) {
   if (!confirm('Supprimer cette note ?')) return;
   await fetch(`/api/journal/${profilId}/${id}`, {method: 'DELETE'});
   await chargerEntreesJournal();
+  if (id.startsWith('objectif-')) window.carnetRafraichir?.();
 }
 
 // Le message d'où vient le crayon cliqué, pour toute la session d'écriture en
@@ -3604,6 +3672,9 @@ async function chargerJour(donnees) {
     </div>`;
   }
 
+  // La page de la semaine : remplie par carnetRafraichir() (static/carnet.js).
+  html += `<div id="carnet-jour"></div>`;
+
   /* ═══ LES ANGLES DU JOUR — tiroirs : la pensée reste visible dans l'en-tête,
      l'action et le détail se déploient au clic. On balaye les angles d'un coup
      d'œil sans scroller une longue liste de cartes identiques. ═══ */
@@ -3968,6 +4039,7 @@ async function chargerJour(donnees) {
 
   initCarteNotifications();
   window.guideRafraichir?.();
+  window.carnetRafraichir?.();
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -5959,5 +6031,6 @@ function fermerFeedback() {
   </div></div>
 </div>
 <script src="/static/guide.js?v={{ vstat }}" defer></script>
+<script src="/static/carnet.js?v={{ vstat }}" defer></script>
 </body>
 </html>
