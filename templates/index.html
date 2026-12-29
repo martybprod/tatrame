@@ -720,37 +720,6 @@ details.geste-plie .geste{margin-top:10px}
 .etat.tension{color:var(--tension)} .etat.tension::before{background:var(--tension)}
 .etat.neutre{color:var(--neutre)} .etat.neutre::before{background:var(--neutre)}
 
-/* Capture du tuto « Sur l'écran d'accueil » (ouvrirTutoAjoutEcranAccueil) :
-   contrainte en HAUTEUR (dvh, pas en largeur) — ce sont des captures très
-   hautes (portrait plein écran), une largeur seule les ferait déborder et
-   exiger un scroll (Martin, 2026-08-28 : « il est impératif que l'on voit
-   l'image au complet »). `max-width:100%` + `height:auto` PRÉSERVENT le
-   ratio ensemble (jamais de déformation, jamais coupée) — le plus petit des
-   deux plafonds (largeur de la carte ou 46dvh) gagne. Contour vert franc
-   (#00fa00, prélevé sur les cercles d'annotation des captures elles-mêmes) :
-   signale « ceci est un tuto, pas encore l'app » (demande de Martin). */
-.tuto-pwa-img{
-  display:block; margin:0 auto 16px;
-  max-width:100%; max-height:46dvh; width:auto; height:auto;
-  border-radius:12px; border:1px solid var(--bord);
-}
-/* Cadre volontairement SOBRE (1px, var(--bord)) et non plus le vert vif des
-   annotations : le vert cadrait la capture comme un réglage Safari actif —
-   confus à côté des vrais réglages montrés DANS l'image (Martin, 2026-08-28).
-   Les repères verts DANS les captures restent : ce sont eux qui indiquent où
-   toucher. */
-.tuto-pwa-img.cacher{display:none}
-/* Navigation du tuto : petits boutons ronds icon-only, ÉTEINTS (jamais
-   cachés) aux bornes — la rangée ne bouge pas d'une étape à l'autre. */
-.tuto-nav{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:16px}
-.tuto-nav-b{
-  display:inline-flex;align-items:center;justify-content:center;
-  width:42px;height:42px;border-radius:50%;border:1px solid var(--bord);
-  background:var(--papier);color:var(--encre2);cursor:pointer;
-}
-.tuto-nav-b:hover{color:var(--encre);border-color:var(--accent-doux)}
-.tuto-nav-b.inactif{opacity:.35;pointer-events:none}
-
 /* un nombre — cliquable, JAMAIS nu */
 .nombre{
   display:flex;align-items:flex-start;gap:16px;padding:16px;margin:0 -16px;
@@ -1690,6 +1659,24 @@ button.jour-lune{cursor:pointer} button.jour-lune:hover{color:var(--accent-doux)
 .mdp button{flex:none;min-height:52px;padding:0 2px 0 14px;background:none;border:0;font:italic 15px var(--serif);color:var(--accent-doux);cursor:pointer}
 .depart .erreur{margin-top:18px;padding-left:14px;border-left:1px solid #dfa277;font-size:17px;line-height:26px;text-wrap:pretty}
 .depart .bas{margin-top:26px;border-top:1px solid rgba(179,166,138,.16);padding-top:10px} .depart .bas .lien-page{min-height:44px} .depart .retour-profils{margin:-16px 0 14px;display:flex}
+/* Après le mot de passe : l'icône sur l'écran d'accueil, puis les rappels (maquettes/arrivee.html). */
+.pwa-etapes{margin-top:26px;border:1px solid rgba(217,185,92,.28);border-radius:6px;overflow:hidden;aspect-ratio:760/799;max-width:340px;background:#15120d}
+.pwa-etapes img{display:block;width:100%;height:100%;object-fit:cover;object-position:bottom} .pwa-etapes img[hidden]{display:none}
+.pwa-rang{margin-top:16px} .pwa-dit{font-size:19px;line-height:28px;min-height:56px;text-wrap:pretty}
+.pwa-tourner{display:flex;justify-content:space-between;max-width:340px} .pwa-tourner button:disabled{opacity:.35}
+.pwa-icone{display:flex;align-items:center;gap:16px;margin-top:28px;font-size:19px} .pwa-icone img{width:64px;height:64px;border-radius:14px;border:1px solid rgba(217,185,92,.28)}
+.rp-moments{list-style:none;margin:18px 0 0;padding:0} .rp-moments>li{border-bottom:1px solid rgba(179,166,138,.16);padding:12px 0}
+.rp-bascule{display:flex;align-items:center;gap:16px;width:100%;min-height:52px;padding:0;background:none;border:0;text-align:left;font:inherit;color:var(--encre);cursor:pointer}
+.rp-bascule>span{flex:1} .rp-bascule b{display:block;font-weight:400;font-size:19px;line-height:28px} .rp-bascule .petit{display:block;text-wrap:pretty}
+.rp-bascule i{flex:none;position:relative;width:46px;height:26px;border:1px solid rgba(179,166,138,.55);border-radius:13px;transition:border-color .2s}
+.rp-bascule i::after{content:'';position:absolute;top:4px;left:4px;width:16px;height:16px;border-radius:50%;background:var(--encre2);transition:transform .2s,background .2s}
+.rp-bascule[aria-checked=true] i{border-color:var(--accent)} .rp-bascule[aria-checked=true] i::after{transform:translateX(20px);background:var(--accent)}
+.rp-bascule:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px;border-radius:3px}
+.rp-reglage{display:flex;flex-wrap:wrap;gap:0 24px;padding:2px 0 6px} .rp-reglage[hidden]{display:none}
+.rp-moments .rp-reglage label{display:flex;align-items:center;gap:8px;margin:0;max-width:100%;font-size:17px;color:var(--encre2);white-space:nowrap}
+.rp-moments .rp-reglage select{appearance:none;-webkit-appearance:none;flex:0 1 auto;width:auto;min-width:0;min-height:44px;margin:0;padding:0 20px 0 2px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' fill='none' stroke='%23e9d494'%3E%3Cpath d='m1 1 4 4 4-4'/%3E%3C/svg%3E") right center no-repeat;border:0;border-bottom:1px solid rgba(217,185,92,.45);border-radius:0;box-shadow:none;color:var(--accent-doux);font:17px var(--serif)}
+.rp-reglage option{background:#211c14;color:#ece0bd} .rp-msg{margin-top:18px;padding-left:14px;border-left:1px solid #dfa277;font-size:17px;line-height:26px;text-wrap:pretty} .rp-msg[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){.rp-bascule i,.rp-bascule i::after{transition:none}}
 .debut:focus-visible,.genres button:focus-visible,.tisse button:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px;border-radius:3px}
 @media (max-width:350px){.tisse{padding-left:66px}}
 
@@ -1780,7 +1767,7 @@ input:not([type=checkbox]),select{padding-left:10px;padding-right:10px} label{ma
   </header>
   <script>
   /* ═══ La lumière qui écrit le logo (2026-12-29, maquettes/logo_lumiere.html) ═══
-     Un point lumineux suit les traits de TA TRAME en 30 s, puis 20 s de repos, en boucle
+     Un point lumineux suit les traits de TA TRAME en 40 s, puis 20 s de repos, en boucle
      (rythme choisi par Martin). Ici, juste après l'en-tête, pour que le premier affichage du
      logo soit déjà en pénombre. Le calque est ajouté puis retiré : le logo ne change pas. */
   (() => {
@@ -1856,18 +1843,18 @@ function monter(){
   el('circle',{r:.3*em,fill:'url(#lum-halo)'},point); el('circle',{r:.038*em,fill:'#fffdf6'},point);
 
   /* La partition : la lumière va d'un pas égal, et passe plus vite d'un trait à l'autre. */
-  let t=0, fin=null; const vols=[];
+  let t=0, fin=null, avant=null; const vols=[];
   traits.forEach((s,i)=>{ s.long=s.froid.getTotalLength(); s.pas=s.long*s.px/em;
     if(s.seul!==undefined){const p=traits.slice(0,i).reverse().find(q=>q.seul===undefined);s.de=p.de+s.seul*(p.a-p.de);s.a=s.de+Math.max(.7,s.pas);return}
     if(s.avec){s.de=traits[i-1].de;s.a=traits[i-1].a;return}
     const deb=s.vers(s.froid.getPointAtLength(0));
-    if(fin){const d=Math.hypot(deb[0]-fin[0],deb[1]-fin[1])/em; if(d>.05){const v={de:t,a:t+d*.55+.06,p:fin,q:deb};vols.push(v);t=v.a}}
-    s.de=t; s.a=t+=s.pas*(s.coeur?1.25:s.fil?.85:1); fin=s.vers(s.froid.getPointAtLength(s.long)); });
+    if(fin){const d=Math.hypot(deb[0]-fin[0],deb[1]-fin[1])/em; if(d>.05){const v={de:t,a:t+d*.55+.06,p:fin,q:deb};vols.push(v);t=v.a;avant.sort=s.entre=true}}
+    s.de=t; s.a=t+=s.pas*(s.coeur?1.25:s.fil?.85:1); fin=s.vers(s.froid.getPointAtLength(s.long)); avant=s; });
   traits.forEach(s=>{for(const x of [s.froid,s.vif]) x.setAttribute('stroke-dasharray',`${s.long} ${s.long+9}`)});
   return {svg,traits,vols,point,disque,disqueVif,total:t,fin};
 }
 
-const TRACE=30000, ENTREE=1200, SORTIE=2400;   // durée du tracé, en ms
+const TRACE=40000, ENTREE=1200, SORTIE=2400;   // durée du tracé, en ms
 /* Une image de la scène, à l'instant ms. Tout vient de la même horloge. */
 function peindre(s,ms){
   const T=TRACE, u=borne((ms-ENTREE)/T), t=s.total*(u+ .06*Math.sin(Math.PI*2*u)*-1), refroidi=s.total*.17;
@@ -1882,9 +1869,10 @@ function peindre(s,ms){
   s.disque.style.opacity=arr; s.disqueVif.style.opacity=arr*(1-doux(ref));
   /* où est la lumière */
   let xy=s.fin, a=1; const v=s.vols.find(v=>t>=v.de&&t<v.a);
-  if(v){const p=(t-v.de)/(v.a-v.de), e=doux(p);xy=[v.p[0]+(v.q[0]-v.p[0])*e,v.p[1]+(v.q[1]-v.p[1])*e];a=1-.6*Math.sin(Math.PI*p)}
+  if(v){const p=(t-v.de)/(v.a-v.de), e=doux(p);xy=[v.p[0]+(v.q[0]-v.p[0])*e,v.p[1]+(v.q[1]-v.p[1])*e];a=0}   // hors des lettres et du logo, le point est éteint
   else{const q=s.traits.find(q=>q.seul===undefined&&!q.avec&&t>=q.de&&t<q.a);
-    if(q){const p=(t-q.de)/(q.a-q.de);xy=q.vers(q.froid.getPointAtLength(q.long*(.72*p+.28*doux(p))))}else if(t<=0){const q=s.traits[0];xy=q.vers(q.froid.getPointAtLength(0))}}
+    if(q){const p=(t-q.de)/(q.a-q.de);xy=q.vers(q.froid.getPointAtLength(q.long*(.72*p+.28*doux(p))));
+      if(q.entre)a*=doux(borne((t-q.de)/.2)); if(q.sort)a*=doux(borne((q.a-t)/.2))}else if(t<=0){const q=s.traits[0];xy=q.vers(q.froid.getPointAtLength(0))}}
   s.point.setAttribute('transform',`translate(${xy[0]} ${xy[1]})`);
   s.point.style.opacity=a*doux(borne(ms/ENTREE))*(1-doux(borne(apres*2)));
   /* le vrai logo revient sous le calque, puis le calque s'efface */
@@ -4502,18 +4490,20 @@ async function chargerJour(donnees) {
 }
 
 /* ═══════════════════════════════════════════════════════════
-   RÉGLAGES DES RAPPELS — trois créneaux (matin/midi/soir), chacun
-   activable séparément, avec une heure de base réglable ; le midi porte en
-   plus le choix du domaine du « fil du jour ». Réutilisé tel quel par
-   l'onboarding (voir ouvrirEtapeRappels) — un seul panneau, deux points
-   d'entrée. ═══════════════════════════════════════════════════════════ */
+   LES RAPPELS — trois moments (matin, midi, soir), chacun allumé séparément,
+   avec son heure ; le midi porte en plus le sujet choisi. Une seule page les
+   dessine : à l'arrivée (ouvrirEtapeRappels) et au bas du Jour
+   (ouvrirReglagesRappels). ═══════════════════════════════════════════ */
 const CRENEAUX_ORDRE = ['matin', 'midi', 'soir'];
 const LABEL_CRENEAU = { matin: 'Le matin', midi: 'Le midi', soir: 'Le soir' };
 const DESCRIPTION_CRENEAU = {
-  matin: 'ton message du jour — seulement si tu n\'as pas déjà ouvert l\'app.',
-  midi: 'le fil du jour, sur le domaine que tu choisis.',
-  soir: 'à méditer, pour clore la journée.',
+  matin: 'Ton message du jour, si tu ne l’as pas encore lu.',
+  midi: 'Quelques mots sur un sujet que tu choisis.',
+  soir: 'Une pensée à méditer pour terminer la journée.',
 };
+const rappelsPossibles = () => 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
+const surIPhone = () => /iP(hone|ad|od)/.test(navigator.userAgent);
+const surTelephone = () => surIPhone() || /Android/.test(navigator.userAgent);
 /* Les défauts d'affichage si le profil n'a encore rien réglé — mêmes valeurs
    que moteur/notifications.py::_creneaux_defaut (dupliquées côté client :
    pur affichage, la vérité vit côté serveur qui les applique de toute façon
@@ -4532,16 +4522,11 @@ function urlBase64VersUint8Array(base64) {
   return Uint8Array.from([...brut].map(c => c.charCodeAt(0)));
 }
 
-/* Demande la permission puis abonne le navigateur — ne fait RIEN d'autre
-   (pas d'appel serveur ici : l'appelant décide quoi enregistrer et quand). */
+/* Abonne le navigateur (la permission est déjà donnée). Rien n'est enregistré ici.
+   `ready` attend sans fin si le service worker ne s'installe pas : on lui donne dix secondes. */
 async function _obtenirAbonnementPush() {
-  if (!('serviceWorker' in navigator) || !('PushManager' in window)) {
-    alert("Ton navigateur ne supporte pas les notifications push.");
-    return null;
-  }
-  const permission = await Notification.requestPermission();
-  if (permission !== 'granted') return null;
-  const reg = await navigator.serviceWorker.ready;
+  const reg = await Promise.race([navigator.serviceWorker.ready,
+    new Promise((_, non) => setTimeout(() => non(new Error('service worker absent')), 10000))]);
   const dejaAbonne = await reg.pushManager.getSubscription();
   if (dejaAbonne) return dejaAbonne.toJSON();
   const { cle } = await (await fetch('/api/notifications/cle-publique')).json();
@@ -4553,9 +4538,9 @@ async function _obtenirAbonnementPush() {
 }
 
 async function _desabonnerPush() {
-  if (!('serviceWorker' in navigator)) return;
-  const reg = await navigator.serviceWorker.ready;
-  const sub = await reg.pushManager.getSubscription();
+  if (!rappelsPossibles()) return;
+  const reg = await navigator.serviceWorker.getRegistration();
+  const sub = await reg?.pushManager.getSubscription();
   if (sub) await sub.unsubscribe();
 }
 
@@ -4579,69 +4564,65 @@ function _optionsDomaine(domaineChoisi) {
     `<option value="${cle}"${cle === domaineChoisi ? ' selected' : ''}>${T(label)}</option>`).join('');
 }
 
-/* Le domaine du midi reçoit le MÊME langage visuel que les champs texte de
-   l'app (fond/bordure/padding/taille — voir `input,textarea` plus haut) :
-   c'est un vrai choix de CONTENU, pas un réglage accessoire comme l'heure —
-   poids visuel proportionnel à son importance (Fiche 1 du guide UX). */
-const STYLE_CHAMP = 'background:var(--papier);border:1px solid var(--bord);border-radius:9px;'
-  + 'padding:11px 13px;font:inherit;font-size:15px;color:var(--encre)';
-
-function _ligneCreneauHTML(creneau, c) {
-  const [min, max] = PLAGE_HEURE[creneau];
-  const domaineHTML = creneau === 'midi'
-    ? `<select id="rr-domaine" style="margin-top:8px;width:100%;${STYLE_CHAMP}">${_optionsDomaine(c.domaine)}</select>`
-    : '';
-  return `<div class="rr-ligne" style="margin-bottom:16px">
-    <label style="display:flex;align-items:center;gap:10px;cursor:pointer;
-      text-transform:none;font-size:15px;color:var(--encre);margin:0">
-      <input type="checkbox" id="rr-${creneau}-actif" ${c.actif ? 'checked' : ''}>
-      <span style="flex:1">
-        <strong>${LABEL_CRENEAU[creneau]}</strong>
-        <span style="display:block;font-size:13px;color:var(--encre3)">${DESCRIPTION_CRENEAU[creneau]}</span>
-      </span>
-      <select id="rr-${creneau}-heure" style="flex:none">${_optionsHeure(c.heure, min, max)}</select>
-    </label>
-    ${domaineHTML}
-  </div>`;
+/* La page des moments. `bouton` : [quand un moment est allumé, quand tout est éteint]. */
+function rappelsHTML(creneaux, abonne, bouton) {
+  const ligne = k => {
+    const c = creneaux[k], nom = LABEL_CRENEAU[k];
+    return `<li data-moment="${k}"><button type="button" class="rp-bascule" role="switch" aria-checked="${!!c.actif}"><span><b>${nom}</b><span class="petit">${DESCRIPTION_CRENEAU[k]}</span></span><i aria-hidden="true"></i></button>
+      <div class="rp-reglage"${c.actif ? '' : ' hidden'}><label>Vers <select class="rp-heure" aria-label="Heure, ${nom.toLowerCase()}">${_optionsHeure(c.heure, ...PLAGE_HEURE[k])}</select></label>
+      ${k === 'midi' ? `<label>À propos de <select class="rp-sujet" aria-label="Sujet du midi">${_optionsDomaine(c.domaine)}</select></label>` : ''}</div></li>`;
+  };
+  return `<ul class="rp-moments">${CRENEAUX_ORDRE.map(ligne).join('')}</ul>
+    <p class="petit garde rp-accord">Le rappel arrive dans l’heure que tu choisis.${abonne ? '' : ` Ton ${surTelephone() ? 'téléphone' : 'ordinateur'} te demandera d’abord ton accord.`}</p>
+    <p class="rp-msg" role="status" hidden></p>
+    <button type="button" class="debut" data-allume="${bouton[0]}" data-eteint="${bouton[1]}"></button>`;
 }
 
-/* Construit le panneau à partir des réglages COURANTS (déjà chargés) — sert
-   à la fois au panneau générique (#voile/#panneau) et à l'étape d'onboarding. */
-function _rappelsFormulaireHTML(creneaux) {
-  return CRENEAUX_ORDRE.map(c => _ligneCreneauHTML(c, creneaux[c])).join('');
+/* `garde` est appelé quand les choix sont enregistrés ; `bloque`, quand l'appareil refuse les rappels. */
+function brancherRappels(e, garde, bloque) {
+  const b = e.querySelector('.debut'), msg = e.querySelector('.rp-msg'), accord = e.querySelector('.rp-accord');
+  const lignes = [...e.querySelectorAll('[data-moment]')], allume = l => l.querySelector('.rp-bascule').getAttribute('aria-checked') === 'true';
+  const dire = m => { msg.textContent = m || ''; msg.hidden = !m; };
+  const suivre = () => { const un = lignes.some(allume); b.textContent = un ? b.dataset.allume : b.dataset.eteint; accord.hidden = !un; };
+  lignes.forEach(l => { const s = l.querySelector('.rp-bascule'); s.onclick = () => {
+    const v = !allume(l);
+    s.setAttribute('aria-checked', v); s.nextElementSibling.hidden = !v; dire(''); suivre();
+  }; });
+  const valider = async () => {
+    if (b.disabled) return;
+    b.disabled = true; dire('');
+    try {
+      const etat = await _enregistrerRappels(Object.fromEntries(lignes.map(l => [l.dataset.moment, {
+        actif: allume(l), heure: +l.querySelector('.rp-heure').value,
+        ...(l.querySelector('.rp-sujet') && { domaine: l.querySelector('.rp-sujet').value }) }])));
+      if (etat === 'garde') garde(dire);
+      else if (etat === 'attente') dire('Les rappels attendent ton accord. Tu peux réessayer, ou les choisir plus tard au bas de la page Le Jour.');
+      else {
+        dire(`Les rappels sont bloqués sur ton ${surTelephone() ? 'téléphone' : 'ordinateur'}. Tu pourras les permettre dans ses réglages, puis revenir les choisir au bas de la page Le Jour.`);
+        accord.hidden = true;
+        if (bloque) { b.textContent = 'Continuer'; b.onclick = bloque; }
+      }
+    } catch (x) { dire('Tes choix n’ont pas pu être gardés. Réessaie dans un moment.'); }
+    b.disabled = false;
+  };
+  b.onclick = valider; suivre();
 }
 
-function _lireCreneauxDuFormulaire() {
-  const creneaux = {};
-  for (const c of CRENEAUX_ORDRE) {
-    creneaux[c] = {
-      actif: $(`#rr-${c}-actif`).checked,
-      heure: parseInt($(`#rr-${c}-heure`).value, 10),
-    };
-    if (c === 'midi') creneaux[c].domaine = $('#rr-domaine').value;
-  }
-  return creneaux;
-}
-
-async function _enregistrerRappels(etat) {
-  const creneaux = _lireCreneauxDuFormulaire();
-  const unActif = CRENEAUX_ORDRE.some(c => creneaux[c].actif);
+/* → 'garde', 'attente' (la demande a été fermée sans réponse) ou 'bloque'. */
+async function _enregistrerRappels(creneaux) {
+  const pid = profilId;
   let subscription = null;
-  if (unActif) {
+  if (CRENEAUX_ORDRE.some(c => creneaux[c].actif)) {
+    const permission = await Notification.requestPermission();
+    if (permission !== 'granted') return permission === 'denied' ? 'bloque' : 'attente';
     subscription = await _obtenirAbonnementPush();
-    if (!subscription) {
-      if (etat) etat.textContent = 'Permission refusée — les rappels restent éteints.';
-      return false;
-    }
-  } else {
-    await _desabonnerPush();
-  }
-  const fuseau = Intl.DateTimeFormat().resolvedOptions().timeZone;
-  await fetch(`/api/notifications/${profilId}`, {
+  } else await _desabonnerPush();
+  const r = await fetch(`/api/notifications/${pid}`, {
     method: 'PUT', headers: {'Content-Type': 'application/json'},
-    body: JSON.stringify({creneaux, subscription, fuseau_notif: fuseau}),
+    body: JSON.stringify({creneaux, subscription, fuseau_notif: Intl.DateTimeFormat().resolvedOptions().timeZone}),
   });
-  return true;
+  if (!r.ok) throw new Error('rappels non gardés');
+  return 'garde';
 }
 
 async function initCarteNotifications() {
@@ -4651,43 +4632,20 @@ async function initCarteNotifications() {
 }
 
 async function ouvrirReglagesRappels() {
-  let creneaux = creneauxParDefaut();
+  let creneaux = creneauxParDefaut(), abonne = false;
   try {
     const r = await (await fetch(`/api/notifications/${profilId}`)).json();
-    if (r.creneaux) creneaux = r.creneaux;
+    if (r.creneaux) ({ creneaux, abonne } = r);
   } catch (e) { /* pas encore de réglages : les défauts suffisent */ }
-
-  $('#panneau').innerHTML = `<div class="panneau-haut">
-      <div class="chapo" style="margin-bottom:0">Configurer les rappels</div>
-      <button class="fermer" id="rr-fermer">✕</button>
-    </div>
-    <p class="quoi" style="margin:14px 0 16px">Trois moments possibles, chacun réglable
-      séparément — jamais optimisés pour te faire ouvrir l'app plus souvent.</p>
-    <div id="rr-corps">${_rappelsFormulaireHTML(creneaux)}</div>
-    <button class="bouton" id="rr-enregistrer">Enregistrer</button>
-    <div id="rr-etat" style="margin-top:10px;font-size:13px;color:var(--encre3)"></div>`;
-  $('#voile').classList.remove('cacher');
-  $('#voile').scrollTop = 0;
-  document.body.style.overflow = 'hidden';
-  $('#rr-fermer').onclick = fermerReglagesRappels;
-  $('#rr-enregistrer').onclick = async () => {
-    const etat = $('#rr-etat');
-    $('#rr-enregistrer').disabled = true;
-    etat.textContent = 'Enregistrement…';
-    try {
-      const ok = await _enregistrerRappels(etat);
-      if (ok) { etat.textContent = 'C\'est enregistré.'; setTimeout(fermerReglagesRappels, 700); }
-    } catch (e) {
-      etat.textContent = 'La connexion a échoué — réessaie.';
-    } finally {
-      $('#rr-enregistrer').disabled = false;
-    }
-  };
-}
-
-function fermerReglagesRappels() {
-  $('#voile').classList.add('cacher');
-  document.body.style.overflow = '';
+  const entete = { sur: 'Tes rappels', titre: 'Choisis tes moments' };
+  const page = rappelsPossibles() ? { ...entete,
+    corps: `<p class="chapeau">Ta Trame peut te faire signe dans la journée. Garde les moments qui te conviennent.</p>${rappelsHTML(creneaux, abonne, ['Garder ces moments', 'Garder sans rappel'])}`,
+    pret: e => brancherRappels(e, dire => { dire('C’est gardé.'); setTimeout(() => { if (e.querySelector('.rp-moments')) fermerLecture(); }, 900); }) }
+    : surIPhone() ? { ...entete,
+      corps: `<p class="chapeau">Sur iPhone, les rappels s’activent quand tu ouvres Ta Trame depuis ton écran d’accueil.</p><button type="button" class="debut" id="rp-ajouter">Voir comment l’ajouter</button>`,
+      pret: e => { e.querySelector('#rp-ajouter').onclick = () => { fermerLecture(); pageEcranAccueil(demarrer); }; } }
+    : { ...entete, corps: '<p class="chapeau">Ce navigateur ne propose pas les rappels. Tu peux ouvrir Ta Trame dans un autre navigateur pour les choisir.</p>' };
+  ouvrirLecture({ rappels: () => page }, 'rappels', 'Le Jour');
 }
 
 /* ═══ LA CARTE DU CIEL — positions réelles de la naissance, tracées à partir de
@@ -6060,7 +6018,7 @@ function fondreImages(racine) {
     preparerFondu(el, el.querySelector('.dos'));
   });
   // .tuto-pwa-img exclues : un mode d'emploi se feuillette VITE — aucun fondu
-  // lent, même à la première ouverture (voir ouvrirTutoAjoutEcranAccueil).
+  // lent, même à la première ouverture (voir pageEcranAccueil).
   racine.querySelectorAll('img:not(.face):not(.dos):not(.tuto-pwa-img)').forEach(img =>
     preparerFondu(img, img));
 }
@@ -6171,123 +6129,87 @@ function vueChoisirMotDePasse() {
 }
 
 /* Invite d'installation PWA : Safari iOS exige le geste manuel (partage →
-   Sur l'écran d'accueil, aucune API ne peut le déclencher) ; Chrome/Android
-   propose parfois `beforeinstallprompt`, capté ici pour un vrai bouton. */
+   Sur l'écran d'accueil, aucune API ne peut le déclencher) ; Chrome propose
+   parfois `beforeinstallprompt`, capté ici pour un vrai bouton.
+   L'ORDRE D'ARRIVÉE (2026-12-29) : l'icône d'abord, puis les rappels. Sur
+   iPhone, les rappels n'existent que dans l'app ouverte depuis l'icône : ils se
+   proposent donc à cette première ouverture (voir demarrer). */
 let evenementInstallPWA = null;
 window.addEventListener('beforeinstallprompt', e => {
   e.preventDefault();
   evenementInstallPWA = e;
 });
 
-function inviterInstallationPWA() {
-  const dejaInstalle = window.matchMedia('(display-mode: standalone)').matches
-    || window.navigator.standalone === true;
-  if (dejaInstalle || localStorage.getItem('align.pwaVue')) return suiteApresProfilFin();
-  const fin = () => { localStorage.setItem('align.pwaVue', '1'); suiteApresProfilFin(); };
-  const estIOS = /iP(hone|ad|od)/.test(navigator.userAgent);
-  // iOS/Safari : plus de texte seul (Martin, 2026-08-28) — un vrai tuto en 4
-  // images, captures réelles du geste exact. Android/Chrome garde son propre
-  // bouton (beforeinstallprompt, capté plus haut).
-  if (estIOS) { ouvrirTutoAjoutEcranAccueil(fin); return; }
-  $('#vue-accueil').innerHTML = `<div class="carte">
-    <div class="chapo">Garde Ta Trame à portée</div>
-    <p class="quoi" style="margin:-2px 0 12px">Installe Ta Trame sur ton écran d'accueil pour l'ouvrir comme une vraie app.</p>
-    <button class="bouton" id="pwa-installer">Installer</button>
-    <button class="bouton discret" id="pwa-plus-tard">Plus tard</button>
-  </div>`;
+const depuisIcone = () => window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+
+const suiteApresProfil = () => inviterInstallationPWA(() => ouvrirEtapeRappels(demarrer));
+
+function inviterInstallationPWA(ensuite) {
+  if (depuisIcone() || localStorage.getItem('align.pwaVue') || !(surIPhone() || evenementInstallPWA)) return ensuite();
+  return pageEcranAccueil(() => { localStorage.setItem('align.pwaVue', '1'); return ensuite(); });
+}
+
+/* Quatre captures RÉELLES du geste, cadrées sur l'endroit à toucher. Elles sont
+   toutes dans la page dès l'ouverture : on les feuillette sans attente. */
+const ETAPES_ECRAN = [
+  ['Touche les trois points, en bas de Safari.', 'Safari, avec les trois points entourés'],
+  ['Choisis «\u00a0Partager\u00a0».', 'Le menu ouvert, avec Partager entouré'],
+  ['Touche «\u00a0En voir plus\u00a0».', 'La fenêtre de partage, avec En voir plus entouré'],
+  ['Choisis «\u00a0Sur l’écran d’accueil\u00a0», puis «\u00a0Ajouter\u00a0».', 'La liste, avec Sur l’écran d’accueil entouré'],
+];
+function pageEcranAccueil(fin) {
+  const e = $('#vue-accueil'), iphone = surIPhone();
+  e.innerHTML = `<div class="depart"><p class="petit ital">Pour commencer</p><h2 tabindex="-1">Garde Ta\u00a0Trame à\u00a0portée</h2>
+    <p class="suite">Ajoute-la à ton ${surTelephone() ? 'écran d’accueil' : 'ordinateur'}. Elle s’ouvrira d’un seul geste, comme tes autres applications.</p>
+    ${iphone ? `<div class="pwa-etapes">${ETAPES_ECRAN.map(([, alt], i) => `<img class="tuto-pwa-img" src="/static/img/tuto-pwa/${i + 1}.webp?v={{ vstat }}" alt="${alt}"${i ? ' hidden' : ''}>`).join('')}</div>
+      <p class="petit ital pwa-rang"></p><p class="pwa-dit" aria-live="polite"></p>
+      <div class="pwa-tourner"><button type="button" class="lien-page" id="pwa-avant">‹\u00a0 Avant</button><button type="button" class="lien-page" id="pwa-apres">Après \u00a0›</button></div>
+      <p class="petit garde">Ouvre ensuite Ta Trame depuis sa nouvelle icône. Si elle te le demande, écris ton nom et ton mot de passe.</p>`
+    : `<div class="pwa-icone"><img src="/static/ta-trame-icone-192.png?v={{ vstat }}" alt=""><span>Ta Trame</span></div>`}
+    <button type="button" class="debut" id="pwa-fait">${iphone ? 'C’est fait' : 'Ajouter Ta Trame'}</button>
+    <div class="bas"><button type="button" class="lien-page petit ital" id="pwa-plus-tard">Plus tard</button></div></div>`;
   montrer('accueil');
+  if (iphone) {
+    const images = [...e.querySelectorAll('.pwa-etapes img')], avant = $('#pwa-avant'), apres = $('#pwa-apres');
+    let n = 0;
+    const voir = () => {
+      images.forEach((x, i) => { x.hidden = i !== n; });
+      e.querySelector('.pwa-rang').textContent = `${n + 1} sur ${images.length}`;
+      e.querySelector('.pwa-dit').textContent = ETAPES_ECRAN[n][0];
+      avant.disabled = !n; apres.disabled = n === images.length - 1;
+    };
+    avant.onclick = () => { n--; voir(); };
+    apres.onclick = () => { n++; voir(); };
+    voir();
+  }
   $('#pwa-plus-tard').onclick = fin;
-  $('#pwa-installer').onclick = async () => {
-    if (evenementInstallPWA) { evenementInstallPWA.prompt(); await evenementInstallPWA.userChoice; }
+  $('#pwa-fait').onclick = async () => {
+    const invite = iphone ? null : evenementInstallPWA;
+    evenementInstallPWA = null;             // Chrome n'accepte de l'ouvrir qu'une fois
+    if (invite) { invite.prompt(); await invite.userChoice; }
     fin();
   };
+  e.querySelector('h2').focus({ preventScroll: true });
 }
 
-/* Tuto visuel « Sur l'écran d'accueil » (iOS/Safari, nouveaux comptes
-   uniquement — voir inviterInstallationPWA) : 4 captures RÉELLES du geste
-   exact (menu ⋯ → Partager → En voir plus → Sur l'écran d'accueil), plutôt
-   qu'une phrase seule (Martin, 2026-08-28). Images recadrées/floutées pour
-   masquer les contacts personnels visibles dans le partage iOS d'origine. */
-const TUTO_PWA_ETAPES = [
-  { img: '/static/img/tuto-pwa/1.webp?v={{ vstat }}', legende: "Touche le bouton <b>⋯</b> en bas de Safari." },
-  { img: '/static/img/tuto-pwa/2.webp?v={{ vstat }}', legende: "Choisis <b>Partager</b>." },
-  { img: '/static/img/tuto-pwa/3.webp?v={{ vstat }}', legende: "Touche <b>En voir plus</b>." },
-  { img: '/static/img/tuto-pwa/4.webp?v={{ vstat }}', legende: "Puis <b>Sur l'écran d'accueil</b>." },
-];
-function ouvrirTutoAjoutEcranAccueil(fin) {
-  const n = TUTO_PWA_ETAPES.length;
-  let etape = 0;
-  /* Les 4 images sont rendues DÈS L'OUVERTURE et préchargées : le navigateur
-     les charge en parallèle pendant que la 1re est regardée ; naviguer ne
-     déclenche AUCUN chargement ni re-rendu — on bascule juste .cacher. C'est
-     ce qui rend le défilement instantané (demande de Martin : « il faut que
-     ça défile rapidement »). Pas de fondu .img-fondu ici volontairement :
-     les transitions lentes du reste de l'app (1,6 s) n'ont pas leur place
-     dans un mode d'emploi qu'on feuillette. */
-  $('#vue-accueil').innerHTML = `<div class="carte" style="text-align:center">
-    <div class="chapo">Garde Ta Trame à portée</div>
-    ${TUTO_PWA_ETAPES.map((e, i) => `
-      <img class="tuto-pwa-img${i ? ' cacher' : ''}" data-etape="${i}" src="${e.img}"
-        alt="Étape ${i + 1} sur ${n} pour ajouter Ta Trame à l'écran d'accueil">`).join('')}
-    <p class="quoi" id="tuto-legende" style="margin-bottom:6px">${TUTO_PWA_ETAPES[0].legende}</p>
-    <div class="tuto-nav">
-      <button class="tuto-nav-b inactif" id="tuto-prec" aria-label="Étape précédente">‹</button>
-      <div class="etat neutre" style="margin:0" id="tuto-compteur">1 / ${n}</div>
-      <button class="tuto-nav-b" id="tuto-suiv" aria-label="Étape suivante">›</button>
-    </div>
-    <button class="bouton" id="tuto-terminer">C'est fait !</button>
-    <button class="bouton discret" id="pwa-plus-tard">Plus tard</button>
-  </div>`;
+/* Les rappels, à l'arrivée. Toujours facultatifs : « Plus tard » passe d'un geste. */
+const CLE_RAPPELS_VUS = 'align.rappelsVus';
+function ouvrirEtapeRappels(ensuite) {
+  if (!rappelsPossibles()) return ensuite();
+  localStorage.setItem(CLE_RAPPELS_VUS, '1');
+  const e = $('#vue-accueil');
+  e.innerHTML = `<div class="depart"><p class="petit ital">Pour commencer</p><h2 tabindex="-1">Choisis tes moments</h2>
+    <p class="suite">Ta Trame peut te faire signe dans la journée. Garde les moments qui te conviennent.</p>
+    ${rappelsHTML(creneauxParDefaut(), false, ['Activer ces rappels', 'Continuer sans rappel'])}
+    <div class="bas"><button type="button" class="lien-page petit ital" id="rp-plus-tard">Plus tard</button><p class="petit" style="margin-top:2px">Tu les retrouveras au bas de la page Le Jour.</p></div></div>`;
   montrer('accueil');
-  // Préchargement explicite : même si les <img> sont déjà dans le DOM, ceci
-  // force le décodage maintenant (utile pour les webp volumineuses).
-  TUTO_PWA_ETAPES.forEach(e => { new Image().src = e.img; });
-
-  const maj = () => {
-    document.querySelectorAll('.tuto-pwa-img').forEach(img =>
-      img.classList.toggle('cacher', +img.dataset.etape !== etape));
-    $('#tuto-legende').innerHTML = TUTO_PWA_ETAPES[etape].legende;
-    $('#tuto-compteur').textContent = `${etape + 1} / ${n}`;
-    $('#tuto-prec').classList.toggle('inactif', etape === 0);
-    $('#tuto-suiv').classList.toggle('inactif', etape === n - 1);
-  };
-  $('#tuto-prec').onclick = () => { if (etape > 0) { etape--; maj(); } };
-  $('#tuto-suiv').onclick = () => { if (etape < n - 1) { etape++; maj(); } };
-  $('#tuto-terminer').onclick = fin;
-  $('#pwa-plus-tard').onclick = fin;
+  $('#rp-plus-tard').onclick = () => ensuite();
+  brancherRappels(e, () => ensuite(), () => ensuite());
+  e.querySelector('h2').focus({ preventScroll: true });
 }
-
-/* ═══════════════════════════════════════════════════════════
-   ONBOARDING — Configurer tes rappels, juste après le mot de passe. Même
-   formulaire que le panneau de réglages (_rappelsFormulaireHTML,
-   _enregistrerRappels) — un seul endroit qui sait dessiner ça. Skippable en
-   un geste (« Plus tard »), et « Continuer » n'attend jamais l'issue du
-   push (permission refusée n'empêche pas d'avancer) : on ne bloque jamais
-   l'entrée dans l'app pour ça. ═══════════════════════════════════════════ */
-function ouvrirEtapeRappels() {
-  $('#vue-accueil').innerHTML = `<div class="carte">
-    <div class="chapo">Configurer tes rappels</div>
-    <p class="quoi" style="margin:-2px 0 16px">Trois moments possibles, chacun réglable
-      séparément — jamais optimisés pour te faire ouvrir l'app plus souvent. Tu pourras
-      toujours changer ça plus tard.</p>
-    <div id="rr-corps">${_rappelsFormulaireHTML(creneauxParDefaut())}</div>
-    <button class="bouton" id="rr-continuer">Continuer</button>
-    <button class="bouton discret" id="rr-plus-tard">Plus tard</button>
-    <div id="rr-etat" style="margin-top:10px;font-size:13px;color:var(--encre3)"></div>
-  </div>`;
-  montrer('accueil');
-  $('#rr-plus-tard').onclick = inviterInstallationPWA;
-  $('#rr-continuer').onclick = async () => {
-    $('#rr-continuer').disabled = true;
-    $('#rr-etat').textContent = 'Enregistrement…';
-    try { await _enregistrerRappels($('#rr-etat')); }
-    catch (e) { /* jamais bloquer l'onboarding pour un push raté */ }
-    inviterInstallationPWA();
-  };
-}
-
-async function suiteApresProfil() { ouvrirEtapeRappels(); }
-async function suiteApresProfilFin() { await demarrer(); }
+/* iPhone, première ouverture depuis l'icône : le moment où les rappels deviennent possibles. */
+const rappelsAProposer = () => surIPhone() && depuisIcone() && rappelsPossibles()
+  && Notification.permission === 'default' && !localStorage.getItem(CLE_RAPPELS_VUS);
 
 /* Naviguer ET mettre l'onglet à jour — sinon un saut depuis l'aperçu laisse
    la barre du haut sur l'ancien onglet, et on ne sait plus où on est. */
@@ -6381,6 +6303,7 @@ async function demarrer() {
     else if (connuAvant) { vueConnexion(); return; }
   }
   if (!profilId) { ouvrirFormulaire(); return; }
+  if (rappelsAProposer()) { ouvrirEtapeRappels(demarrer); return; }
   $('#nav').classList.remove('cacher');
   dessinerPuce();
   journalActivite('ouverture');   // « quand » : début d'une session (tableau de bord)
