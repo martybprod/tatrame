@@ -984,6 +984,26 @@ def _lire_journal(profil_id):
 _VERROU_JOURNAL = threading.Lock()
 
 
+# D'OÙ VIENNENT LES MOTS (2026-12-29) : une question de « Ce que tu peux
+# travailler », emportée du portrait d'un astre. L'entrée garde ce repère, et le
+# portrait retrouve ainsi les mots de la personne. Facultatif : une app d'hier
+# n'en envoie pas, et le lit sans le voir.
+ORIGINE_VERS = ("avec_toi", "avec_les_autres")
+
+
+def _origine_valide(brut):
+    """{astre, signe, vers} si cette question existe au corpus, sinon None."""
+    if not isinstance(brut, dict):
+        return None
+    astre, signe, vers = (brut.get(c) for c in ("astre", "signe", "vers"))
+    if vers not in ORIGINE_VERS or not (isinstance(astre, str) and isinstance(signe, str)):
+        return None
+    signe = _plier_signe(signe)
+    if not corpus.lire("a_travailler", "a_travailler", f"{astre}_{signe}"):
+        return None
+    return {"astre": astre, "signe": signe, "vers": vers}
+
+
 @app.get("/api/journal/<profil_id>")
 def api_journal(profil_id):
     """Les notes du profil, la plus récente d'abord."""
@@ -1027,6 +1047,8 @@ def api_journal_ajouter(profil_id):
             entree["source_miroir"] = source_miroir
     if tirage:
         entree["tirage"] = tirage
+    if origine := _origine_valide(body.get("origine")):
+        entree["origine"] = origine
     with _VERROU_JOURNAL:
         entrees = _lire_journal(profil_id)
         entrees.append(entree)
@@ -1163,6 +1185,8 @@ def api_objectif_ecrire(profil_id, duree):
             entrees.append(entree)
         else:
             entree["texte"] = texte
+        if origine := _origine_valide(corps.get("origine")):
+            entree["origine"] = origine
         _ecrire(_chemin_journal(profil_id), entrees)
     return jsonify(entree)
 
@@ -3148,7 +3172,13 @@ def api_ciel(profil_id):
         for a in synthese.aspects_d_un_astre(theme, nom):
             texte = corpus.lire("aspects_paires", a["cle"]) if a.get("cle") else None
             aspects.append({**a, "corpus": texte})
+        travailler = corpus.lire("a_travailler", "a_travailler", cle_signe)
         return {
+            # Soleil, Lune, Ascendant, Mercure, Vénus et Mars seulement. Les
+            # sources du corpus restent internes : on ne sert que les textes.
+            "travailler": travailler and {
+                "force": travailler["force"], "arrive": travailler["arrive"],
+                **{v: travailler[v]["question"] for v in ORIGINE_VERS}},
             "signe": corpus.lire("astre_signe", cle_signe),
             "maison": corpus.lire("astre_maison", f"{nom}_{maison}") if maison else None,
             "aspects": aspects,

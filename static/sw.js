@@ -84,7 +84,8 @@ self.addEventListener("activate", (event) => {
 // v17 → v18 (pages) le 2026-12-28 : la page de la semaine (static/carnet.js).
 // v18 → v19 (pages) le 2026-12-28 : la page du mois.
 // v19 → v20 (pages) le 2026-12-28 : la page de l'année.
-const CACHE_PAGES = "tatrame-pages-v20";     // la page elle-même (SWR)
+// v20 → v21 (pages) le 2026-12-29 : « Ce que tu peux travailler », du portrait au carnet.
+const CACHE_PAGES = "tatrame-pages-v21";     // la page elle-même (SWR)
 const CACHE_STATIQUE = "tatrame-statique-v4"; // ?v= — immuable, cache-d'abord
 const CACHE_JOUR = "tatrame-jour-v5";       // le bundle du jour (repli hors-ligne)
 

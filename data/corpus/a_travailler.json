@@ -1,0 +1,1014 @@
+{
+ "_charte": "data/corpus/CHARTE.md",
+ "_note": "« Ce que tu peux travailler », dans la page d'un astre (Le Ciel). La force, ce qui peut arriver, puis deux questions au choix que la personne emporte dans son carnet. Maquette : maquettes/portrait_vers_carnet.html. Écrits le 2026-12-29 ; tous passés à la reformulation le même jour.",
+ "a_travailler": {
+  "soleil_belier": {
+   "force": "Tu sais commencer. Quand une idée te plaît, tu te lances pendant que d'autres réfléchissent encore.",
+   "arrive": "Une fois l'élan du début passé, certains projets restent en plan.",
+   "avec_toi": {
+    "question": "Parmi tout ce que tu as commencé, qu'est-ce qui te donne encore envie ?",
+    "source_livre": "d'après Elizabeth Gilbert",
+    "source_idee": "§2.40"
+   },
+   "avec_les_autres": {
+    "question": "Qui aimerais-tu inviter dans ton prochain projet ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§28.5"
+   }
+  },
+  "soleil_taureau": {
+   "force": "Ce que tu construis tient longtemps, et ta présence rassure.",
+   "arrive": "Il t'arrive de garder une habitude parce que tu la connais, même si elle ne te fait plus plaisir.",
+   "avec_toi": {
+    "question": "Quelle petite nouveauté pourrait trouver sa place dans tes journées ?",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.62"
+   },
+   "avec_les_autres": {
+    "question": "Grâce à qui as-tu fait une belle découverte ?",
+    "source_livre": "d'après Robert A. Emmons",
+    "source_idee": "§30.1"
+   }
+  },
+  "soleil_gemeaux": {
+   "force": "Ta curiosité te mène vers toutes sortes de gens et de sujets, et tu apprends vite.",
+   "arrive": "Quand tout t'intéresse en même temps, il te reste peu de temps pour approfondir chaque sujet.",
+   "avec_toi": {
+    "question": "Parmi tes intérêts du moment, auquel aimerais-tu donner plus de temps ?",
+    "source_livre": "d'après Elizabeth Gilbert",
+    "source_idee": "§2.34"
+   },
+   "avec_les_autres": {
+    "question": "Avec qui aimes-tu parler longtemps d'un même sujet ?",
+    "source_livre": "d'après Gary Chapman",
+    "source_idee": "§18.23"
+   }
+  },
+  "soleil_cancer": {
+   "force": "Tu te souviens de ce qui compte pour les tiens, et ils sentent qu'ils ont une place chez toi.",
+   "arrive": "Quand quelque chose te blesse, tu le gardes souvent pour toi.",
+   "avec_toi": {
+    "question": "De quoi as-tu besoin pour te remettre d'une parole blessante ?",
+    "source_livre": "d'après Kristin Neff",
+    "source_idee": "§25.4"
+   },
+   "avec_les_autres": {
+    "question": "Y a-t-il une parole blessante dont tu aimerais reparler avec quelqu'un ?",
+    "source_livre": "d'après Dr. Sue Johnson",
+    "source_idee": "§15.27"
+   }
+  },
+  "soleil_lion": {
+   "force": "Quand quelque chose te tient à cœur, tu y mets de la chaleur et une façon de faire bien à toi. Ton enthousiasme fait du bien autour de toi.",
+   "arrive": "Il arrive que personne ne remarque ce que tu fais, et ton élan retombe un peu.",
+   "avec_toi": {
+    "question": "Qu'est-ce que tu as plaisir à faire, même sans recevoir de compliment ?",
+    "source_livre": "d'après Kristin Neff",
+    "source_idee": "§25.17"
+   },
+   "avec_les_autres": {
+    "question": "Quelle personne aimerais-tu féliciter ou remercier ?",
+    "source_livre": "d'après Stephen R. Covey",
+    "source_idee": "§4.23"
+   }
+  },
+  "soleil_vierge": {
+   "force": "Tu rends les choses plus utiles et mieux faites, souvent sans le faire remarquer.",
+   "arrive": "Tes défauts te sautent aux yeux avant tes réussites.",
+   "avec_toi": {
+    "question": "Qu'est-ce que tu as bien fait récemment, même si personne ne l'a vu ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§12.22"
+   },
+   "avec_les_autres": {
+    "question": "Quelle tâche pourrais-tu confier à quelqu'un, en laissant cette personne la faire à sa façon ?",
+    "source_livre": "d'après Stephen R. Covey",
+    "source_idee": "§4.22"
+   }
+  },
+  "soleil_balance": {
+   "force": "Tu sens vite ce qui manque pour que chacun se sente bien. Les gens s'entendent mieux quand tu es là.",
+   "arrive": "Pour garder la paix, tu passes parfois tes envies sous silence.",
+   "avec_toi": {
+    "question": "De quoi as-tu envie, quand tu n'as personne à qui faire plaisir ?",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.11"
+   },
+   "avec_les_autres": {
+    "question": "Y a-t-il une demande que tu aimerais refuser, en toute gentillesse ?",
+    "source_livre": "d'après Patrice Ras",
+    "source_idee": "§10.11"
+   }
+  },
+  "soleil_scorpion": {
+   "force": "Tu vas au fond des choses. Avec toi, les gens peuvent parler de ce qui compte vraiment.",
+   "arrive": "Quand une chose te touche, tu préfères parfois t'éloigner plutôt que d'expliquer.",
+   "avec_toi": {
+    "question": "Après une déception, qu'est-ce qui t'aide à faire confiance de nouveau ?",
+    "source_livre": "d'après Dr. Sue Johnson",
+    "source_idee": "§15.29"
+   },
+   "avec_les_autres": {
+    "question": "Y a-t-il une personne à qui tu aimerais expliquer pourquoi tu as pris tes distances ?",
+    "source_livre": "d'après Dr. Sue Johnson",
+    "source_idee": "§15.11"
+   }
+  },
+  "soleil_sagittaire": {
+   "force": "Tu vois grand, et tu donnes aux autres l'envie d'aller plus loin.",
+   "arrive": "Il t'arrive de promettre plus que ton calendrier ne le permet.",
+   "avec_toi": {
+    "question": "Quel grand projet pourrait commencer par une toute petite étape ?",
+    "source_livre": "d'après Carol Dweck",
+    "source_idee": "§19.28"
+   },
+   "avec_les_autres": {
+    "question": "Y a-t-il une promesse faite à quelqu'un qui te tient encore à cœur ?",
+    "source_livre": "d'après Stephen R. Covey",
+    "source_idee": "§4.14"
+   }
+  },
+  "soleil_capricorne": {
+   "force": "Tu avances avec patience, et tu vas au bout de ce que tu entreprends.",
+   "arrive": "Le repos peut te sembler permis seulement quand tout est fini.",
+   "avec_toi": {
+    "question": "À quel moment de la journée pourrais-tu t'arrêter, même si tout n'est pas terminé ?",
+    "source_livre": "d'après Stephen R. Covey",
+    "source_idee": "§4.7"
+   },
+   "avec_les_autres": {
+    "question": "Avec qui te sens-tu assez bien pour ne rien faire du tout ?",
+    "source_livre": "d'après Dr. Sue Johnson",
+    "source_idee": "§15.4"
+   }
+  },
+  "soleil_verseau": {
+   "force": "Tu vois ce que le groupe n'a pas remarqué, et tu oses penser autrement.",
+   "arrive": "Quand personne ne te suit, il t'arrive de prendre tes distances.",
+   "avec_toi": {
+    "question": "Qu'est-ce que tu aimes avoir en commun avec les autres ?",
+    "source_livre": "d'après Kristin Neff",
+    "source_idee": "§25.25"
+   },
+   "avec_les_autres": {
+    "question": "Avec qui peux-tu parler de tes idées les plus originales ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§20.3"
+   }
+  },
+  "soleil_poissons": {
+   "force": "Tu sens ce que les autres ressentent, et ton imagination console et inspire.",
+   "arrive": "À force d'accueillir les émotions des autres, tu peux perdre de vue les tiennes.",
+   "avec_toi": {
+    "question": "Comment te sens-tu, quand tu n'as personne autour de toi ?",
+    "source_livre": "d'après Christophe André",
+    "source_idee": "§27.29"
+   },
+   "avec_les_autres": {
+    "question": "À qui aimerais-tu répondre « laisse-moi y penser », plutôt que oui tout de suite ?",
+    "source_livre": "d'après Christophe André",
+    "source_idee": "§27.48"
+   }
+  },
+  "lune_belier": {
+   "force": "Tu dis ce que tu ressens sur le moment. Avec toi, on sait vite ce qui se passe.",
+   "arrive": "Parfois, la colère sort la première et cache une peine.",
+   "avec_toi": {
+    "question": "La dernière fois que la colère est montée, qu'est-ce qui t'avait fait de la peine ?",
+    "source_livre": "d'après Dr. Sue Johnson",
+    "source_idee": "§15.13"
+   },
+   "avec_les_autres": {
+    "question": "Avec qui aimerais-tu revenir sur un moment où le ton a monté ?",
+    "source_livre": "d'après Dr. Sue Johnson",
+    "source_idee": "§15.16"
+   }
+  },
+  "lune_taureau": {
+   "force": "Tu sais créer un confort simple qui te calme, et les gens autour de toi en profitent.",
+   "arrive": "Tu peux garder longtemps une situation qui ne te convient plus, parce que tu la connais.",
+   "avec_toi": {
+    "question": "Quelle odeur, quelle musique ou quel goût te ramène au calme ?",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.27"
+   },
+   "avec_les_autres": {
+    "question": "Avec qui aimerais-tu parler de ce qui ne te convient plus ?",
+    "source_livre": "d'après Dr. Sue Johnson",
+    "source_idee": "§15.22"
+   }
+  },
+  "lune_gemeaux": {
+   "force": "Tu trouves les mots pour dire ce qui se passe en toi, et tu aides les autres à trouver les leurs.",
+   "arrive": "Une blague arrive parfois juste au moment où tu aurais envie de pleurer.",
+   "avec_toi": {
+    "question": "Où sens-tu tes émotions dans ton corps, avant de trouver les mots ?",
+    "source_livre": "d'après Kristin Neff",
+    "source_idee": "§25.35"
+   },
+   "avec_les_autres": {
+    "question": "Avec qui peux-tu rester en silence, sans te sentir mal à l'aise ?",
+    "source_livre": "d'après Faber & Mazlish",
+    "source_idee": "§17.5"
+   }
+  },
+  "lune_cancer": {
+   "force": "Tu sais faire d'un lieu un refuge. Les gens que tu aimes s'y sentent attendus.",
+   "arrive": "Quand tes proches donnent moins de nouvelles, tu peux croire qu'ils s'éloignent.",
+   "avec_toi": {
+    "question": "Qu'est-ce qui te rassure, quand une personne que tu aimes tarde à répondre ?",
+    "source_livre": "d'après Amir Levine & Rachel Heller",
+    "source_idee": "§11.7"
+   },
+   "avec_les_autres": {
+    "question": "À qui pourrais-tu demander, tout simplement, si tout va bien entre vous ?",
+    "source_livre": "d'après Patrice Ras",
+    "source_idee": "§10.10"
+   }
+  },
+  "lune_lion": {
+   "force": "Tu aimes avec chaleur, et ta joie se partage facilement.",
+   "arrive": "Quand l'attention te manque, tu attends parfois que quelqu'un le devine.",
+   "avec_toi": {
+    "question": "Quel compliment aimerais-tu te faire ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§12.23"
+   },
+   "avec_les_autres": {
+    "question": "Avec qui pourrais-tu partager une chose dont tu es {fier|fière} ?",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.34"
+   }
+  },
+  "lune_vierge": {
+   "force": "Tu remarques ce qui manque, et tu prends soin des gens par des gestes utiles.",
+   "arrive": "Quand tu t'inquiètes, ta tête imagine tout ce qui pourrait mal tourner.",
+   "avec_toi": {
+    "question": "Quelle activité occupe tes mains et repose ta tête ?",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.51"
+   },
+   "avec_les_autres": {
+    "question": "Qui saurait accueillir tes inquiétudes, même les plus petites ?",
+    "source_livre": "d'après Dr. Sue Johnson",
+    "source_idee": "§15.25"
+   }
+  },
+  "lune_balance": {
+   "force": "Tu sens les tensions très tôt, et tu sais apaiser une conversation.",
+   "arrive": "À force de suivre l'humeur des autres, tu oublies parfois de regarder la tienne.",
+   "avec_toi": {
+    "question": "Quel mot décrirait le mieux ton humeur à toi, en ce moment ?",
+    "source_livre": "d'après Faber & Mazlish",
+    "source_idee": "§17.6"
+   },
+   "avec_les_autres": {
+    "question": "Avec qui aimerais-tu parler d'un petit agacement, avant qu'il grossisse ?",
+    "source_livre": "d'après Faber & Mazlish",
+    "source_idee": "§17.14"
+   }
+  },
+  "lune_scorpion": {
+   "force": "Tu ressens les choses en profondeur, et tu devines souvent ce que les gens n'osent pas dire.",
+   "arrive": "Quand une phrase te blesse, elle peut te suivre longtemps sans que personne le sache.",
+   "avec_toi": {
+    "question": "Y a-t-il une phrase ou un souvenir qui te revient souvent, ces temps-ci ?",
+    "source_livre": "d'après Eckhart Tolle",
+    "source_idee": "§3.5"
+   },
+   "avec_les_autres": {
+    "question": "Qui pourrait écouter ce que tu ressens, sans chercher à te conseiller ?",
+    "source_livre": "d'après Stephen R. Covey",
+    "source_idee": "§4.34"
+   }
+  },
+  "lune_sagittaire": {
+   "force": "Tu gardes espoir, et ta bonne humeur fait du bien aux autres.",
+   "arrive": "Tu cherches parfois à aller mieux avant de t'être laissé le temps d'être triste.",
+   "avec_toi": {
+    "question": "Y a-t-il une déception à laquelle tu pourrais laisser un peu de place ?",
+    "source_livre": "d'après Christophe André",
+    "source_idee": "§27.28"
+   },
+   "avec_les_autres": {
+    "question": "Avec qui peux-tu passer une mauvaise journée, sans faire semblant ?",
+    "source_livre": "d'après Faber & Mazlish",
+    "source_idee": "§17.15"
+   }
+  },
+  "lune_capricorne": {
+   "force": "Dans les moments difficiles, tu tiens bon, et les autres peuvent s'appuyer sur toi.",
+   "arrive": "Tes propres émotions attendent souvent que tout soit réglé.",
+   "avec_toi": {
+    "question": "Quelle émotion attend, depuis un moment, que tu aies du temps pour elle ?",
+    "source_livre": "d'après Christophe André",
+    "source_idee": "§27.25"
+   },
+   "avec_les_autres": {
+    "question": "Quel petit service pourrais-tu demander à quelqu'un ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§20.10"
+   }
+  },
+  "lune_verseau": {
+   "force": "Quand les émotions montent, tu gardes la tête claire, et ça aide tout le monde.",
+   "arrive": "Il t'arrive d'expliquer ce que tu ressens sans vraiment le vivre.",
+   "avec_toi": {
+    "question": "Quelle musique ou quel film réussit à t'émouvoir ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§20.40"
+   },
+   "avec_les_autres": {
+    "question": "Qui aimerais-tu laisser s'approcher un peu plus de toi ?",
+    "source_livre": "d'après Amir Levine & Rachel Heller",
+    "source_idee": "§11.9"
+   }
+  },
+  "lune_poissons": {
+   "force": "Ta douceur fait du bien. Les gens se sentent compris sans avoir à tout expliquer.",
+   "arrive": "Tu portes parfois la tristesse des autres comme si c'était la tienne.",
+   "avec_toi": {
+    "question": "Qu'est-ce qui te redonne des forces, quand tu as beaucoup écouté les autres ?",
+    "source_livre": "d'après Kristin Neff",
+    "source_idee": "§25.51"
+   },
+   "avec_les_autres": {
+    "question": "Qui as-tu envie d'écouter, sans chercher à tout réparer ?",
+    "source_livre": "d'après Gary Chapman",
+    "source_idee": "§18.24"
+   }
+  },
+  "asc_belier": {
+   "force": "Tu donnes l'impression de savoir où aller, et ça met les autres en mouvement.",
+   "arrive": "Comme tu as l'air de foncer, les gens remarquent peu tes hésitations.",
+   "avec_toi": {
+    "question": "Qu'est-ce qui te fait hésiter, en ce moment ?",
+    "source_livre": "d'après Rick Rubin",
+    "source_idee": "§6.10"
+   },
+   "avec_les_autres": {
+    "question": "À qui pourrais-tu dire « moi aussi, je doute » ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§28.29"
+   }
+  },
+  "asc_taureau": {
+   "force": "Ton calme se voit tout de suite, et il détend les gens autour de toi.",
+   "arrive": "Les gens croient facilement que tout va bien pour toi.",
+   "avec_toi": {
+    "question": "Que se passe-t-il en toi, derrière ce calme ?",
+    "source_livre": "d'après Stephen R. Covey",
+    "source_idee": "§4.10"
+   },
+   "avec_les_autres": {
+    "question": "Qui remarque que ça ne va pas, même quand tu ne dis rien ?",
+    "source_livre": "d'après Amir Levine & Rachel Heller",
+    "source_idee": "§11.13"
+   }
+  },
+  "asc_gemeaux": {
+   "force": "Tu parles facilement avec tout le monde, et même les inconnus se sentent vite à l'aise.",
+   "arrive": "Comme tu fais rire, tes sujets plus sérieux passent parfois inaperçus.",
+   "avec_toi": {
+    "question": "Qu'est-ce que tu gardes pour toi, quand tu fais rire les autres ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§20.7"
+   },
+   "avec_les_autres": {
+    "question": "Avec qui aimerais-tu avoir une conversation plus sérieuse que d'habitude ?",
+    "source_livre": "d'après Faber & Mazlish",
+    "source_idee": "§17.9"
+   }
+  },
+  "asc_cancer": {
+   "force": "Ta douceur inspire confiance, et les gens se confient facilement à toi.",
+   "arrive": "On te raconte beaucoup de choses, sans toujours te demander si tu as le temps.",
+   "avec_toi": {
+    "question": "À quel moment de la journée aimes-tu qu'on te laisse tranquille ?",
+    "source_livre": "d'après Christophe André",
+    "source_idee": "§27.22"
+   },
+   "avec_les_autres": {
+    "question": "À qui pourrais-tu dire « pas maintenant, mais plus tard » ?",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.31"
+   }
+  },
+  "asc_lion": {
+   "force": "Ta présence se remarque dès que tu arrives, et ton assurance donne confiance aux autres.",
+   "arrive": "Les gens oublient parfois que tu peux douter ou te fatiguer.",
+   "avec_toi": {
+    "question": "Où peux-tu te reposer, sans rien avoir à prouver ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§20.2"
+   },
+   "avec_les_autres": {
+    "question": "Qui t'apprécie autant dans tes mauvais jours que dans les bons ?",
+    "source_livre": "d'après Amir Levine & Rachel Heller",
+    "source_idee": "§11.38"
+   }
+  },
+  "asc_vierge": {
+   "force": "Ton allure soignée inspire confiance. On sent que tu feras les choses avec sérieux.",
+   "arrive": "On te demande souvent de vérifier ou d'organiser, plus rarement de t'amuser.",
+   "avec_toi": {
+    "question": "Quelle petite maladresse te fait encore rire ?",
+    "source_livre": "d'après Patrice Ras",
+    "source_idee": "§10.19"
+   },
+   "avec_les_autres": {
+    "question": "Avec qui aimerais-tu faire quelque chose d'un peu fou ?",
+    "source_livre": "d'après Faber & Mazlish",
+    "source_idee": "§17.16"
+   }
+  },
+  "asc_balance": {
+   "force": "Tu mets les gens à l'aise, et la conversation devient facile avec toi.",
+   "arrive": "Les gens peuvent croire que tu es d'accord, simplement parce que tu souris.",
+   "avec_toi": {
+    "question": "Sur quel sujet ton avis est-il plus tranché qu'il n'y paraît ?",
+    "source_livre": "d'après Stephen R. Covey",
+    "source_idee": "§4.30"
+   },
+   "avec_les_autres": {
+    "question": "Dans quelle conversation pourrais-tu dire « je vois ça autrement » ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§28.4"
+   }
+  },
+  "asc_scorpion": {
+   "force": "Ton regard est attentif, et ton silence éveille la curiosité.",
+   "arrive": "Les gens peuvent prendre ta réserve pour de la méfiance.",
+   "avec_toi": {
+    "question": "Qu'est-ce qui te donne envie de t'ouvrir à une personne que tu connais peu ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§28.41"
+   },
+   "avec_les_autres": {
+    "question": "À qui aimerais-tu montrer que tu l'apprécies, malgré ta réserve ?",
+    "source_livre": "d'après Gary Chapman",
+    "source_idee": "§18.7"
+   }
+  },
+  "asc_sagittaire": {
+   "force": "Ta bonne humeur et ta franchise se remarquent tout de suite, et les gens se sentent bien accueillis.",
+   "arrive": "Comme on te voit souvent sourire, tes jours difficiles passent inaperçus.",
+   "avec_toi": {
+    "question": "Qu'est-ce qui te pèse, même quand tu souris ?",
+    "source_livre": "d'après Christophe André",
+    "source_idee": "§27.27"
+   },
+   "avec_les_autres": {
+    "question": "À qui pourrais-tu répondre « pas très bien », quand on te demande comment tu vas ?",
+    "source_livre": "d'après Faber & Mazlish",
+    "source_idee": "§17.15"
+   }
+  },
+  "asc_capricorne": {
+   "force": "On te fait vite confiance. Ton calme et ton sérieux rassurent les gens.",
+   "arrive": "Comme tu sembles capable de tout porter, on pense moins souvent à te demander comment tu vas.",
+   "avec_toi": {
+    "question": "Qu'est-ce qui t'amuse, et que peu de gens savent de toi ?",
+    "source_livre": "d'après Greg McKeown",
+    "source_idee": "§14.14"
+   },
+   "avec_les_autres": {
+    "question": "À qui pourrais-tu dire « je suis {fatigué|fatiguée} », tout simplement ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§12.1"
+   }
+  },
+  "asc_verseau": {
+   "force": "Ton côté original se voit vite, et les autres se sentent plus libres d'être eux-mêmes.",
+   "arrive": "Tu intéresses les gens, mais certains n'osent pas s'approcher.",
+   "avec_toi": {
+    "question": "De quelle façon montres-tu ta tendresse, le plus souvent ?",
+    "source_livre": "d'après Gary Chapman",
+    "source_idee": "§18.6"
+   },
+   "avec_les_autres": {
+    "question": "À qui aimerais-tu dire que votre lien compte pour toi ?",
+    "source_livre": "d'après Gary Chapman",
+    "source_idee": "§18.19"
+   }
+  },
+  "asc_poissons": {
+   "force": "Ta présence est douce, et près de toi, chacun se sent libre d'être comme il est.",
+   "arrive": "Comme les gens ne savent pas toujours ce que tu veux, certains décident à ta place.",
+   "avec_toi": {
+    "question": "Quels mots choisirais-tu pour te décrire ?",
+    "source_livre": "d'après Carol Dweck",
+    "source_idee": "§19.16"
+   },
+   "avec_les_autres": {
+    "question": "À qui aimerais-tu dire plus clairement ce que tu préfères ?",
+    "source_livre": "d'après Gary Chapman",
+    "source_idee": "§18.22"
+   }
+  },
+  "mercure_belier": {
+   "force": "Tu comprends vite, et tu dis les choses franchement.",
+   "arrive": "Ta réponse est parfois prête avant que la personne en face ait fini de parler.",
+   "avec_toi": {
+    "question": "Sur quel sujet pourrais-tu t'accorder une nuit de réflexion ?",
+    "source_livre": "d'après Christophe André",
+    "source_idee": "§27.48"
+   },
+   "avec_les_autres": {
+    "question": "Qui aimerais-tu écouter jusqu'au bout avant de répondre ?",
+    "source_livre": "d'après Stephen R. Covey",
+    "source_idee": "§4.32"
+   }
+  },
+  "mercure_taureau": {
+   "force": "Tu réfléchis longuement, et ce que tu dis est solide.",
+   "arrive": "Une idée peut te sembler mauvaise simplement parce qu'elle est nouvelle.",
+   "avec_toi": {
+    "question": "Quelle nouvelle façon de faire pourrais-tu essayer avant de te faire une opinion ?",
+    "source_livre": "d'après Rick Rubin",
+    "source_idee": "§6.21"
+   },
+   "avec_les_autres": {
+    "question": "Qui a déjà réussi à te faire changer d'avis ?",
+    "source_livre": "d'après Stephen R. Covey",
+    "source_idee": "§4.35"
+   }
+  },
+  "mercure_gemeaux": {
+   "force": "Tes idées s'enchaînent vite, et tes conversations sont vivantes.",
+   "arrive": "Ta tête continue parfois de tourner quand tu voudrais dormir.",
+   "avec_toi": {
+    "question": "Quelle idée aimerais-tu noter pour la laisser tranquille jusqu'à demain ?",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.52"
+   },
+   "avec_les_autres": {
+    "question": "À qui aimerais-tu poser une question de plus pour mieux comprendre ?",
+    "source_livre": "d'après Gary Chapman",
+    "source_idee": "§18.24"
+   }
+  },
+  "mercure_cancer": {
+   "force": "Tu te souviens de l'ambiance autant que des mots, et tu comprends les gens avec finesse.",
+   "arrive": "Une phrase neutre peut te sembler froide, et tu y repenses longtemps.",
+   "avec_toi": {
+    "question": "Quelle autre explication pourrait-il y avoir à une parole qui t'a {blessé|blessée} ?",
+    "source_livre": "d'après Patrice Ras",
+    "source_idee": "§10.8"
+   },
+   "avec_les_autres": {
+    "question": "À qui pourrais-tu demander « qu'est-ce que tu voulais dire ? »",
+    "source_livre": "d'après Patrice Ras",
+    "source_idee": "§10.5"
+   }
+  },
+  "mercure_lion": {
+   "force": "Tu sais raconter. Avec toi, une simple nouvelle devient une histoire.",
+   "arrive": "Quand tu as affirmé quelque chose devant tout le monde, revenir en arrière peut être difficile.",
+   "avec_toi": {
+    "question": "Sur quoi as-tu changé d'idée sans l'avoir encore dit ?",
+    "source_livre": "d'après Carol Dweck",
+    "source_idee": "§19.18"
+   },
+   "avec_les_autres": {
+    "question": "À qui pourrais-tu dire « finalement, tu avais raison » ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§28.48"
+   }
+  },
+  "mercure_vierge": {
+   "force": "Tu vois le détail qui cloche et tu choisis tes mots avec soin. On peut se fier à ce que tu dis.",
+   "arrive": "Parfois, tu corriges si longtemps que ton travail reste dans un tiroir.",
+   "avec_toi": {
+    "question": "Y a-t-il une chose presque finie qui est peut-être déjà assez bien comme elle est ?",
+    "source_livre": "d'après Patrice Ras",
+    "source_idee": "§10.13"
+   },
+   "avec_les_autres": {
+    "question": "À qui pourrais-tu montrer un travail qui n'est pas encore au point ?",
+    "source_livre": "d'après Rick Rubin",
+    "source_idee": "§6.19"
+   }
+  },
+  "mercure_balance": {
+   "force": "Tu tiens compte des deux points de vue, et tu choisis des mots qui respectent chacun.",
+   "arrive": "Tes phrases sont parfois si délicates que les gens ne savent plus ce que tu penses.",
+   "avec_toi": {
+    "question": "Sur quel sujet pourrais-tu dire ce que tu penses en une seule phrase ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§12.34"
+   },
+   "avec_les_autres": {
+    "question": "Qui apprécierait que tu lui donnes un avis franc ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§28.52"
+   }
+  },
+  "mercure_scorpion": {
+   "force": "Tu entends ce qui se cache derrière les mots, et peu de choses t'échappent.",
+   "arrive": "Un simple retard de réponse peut te faire imaginer toute une histoire.",
+   "avec_toi": {
+    "question": "Quelle supposition aimerais-tu vérifier ?",
+    "source_livre": "d'après Patrice Ras",
+    "source_idee": "§10.20"
+   },
+   "avec_les_autres": {
+    "question": "Quelle question gardes-tu pour toi, et à qui pourrais-tu la poser ?",
+    "source_livre": "d'après Patrice Ras",
+    "source_idee": "§10.10"
+   }
+  },
+  "mercure_sagittaire": {
+   "force": "Tu vois vite où une idée peut mener, et tu donnes du sens aux choses.",
+   "arrive": "Les petits détails t'échappent parfois, même quand ils comptent.",
+   "avec_toi": {
+    "question": "Quel petit détail pourrait faire avancer une de tes grandes idées ?",
+    "source_livre": "d'après Rick Rubin",
+    "source_idee": "§6.17"
+   },
+   "avec_les_autres": {
+    "question": "Qui aime s'occuper des détails et pourrait t'aider dans un projet ?",
+    "source_livre": "d'après Rick Rubin",
+    "source_idee": "§6.33"
+   }
+  },
+  "mercure_capricorne": {
+   "force": "Tu vas à l'essentiel. Quand tu parles, c'est utile.",
+   "arrive": "Les gens peuvent prendre ton silence pour un jugement, alors que tu réfléchis simplement.",
+   "avec_toi": {
+    "question": "Quelle idée te plaît, même si rien ne prouve encore qu'elle marchera ?",
+    "source_livre": "d'après Elizabeth Gilbert",
+    "source_idee": "§2.33"
+   },
+   "avec_les_autres": {
+    "question": "De qui penses-tu du bien, sans le lui avoir dit ?",
+    "source_livre": "d'après Gary Chapman",
+    "source_idee": "§18.19"
+   }
+  },
+  "mercure_verseau": {
+   "force": "Tu vois les choses sous un angle que personne n'avait remarqué.",
+   "arrive": "Quand tu défends une idée, tu peux oublier la personne à qui tu parles.",
+   "avec_toi": {
+    "question": "Quelle idée toute simple aimes-tu, même si elle n'a rien d'original ?",
+    "source_livre": "d'après Elizabeth Gilbert",
+    "source_idee": "§2.18"
+   },
+   "avec_les_autres": {
+    "question": "À qui aimerais-tu demander « comment te sens-tu ? » avant de parler d'idées ?",
+    "source_livre": "d'après Faber & Mazlish",
+    "source_idee": "§17.6"
+   }
+  },
+  "mercure_poissons": {
+   "force": "Tu penses en images, et tu trouves des idées là où la logique ne suffit pas.",
+   "arrive": "Il t'arrive de rester dans le vague, pour garder toutes les possibilités ouvertes.",
+   "avec_toi": {
+    "question": "Quelle image te vient quand tu penses à ce que tu veux ?",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.20"
+   },
+   "avec_les_autres": {
+    "question": "Y a-t-il quelqu'un à qui une réponse claire de ta part ferait du bien ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§28.50"
+   }
+  },
+  "venus_belier": {
+   "force": "Quand une personne ou une chose te plaît, tu le montres sans détour.",
+   "arrive": "Une fois la nouveauté passée, ton intérêt peut baisser.",
+   "avec_toi": {
+    "question": "Qu'est-ce que tu aimes encore autant qu'au premier jour ?",
+    "source_livre": "d'après Robert A. Emmons",
+    "source_idee": "§30.15"
+   },
+   "avec_les_autres": {
+    "question": "Avec quelle personne que tu connais depuis longtemps aimerais-tu essayer quelque chose de nouveau ?",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.62"
+   }
+  },
+  "venus_taureau": {
+   "force": "Tu sais profiter des bonnes choses, comme un repas, un tissu doux ou un moment sans hâte.",
+   "arrive": "Tu gardes parfois un objet ou une habitude bien après que le plaisir a disparu.",
+   "avec_toi": {
+    "question": "Qu'est-ce que tu aimerais savourer plus lentement ?",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.23"
+   },
+   "avec_les_autres": {
+    "question": "Avec qui aimerais-tu partager un bon repas, sans regarder l'heure ?",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.33"
+   }
+  },
+  "venus_gemeaux": {
+   "force": "Tu crées des liens en parlant, et tu t'intéresses sincèrement à ce que les gens racontent.",
+   "arrive": "Tu parles parfois beaucoup quand un silence te gêne.",
+   "avec_toi": {
+    "question": "Qu'est-ce que tu aimes chez toi, même les jours ordinaires ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§28.10"
+   },
+   "avec_les_autres": {
+    "question": "Qu'est-ce que tu pourrais encore découvrir chez une personne que tu connais bien ?",
+    "source_livre": "d'après Rick Rubin",
+    "source_idee": "§6.40"
+   }
+  },
+  "venus_cancer": {
+   "force": "Tu aimes en prenant soin des gens, avec un repas, une date retenue ou une question au bon moment.",
+   "arrive": "Il peut t'arriver d'attendre la même attention en retour, sans dire que tu en as besoin.",
+   "avec_toi": {
+    "question": "Qu'est-ce que tu fais volontiers pour les autres, et que tu aimerais aussi faire pour toi ?",
+    "source_livre": "d'après Kristin Neff",
+    "source_idee": "§25.2"
+   },
+   "avec_les_autres": {
+    "question": "De quelle attention aurais-tu besoin, et à qui pourrais-tu le dire ?",
+    "source_livre": "d'après Amir Levine & Rachel Heller",
+    "source_idee": "§11.25"
+   }
+  },
+  "venus_lion": {
+   "force": "Tu aimes avec générosité, et tu sais donner un air de fête aux moments ordinaires.",
+   "arrive": "Un merci trop discret peut te décevoir.",
+   "avec_toi": {
+    "question": "Qu'est-ce que tu trouves beau, sans avoir besoin de le montrer ?",
+    "source_livre": "d'après Christophe André",
+    "source_idee": "§27.39"
+   },
+   "avec_les_autres": {
+    "question": "Quel besoin tout simple pourrais-tu avouer à quelqu'un ?",
+    "source_livre": "d'après Dr. Sue Johnson",
+    "source_idee": "§15.3"
+   }
+  },
+  "venus_vierge": {
+   "force": "Tu aimes par des gestes précis, et tu retiens ce qui fait plaisir à chacun.",
+   "arrive": "Tu vois parfois le petit défaut avant de voir ce qui est beau.",
+   "avec_toi": {
+    "question": "Quel petit défaut as-tu fini par aimer chez toi ?",
+    "source_livre": "d'après Rick Rubin",
+    "source_idee": "§6.13"
+   },
+   "avec_les_autres": {
+    "question": "De qui aimerais-tu accepter un geste d'affection, sans chercher à le rendre ?",
+    "source_livre": "d'après Robert A. Emmons",
+    "source_idee": "§30.4"
+   }
+  },
+  "venus_balance": {
+   "force": "Tu crées de l'harmonie autour de toi, et chacun y trouve sa place.",
+   "arrive": "À force de tenir compte des goûts des autres, tu ne sais plus toujours quels sont les tiens.",
+   "avec_toi": {
+    "question": "Qu'est-ce que tu aimes, même si personne autour de toi ne partage ce goût ?",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.15"
+   },
+   "avec_les_autres": {
+    "question": "À qui pourrais-tu proposer une activité qui te plaît à toi ?",
+    "source_livre": "d'après Faber & Mazlish",
+    "source_idee": "§17.28"
+   }
+  },
+  "venus_scorpion": {
+   "force": "Quand tu aimes, c'est profond, et ta loyauté dure longtemps.",
+   "arrive": "Un doute peut te pousser à observer en silence, plutôt qu'à demander.",
+   "avec_toi": {
+    "question": "Qu'est-ce qui te donne un sentiment de sécurité avec quelqu'un ?",
+    "source_livre": "d'après Dr. Sue Johnson",
+    "source_idee": "§15.2"
+   },
+   "avec_les_autres": {
+    "question": "Avec qui te sens-tu assez en confiance pour parler d'un doute ?",
+    "source_livre": "d'après Amir Levine & Rachel Heller",
+    "source_idee": "§11.12"
+   }
+  },
+  "venus_sagittaire": {
+   "force": "Tu aimes découvrir, et tu emmènes volontiers les autres dans tes découvertes.",
+   "arrive": "Quand un lien devient sérieux, l'envie d'aller ailleurs peut se réveiller.",
+   "avec_toi": {
+    "question": "Qu'est-ce que tu n'as pas encore découvert, tout près de toi ?",
+    "source_livre": "d'après Christophe André",
+    "source_idee": "§27.41"
+   },
+   "avec_les_autres": {
+    "question": "Avec qui te sens-tu libre, tout en ayant envie de rester ?",
+    "source_livre": "d'après Dr. Sue Johnson",
+    "source_idee": "§15.4"
+   }
+  },
+  "venus_capricorne": {
+   "force": "Quand tu t'attaches à quelqu'un, cette personne peut compter sur toi longtemps.",
+   "arrive": "Chez toi, le plaisir passe souvent après le devoir.",
+   "avec_toi": {
+    "question": "Quel plaisir pourrais-tu t'accorder avant d'avoir tout fini ?",
+    "source_livre": "d'après Christophe André",
+    "source_idee": "§27.56"
+   },
+   "avec_les_autres": {
+    "question": "Comment pourrais-tu montrer ton affection, autrement qu'en rendant service ?",
+    "source_livre": "d'après Gary Chapman",
+    "source_idee": "§18.10"
+   }
+  },
+  "venus_verseau": {
+   "force": "Tu aimes les gens pour ce qu'ils ont d'unique, et tu respectes leur liberté.",
+   "arrive": "Il t'arrive de prendre tes distances au moment où quelqu'un se rapproche.",
+   "avec_toi": {
+    "question": "Quelle forme de tendresse te met à l'aise ?",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.11"
+   },
+   "avec_les_autres": {
+    "question": "Qui aimerais-tu rassurer, quand tu as besoin d'espace ?",
+    "source_livre": "d'après Amir Levine & Rachel Heller",
+    "source_idee": "§11.20"
+   }
+  },
+  "venus_poissons": {
+   "force": "Tu aimes avec beaucoup de douceur, et tu vois le meilleur chez les gens.",
+   "arrive": "Tu excuses parfois ce qui t'a fait mal.",
+   "avec_toi": {
+    "question": "Quel geste peux-tu comprendre, sans l'accepter pour autant ?",
+    "source_livre": "d'après Kristin Neff",
+    "source_idee": "§25.55"
+   },
+   "avec_les_autres": {
+    "question": "Qui prend soin de toi, sans attendre que tu le demandes ?",
+    "source_livre": "d'après Robert A. Emmons",
+    "source_idee": "§30.6"
+   }
+  },
+  "mars_belier": {
+   "force": "Tu passes à l'action sans attendre, et ton énergie réveille les autres.",
+   "arrive": "Une petite contrariété peut te faire réagir plus fort que tu ne le voulais.",
+   "avec_toi": {
+    "question": "Dans quelle activité pourrais-tu te dépenser pour de bon ?",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.39"
+   },
+   "avec_les_autres": {
+    "question": "Y a-t-il quelqu'un avec qui tu aimerais réparer une parole dite trop vite ?",
+    "source_livre": "d'après Dr. Sue Johnson",
+    "source_idee": "§15.28"
+   }
+  },
+  "mars_taureau": {
+   "force": "Une fois en route, tu tiens bon, et tu finis ce que d'autres abandonnent.",
+   "arrive": "Il t'arrive de défendre une position simplement parce que tu la défends depuis longtemps.",
+   "avec_toi": {
+    "question": "À quelle façon de faire tiens-tu, sans te souvenir pourquoi ?",
+    "source_livre": "d'après Rick Rubin",
+    "source_idee": "§6.20"
+   },
+   "avec_les_autres": {
+    "question": "Y a-t-il une chose qui te dérange depuis un moment, et que tu aimerais dire à quelqu'un ?",
+    "source_livre": "d'après Faber & Mazlish",
+    "source_idee": "§17.11"
+   }
+  },
+  "mars_gemeaux": {
+   "force": "Tu agis avec tes mots. Tu sais convaincre, répondre et débloquer une situation.",
+   "arrive": "Parler d'un projet prend parfois la place de le commencer.",
+   "avec_toi": {
+    "question": "De quel projet parles-tu souvent, sans l'avoir encore commencé ?",
+    "source_livre": "d'après Elizabeth Gilbert",
+    "source_idee": "§2.11"
+   },
+   "avec_les_autres": {
+    "question": "Qui aurait du plaisir à t'entendre raconter tes progrès ?",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.63"
+   }
+  },
+  "mars_cancer": {
+   "force": "Tu trouves une force étonnante pour protéger les gens que tu aimes.",
+   "arrive": "Quand quelque chose te fâche, tes proches doivent souvent le deviner.",
+   "avec_toi": {
+    "question": "Qu'est-ce que tu pourrais défendre pour toi, avec autant de force que pour les autres ?",
+    "source_livre": "d'après Kristin Neff",
+    "source_idee": "§25.51"
+   },
+   "avec_les_autres": {
+    "question": "À qui pourrais-tu dire calmement « ça m'a {fâché|fâchée} » ?",
+    "source_livre": "d'après Faber & Mazlish",
+    "source_idee": "§17.19"
+   }
+  },
+  "mars_lion": {
+   "force": "Tu te donnes à fond pour ce qui te tient à cœur, et tu entraînes les autres.",
+   "arrive": "Un effort que personne n'a remarqué peut te décourager.",
+   "avec_toi": {
+    "question": "Quel effort, même invisible, mérite ta fierté ?",
+    "source_livre": "d'après Carol Dweck",
+    "source_idee": "§19.15"
+   },
+   "avec_les_autres": {
+    "question": "À qui pourrais-tu laisser le premier rôle ?",
+    "source_livre": "d'après Stephen R. Covey",
+    "source_idee": "§4.29"
+   }
+  },
+  "mars_vierge": {
+   "force": "Tu agis avec méthode, et tu repères le geste qui règle le problème.",
+   "arrive": "Tu attends parfois que tout soit prêt avant de commencer.",
+   "avec_toi": {
+    "question": "Qu'est-ce que tu pourrais commencer avec ce que tu as déjà ?",
+    "source_livre": "d'après Elizabeth Gilbert",
+    "source_idee": "§2.22"
+   },
+   "avec_les_autres": {
+    "question": "Quand quelqu'un se trompe, qu'aimerais-tu lui dire en premier ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§28.53"
+   }
+  },
+  "mars_balance": {
+   "force": "Tu vois vite les deux côtés d'une question, et tu cherches une solution qui convient à tout le monde.",
+   "arrive": "À force de penser aux autres, il arrive que tu reportes une décision ou que tu gardes ton avis pour toi.",
+   "avec_toi": {
+    "question": "Quelle petite décision aimerais-tu prendre, sans attendre d'avoir pesé tous les pour et les contre ?",
+    "source_livre": "d'après Rick Rubin",
+    "source_idee": "§6.32"
+   },
+   "avec_les_autres": {
+    "question": "Sur quel sujet aimerais-tu donner ton avis, même si quelqu'un pense autrement ?",
+    "source_livre": "d'après Amir Levine & Rachel Heller",
+    "source_idee": "§11.29"
+   }
+  },
+  "mars_scorpion": {
+   "force": "Quand tu veux quelque chose, tu avances avec patience et détermination.",
+   "arrive": "Tu gardes parfois tes intentions pour toi, et les autres les découvrent tard.",
+   "avec_toi": {
+    "question": "Quelle envie gardes-tu pour toi depuis longtemps ?",
+    "source_livre": "d'après Elizabeth Gilbert",
+    "source_idee": "§2.6"
+   },
+   "avec_les_autres": {
+    "question": "Qui aimerais-tu mettre au courant de ce que tu prépares ?",
+    "source_livre": "d'après Brené Brown",
+    "source_idee": "§28.1"
+   }
+  },
+  "mars_sagittaire": {
+   "force": "Quand un projet a du sens pour toi, ton énergie gagne tout le monde.",
+   "arrive": "Les petites tâches du quotidien peuvent éteindre ton élan.",
+   "avec_toi": {
+    "question": "Quelle tâche ennuyeuse te pèse moins, quand tu penses à son but ?",
+    "source_livre": "d'après Sonja Lyubomirsky",
+    "source_idee": "§26.41"
+   },
+   "avec_les_autres": {
+    "question": "Qui te donne envie de continuer, quand l'enthousiasme baisse ?",
+    "source_livre": "d'après Robert A. Emmons",
+    "source_idee": "§30.43"
+   }
+  },
+  "mars_capricorne": {
+   "force": "Tu avances étape par étape, et tu arrives là où tu voulais aller.",
+   "arrive": "Tu continues parfois alors que ton corps demande une pause.",
+   "avec_toi": {
+    "question": "À quoi reconnais-tu que ton corps a besoin de repos ?",
+    "source_livre": "d'après Christophe André",
+    "source_idee": "§27.11"
+   },
+   "avec_les_autres": {
+    "question": "Qui pourrait te dire avec franchise si tu en fais trop ?",
+    "source_livre": "d'après Kristin Neff",
+    "source_idee": "§25.33"
+   }
+  },
+  "mars_verseau": {
+   "force": "Une injustice te met tout de suite en mouvement, et tu défends ce qui te semble juste.",
+   "arrive": "Tu peux refuser une bonne idée quand elle t'est imposée.",
+   "avec_toi": {
+    "question": "Quelle règle t'aide vraiment, même si tu n'aimes pas les règles ?",
+    "source_livre": "d'après Rick Rubin",
+    "source_idee": "§6.28"
+   },
+   "avec_les_autres": {
+    "question": "Avec qui pourrais-tu faire bouger les choses ?",
+    "source_livre": "d'après Rick Rubin",
+    "source_idee": "§6.33"
+   }
+  },
+  "mars_poissons": {
+   "force": "Tu sens quand c'est le bon moment pour agir, et alors, tout se fait sans effort.",
+   "arrive": "Plutôt que de refuser, il t'arrive de promettre, puis de remettre à plus tard.",
+   "avec_toi": {
+    "question": "Qu'est-ce qui t'aide à commencer, les jours où l'élan ne vient pas ?",
+    "source_livre": "d'après Rick Rubin",
+    "source_idee": "§6.25"
+   },
+   "avec_les_autres": {
+    "question": "À qui pourrais-tu dire « je ne pourrai pas », au lieu de promettre ?",
+    "source_livre": "d'après Patrice Ras",
+    "source_idee": "§10.11"
+   }
+  }
+ }
+}

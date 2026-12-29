@@ -622,6 +622,7 @@ details.geste-plie .geste{margin-top:10px}
 /* les onglets, comme un répertoire */
 .carnet-onglets{position:relative;z-index:2;display:flex;gap:4px;padding-left:52px}
 .carnet-onglets button{background:#1b1713;border:1px solid var(--bord);border-bottom:0;border-radius:6px 6px 0 0;min-height:44px;padding:6px 14px 2px;font-family:var(--serif);font-size:15px;color:var(--encre2);cursor:pointer}
+@media (max-width:350px){.carnet-onglets{padding-left:30px}.carnet-onglets button{padding-inline:11px}}
 .carnet-onglets button[aria-pressed=true]{background:#28221a;color:var(--accent-doux);margin-bottom:-1px}
 .carnet-onglets button:focus-visible{outline:1px solid var(--accent-doux);outline-offset:-4px}
 .carnet-onglets ~ .carnet-feuille{margin-top:0}
@@ -646,6 +647,34 @@ details.geste-plie .geste{margin-top:10px}
 .carnet-msg:empty{display:none}
 .carnet-source{border-top:1px solid var(--bord);margin-top:12px;padding-top:12px;font-style:italic;font-size:15px;line-height:1.55;color:var(--encre2)}
 .carnet-source p + p{margin-top:8px}
+.carnet-emportee{font-size:21px;margin:6px 0 26px}
+/* ═══ LA PAGE D'UN ASTRE (Le Ciel) — tout en lettres de livre : l'écriture à
+   la main est réservée aux mots de la personne (Martin, 2026-12-29). ═══ */
+.astre-choix{display:flex;justify-content:space-between;align-items:center;margin:-8px -10px 10px -12px}
+.astre-choix button{background:none;border:0;min-width:44px;min-height:44px;font-size:22px;color:var(--encre2);cursor:pointer}
+.astre-choix button:disabled{opacity:.25;cursor:default}
+.astre-titre{font-family:var(--serif);font-weight:400;font-size:29px;line-height:1.2;margin:0;color:var(--encre)}
+.astre-quoi{margin:4px 0 20px}
+.astre-resume{font-size:19px;line-height:1.55;margin:0 0 24px}
+.astre-plis{margin-bottom:30px;border-bottom:1px solid var(--bord)}
+.astre-plis details{border-top:1px solid var(--bord)}
+.astre-plis summary{list-style:none;cursor:pointer;min-height:48px;padding:8px 0;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:17px;color:var(--encre2)}
+.astre-plis summary::-webkit-details-marker{display:none}
+.astre-plis summary::after{content:'+';font-size:20px;color:var(--accent-doux)}
+.astre-plis details[open] summary::after{content:'–'}
+.astre-plis summary:focus-visible{outline:1px solid var(--accent-doux);outline-offset:2px}
+.astre-plis p{font-size:17px;line-height:1.6;margin:0;padding-bottom:16px}
+.astre-plis h3{font-family:var(--serif);font-weight:400;font-style:italic;font-size:16px;color:var(--accent-doux);margin:0 0 4px}
+.astre-travailler{font-family:var(--serif);font-weight:400;font-size:23px;line-height:1.3;color:var(--accent-doux);margin:0 0 8px}
+.astre-dit{font-size:18px;line-height:1.55;margin:0}
+.astre-dit + .astre-dit{margin-top:10px;color:var(--encre2)}
+.astre-invite{margin:24px 0 4px}
+.astre-question{display:block;position:relative;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--bord);padding:14px 26px 16px 0;font-family:var(--serif);color:var(--encre);cursor:pointer}
+.astre-question::after{content:'›';position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:24px;color:var(--accent-doux)}
+.astre-question:hover .carnet-q{color:var(--accent-doux)}
+#astre-trace:not(:empty){margin-top:26px}
+#astre-trace .carnet-but{margin:4px 0 14px}
+.astre-degre{margin-top:26px}
 /* la petite feuille, dans « Aujourd'hui » et dans le journal */
 .carnet-petite{display:block;width:100%;border:0;text-align:left;cursor:pointer;padding:18px 44px 20px 56px;margin-bottom:14px}
 .carnet-petite .chev-plein{position:absolute;right:18px;top:50%}
@@ -4993,68 +5022,90 @@ async function chargerCiel(donnees) {
   filInstaller('ciel');
 }
 
-/* Le panneau d'un astre : ses DEUX lectures additionnées, puis ses liens.
-   Signe = comment · Maison = où. Jamais leur produit — ce serait 120 × 120. */
-function ouvrirAstre(nom) {
-  const a = CIEL.astres[nom];
+/* La page d'un astre, comme une page de carnet (2026-12-29).
+   Maquette approuvée : maquettes/portrait_vers_carnet.html. Elle s'ouvre sur le
+   court résumé ; ses DEUX lectures additionnées et ses liens se déplient.
+   Signe = comment · Maison = où. Jamais leur produit — ce serait 120 × 120.
+   Puis « Ce que tu peux travailler » : une question touchée s'emporte dans le
+   carnet (static/carnet.js), et les mots de la personne reviennent ici. */
+const ORDRE_ASTRES = ['soleil', 'lune', 'asc', 'mercure', 'venus', 'mars', 'jupiter', 'saturne', 'uranus', 'neptune', 'pluton', 'mc'];
+const QUOI_ASTRE = {
+  soleil: 'ce que tu es au fond', lune: 'ce dont tu as besoin', asc: 'la porte que les autres voient',
+  mercure: 'ta façon de penser et de parler', venus: "ta façon d'aimer", mars: "ta façon d'agir",
+};
+const VERS_QUI = [['avec_toi', 'Avec toi'], ['avec_les_autres', 'Avec les autres']];
+
+function ouvrirAstre(nom, versMesMots = false) {
+  const a = CIEL?.astres[nom];
   if (!a) return;
-  const ts = a.textes.signe, tm = a.textes.maison;
+  const ts = a.textes.signe, tm = a.textes.maison, tt = a.textes.travailler, liens = a.textes.aspects || [];
+  const court = nomPlanete(nom).replace(/^(le |la |l')/i, ''), titre = `${court} en ${a.signe}`;
+  const suite = [...ORDRE_ASTRES.filter(n => CIEL.astres[n]), ...Object.keys(CIEL.astres).filter(n => !ORDRE_ASTRES.includes(n))];
+  const rang = suite.indexOf(nom);
+  const pli = (libelle, corps) => corps ? `<details><summary>${libelle}</summary>${corps}</details>` : '';
+  const par = t => t ? `<p>${T(t)}</p>` : '';
+  const sous = (h, t) => t ? `<h3>${h}</h3><p>${T(t)}</p>` : '';
+  const lien = l => {
+    const n = `${nomPlanete(nom)} ${nomAspect(l.classe)} ${nomPlanete(l.autre)}`;
+    return `<h3>${T(n[0].toUpperCase() + n.slice(1))}</h3>
+      <p>${T(l.corpus ? `${l.corpus.en_bref || ''} ${l.corpus.texte}`.trim() : LEX.aspects?.[l.classe]?.quoi || '')}</p>`;
+  };
 
-  let html = '';
-  if (ts) {
-    html += `<div class="section"><h4>Comment ça s'exprime — en ${signeOrne(a.signe)}</h4>
-      <p>${T(ts.comment_ca_marche)}</p></div>`;
-    if (ts.au_quotidien) html += `<div class="section"><h4>Au quotidien</h4><p>${T(ts.au_quotidien)}</p></div>`;
-    if (ts.le_revers) html += `<div class="section"><h4>Le revers</h4><p>${T(ts.le_revers)}</p></div>`;
-    if (ts.generationnel) {
-      html += `<div class="section douce"><h4>À savoir : ce n'est pas personnel</h4>
-        <p>${T(ts.generationnel)}</p></div>`;
-    }
-  }
-  if (tm) {
-    html += `<div class="section" style="border-top:1px solid var(--bord);padding-top:22px">
-      <h4>Où ça se joue — ${T(nomMaison(a.maison))}</h4><p>${T(tm.ou_ca_se_joue)}</p></div>`;
-    if (tm.au_quotidien) html += `<div class="section"><h4>Au quotidien, sur ce terrain</h4><p>${T(tm.au_quotidien)}</p></div>`;
-    if (tm.le_revers) html += `<div class="section"><h4>Quand ce terrain sature</h4><p>${T(tm.le_revers)}</p></div>`;
-    if (tm.pourquoi_c_est_personnel) {
-      html += `<div class="section douce"><h4>Pourquoi ceci, c'est vraiment à toi</h4>
-        <p>${T(tm.pourquoi_c_est_personnel)}</p></div>`;
-    }
-  }
-
-  /* Les liens — additifs eux aussi : on nomme, on n'invente pas un récit. */
-  const liens = a.textes.aspects || [];
-  if (liens.length) {
-    html += `<div class="section"><h4>Ses liens dans ton ciel</h4>
-      ${liens.map(l => {
-        const titre = `${T(nomPlanete(nom))} <b style="color:var(--encre)">${T(nomAspect(l.classe))}</b> ${T(nomPlanete(l.autre))}`;
-        // Un lien avec texte de corpus se déplie ; sinon la ligne courte du lexique.
-        if (l.corpus) {
-          return `<div class="lien" data-lien="1" style="margin-bottom:8px">
-            <div>${titre} <span style="color:var(--encre3)">· ${T(l.corpus.en_bref || '')}</span></div>
-            <p class="lien-texte cacher" style="font-size:14px;color:var(--encre2);margin-top:6px">${T(l.corpus.texte)}</p>
-          </div>`;
-        }
-        return `<p style="margin-bottom:6px">${titre}
-          <span style="color:var(--encre3)">· ${T((LEX.aspects?.[l.classe]?.quoi) || '')}</span></p>`;
-      }).join('')}
-      <p class="quoi" style="margin-top:10px">Touche un lien pour le lire en entier.
-        Ta Trame ne les fond pas en un récit unique. Chaque lecture s'additionne, aucune n'écrase l'autre.</p>
-    </div>`;
-  }
-
-  if (!ts && !tm) {
-    html += `<div class="trou">Le texte détaillé n'est pas encore écrit pour cet astre.
-      Le corpus se construit par vagues — l'app le dit plutôt que de faire semblant.</div>`;
-  }
-
-  ouvrirDetail({
-    surtitre: `${nomPlanete(nom)} · ${a.degre}° ${a.signe} ${a.minute}'`,
-    titre: nomPlanete(nom),
-    motcle: `${nomPlanete(nom)} en ${a.signe}`,
-    resume: ts?.resume || quoiPlanete(nom),
-    extra: html,
+  ouvrirAnglePlein('', `<div class="carnet-tranche"><div class="carnet-feuille">
+    <div class="astre-choix"><button type="button" id="astre-avant" aria-label="Astre précédent"${rang ? '' : ' disabled'}>‹</button>
+      <span class="carnet-ctx">${rang + 1} sur ${suite.length}</span>
+      <button type="button" id="astre-apres" aria-label="Astre suivant"${rang < suite.length - 1 ? '' : ' disabled'}>›</button></div>
+    <h2 class="astre-titre">${T(titre)}</h2>
+    <p class="carnet-ctx astre-quoi">${T(QUOI_ASTRE[nom] || quoiPlanete(nom))}</p>
+    ${ts?.resume ? `<p class="astre-resume">${T(ts.resume)}</p>` : ''}
+    ${ts || tm || liens.length ? `<div class="astre-plis">
+      ${pli('Comment ça marche', par(ts?.comment_ca_marche))}
+      ${pli('Au quotidien', par(ts?.au_quotidien))}
+      ${pli('Le revers', par(ts?.le_revers))}
+      ${pli("À savoir : ce n'est pas personnel", par(ts?.generationnel))}
+      ${tm ? pli(`Où ça se joue : ${T(nomMaison(a.maison))}`, par(tm.ou_ca_se_joue)
+        + sous('Au quotidien, sur ce terrain', tm.au_quotidien) + sous('Quand ce terrain sature', tm.le_revers)
+        + sous("Pourquoi ceci, c'est vraiment à toi", tm.pourquoi_c_est_personnel)) : ''}
+      ${pli('Ses liens dans ton ciel', liens.map(lien).join(''))}
+    </div>` : ''}
+    ${!ts && !tm ? `<p class="carnet-ctx">Le texte détaillé n'est pas encore écrit pour cet astre.</p>` : ''}
+    ${tt ? `<h3 class="astre-travailler">Ce que tu peux travailler</h3>
+      <p class="astre-dit">${T(tt.force)}</p><p class="astre-dit">${T(tt.arrive)}</p>
+      <p class="carnet-ctx astre-invite">Si une question te parle, touche-la pour l'emporter dans ton carnet.</p>
+      ${VERS_QUI.map(([v, qui]) => `<button type="button" class="astre-question" data-vers="${v}"><span class="carnet-ctx">${qui}</span>
+        <span class="carnet-q">${T(tt[v]).replace(/ ([?!:;»])/g, '\u00a0$1')}</span></button>`).join('')}
+      <p class="carnet-msg" id="astre-msg" role="status"></p><div id="astre-trace"></div>` : ''}
+    <p class="carnet-ctx astre-degre">À ta naissance : ${a.degre}° ${a.minute}' en ${T(a.signe)}${a.retrograde ? ' <span class="retro">℞</span>' : ''}</p>
+  </div></div>`, 'carnet');
+  $('.angle-plein-corps').scrollTop = 0;
+  const tourner = (id, pas) => { $('#' + id).onclick = () => { ouvrirAstre(suite[rang + pas]); const b = $('#' + id); if (!b.disabled) b.focus({ preventScroll: true }); }; };
+  tourner('astre-avant', -1);
+  tourner('astre-apres', 1);
+  if (!tt) return;
+  document.querySelectorAll('.astre-question').forEach(b => {
+    b.onclick = async () => {
+      const boutons = document.querySelectorAll('.astre-question');
+      boutons.forEach(x => { x.disabled = true; });
+      const raison = await carnetEmporter({ astre: nom, signe: a.signe, vers: b.dataset.vers, question: tt[b.dataset.vers],
+        nom: titre, de: `${['lune', 'venus'].includes(nom) ? 'ta' : 'ton'} ${titre}` });
+      boutons.forEach(x => { x.disabled = false; });
+      if (raison && $('#astre-msg')) $('#astre-msg').textContent = raison;
+    };
   });
+  astreTrace(nom, versMesMots);
+}
+
+/* Les mots de la personne, nés d'une question de cet astre. */
+async function astreTrace(nom, montrer) {
+  const zone = $('#astre-trace'), pid = profilId;
+  try {
+    const r = await fetch(`/api/journal/${pid}`);
+    if (!r.ok) return;
+    const html = carnetTrace(await r.json(), nom);
+    if (!html || !zone.isConnected || pid !== profilId) return;
+    zone.innerHTML = html;
+    if (montrer) zone.scrollIntoView({ block: 'center' });
+  } catch (e) { /* hors connexion : le portrait se lit sans eux */ }
 }
 
 /* ═══════════════════════════════════════════════════════════

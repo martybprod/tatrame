@@ -310,27 +310,33 @@ async function ouvrir(t) {
 
 function aller(m) { vues[tome] = m; dessiner(); }
 
-function dessiner() {
-  const m = moment(), p = page();
-  ouvrirAnglePlein('', PAGES[m](), 'carnet');
+/* Poser une page de carnet ; `redessiner` : ce que fait un onglet touché. */
+function poser(html, redessiner) {
+  ouvrirAnglePlein('', html, 'carnet');
   $('.angle-plein-corps').scrollTop = 0;
   feuilleDuJour();
   document.querySelectorAll('.carnet-onglets button').forEach(b => {
-    b.onclick = () => { tome = b.dataset.tome; dessiner(); $(`.carnet-onglets [data-tome="${tome}"]`)?.focus({ preventScroll: true }); };
+    b.onclick = () => { tome = b.dataset.tome; redessiner(); $(`.carnet-onglets [data-tome="${tome}"]`)?.focus({ preventScroll: true }); };
   });
-  const bouton = $('#carnet-garder');
-  const lier = (id, cle, garder) => {
-    const c = $('#' + id);
-    if (!c) return;
-    const hauteur = () => { c.style.height = 'auto'; c.style.height = Math.max(4, Math.ceil(c.scrollHeight / 36)) * 36 + 'px'; };
-    c.value = brouillons[cle] || '';
-    const suivre = () => { brouillons[cle] = c.value; bouton.disabled = !c.value.trim(); hauteur(); };
-    c.oninput = suivre;
-    suivre();
-    document.fonts?.ready.then(hauteur);
-    bouton.onclick = () => garder(c.value.trim(), cle);
-  };
-  const clic = (id, f) => { const b = $('#' + id); if (b) b.onclick = f; };
+}
+/* Le champ garde ses mots d'une page à l'autre, tant qu'ils ne sont pas reçus. */
+function lier(id, cle, garder) {
+  const c = $('#' + id), bouton = $('#carnet-garder');
+  if (!c) return;
+  const hauteur = () => { c.style.height = 'auto'; c.style.height = Math.max(4, Math.ceil(c.scrollHeight / 36)) * 36 + 'px'; };
+  c.value = brouillons[cle] || '';
+  const suivre = () => { brouillons[cle] = c.value; bouton.disabled = !c.value.trim(); hauteur(); };
+  c.oninput = suivre;
+  suivre();
+  document.fonts?.ready.then(hauteur);
+  bouton.onclick = () => garder(c.value.trim(), cle);
+}
+const clic = (id, f) => { const b = $('#' + id); if (b) b.onclick = f; };
+
+function dessiner() {
+  const m = moment(), p = page();
+  emportee = null;
+  poser(PAGES[m](), dessiner);
   const tourner = () => aller(p.entree ? 'vivre' : 'ecrire');
 
   if (m === 'ecrire') {
@@ -382,7 +388,7 @@ async function envoyer(methode, chemin, corps, cle) {
   bouton.disabled = true;
   avertir('');
   try {
-    const r = await fetch(`/api/journal/${pages.profil}/${chemin}`, {
+    const r = await fetch(`/api/journal/${pages.profil}${chemin && '/' + chemin}`, {
       method: methode, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corps) });
     const d = await r.json().catch(() => ({}));
     if (r.ok) { delete brouillons[cle]; return d; }
@@ -397,12 +403,15 @@ async function envoyer(methode, chemin, corps, cle) {
 
 /* La personne a pu changer d'onglet pendant l'envoi : on range la réponse à sa place. */
 function ranger(t, cle, e, m) {
+  noter(t, cle, e, m);
+  if (t === tome && !emportee && $('#angle-plein.carnet')) dessiner(); else feuilleDuJour();
+}
+function noter(t, cle, e, m) {
   pages[t][cle] = e;
   vues[t] = m;
   const remplacer = l => [...l.filter(x => x.id !== e.id), e];
   if (e.objectif.duree === 'semaine' && pages.mois) pages.mois.semaines = remplacer(pages.mois.semaines);
   if (e.objectif.duree === 'mois' && pages.annee) pages.annee.mois = remplacer(pages.annee.mois);
-  if (t === tome && $('#angle-plein.carnet')) dessiner(); else feuilleDuJour();
 }
 async function garderObjectif(texte, cle) {
   const t = tome, p = page();
@@ -417,6 +426,70 @@ async function garderBilan(texte, cle) {
   const t = tome, e = await envoyer('PATCH', page().a_relire.id, { bilan: texte }, cle);
   if (e) ranger(t, 'a_relire', e, 'depose');
 }
+
+/* ─── Une question emportée du portrait d'un astre (2026-12-29) ───
+   Maquette approuvée : maquettes/portrait_vers_carnet.html. La personne écrit son
+   objectif à partir de la question. Si la période en a déjà un, il ne bouge pas :
+   ses mots deviennent une note de son journal.
+   `q` : { astre, signe, vers, question, nom, de } — `de` : « ta Lune en Scorpion ». */
+let emportee = null;
+window.carnetEmporter = async function (q) {      // rend un message si le carnet reste fermé
+  const pid = profilId;
+  try {
+    if (!(await charger())) return pid === profilId ? 'Reconnecte-toi à ton compte pour ouvrir ton carnet.' : '';
+  } catch (e) {
+    return "Ton carnet s'ouvrira dès que la connexion reviendra.";
+  }
+  emportee = q;
+  tome = 'semaine';
+  dessinerEmportee();
+  return '';
+};
+
+function dessinerEmportee() {
+  const q = emportee, p = page(), e = p.entree, mots = MOTS[tome];
+  poser(feuille(nomPeriode(tome, p.du), `
+    <p class="carnet-ctx">Une question venue de ${T(q.de)}</p>
+    <p class="carnet-q carnet-emportee">${dire(q.question)}</p>
+    ${e ? `<p class="carnet-invite">${mots.ecrit()}</p>${butHTML(e)}
+      <p class="carnet-appel">Qu'est-ce que cette question t'inspire\u00a0?<span class="carnet-ctx carnet-permis">Ton objectif reste tel quel. Ces mots iront dans ton journal.</span></p>`
+    : `<p class="carnet-appel">${mots.appel()}</p>`}
+    ${champ('carnet-emport', e ? 'Quelques mots' : mots.libelle, e ? "Quelques mots, si le cœur t'en dit…" : mots.amorce())}${message}
+    <div class="carnet-pied">
+      <button type="button" class="carnet-discret" id="carnet-portrait">Revenir au portrait</button>
+      <button type="button" class="carnet-garder" id="carnet-garder">Garder ces mots</button></div>`, ongletsHTML()), dessinerEmportee);
+  lier('carnet-emport', `emport-${q.astre}-${q.vers}`, garderEmportee);
+  clic('carnet-portrait', () => { emportee = null; ouvrirAstre(q.astre); });
+}
+
+async function garderEmportee(texte, cle) {
+  const q = emportee, t = tome, p = page(), origine = { astre: q.astre, signe: q.signe, vers: q.vers };
+  const e = p.entree
+    ? await envoyer('POST', '', { texte, source_nom: q.nom, source_texte: q.question, origine }, cle)
+    : await envoyer('PUT', `objectif/${t}`, { texte, date: p.du > pages.date ? p.du : pages.date, origine }, cle);
+  if (!e) return;
+  if (e.objectif && pages.profil === profilId) noter(t, 'entree', e, 'vivre');
+  feuilleDuJour();
+  // Encore sur cette page ? On revient au portrait, où les mots l'attendent.
+  if (emportee !== q || !$('#angle-plein.ouvert.carnet')) return;
+  emportee = null;
+  ouvrirAstre(q.astre, true);
+}
+
+/* Les mots nés de cet astre, sous son portrait ; `entrees` : tout le journal, du plus récent au plus ancien. */
+window.carnetTrace = function (entrees, astre) {
+  const mots = entrees.filter(e => e.origine?.astre === astre);
+  const quand = e => {
+    const o = e.objectif;
+    if (!o) return `Dans ton journal, le ${jourMois(new Date(e.cree_le))}`;
+    return `Dans ton carnet, ${o.duree === 'annee' ? `en ${an(o.periode)}` : o.duree === 'mois'
+      ? `en ${nomMois(o.periode)} ${an(o.periode)}` : `la semaine du ${jourMois(local(o.periode))}`}`;
+  };
+  const un = e => `<p class="carnet-ctx">${quand(e)}, tu as écrit</p>${butHTML(e)}${e.objectif?.bilan
+    ? `<p class="carnet-ctx">À la fin, tu as ajouté</p><p class="carnet-main carnet-lu">${T(e.objectif.bilan.texte)}</p>` : ''}`;
+  return mots.length ? un(mots[0]) + (mots.length > 1
+    ? `<details class="carnet-plies"><summary class="carnet-discret">Relire mes autres mots</summary>${mots.slice(1).map(un).join('')}</details>` : '') : '';
+};
 
 /* ─── Relire, depuis le journal ─── `entrees` : tout le journal, pour les semaines du mois et les mois de l'année. */
 window.carnetNomPeriode = o => nomPeriode(o.duree, o.periode);

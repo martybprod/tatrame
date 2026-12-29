@@ -282,3 +282,50 @@ def test_ecrire_l_annee(espace, client):
     premier = _aujourdhui().replace(month=1, day=1).isoformat()
     assert e["id"] == f"objectif-annee-{premier}" and e["objectif"]["duree"] == "annee"
     assert _ecrire(_client("autre-compte"), duree="annee").status_code == 401
+
+
+# ------------------- une question emportée du portrait d'un astre (2026-12-29)
+
+ORIGINE = {"astre": "mars", "signe": "Balance", "vers": "avec_les_autres"}
+GARDEE = {**ORIGINE, "signe": "balance"}
+
+
+def test_l_objectif_garde_d_ou_vient_sa_question(espace, client):
+    e = _ecrire(client, origine=ORIGINE).get_json()
+    assert e["origine"] == GARDEE
+    # Changer ses mots depuis le carnet ne perd pas le lien avec le portrait.
+    assert _ecrire(client, "Autrement").get_json()["origine"] == GARDEE
+
+
+def test_une_note_garde_aussi_sa_question(espace, client):
+    r = client.post(f"/api/journal/{PID}", json={"texte": "mes mots", "origine": ORIGINE,
+                                                "source_nom": "Mars en Balance", "source_texte": "Une question ?"})
+    assert r.get_json()["origine"] == GARDEE and _sur_disque(espace)[:2] == ANCIENNES
+
+
+@pytest.mark.parametrize("origine", [
+    "mars", [], {}, {**ORIGINE, "vers": "ailleurs"}, {**ORIGINE, "vers": []}, {**ORIGINE, "astre": "pluton"},
+    {**ORIGINE, "signe": 4}, {**ORIGINE, "astre": None},
+])
+def test_une_origine_inconnue_ne_coute_jamais_les_mots(espace, client, origine):
+    r = _ecrire(client, origine=origine)
+    assert r.status_code == 200 and "origine" not in r.get_json()
+
+
+def test_le_ciel_sert_les_textes_accordes_et_sans_leurs_sources(monkeypatch):
+    textes = application.corpus.lire("a_travailler", "a_travailler")
+    profil = {"id": "fictif", "complet": True, "fold": 0, "prenoms_nom": ["Test Fictif"], "genre": "f",
+              "naissance": dict(annee=1975, mois=7, jour=16, heure=14, minute=30,
+                                lat=48.1266, lon=-69.1697, fuseau="America/Toronto")}
+    monkeypatch.setattr(application, "_charger", lambda _: profil)
+    c = application.app.test_client()
+    with c.session_transaction() as s:
+        s["deverrouilles"] = ["fictif"]
+    astres = c.get("/api/ciel/fictif").get_json()["astres"]
+    servis = {n: a["textes"]["travailler"] for n, a in astres.items() if a["textes"]["travailler"]}
+    assert set(servis) == {"soleil", "lune", "asc", "mercure", "venus", "mars"}
+    for nom, t in servis.items():
+        assert set(t) == {"force", "arrive", "avec_toi", "avec_les_autres"}
+        assert "|" not in "".join(t.values())
+        attendu = textes[f"{nom}_{application._plier_signe(astres[nom]['signe'])}"]
+        assert t["force"] == application.ACCORD.accorder(attendu["force"], "f")
