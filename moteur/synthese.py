@@ -50,6 +50,19 @@ def trio(theme):
     }
 
 
+#: « L'accord de tes trois voix » : pour chaque lien, ses deux points, puis la
+#: famille de situations que chacun prend dans le corpus (accord_voix.json).
+ACCORDS = {"al": (("asc", "vu"), ("soleil", "fond")),
+           "ab": (("soleil", "elan"), ("lune", "besoin")),
+           "vb": (("asc", "visage"), ("lune", "dedans"))}
+
+
+def distance_signes(a, b):
+    """De 0 (le même signe) à 6 (deux signes opposés), par le plus court chemin."""
+    d = abs(A.SIGNES.index(a) - A.SIGNES.index(b))
+    return min(d, 12 - d)
+
+
 def equilibres(corps):
     """Ce qui domine et ce qui manque, en éléments et en modalités."""
     bilan = A.bilan_elements(corps)

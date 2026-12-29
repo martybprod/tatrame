@@ -988,13 +988,22 @@ _VERROU_JOURNAL = threading.Lock()
 # travailler », emportée du portrait d'un astre. L'entrée garde ce repère, et le
 # portrait retrouve ainsi les mots de la personne. Facultatif : une app d'hier
 # n'en envoie pas, et le lit sans le voir.
+#
+# « L'accord de tes trois voix » fait de même, avec {accord, signes} : le lien
+# (al, ab ou vb) et ses deux signes.
 ORIGINE_VERS = ("avec_toi", "avec_les_autres")
 
 
 def _origine_valide(brut):
-    """{astre, signe, vers} si cette question existe au corpus, sinon None."""
+    """{astre, signe, vers} ou {accord, signes} si la question existe au corpus, sinon None."""
     if not isinstance(brut, dict):
         return None
+    if "accord" in brut:
+        lien, signes = brut["accord"], brut.get("signes")
+        if not (isinstance(lien, str) and lien in synthese.ACCORDS and isinstance(signes, list)
+                and len(signes) == 2 and all(isinstance(s, str) and s in A.SIGNES for s in signes)):
+            return None
+        return {"accord": lien, "signes": signes}
     astre, signe, vers = (brut.get(c) for c in ("astre", "signe", "vers"))
     if vers not in ORIGINE_VERS or not (isinstance(astre, str) and isinstance(signe, str)):
         return None
@@ -3138,6 +3147,23 @@ def _plier_signe(signe):
     return "".join(c for c in s if unicodedata.category(c) != "Mn")
 
 
+def _accord_voix(trio):
+    """« L'accord de tes trois voix » : trois liens, chacun assemblé de la
+    situation du premier signe, de celle du second, puis de leur entente selon
+    la distance entre les deux. Les sources du corpus restent internes."""
+    liens = []
+    for lien, points in synthese.ACCORDS.items():
+        signes = [trio[astre]["signe"] for astre, _ in points]
+        entente = corpus.lire("accord_voix", "accord_ententes", f"{lien}_{synthese.distance_signes(*signes)}")
+        situations = [corpus.lire("accord_voix", "accord_situations", f"{famille}_{_plier_signe(signe)}")
+                      for (_, famille), signe in zip(points, signes)]
+        if entente and all(situations):
+            liens.append({"lien": lien, "astres": [astre for astre, _ in points], "signes": signes,
+                          "situations": situations,
+                          **{c: entente[c] for c in ("en_bref", "texte", "question")}})
+    return liens
+
+
 @app.get("/api/ciel/<profil_id>")
 def api_ciel(profil_id):
     """Le Ciel — l'idée globale d'abord, puis chaque astre en détail.
@@ -3208,6 +3234,7 @@ def api_ciel(profil_id):
         "complet": True,
         "theme": theme,
         "synthese": s,
+        "accord": _accord_voix(s["trio"]),
         "astres": astres,
         "globaux": globaux,
         "manque": [f"{g}.{c}" for g, c in s["cles"]

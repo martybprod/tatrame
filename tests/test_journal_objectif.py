@@ -312,6 +312,43 @@ def test_une_origine_inconnue_ne_coute_jamais_les_mots(espace, client, origine):
     assert r.status_code == 200 and "origine" not in r.get_json()
 
 
+ACCORD = {"accord": "ab", "signes": ["Gémeaux", "Bélier"]}
+
+
+def test_une_question_de_l_accord_garde_son_lien(espace, client):
+    assert _ecrire(client, origine=ACCORD).get_json()["origine"] == ACCORD
+
+
+@pytest.mark.parametrize("origine", [
+    {**ACCORD, "accord": "zz"}, {**ACCORD, "accord": []}, {"accord": "ab"}, {**ACCORD, "signes": ["Gémeaux"]},
+    {**ACCORD, "signes": "Gémeaux"}, {**ACCORD, "signes": ["Gémeaux", 4]}, {**ACCORD, "signes": ["Gémeaux", "Ailleurs"]},
+])
+def test_un_accord_inconnu_ne_coute_jamais_les_mots(espace, client, origine):
+    r = _ecrire(client, origine=origine)
+    assert r.status_code == 200 and "origine" not in r.get_json()
+
+
+def test_l_accord_assemble_les_bons_textes():
+    lire = lambda table, cle: application.corpus.lire("accord_voix", table, cle)   # noqa: E731
+    trio = {"asc": {"signe": "Capricorne"}, "soleil": {"signe": "Gémeaux"}, "lune": {"signe": "Bélier"}}
+    al, ab, vb = application._accord_voix(trio)
+    assert (al["en_bref"], ab["en_bref"], vb["en_bref"]) == tuple(
+        lire("accord_ententes", c)["en_bref"] for c in ("al_5", "ab_2", "vb_3"))
+    assert al["situations"] == [lire("accord_situations", c) for c in ("vu_capricorne", "fond_gemeaux")]
+    assert ab["situations"] == [lire("accord_situations", c) for c in ("elan_gemeaux", "besoin_belier")]
+    assert vb["situations"] == [lire("accord_situations", c) for c in ("visage_capricorne", "dedans_belier")]
+
+
+def test_l_accord_existe_pour_tous_les_ciels():
+    from moteur import synthese
+    from moteur.aspects import SIGNES
+    for a in SIGNES:
+        for b in SIGNES:
+            trio = {"asc": {"signe": a}, "soleil": {"signe": b}, "lune": {"signe": a}}
+            assert len(application._accord_voix(trio)) == 3
+    assert [synthese.distance_signes("Bélier", s) for s in SIGNES] == [0, 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1]
+
+
 def test_le_ciel_sert_les_textes_accordes_et_sans_leurs_sources(monkeypatch):
     textes = application.corpus.lire("a_travailler", "a_travailler")
     profil = {"id": "fictif", "complet": True, "fold": 0, "prenoms_nom": ["Test Fictif"], "genre": "f",
@@ -321,7 +358,11 @@ def test_le_ciel_sert_les_textes_accordes_et_sans_leurs_sources(monkeypatch):
     c = application.app.test_client()
     with c.session_transaction() as s:
         s["deverrouilles"] = ["fictif"]
-    astres = c.get("/api/ciel/fictif").get_json()["astres"]
+    ciel = c.get("/api/ciel/fictif").get_json()
+    assert [l["lien"] for l in ciel["accord"]] == ["al", "ab", "vb"]
+    assert "source" not in json.dumps(ciel["accord"]) and "{" not in "".join(
+        [l["en_bref"] + l["texte"] + l["question"] + "".join(l["situations"]) for l in ciel["accord"]])
+    astres = ciel["astres"]
     servis = {n: a["textes"]["travailler"] for n, a in astres.items() if a["textes"]["travailler"]}
     assert set(servis) == {"soleil", "lune", "asc", "mercure", "venus", "mars"}
     for nom, t in servis.items():

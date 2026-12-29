@@ -675,6 +675,21 @@ details.geste-plie .geste{margin-top:10px}
 #astre-trace:not(:empty){margin-top:26px}
 #astre-trace .carnet-but{margin:4px 0 14px}
 .astre-degre{margin-top:26px}
+/* « L'accord de tes trois voix » : trois lignes sous le trio, puis leur page. */
+.accord-lien{display:block;position:relative;width:100%;min-height:44px;text-align:left;background:none;border:0;border-top:1px solid var(--bord);padding:14px 28px 14px 0;font-family:inherit;color:var(--encre);cursor:pointer}
+.accord-lien::after{content:'›';position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:24px;color:var(--accent-doux)}
+.accord-lien:focus-visible{outline:1px solid var(--accent-doux);outline-offset:2px}
+.accord-nom,.accord-signes,.accord-bref{display:block}
+.accord-nom{font-family:var(--serif);font-size:18px;line-height:1.35}
+.accord-bref{font-size:14px;line-height:1.5;color:var(--encre2);margin-top:4px}
+.accord-plis{margin-top:22px}
+.accord-plis summary{padding:16px 0}
+.accord-plis summary .accord-nom{font-size:20px;color:var(--encre)}
+.accord-signes{font-style:italic;font-size:15px;margin:4px 0 6px}
+.accord-plis summary .accord-bref{font-size:17px;line-height:1.45;color:var(--accent-doux);margin:0}
+.accord-plis .astre-question{border-top:1px solid var(--bord);border-bottom:0;margin-bottom:8px}
+.accord-plis .accord-trace:not(:empty){padding-bottom:18px}
+.accord-plis .accord-trace .carnet-but{margin:4px 0 14px;padding:0}
 /* la petite feuille, dans « Aujourd'hui » et dans le journal */
 .carnet-petite{display:block;width:100%;border:0;text-align:left;cursor:pointer;padding:18px 44px 20px 56px;margin-bottom:14px}
 .carnet-petite .chev-plein{position:absolute;right:18px;top:50%}
@@ -4943,6 +4958,14 @@ async function chargerCiel(donnees) {
     ${g.trio ? `<p style="font-size:14px;color:var(--encre2)">${T(g.trio.texte)}</p>` : ''}
   </div>`;
 
+  /* 1 bis — L'ACCORD DE TES TROIS VOIX : comment ces trois-là s'entendent. */
+  if (d.accord?.length) html += `<div class="carte" data-lu="accord">
+    <div class="chapo">L'accord de tes trois voix</div>
+    <p style="font-size:14px;color:var(--encre2);margin-bottom:14px">Ces trois côtés de toi vivent ensemble. Voici comment ils s'entendent, deux par deux.</p>
+    ${d.accord.map(l => `<button type="button" class="accord-lien" data-accord="${l.lien}">
+      <span class="accord-nom">${NOM_ACCORD[l.lien]}</span><span class="accord-bref">${T(l.en_bref)}</span></button>`).join('')}
+  </div>`;
+
   /* 2 — CE QUI DOMINE, CE QUI MANQUE. */
   for (const [cle, bloc] of Object.entries(g)) {
     if (!bloc || !cle.includes('.')) continue;
@@ -5018,8 +5041,51 @@ async function chargerCiel(donnees) {
   $('#vue-ciel').innerHTML = html;
   $('#vue-ciel').querySelectorAll('[data-astre]').forEach(el =>
     el.onclick = e => { if (!e.target.closest('details')) ouvrirAstre(el.dataset.astre); });
+  $('#vue-ciel').querySelectorAll('[data-accord]').forEach(el => { el.onclick = () => ouvrirAccord(el.dataset.accord); });
 
   filInstaller('ciel');
+}
+
+/* La page de « L'accord de tes trois voix » (2026-12-29).
+   Maquette approuvée : maquettes/accord_trois_voix_signes.html. Trois liens à
+   déplier ; chacun finit par une question à emporter dans le carnet, et les
+   mots de la personne reviennent sous leur lien. */
+const NOM_ACCORD = {
+  al: 'Ce que les autres voient et ce que tu es au fond',
+  ab: 'Ce que tu es au fond et ce dont tu as besoin',
+  vb: 'Ce que les autres voient et ce dont tu as besoin',
+};
+
+function ouvrirAccord(choisi, versMesMots = false) {
+  const liens = CIEL?.accord;
+  if (!liens?.length) return;
+  const signes = l => l.astres.map((a, i) => `${nomPlanete(a).replace(/^(le |la |l')/i, '')} en ${l.signes[i]}`).join(', ');
+  ouvrirAnglePlein('', `<div class="carnet-tranche"><div class="carnet-feuille">
+    <h2 class="astre-titre">L'accord de tes trois voix</h2>
+    <p class="carnet-ctx astre-quoi">Ces trois côtés de toi vivent ensemble. Voici comment ils s'entendent, deux par deux.</p>
+    <div class="astre-plis accord-plis">${liens.map(l => `<details data-lien="${l.lien}"${l.lien === choisi ? ' open' : ''}>
+      <summary><span><span class="accord-nom">${NOM_ACCORD[l.lien]}</span><span class="accord-signes">${T(signes(l))}</span>
+        <span class="accord-bref">${T(l.en_bref)}</span></span></summary>
+      ${[...l.situations, l.texte].map(t => `<p>${T(t)}</p>`).join('')}
+      <button type="button" class="astre-question"><span class="carnet-ctx">Une question pour ton carnet</span>
+        <span class="carnet-q">${T(l.question).replace(/ ([?!:;»])/g, '\u00a0$1')}</span></button>
+      <p class="carnet-msg" role="status"></p><div class="accord-trace"></div></details>`).join('')}</div>
+  </div></div>`, 'carnet');
+  $('.angle-plein-corps').scrollTop = 0;
+  const pli = lien => document.querySelector(`.accord-plis [data-lien="${lien}"]`);
+  if (!versMesMots) pli(choisi)?.scrollIntoView({ block: 'nearest' });
+  for (const l of liens) {
+    const zone = pli(l.lien), bouton = zone.querySelector('.astre-question');
+    bouton.onclick = async () => {
+      bouton.disabled = true;
+      const raison = await carnetEmporter({ origine: { accord: l.lien, signes: l.signes }, cle: `accord-${l.lien}`,
+        question: l.question, nom: signes(l), de: "l'accord de tes trois voix", retour: 'Revenir à tes trois voix',
+        revenir: garde => ouvrirAccord(l.lien, garde) });
+      bouton.disabled = false;
+      if (raison && zone.isConnected) zone.querySelector('.carnet-msg').textContent = raison;
+    };
+    motsTrace(zone.querySelector('.accord-trace'), o => o.accord === l.lien, versMesMots && l.lien === choisi);
+  }
 }
 
 /* La page d'un astre, comme une page de carnet (2026-12-29).
@@ -5086,22 +5152,24 @@ function ouvrirAstre(nom, versMesMots = false) {
     b.onclick = async () => {
       const boutons = document.querySelectorAll('.astre-question');
       boutons.forEach(x => { x.disabled = true; });
-      const raison = await carnetEmporter({ astre: nom, signe: a.signe, vers: b.dataset.vers, question: tt[b.dataset.vers],
-        nom: titre, de: `${['lune', 'venus'].includes(nom) ? 'ta' : 'ton'} ${titre}` });
+      const vers = b.dataset.vers;
+      const raison = await carnetEmporter({ origine: { astre: nom, signe: a.signe, vers }, cle: `${nom}-${vers}`,
+        question: tt[vers], nom: titre, de: `${['lune', 'venus'].includes(nom) ? 'ta' : 'ton'} ${titre}`,
+        retour: 'Revenir au portrait', revenir: garde => ouvrirAstre(nom, garde) });
       boutons.forEach(x => { x.disabled = false; });
       if (raison && $('#astre-msg')) $('#astre-msg').textContent = raison;
     };
   });
-  astreTrace(nom, versMesMots);
+  motsTrace($('#astre-trace'), o => o.astre === nom, versMesMots);
 }
 
-/* Les mots de la personne, nés d'une question de cet astre. */
-async function astreTrace(nom, montrer) {
-  const zone = $('#astre-trace'), pid = profilId;
+/* Les mots de la personne, nés d'une question de cette page. `deLa` reconnaît leur origine. */
+async function motsTrace(zone, deLa, montrer) {
+  const pid = profilId;
   try {
     const r = await fetch(`/api/journal/${pid}`);
     if (!r.ok) return;
-    const html = carnetTrace(await r.json(), nom);
+    const html = carnetTrace(await r.json(), deLa);
     if (!html || !zone.isConnected || pid !== profilId) return;
     zone.innerHTML = html;
     if (montrer) zone.scrollIntoView({ block: 'center' });

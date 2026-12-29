@@ -431,7 +431,8 @@ async function garderBilan(texte, cle) {
    Maquette approuvée : maquettes/portrait_vers_carnet.html. La personne écrit son
    objectif à partir de la question. Si la période en a déjà un, il ne bouge pas :
    ses mots deviennent une note de son journal.
-   `q` : { astre, signe, vers, question, nom, de } — `de` : « ta Lune en Scorpion ». */
+   `q` : { origine, cle, question, nom, de, retour, revenir } — `de` : « ta Lune en Scorpion » ;
+   `retour` : les mots du bouton ; `revenir(garde)` rouvre la page d'où vient la question. */
 let emportee = null;
 window.carnetEmporter = async function (q) {      // rend un message si le carnet reste fermé
   const pid = profilId;
@@ -456,29 +457,29 @@ function dessinerEmportee() {
     : `<p class="carnet-appel">${mots.appel()}</p>`}
     ${champ('carnet-emport', e ? 'Quelques mots' : mots.libelle, e ? "Quelques mots, si le cœur t'en dit…" : mots.amorce())}${message}
     <div class="carnet-pied">
-      <button type="button" class="carnet-discret" id="carnet-portrait">Revenir au portrait</button>
+      <button type="button" class="carnet-discret" id="carnet-portrait">${q.retour}</button>
       <button type="button" class="carnet-garder" id="carnet-garder">Garder ces mots</button></div>`, ongletsHTML()), dessinerEmportee);
-  lier('carnet-emport', `emport-${q.astre}-${q.vers}`, garderEmportee);
-  clic('carnet-portrait', () => { emportee = null; ouvrirAstre(q.astre); });
+  lier('carnet-emport', `emport-${q.cle}`, garderEmportee);
+  clic('carnet-portrait', () => { emportee = null; q.revenir(false); });
 }
 
 async function garderEmportee(texte, cle) {
-  const q = emportee, t = tome, p = page(), origine = { astre: q.astre, signe: q.signe, vers: q.vers };
+  const q = emportee, t = tome, p = page(), origine = q.origine;
   const e = p.entree
     ? await envoyer('POST', '', { texte, source_nom: q.nom, source_texte: q.question, origine }, cle)
     : await envoyer('PUT', `objectif/${t}`, { texte, date: p.du > pages.date ? p.du : pages.date, origine }, cle);
   if (!e) return;
   if (e.objectif && pages.profil === profilId) noter(t, 'entree', e, 'vivre');
   feuilleDuJour();
-  // Encore sur cette page ? On revient au portrait, où les mots l'attendent.
+  // Encore sur cette page ? On revient d'où vient la question, où les mots l'attendent.
   if (emportee !== q || !$('#angle-plein.ouvert.carnet')) return;
   emportee = null;
-  ouvrirAstre(q.astre, true);
+  q.revenir(true);
 }
 
-/* Les mots nés de cet astre, sous son portrait ; `entrees` : tout le journal, du plus récent au plus ancien. */
-window.carnetTrace = function (entrees, astre) {
-  const mots = entrees.filter(e => e.origine?.astre === astre);
+/* Les mots nés d'une page du portrait ; `entrees` : tout le journal, du plus récent au plus ancien. */
+window.carnetTrace = function (entrees, deLa) {
+  const mots = entrees.filter(e => e.origine && deLa(e.origine));
   const quand = e => {
     const o = e.objectif;
     if (!o) return `Dans ton journal, le ${jourMois(new Date(e.cree_le))}`;

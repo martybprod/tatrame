@@ -1,0 +1,227 @@
+{
+ "_charte": "data/corpus/CHARTE.md",
+ "_note": "« L'accord de tes trois voix » (Le Ciel). Un lien réunit la situation du premier signe, celle du second, puis leur entente selon la distance entre les deux signes (0 à 6). al : Ascendant et Soleil (vu, fond) ; ab : Soleil et Lune (elan, besoin) ; vb : Ascendant et Lune (visage, dedans). Écrits le 2026-12-29, tous passés à la reformulation le même jour.",
+ "accord_situations": {
+  "vu_belier": "Les gens voient d'abord ton énergie. Ils comptent sur toi pour lancer les choses, comme une sortie ou une discussion que personne n'ose commencer.",
+  "vu_taureau": "Les gens voient d'abord ton calme. Ils aiment ta compagnie, parce qu'avec toi, rien ne presse.",
+  "vu_gemeaux": "Les gens voient d'abord ta vivacité. Ils te parlent facilement, même quand ils te connaissent à peine.",
+  "vu_cancer": "Les gens voient d'abord ta douceur. Ils te racontent vite des choses personnelles, parfois dès la première rencontre.",
+  "vu_lion": "Les gens voient d'abord ta présence. Ils se tournent vers toi pour parler devant un groupe ou pour mettre de l'ambiance.",
+  "vu_vierge": "Les gens voient d'abord le soin que tu mets dans les choses. Ils te demandent de relire un texte ou de vérifier que rien ne manque.",
+  "vu_balance": "Les gens voient d'abord ta gentillesse. Ils viennent à toi quand une conversation devient difficile, parce que tu sais apaiser les tensions.",
+  "vu_scorpion": "Les gens voient d'abord ton regard attentif. Ils sentent que tu remarques beaucoup de choses et choisissent leurs mots avec toi.",
+  "vu_sagittaire": "Les gens voient d'abord ta bonne humeur. Ils t'invitent volontiers, parce que l'ambiance devient plus légère quand tu es là.",
+  "vu_capricorne": "Les gens voient d'abord ton sérieux. Ils te confient facilement ce qui doit être bien fait, comme un budget ou un dossier à terminer.",
+  "vu_verseau": "Les gens voient d'abord ton côté original. Ils te demandent ton avis quand ils veulent entendre quelque chose de différent.",
+  "vu_poissons": "Les gens voient d'abord ton air rêveur. Ils se sentent libres d'être eux-mêmes avec toi, parce que tu les juges rarement.",
+  "fond_belier": "Toi, tu aimes commencer quelque chose de nouveau. Un défi te stimule, et tu préfères essayer tout de suite plutôt que d'en discuter longtemps.",
+  "fond_taureau": "Toi, tu aimes ce qui dure et ce qui se construit lentement. Un bon repas, un jardin ou un objet bien fait suffit souvent à ton bonheur.",
+  "fond_gemeaux": "Toi, tu t'animes quand une nouvelle idée arrive dans la conversation. Tu poses des questions, tu fais des liens, et le temps passe vite.",
+  "fond_cancer": "Toi, tu te sens à ta place auprès des gens que tu aimes. Tu te souviens de leur histoire et prends soin d'eux sans qu'ils le demandent.",
+  "fond_lion": "Toi, tu aimes créer et faire plaisir. Quand une chose te tient à cœur, tu y mets tout ton enthousiasme.",
+  "fond_vierge": "Toi, tu aimes te rendre utile. Tu vois comment améliorer une chose, et ça te fait plaisir quand elle fonctionne enfin.",
+  "fond_balance": "Toi, tu aimes partager ce que tu vis. Un film, un repas ou une promenade te plaît davantage quand tu peux en parler avec quelqu'un.",
+  "fond_scorpion": "Toi, tu aimes comprendre ce qui se cache derrière les choses. Une conversation sincère t'intéresse plus que dix conversations polies.",
+  "fond_sagittaire": "Toi, tu aimes apprendre et découvrir. Un voyage, un livre ou une grande question te donne envie d'aller plus loin.",
+  "fond_capricorne": "Toi, tu aimes avancer vers un but. Tu peux y consacrer un peu de temps chaque jour, sans en parler à personne.",
+  "fond_verseau": "Toi, tu aimes penser par toi-même. Les idées nouvelles t'attirent, surtout quand elles peuvent améliorer la vie des gens.",
+  "fond_poissons": "Toi, tu vis beaucoup dans ton imagination. Une musique ou une histoire peut te toucher longtemps après la fin.",
+  "elan_belier": "Au fond, tu aimes agir et te lancer. Quand une envie arrive, tu voudrais déjà avoir commencé.",
+  "elan_taureau": "Au fond, tu aimes prendre ton temps et bien faire les choses. Tu gardes longtemps ce qui compte pour toi.",
+  "elan_gemeaux": "Au fond, tu aimes comprendre et échanger. Quand un sujet te plaît, tu as envie d'en parler avec tout le monde.",
+  "elan_cancer": "Au fond, tu vis les choses avec le cœur. Les gens que tu aimes passent souvent en premier.",
+  "elan_lion": "Au fond, tu aimes donner le meilleur de toi. Tu fais les choses avec cœur, en espérant qu'elles toucheront quelqu'un.",
+  "elan_vierge": "Au fond, tu aimes que les choses soient bien faites. Tu remarques le petit détail qui peut tout améliorer.",
+  "elan_balance": "Au fond, tu aimes que chacun trouve sa place. Avant de décider, tu penses à ce que les autres pourraient ressentir.",
+  "elan_scorpion": "Au fond, tu aimes les liens et les projets qui comptent vraiment. Quand tu t'engages, tu le fais pleinement.",
+  "elan_sagittaire": "Au fond, tu aimes voir loin. Tu as souvent un projet, un voyage ou une idée en tête pour la suite.",
+  "elan_capricorne": "Au fond, tu aimes construire quelque chose de solide. Tu acceptes que ça prenne des mois, ou même des années.",
+  "elan_verseau": "Au fond, tu aimes ta liberté. Tu cherches ta propre façon de faire, même quand une autre existe déjà.",
+  "elan_poissons": "Au fond, tu suis beaucoup ton intuition. Tu sens qu'une chose est bonne pour toi avant même de pouvoir l'expliquer.",
+  "besoin_belier": "Pour te sentir bien, tu as besoin que les choses bougent. Quand une émotion arrive, tu l'exprimes tout de suite.",
+  "besoin_taureau": "Pour te sentir bien, tu as besoin de stabilité. Un repas que tu aimes, un coin confortable et une soirée sans surprise suffisent souvent à t'apaiser.",
+  "besoin_gemeaux": "Pour te sentir bien, tu as besoin de parler. En racontant ce qui t'arrive, tu comprends mieux ce que tu ressens.",
+  "besoin_cancer": "Pour te sentir bien, tu as besoin d'un endroit où tu te sens chez toi. Un lieu familier ou la voix d'une personne que tu aimes te rassure.",
+  "besoin_lion": "Pour te sentir bien, tu as besoin de chaleur. Un rire partagé ou un mot sincère te remet vite d'aplomb.",
+  "besoin_vierge": "Pour te sentir bien, tu as besoin d'un peu d'ordre. Ranger un tiroir ou faire une liste calme souvent tes inquiétudes.",
+  "besoin_balance": "Pour te sentir bien, tu as besoin que les gens s'entendent autour de toi. Une dispute te fatigue, même quand elle ne te concerne pas.",
+  "besoin_scorpion": "Pour te sentir bien, tu as besoin de confiance. Tu gardes certaines choses pour toi jusqu'à ce que tu saches à qui en parler.",
+  "besoin_sagittaire": "Pour te sentir bien, tu as besoin d'espace. Une marche dehors ou un voyage à préparer te redonne vite de l'élan.",
+  "besoin_capricorne": "Pour te sentir bien, tu as besoin de repères solides. Tu te détends mieux quand l'essentiel est fait et que tu sais ce qui t'attend.",
+  "besoin_verseau": "Pour te sentir bien, tu as besoin d'un peu de distance. Quand une émotion est forte, tu préfères y réfléchir au calme avant d'en parler.",
+  "besoin_poissons": "Pour te sentir bien, tu as besoin de douceur. La peine des autres devient facilement un peu la tienne.",
+  "visage_belier": "Quand quelque chose te dérange, ça se voit tout de suite. Les gens pensent alors que tu as déjà dit tout ce que tu avais à dire.",
+  "visage_taureau": "Quand quelque chose te dérange, tu gardes ton calme. Les gens croient que tu prends les choses comme elles viennent.",
+  "visage_gemeaux": "Quand quelque chose te dérange, tu continues de parler ou tu fais une blague. Les gens pensent que ça ne te touche pas vraiment.",
+  "visage_cancer": "Quand quelque chose te dérange, tu parles moins. Les gens croient que c'est la fatigue.",
+  "visage_lion": "Quand quelque chose te dérange, tu gardes ton assurance. Les gens pensent que rien ne t'atteint.",
+  "visage_vierge": "Quand quelque chose te dérange, tu cherches tout de suite une solution. Les gens pensent que le problème est presque réglé.",
+  "visage_balance": "Quand quelque chose te dérange, tu restes aimable. Les gens pensent que la situation te convient.",
+  "visage_scorpion": "Quand quelque chose te dérange, tu te tais et tu observes. Les gens remarquent ton silence, mais n'osent pas toujours te poser de questions.",
+  "visage_sagittaire": "Quand quelque chose te dérange, tu en ris ou tu passes à autre chose. Les gens pensent que tu as déjà oublié.",
+  "visage_capricorne": "Quand quelque chose te dérange, ton visage le montre peu. Les gens pensent que tu as la situation en main.",
+  "visage_verseau": "Quand quelque chose te dérange, tu prends un peu de distance. Les gens pensent que le sujet ne t'intéresse pas.",
+  "visage_poissons": "Quand quelque chose te dérange, tu laisses passer, l'air un peu ailleurs. Les gens croient que tu n'as rien remarqué.",
+  "dedans_belier": "À l'intérieur, tu réagis vite et fort. La colère monte d'un coup, puis retombe presque aussi vite.",
+  "dedans_taureau": "À l'intérieur, tu as besoin de temps pour retrouver ton calme. Une contrariété peut te suivre toute la journée.",
+  "dedans_gemeaux": "À l'intérieur, tu retournes la situation dans tous les sens. Tu refais la conversation dans ta tête, et la bonne réponse te vient souvent après coup.",
+  "dedans_cancer": "À l'intérieur, une parole un peu froide te touche beaucoup. Tu te demandes si la personne tient encore autant à toi.",
+  "dedans_lion": "À l'intérieur, tu espères qu'on remarque ce que tu donnes. Quand personne ne réagit, tu as plus de peine que tu ne le montres.",
+  "dedans_vierge": "À l'intérieur, tu t'inquiètes pour des détails. Tu te demandes ce que tu aurais pu mieux faire.",
+  "dedans_balance": "À l'intérieur, tu pèses le pour et le contre. Tu veux être juste avec tout le monde, alors tu te demandes longtemps si tu as raison de réagir.",
+  "dedans_scorpion": "À l'intérieur, tu ressens tout très fort. Une phrase peut te revenir plusieurs jours plus tard, avec la même émotion.",
+  "dedans_sagittaire": "À l'intérieur, tu as vite l'impression de manquer d'air. Tu as envie de sortir, de bouger ou de penser déjà à la suite.",
+  "dedans_capricorne": "À l'intérieur, tu te dis que ça peut attendre. L'émotion revient plus tard, souvent quand tout est enfin calme.",
+  "dedans_verseau": "À l'intérieur, tu cherches d'abord à comprendre. Il te faut parfois quelques jours pour savoir ce que tu ressens vraiment.",
+  "dedans_poissons": "À l'intérieur, tu ressens beaucoup de choses à la fois. Après une journée avec du monde, tu peux avoir besoin de silence."
+ },
+ "accord_ententes": {
+  "al_0": {
+   "en_bref": "Ce que les autres voient te ressemble beaucoup.",
+   "texte": "Les gens se font vite une idée assez juste de toi. Comme ils pensent déjà te connaître, ils te posent parfois moins de questions. Il te reste pourtant des choses à leur montrer.",
+   "question": "Quel côté de toi aimerais-tu montrer en plus de celui qu'on connaît déjà ?",
+   "source_livre": "d'après James Clear",
+   "source_idee": "§29.15"
+  },
+  "al_1": {
+   "en_bref": "Tes deux côtés sont bien différents et se montrent à tour de rôle.",
+   "texte": "Dans une même journée, parfois même dans une seule conversation, tu passes de ce que les gens voient à ce que tu aimes au fond. Les personnes qui te voient souvent finissent par découvrir ces deux côtés.",
+   "question": "Avec qui peux-tu montrer tous tes côtés, sans avoir à en choisir un ?",
+   "source_livre": "d'après Kristin Neff",
+   "source_idee": "§25.22"
+  },
+  "al_2": {
+   "en_bref": "Ce que les autres voient t'aide à vivre ce que tu aimes.",
+   "texte": "La façon dont les gens te voient t'amène souvent à faire des rencontres qui te plaisent. Tu peux alors te sentir à l'aise assez vite, même dans un endroit nouveau.",
+   "question": "Avec qui t'es-tu {senti|sentie} bien dès les premières minutes ?",
+   "source_livre": "d'après Daniel J. Siegel & Tina Payne Bryson",
+   "source_idee": "§22.32"
+  },
+  "al_3": {
+   "en_bref": "Ce que les autres attendent de toi et ce que tu aimes veulent souvent passer en premier.",
+   "texte": "Il t'arrive de répondre aux attentes des autres alors que tu avais envie d'autre chose. Ces deux côtés font partie de toi, et chacun peut avoir son moment.",
+   "question": "Dans quelle situation aimerais-tu te montrer davantage comme tu es ?",
+   "source_livre": "d'après Brené Brown",
+   "source_idee": "§20.7"
+  },
+  "al_4": {
+   "en_bref": "Ce que les autres voient va bien avec ce que tu es au fond.",
+   "texte": "Tu as rarement besoin de jouer un rôle. Être toi-même te vient si naturellement que tu oublies parfois que c'est une force. Les autres la remarquent souvent avant toi.",
+   "question": "Quelle qualité les gens voient-ils chez toi, alors qu'elle te semble toute simple ?",
+   "source_livre": "d'après Robert Emmons",
+   "source_idee": "§30.10"
+  },
+  "al_5": {
+   "en_bref": "Tes deux côtés se ressemblent peu.",
+   "texte": "Quand on te rencontre, on devine rarement ce que tu aimes au fond. Les gens le découvrent avec le temps, et c'est souvent une belle surprise pour eux.",
+   "question": "Qu'est-ce que les gens découvrent de toi seulement après un certain temps ?",
+   "source_livre": "d'après Brené Brown",
+   "source_idee": "§20.3"
+  },
+  "al_6": {
+   "en_bref": "Tes deux côtés sont à l'opposé, mais ils se complètent.",
+   "texte": "Certains jours, tu te reconnais davantage dans ce que les gens voient. D'autres jours, c'est ce que tu aimes au fond qui prend toute la place. Ces deux côtés t'aident à comprendre des gens très différents.",
+   "question": "Quelle personne très différente de toi t'a appris quelque chose ?",
+   "source_livre": "d'après Carol Dweck",
+   "source_idee": "§19.38"
+  },
+  "ab_0": {
+   "en_bref": "Ce que tu aimes et ce dont tu as besoin se ressemblent beaucoup.",
+   "texte": "Quand une activité te plaît, elle te fait souvent du bien aussi. Tu peux alors y revenir sans cesse et oublier le reste. Un peu de variété te donne de l'air, même quand tout va bien.",
+   "question": "Quelle activité, très différente de tes habitudes, te ferait du bien ?",
+   "source_livre": "d'après James Clear",
+   "source_idee": "§29.57"
+  },
+  "ab_1": {
+   "en_bref": "Ce que tu aimes et ce dont tu as besoin ne vont pas toujours dans le même sens.",
+   "texte": "Une journée réussie peut quand même te laisser un petit manque, sans que tu saches tout de suite pourquoi. Un court moment pour toi suffit souvent à retrouver ton équilibre.",
+   "question": "Même après une belle journée, qu'est-ce qui te manque parfois ?",
+   "source_livre": "d'après Dr. Sue Johnson",
+   "source_idee": "§15.21"
+  },
+  "ab_2": {
+   "en_bref": "Tes deux côtés s'aident facilement.",
+   "texte": "Ce que tu aimes au fond peut souvent t'apporter ce dont tu as besoin. Tu peux compter sur cette entente les jours où tu as moins d'énergie.",
+   "question": "Qu'est-ce qui te plaît et te fait du bien en même temps ?",
+   "source_livre": "d'après Sonja Lyubomirsky",
+   "source_idee": "§26.11"
+  },
+  "ab_3": {
+   "en_bref": "Ce que tu aimes et ce dont tu as besoin se disputent parfois la place.",
+   "texte": "En suivant tes envies, tu peux négliger tes besoins. En prenant soin de toi, tu peux avoir l'impression de ralentir. Cette tension peut aussi t'amener à trouver des solutions qui te conviennent.",
+   "question": "À quel moment de la semaine pourrais-tu faire une place à tes besoins ?",
+   "source_livre": "d'après Greg McKeown",
+   "source_idee": "§14.4"
+  },
+  "ab_4": {
+   "en_bref": "Tes deux côtés veulent à peu près la même chose.",
+   "texte": "Tu sais donc assez vite ce qui te fait du bien. Comme tes deux côtés réagissent de la même façon, une émotion peut aussi prendre toute la place. Une personne qui réagit autrement peut alors t'aider à prendre du recul.",
+   "question": "Qui t'aide à voir les choses autrement, quand une émotion prend toute la place ?",
+   "source_livre": "d'après Kristin Neff",
+   "source_idee": "§25.33"
+  },
+  "ab_5": {
+   "en_bref": "Ce que tu aimes et ce dont tu as besoin ont peu de choses en commun.",
+   "texte": "Ce qui te calme peut surprendre les gens, parce que cela ressemble peu à ce qu'ils connaissent de toi. Il t'arrive même de l'oublier, surtout quand tes journées sont bien remplies.",
+   "question": "Qu'est-ce qui t'aide à aller mieux, même si ça ne marche pas pour tout le monde ?",
+   "source_livre": "d'après Sonja Lyubomirsky",
+   "source_idee": "§26.12"
+  },
+  "ab_6": {
+   "en_bref": "Ce que tu aimes et ce dont tu as besoin semblent opposés, mais tu tiens compte des deux.",
+   "texte": "Tu vois souvent les deux côtés d'une question, alors décider peut te demander du temps. En parler avec quelqu'un t'aide parfois à mieux comprendre ce que tu penses vraiment.",
+   "question": "Avec qui peux-tu réfléchir à voix haute, sans qu'on décide à ta place ?",
+   "source_livre": "d'après Adele Faber & Elaine Mazlish",
+   "source_idee": "§17.5"
+  },
+  "vb_0": {
+   "en_bref": "Ce que tu montres et ce que tu ressens ont beaucoup en commun.",
+   "texte": "Tu réagis de cette façon depuis longtemps, alors ça te semble tout naturel. Tu peux même oublier d'en parler, en pensant que les autres ont compris. Une émotion se raconte plus facilement quand tu la reconnais tôt.",
+   "question": "Quelle émotion aimerais-tu reconnaître plus tôt, quand elle arrive ?",
+   "source_livre": "d'après Adele Faber & Elaine Mazlish",
+   "source_idee": "§17.6"
+  },
+  "vb_1": {
+   "en_bref": "Ce que tu montres ne raconte qu'une partie de ce que tu ressens.",
+   "texte": "Tes proches voient parfois que quelque chose se passe, sans savoir quoi. Quelques mots de ta part peuvent leur éviter de deviner, et t'aider à te sentir mieux {compris|comprise}.",
+   "question": "Quels mots aideraient tes proches à mieux te comprendre ?",
+   "source_livre": "d'après Carol Dweck",
+   "source_idee": "§19.37"
+  },
+  "vb_2": {
+   "en_bref": "Ce que tu montres t'aide à exprimer ce que tu ressens.",
+   "texte": "Même si les gens ne voient pas tout, tu trouves assez facilement une façon de te faire comprendre. Une fois la conversation commencée, le reste vient souvent tout seul.",
+   "question": "Quelle conversation t'a fait du bien, ces derniers temps ?",
+   "source_livre": "d'après Dr. Sue Johnson",
+   "source_idee": "§15.13"
+  },
+  "vb_3": {
+   "en_bref": "Ce que tu montres et ce que tu ressens tirent chacun de leur côté.",
+   "texte": "Les gens peuvent donc se tromper sur ce que tu vis. Ils continuent comme avant, pendant que tu gardes pour toi ce qui te dérange. Quand tu en parles tôt, même en quelques mots, ils comprennent mieux.",
+   "question": "Qu'est-ce qui commence à te déranger, et que tu pourrais dire pendant que c'est encore petit ?",
+   "source_livre": "d'après Adele Faber & Elaine Mazlish",
+   "source_idee": "§17.14"
+  },
+  "vb_4": {
+   "en_bref": "Ce que tu ressens finit souvent par se voir.",
+   "texte": "Même quand les gens se trompent au début, ils arrivent assez vite à te comprendre. Tu peux alors croire que tout le monde fonctionne comme toi. Certaines personnes ont pourtant besoin que tu leur expliques.",
+   "question": "Qui, autour de toi, vit ses émotions d'une tout autre façon que toi ?",
+   "source_livre": "d'après Sonja Lyubomirsky",
+   "source_idee": "§26.12"
+  },
+  "vb_5": {
+   "en_bref": "Ce que tu montres en dit peu sur ce que tu ressens.",
+   "texte": "Les gens le devinent rarement, même quand ils tiennent à toi. Quelques mots de ta part peuvent les aider à mieux te comprendre, et leur réponse peut te faire du bien.",
+   "question": "À qui aimerais-tu dire comment tu vas vraiment ?",
+   "source_livre": "d'après Brené Brown",
+   "source_idee": "§28.15"
+  },
+  "vb_6": {
+   "en_bref": "Ce que tu montres et ce que tu ressens sont très différents.",
+   "texte": "Tu connais bien cet écart, alors tu remarques vite quand les autres cachent quelque chose. Tu sais leur faire une place. Cette attention peut te faire du bien à toi aussi.",
+   "question": "Quelle question aimerais-tu qu'on te pose, les jours où ça va moins bien ?",
+   "source_livre": "d'après Kristin Neff",
+   "source_idee": "§25.51"
+  }
+ }
+}

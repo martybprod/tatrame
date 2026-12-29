@@ -301,3 +301,12 @@ def test_l_amorce_se_lit_au_reveil():
     for f in sorted(corpus.glob("*.json")):
         lire(json.loads(f.read_text(encoding="utf-8")))
     assert not trouvees
+
+
+def test_l_amorce_se_dit_a_voix_haute():
+    """Ni tiret long, ni « Prends trois lignes » : on écrit trois lignes (Martin, 2026-12-29)."""
+    transits = json.loads((CORPUS / "transits.json").read_text(encoding="utf-8"))
+    amorces = [t["amorce"] for famille in transits.values() if isinstance(famille, dict)
+               for t in famille.values() if isinstance(t, dict) and isinstance(t.get("amorce"), str)]
+    assert len(amorces) > 100
+    assert not [a for a in amorces if "—" in a or re.search(r"\bprends (\w+ )?lignes?\b", a, re.I)]

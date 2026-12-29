@@ -5,6 +5,12 @@
   "negatives": 0,
   "echos": 0
  },
+ "accord_voix": {
+  "formules": 0,
+  "mots": 0,
+  "negatives": 0,
+  "echos": 0
+ },
  "ages_detail": {
   "formules": 0,
   "mots": 14,
