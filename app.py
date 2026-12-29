@@ -1644,7 +1644,8 @@ def _textes_heritages(nb):
     # Un héritage est un DRAPEAU partagé par la lignée, pas une note : on l'écrit
     # une fois par nombre-héritage, jamais par (nombre porteur × héritage) — la
     # règle d'addition, encore.
-    presents = sorted({h for c in ("cap", "voix", "foyer", "elan")
+    # La Source et la Trace en portent aussi : le signet tissé les montre.
+    presents = sorted({h for c in ("cap", "voix", "foyer", "elan", "source", "trace")
                        for h in nb[c].get("heritages", [])})
     return {str(h): corpus.lire("heritages_detail", "heritages", h) for h in presents}
 

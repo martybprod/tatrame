@@ -443,57 +443,45 @@ function rosace(B, opts = {}) {
 function styles() {
   if (document.getElementById('gd-styles')) return;
   const css = `
-/* Carte discrète du Jour (2026-12-08, Martin) : une rangée, rosace touchable = bulle d'explication. */
-.gd-carte{position:relative;z-index:5;overflow:visible;display:flex;align-items:center;gap:12px;padding:12px 14px;margin-top:14px}
-.gd-rose{position:relative;flex:none;width:48px;height:46px;background:none;border:0;padding:0;cursor:pointer;border-radius:50%}
-.gd-rose .gd-medaillon{width:48px;height:46px;display:block;pointer-events:none}
-.gd-rose .gd-i{position:absolute;right:-3px;bottom:-2px;width:15px;height:15px;border-radius:50%;background:var(--papier);border:1px solid var(--bord);color:var(--encre3);font:italic 600 10px/13px var(--serif);text-align:center}
-.gd-rose:focus-visible{outline:1px solid var(--accent);outline-offset:3px}
-.gd-corps{flex:1;min-width:0;cursor:pointer}
-.gd-carte .gd-q{font-family:var(--serif);font-size:17px;line-height:1.3;color:var(--encre)}
-.gd-carte .gd-pourquoi{font-size:13.5px;line-height:1.45;color:var(--encre2);margin:3px 0 0}
-.gd-carte .gd-sous{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;margin-top:4px;font-size:12.5px;color:var(--encre3)}
-.gd-carte .gd-sous b{font-weight:500;color:var(--accent-doux)}
-.gd-carte .bulle-place{top:68px;left:4px;--fleche:28px}
 .gd-puces{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
-.gd-puce{font-size:12px;color:var(--encre2);border:1px solid var(--bord);border-radius:999px;padding:3px 10px 3px 8px;display:inline-flex;align-items:center;gap:6px}
+.gd-puce{font-size:15px;color:var(--encre2);border:1px solid var(--bord);border-radius:999px;padding:3px 10px 3px 8px;display:inline-flex;align-items:center;gap:6px}
 .gd-puce i{width:14px;height:3px;border-radius:2px;display:block}
 .gd-rangee{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
 .gd-bouton{background:var(--accent);color:#1a150c;border:0;border-radius:999px;font:600 14.5px var(--sans);padding:10px 20px;cursor:pointer}
 .gd-bouton.discret{background:none;color:var(--accent-doux);border:1px solid var(--bord)}
-.gd-lien{background:none;border:0;color:var(--encre2);font:13px var(--sans);cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:0}
-.gd-min{font-size:12.5px;color:var(--encre3)}
+.gd-lien{background:none;border:0;color:var(--encre2);font:15px var(--sans);cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:0}
+.gd-min{font-size:15px;color:var(--encre2)}
 #guide{position:fixed;inset:0;z-index:60;background:var(--papier);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 #guide[hidden]{display:none}
-.gd-barre{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;background:color-mix(in srgb,var(--papier) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--bord)}
-.gd-barre button{background:none;border:0;color:var(--encre2);font:14px var(--sans);cursor:pointer;padding:6px 4px}
-.gd-barre .gd-compte{font-size:12.5px;color:var(--encre3)}
+.gd-barre{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:4px 16px;background:color-mix(in srgb,var(--papier) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--bord)}
+.gd-barre button{min-width:44px;min-height:44px;background:none;border:0;color:var(--encre2);font:15px var(--sans);cursor:pointer;padding:6px 4px}
+.gd-barre .gd-compte{font-size:15px;color:var(--encre2)}
 .gd-prog{position:absolute;left:0;bottom:-1px;height:2px;background:var(--accent);width:0;transition:width .2s}
-.gd-page{max-width:640px;margin:0 auto;padding:18px 20px 80px}
+.gd-page{max-width:560px;margin:14px auto 40px;width:calc(100% - 30px);transform:translateX(-3px)}
 .gd-page h2{font-family:var(--serif);font-weight:500;font-size:28px;line-height:1.25;color:var(--encre)}
-.gd-page .gd-sous{font-size:14px;color:var(--encre2);margin-top:6px;line-height:1.55}
-.gd-cadre{margin:16px 0 6px;border:1px solid var(--bord);border-radius:14px;background:var(--papier2);padding:6px}
+.gd-page .gd-sous{font-size:15px;color:var(--encre2);margin-top:6px;line-height:1.55}
+.gd-cadre{margin:16px 0 6px}
 .gd-rosace{display:block;width:100%;max-width:420px;height:auto;margin:0 auto}
-.gd-legende{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--encre3);margin:10px 2px 4px}
+.gd-legende{display:flex;gap:14px;flex-wrap:wrap;font-size:15px;color:var(--encre2);margin:10px 2px 4px}
 .gd-legende span{display:inline-flex;align-items:center;gap:6px}
 .gd-legende i{width:12px;height:3px;border-radius:2px;display:block}
-.gd-groupe{font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:var(--encre3);margin:22px 0 4px}
+.gd-groupe{font-size:20px;line-height:28px;color:var(--encre2);margin:22px 0 4px}
 .gd-question{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--bord);padding:13px 2px;cursor:pointer;color:inherit;font:inherit}
 .gd-question .gd-fils{flex:none;display:flex;gap:2px}
 .gd-question .gd-fils i{width:4px;height:22px;border-radius:2px;background:var(--bord)}
 .gd-question .gd-t{flex:1;font-family:var(--serif);font-size:17px;line-height:1.3;color:var(--encre)}
 .gd-question.lue .gd-t{color:var(--encre2)}
-.gd-question .gd-t small{display:block;font:12.5px var(--sans);color:var(--accent-doux);margin-top:3px}
-.gd-question .gd-m{font-size:12px;color:var(--encre3);white-space:nowrap}
+.gd-question .gd-t small{display:block;font:15px var(--sans);color:var(--accent-doux);margin-top:3px}
+.gd-question .gd-m{font-size:15px;color:var(--encre2);white-space:nowrap}
 .gd-question.jour{background:var(--papier2);border:1px solid #4a3d22;border-radius:10px;padding:12px 10px}
-.gd-neuf-etiq{font:10px var(--sans);text-transform:uppercase;letter-spacing:.1em;color:#1a150c;background:var(--accent-doux);border-radius:999px;padding:2px 7px;margin-left:6px;vertical-align:2px}
+.gd-neuf-etiq{font:10px var(--sans);color:#1a150c;background:var(--accent-doux);border-radius:999px;padding:2px 7px;margin-left:6px;vertical-align:2px}
 .gd-lecture{font-family:var(--serif);font-size:var(--gd-taille,18.5px);line-height:1.65;color:var(--encre)}
-.gd-voix{margin-top:30px;padding-left:16px;border-left:3px solid var(--c)}
-.gd-voix .gd-qui{font:600 11px var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--c)}
-.gd-voix .gd-de{font:13px var(--sans);color:var(--encre3);margin:3px 0 12px;line-height:1.5}
-.gd-voix h4{font:600 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--encre2);margin:22px 0 8px}
+.gd-voix{margin:36px 0 0 -18px;padding-left:15px;border-left:3px solid var(--c)}
+.gd-voix .gd-qui{font:italic 17px var(--serif);color:var(--c)}
+.gd-voix .gd-de{font:15px var(--sans);color:var(--encre2);margin:3px 0 12px;line-height:1.5}
+.gd-voix h4{font:italic 17px var(--serif);color:var(--encre2);margin:22px 0 8px}
 .gd-voix p+p{margin-top:13px}
-.gd-voix .gd-lu{margin-top:16px;font:13px var(--sans);color:var(--encre3);background:none;border:1px solid var(--bord);border-radius:999px;padding:6px 12px;cursor:pointer}
+.gd-voix .gd-lu{margin-top:16px;font:15px var(--sans);color:var(--encre2);background:none;border:1px solid var(--bord);border-radius:999px;padding:6px 12px;cursor:pointer}
 .gd-voix .gd-lu[aria-pressed="true"]{color:var(--accent-doux);border-color:#5a4a26}
 .gd-voix.depot{animation:gd-depot 1.6s ease}
 @keyframes gd-depot{0%,40%{background:color-mix(in srgb,var(--accent) 10%,transparent)}100%{background:transparent}}
@@ -503,11 +491,11 @@ function styles() {
 .gd-fin .gd-rangee{justify-content:center}
 .gd-fin .gd-rosace{max-width:300px;margin:14px auto 4px}
 .gd-taille{display:flex;gap:4px}
-.gd-bouchee{display:flex;align-items:center;gap:8px;margin-top:14px;font-size:14px;color:var(--encre2)}
+.gd-bouchee{display:flex;align-items:center;gap:8px;margin-top:14px;font-size:15px;color:var(--encre2)}
 .gd-bouchee b{color:var(--encre);font-weight:600}
 .gd-pt{width:8px;height:8px;border-radius:50%;flex:none}
-.gd-surtitre{font:13px var(--sans);color:var(--encre3);letter-spacing:.02em;margin-bottom:-12px}
-.gd-fin .gd-lien{font-size:13px}
+.gd-surtitre{font:15px var(--sans);color:var(--encre2);letter-spacing:.02em;margin-bottom:-12px}
+.gd-fin .gd-lien{font-size:15px}
 .gd-neuf{stroke-dasharray:1;stroke-dashoffset:1;animation:gd-trace 1.6s cubic-bezier(.2,0,0,1) .3s forwards}
 @keyframes gd-trace{to{stroke-dashoffset:0}}
 @media (prefers-reduced-motion:reduce){.gd-voix.depot{animation:none}.gd-prog{transition:none}}`;
@@ -531,38 +519,12 @@ function carteJour() {
   if (!MODELE.length) { hote.innerHTML = ''; return; }
   const { q, pourquoi, fini } = questionDuJour(B), nom = prenom(B);
   const p = prochaine(q);
-  hote.innerHTML = `<div class="carte gd-carte">
-    <button class="gd-rose" type="button" data-gd="aide" aria-expanded="false" aria-label="À quoi sert cette carte ?">
-      ${rosace(B, { classe: 'gd-medaillon' })}<span class="gd-i" aria-hidden="true">i</span></button>
-    <div class="gd-corps" data-gd="lire" role="button" tabindex="0">
-      <div class="gd-q">${esc(typo(q.q))}</div>
-      <p class="gd-pourquoi">${esc(typo(pourquoi))}</p>
-      <div class="gd-sous"><b>${fini ? 'Relire ›' : `Lire · ${minutes(p.v.bouchees[p.i].mots)} min ›`}</b>
-        <button class="gd-lien" type="button" data-gd="trame">${nom ? 'En apprendre plus sur ' + esc(nom) : 'Toutes tes questions'}</button></div>
-    </div>
-  </div>`;
-  const carte = hote.querySelector('.gd-carte'), corps = hote.querySelector('[data-gd="lire"]'), rose = hote.querySelector('[data-gd="aide"]');
-  corps.onclick = e => { if (!e.target.closest('[data-gd="trame"]')) ouvrir({ question: q.id }); };
-  corps.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); ouvrir({ question: q.id }); } };
-  hote.querySelector('[data-gd="trame"]').onclick = e => { e.stopPropagation(); ouvrir({}); };
-  rose.onclick = e => { e.stopPropagation(); basculerAide(carte, rose); };
-}
-
-/* Bulle « Ta rosace » : même bulle que celles du Jour (bulle-trame + bulle-place). */
-function basculerAide(carte, rose) {
-  const ouverte = carte.querySelector('.bulle-place');
-  if (ouverte) { ouverte.remove(); rose.setAttribute('aria-expanded', 'false'); return; }
-  const b = document.createElement('div');
-  b.className = 'bulle-trame bulle-place'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'Ta rosace');
-  b.innerHTML = `<h3>Ta rosace</h3><p>Ces textes ne changent pas d'un jour à l'autre : ils décrivent ton thème complet (ton ciel de naissance, tes nombres, tes cartes). Chaque jour, une question t'en propose une petite partie, choisie selon le ciel du moment. Chaque point de la rosace est un de ces textes, et il s'allume quand tu l'as lu.</p>`;
-  carte.appendChild(b); rose.setAttribute('aria-expanded', 'true');
-  const fermer = ev => {
-    if (ev.type === 'keydown' && ev.key !== 'Escape') return;
-    if (ev.type === 'click' && b.contains(ev.target)) return;
-    b.remove(); rose.setAttribute('aria-expanded', 'false');
-    document.removeEventListener('click', fermer); document.removeEventListener('keydown', fermer);
-  };
-  setTimeout(() => { document.addEventListener('click', fermer); document.addEventListener('keydown', fermer); });
+  hote.innerHTML = `<div class="gd-ligne"><button class="entree" type="button" data-gd="lire">
+      <span class="rang"><b class="gd-q">${esc(typo(q.q))}</b><i>${fini ? 'relire' : minutes(p.v.bouchees[p.i].mots) + ' min'}</i></span>
+      <span class="petit gd-pourquoi">${esc(typo(pourquoi))}</span></button>
+    <button class="lien-page petit ital" type="button" data-gd="trame">${nom ? 'En apprendre plus sur ' + esc(nom) : 'Toutes tes questions'}</button></div>`;
+  hote.querySelector('[data-gd="lire"]').onclick = () => ouvrir({ question: q.id });
+  hote.querySelector('[data-gd="trame"]').onclick = () => ouvrir({});
 }
 
 /* ── ② et ③ : le plein écran ───────────────────────────────────── */

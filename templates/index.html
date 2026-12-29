@@ -648,48 +648,6 @@ details.geste-plie .geste{margin-top:10px}
 .carnet-source{border-top:1px solid var(--bord);margin-top:12px;padding-top:12px;font-style:italic;font-size:15px;line-height:1.55;color:var(--encre2)}
 .carnet-source p + p{margin-top:8px}
 .carnet-emportee{font-size:21px;margin:6px 0 26px}
-/* ═══ LA PAGE D'UN ASTRE (Le Ciel) — tout en lettres de livre : l'écriture à
-   la main est réservée aux mots de la personne (Martin, 2026-12-29). ═══ */
-.astre-choix{display:flex;justify-content:space-between;align-items:center;margin:-8px -10px 10px -12px}
-.astre-choix button{background:none;border:0;min-width:44px;min-height:44px;font-size:22px;color:var(--encre2);cursor:pointer}
-.astre-choix button:disabled{opacity:.25;cursor:default}
-.astre-titre{font-family:var(--serif);font-weight:400;font-size:29px;line-height:1.2;margin:0;color:var(--encre)}
-.astre-quoi{margin:4px 0 20px}
-.astre-resume{font-size:19px;line-height:1.55;margin:0 0 24px}
-.astre-plis{margin-bottom:30px;border-bottom:1px solid var(--bord)}
-.astre-plis details{border-top:1px solid var(--bord)}
-.astre-plis summary{list-style:none;cursor:pointer;min-height:48px;padding:8px 0;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:17px;color:var(--encre2)}
-.astre-plis summary::-webkit-details-marker{display:none}
-.astre-plis summary::after{content:'+';font-size:20px;color:var(--accent-doux)}
-.astre-plis details[open] summary::after{content:'–'}
-.astre-plis summary:focus-visible{outline:1px solid var(--accent-doux);outline-offset:2px}
-.astre-plis p{font-size:17px;line-height:1.6;margin:0;padding-bottom:16px}
-.astre-plis h3{font-family:var(--serif);font-weight:400;font-style:italic;font-size:16px;color:var(--accent-doux);margin:0 0 4px}
-.astre-travailler{font-family:var(--serif);font-weight:400;font-size:23px;line-height:1.3;color:var(--accent-doux);margin:0 0 8px}
-.astre-dit{font-size:18px;line-height:1.55;margin:0}
-.astre-dit + .astre-dit{margin-top:10px;color:var(--encre2)}
-.astre-invite{margin:24px 0 4px}
-.astre-question{display:block;position:relative;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--bord);padding:14px 26px 16px 0;font-family:var(--serif);color:var(--encre);cursor:pointer}
-.astre-question::after{content:'›';position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:24px;color:var(--accent-doux)}
-.astre-question:hover .carnet-q{color:var(--accent-doux)}
-#astre-trace:not(:empty){margin-top:26px}
-#astre-trace .carnet-but{margin:4px 0 14px}
-.astre-degre{margin-top:26px}
-/* « L'accord de tes trois voix » : trois lignes sous le trio, puis leur page. */
-.accord-lien{display:block;position:relative;width:100%;min-height:44px;text-align:left;background:none;border:0;border-top:1px solid var(--bord);padding:14px 28px 14px 0;font-family:inherit;color:var(--encre);cursor:pointer}
-.accord-lien::after{content:'›';position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:24px;color:var(--accent-doux)}
-.accord-lien:focus-visible{outline:1px solid var(--accent-doux);outline-offset:2px}
-.accord-nom,.accord-signes,.accord-bref{display:block}
-.accord-nom{font-family:var(--serif);font-size:18px;line-height:1.35}
-.accord-bref{font-size:14px;line-height:1.5;color:var(--encre2);margin-top:4px}
-.accord-plis{margin-top:22px}
-.accord-plis summary{padding:16px 0}
-.accord-plis summary .accord-nom{font-size:20px;color:var(--encre)}
-.accord-signes{font-style:italic;font-size:15px;margin:4px 0 6px}
-.accord-plis summary .accord-bref{font-size:17px;line-height:1.45;color:var(--accent-doux);margin:0}
-.accord-plis .astre-question{border-top:1px solid var(--bord);border-bottom:0;margin-bottom:8px}
-.accord-plis .accord-trace:not(:empty){padding-bottom:18px}
-.accord-plis .accord-trace .carnet-but{margin:4px 0 14px;padding:0}
 /* la petite feuille, dans « Aujourd'hui » et dans le journal */
 .carnet-petite{display:block;width:100%;border:0;text-align:left;cursor:pointer;padding:18px 44px 20px 56px;margin-bottom:14px}
 .carnet-petite .chev-plein{position:absolute;right:18px;top:50%}
@@ -820,30 +778,7 @@ details.geste-plie .geste{margin-top:10px}
   text-transform:none;letter-spacing:0;
 }
 
-/* les tuiles de l'aperçu — tout le thème en un écran, rien de nu */
-.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:9px}
-.tuile{
-  background:var(--papier);border:1px solid var(--bord);border-radius:10px;
-  padding:13px;transition:.15s;
-}
-.tuile[data-va]{cursor:pointer}
-.tuile[data-va]:hover{border-color:var(--accent-doux)}
-.tuile-haut{font-size:10px;text-transform:uppercase;letter-spacing:.11em;color:var(--encre3)}
-.tuile-gros{font-family:var(--serif);font-size:22px;color:var(--encre);margin:4px 0 2px;line-height:1.15}
-.tuile-bas{font-size:12px;color:var(--encre2);line-height:1.35}
-.anneau-cycle{display:block;margin:2px auto 4px}
-.anneau-cycle-chiffre{font-family:var(--serif);font-size:20px;fill:var(--encre)}
-
 /* le trio — l'essentiel en trois traits, cliquables */
-.trio-bloc{
-  flex:1;min-width:110px;background:var(--papier);border:1px solid var(--bord);
-  border-radius:10px;padding:14px;cursor:pointer;transition:.15s;
-}
-.trio-bloc:hover{border-color:var(--accent-doux)}
-.trio-nom{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--encre3)}
-.trio-signe{font-family:var(--serif);font-size:21px;color:var(--encre);margin:3px 0}
-.trio-quoi{font-size:12px;color:var(--encre2);line-height:1.4}
-.trio-glyphe{display:flex;justify-content:center;color:var(--accent-doux);opacity:.85;margin:3px 0 1px}
 .signe-ico{display:inline-flex;align-items:center;vertical-align:middle;color:var(--accent-doux);opacity:.85;flex:none}
 
 /* La tuile « Ta carte » : la vignette ILLUSTRE l'arcane calculé, en accent.
@@ -1523,6 +1458,261 @@ details.tiroir[open]>summary .tiroir-chev{transform:rotate(180deg)}
 .tarot-pied a,.tarot-pied button{background:none;border:0;font:inherit;color:var(--encre3);
   text-decoration:none;cursor:pointer;padding:0}
 .tarot-pied a:hover,.tarot-pied button:hover{color:var(--accent)}
+/* ═══ LE THÈME DU CARNET (Martin, 2026-12-29) ═══
+   Chaque vue est une feuille du même vieux carnet, posée sur les fonds de
+   l'app ; seul le Tarot garde son propre décor. Une feuille = grain, couture,
+   marge, et les pages d'en dessous. Les blocs n'ont plus de boîte : c'est le
+   blanc qui les sépare. Les repères vivent dans la marge. L'app parle en
+   lettres de livre ; l'écriture à la main est réservée aux mots de la personne.
+   Maquettes approuvées : maquettes/*_carnet.html. */
+:root{
+  --sans:var(--serif); --encre3:#a39679; --r:4px; --marge:40px; --corps:calc(var(--marge) + 16px);
+  --feuille:
+    repeating-linear-gradient(transparent 0 5px,rgba(217,185,92,.24) 5px 11px) 7px 0/2px 100% no-repeat,
+    linear-gradient(rgba(223,162,119,.22),rgba(223,162,119,.22)) calc(var(--marge) - 1px) 0/1px 100% no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8 .5' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .93 0 0 0 0 .85 0 0 0 0 .68 0 0 0 .55 -.2'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)' opacity='.16'/%3E%3C/svg%3E"),
+    linear-gradient(90deg,rgba(0,0,0,.36),transparent 24px),
+    linear-gradient(#29231a,#211c16 60%,#1f1a15);
+  --feuille-ombre:inset 0 0 0 1px rgba(233,212,148,.05),inset -12px 0 28px rgba(0,0,0,.2),
+    3px 3px 0 -1px #1b1713,3px 3px 0 0 var(--bord),6px 6px 0 -1px #17130f,6px 6px 0 0 var(--bord),
+    0 10px 28px rgba(0,0,0,.45);
+}
+@media (max-width:350px){:root{--marge:32px;--corps:44px}}
+body{font-size:17px;line-height:26px}
+#vue-tarot,.tarot-cadre{--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif;font-family:var(--sans);line-height:1.62}
+.outils-haut .outil{height:44px} #puce-profil{width:44px;border-radius:50%;font-size:17px}
+nav button{font-size:17px;font-weight:400;min-height:48px;position:relative}
+nav button.actif::after{height:1px}
+
+.feuille,.panneau,.accueil-carte>.carte,#guide .gd-page{background:var(--feuille);box-shadow:var(--feuille-ombre);
+  border:0;border-radius:3px 6px 8px 3px;padding:32px 24px 40px var(--corps)}
+.feuille{position:relative;max-width:560px;margin:0 auto}
+@media (max-width:700px){.feuille{margin:0 -2px 0 -8px}}
+@media (max-width:350px){.feuille,.panneau,.accueil-carte>.carte,#guide .gd-page{padding-right:18px}}
+.feuille .carte{background:none;border:0;border-radius:0;box-shadow:none;padding:0;margin:0 0 48px}
+.feuille>.carte:last-child{margin-bottom:0}
+.feuille .carte.depot{outline-offset:10px}
+
+/* les titres et les repères, en lettres de livre */
+.titre-page,.feuille .chapo,.accueil-carte .chapo,.panneau .chapo,.feuille .jour-section{
+  position:relative;font-family:var(--serif);font-weight:400;font-size:20px;line-height:28px;
+  letter-spacing:0;text-transform:none;color:var(--encre);margin:0 0 8px}
+.signe,.feuille .chapo-ico{position:absolute;left:-41px;top:4px;margin:0;color:var(--accent-doux);opacity:.75;line-height:0}
+.feuille .carte[data-lu]>.chapo{padding-left:0} .feuille .carte[data-lu]>.chapo .chapo-ico{display:none}
+.feuille .point{left:-53px;width:44px;height:44px}
+@media (max-width:350px){.signe,.feuille .chapo-ico{left:-36px}.feuille .point{left:-48px}}
+.petit{font-size:15px;line-height:22px;color:var(--encre2)} .ital{font-style:italic}
+.lien-page{background:none;border:0;font:inherit;color:var(--accent-doux);min-height:48px;padding:0;display:inline-flex;align-items:center;text-align:left;cursor:pointer}
+.lien-page.petit{font-size:15px;line-height:22px} .lien-page.ital{font-style:italic}
+.lien-page:disabled{opacity:.5;cursor:default}
+.lien-page:focus-visible,.entree:focus-visible,summary:focus-visible,nav button:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px;border-radius:3px}
+.nombre .nom,.tiroir-nom,.section h4,.sous-rubrique,label,.date,.journal-aujourdhui,.journal-date-lue,
+.journal-source,.journal-a-propos .lib,.journal-note .lib,.synthese-transit .lib,.piste-fond-horizon,.cycle-nouveau .cycle-lire,
+details.aide summary,.carte-plein-corps .carte-plein-calcul summary{
+  font-family:var(--serif);font-size:15px;line-height:22px;font-weight:400;letter-spacing:0;text-transform:none}
+.section h4,.sous-rubrique,.piste-fond-horizon,label{color:var(--accent-doux);font-style:italic}
+.quoi,.note,.nombre .txt,.reprise-fil,.reprise-fil .ou,.piste-fond-origine,.arcane .corr,.tiroir-corps .ligne-rel{font-size:15px;line-height:22px;color:var(--encre2)}
+.reprise-fil{padding:0 0 24px;font-style:italic} .page-titre+.reprise-fil{padding:0;margin-top:8px} .page-titre+.reprise-fil .ou{text-decoration:none} .reprise-fil .ou{color:var(--accent-doux)}
+.geste,.piste-fond .geste,.section p,.tiroir-corps p{font-size:17px;line-height:26px} .geste strong{font-weight:400;font-style:italic;color:var(--accent-doux)}
+.geste{padding-bottom:12px} .crayon-journal{width:44px;height:44px}
+details.aide summary{display:flex;align-items:center;min-height:44px;font-style:italic;color:var(--accent-doux)} details.aide summary::before,details.aide[open] summary::before{content:none}
+details.aide p{font-size:16px;line-height:25px;padding-bottom:12px;margin-top:0}
+details.aide.ciel-titre{margin:0} details.aide.ciel-titre summary{font-size:15px}
+.pont,.synthese,.piste-fond,.section.douce,.trou{background:rgba(0,0,0,.14);border-radius:4px;border-color:rgba(179,166,138,.16)}
+.piste-fond{padding-bottom:22px}
+.nombre{margin:0;padding:16px 0;border-color:rgba(179,166,138,.16)} .nombre:hover,.arcane:hover{background:none}
+
+.feuille .chapo>.ico{position:absolute;left:-41px;top:4px;color:var(--accent-doux);opacity:.75}
+.etat{font-size:15px;line-height:22px;letter-spacing:0;text-transform:none;font-style:italic} .etat::before{flex:none}
+.heritage{background:none;border:0;padding:0;font-size:15px;line-height:22px;font-style:italic;display:block}
+.nombre .plus{font-size:0;align-self:flex-start} .nombre .plus::after{content:'›';font-size:20px;line-height:26px;color:var(--accent-doux)}
+.reprise-fil .ou{text-align:left;min-height:44px}
+
+/* la table des matières : des rangées séparées d'un fil, sans boîte */
+.jour-groupe,.feuille .jour-groupe-temps{background:none;border:0;border-radius:0;overflow:visible;margin:0}
+.table-jour{margin-top:8px}
+.table-jour>*+*>.entree:first-child,.table-jour>*+*>details:first-child,.table-jour>*+*>.gd-ligne,.jour-groupe+.jour-groupe>details.tiroir{border-top:1px solid rgba(179,166,138,.16)}
+.entree{display:block;width:100%;min-height:48px;padding:14px 0;background:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.rang{display:flex;gap:12px;align-items:baseline;justify-content:space-between}
+.rang b{flex:1;font-weight:400;font-size:18px;line-height:26px} .rang i{flex:none;font-size:15px;color:var(--encre2)}
+.rang::after{content:'›';flex:none;color:var(--accent-doux);font-size:20px;line-height:26px}
+.entree:hover .rang b,details.tiroir>summary:hover .tiroir-nom{color:var(--accent-doux)}
+.entree .petit{display:block}
+.gd-ligne{padding-bottom:6px} .gd-ligne .lien-page{margin-top:-12px}
+details.tiroir{border-color:rgba(179,166,138,.16)}
+details.tiroir>summary{padding:14px 0;align-items:flex-start;gap:12px;min-height:48px} details.tiroir>summary:hover{background:none}
+details.tiroir>summary>.tiroir-ico{display:none}
+.tiroir-nom,.jour-groupe-fil .tiroir-nom,.jour-groupe-temps .tiroir-nom{font-size:18px;line-height:26px;color:var(--encre)}
+.tiroir-resume{font-size:15px;line-height:22px;color:var(--encre2);margin:0}
+details.tiroir:not([open])>summary .tiroir-resume{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.tiroir-corps{padding:0 0 20px}
+.tout-lire{font-size:17px;font-weight:400;color:var(--accent-doux);margin:0;min-height:44px;display:flex;align-items:center}
+
+/* ═══ Le Jour ═══ */
+.jour-date{font-family:var(--serif);font-weight:400;font-size:28px;line-height:34px;letter-spacing:-.005em}
+.jour-lune{display:block;position:relative;margin-top:4px;min-height:44px;padding:0 0 12px;background:none;border:0;font-family:var(--serif);text-align:left}
+button.jour-lune{cursor:pointer} button.jour-lune:hover{color:var(--accent-doux)}
+.jour-lune-ico{width:17px;height:17px;display:block}
+.jour-lune .signe{top:3px;left:-40px}
+.jour-message{font-family:var(--serif);font-size:23px;line-height:35px;text-wrap:pretty}
+#vue-jour .jour-message{margin-top:20px} .jour-message+.petit{margin-top:8px}
+@media (max-width:350px){.jour-message{font-size:21px;line-height:32px}}
+.jour-partie{position:relative;margin-top:48px}
+.jour-cartes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.jour-cartes .carte-jour-zone{gap:0} .jour-cartes .carte-jour-zone .carte-jour{width:100%;height:auto;aspect-ratio:256/450;border:0;box-shadow:0 4px 12px rgba(0,0,0,.45)}
+/* La carte entière, liseré compris : le cadre a la proportion des images, rien n'est rogné. */
+.jour-cartes .carte-jour img{object-fit:fill}
+.jour-cartes .carte-jour-place{min-height:44px;padding-top:10px;font-size:15px;line-height:20px;font-style:italic;color:var(--encre2);cursor:pointer}
+.reglure{background:repeating-linear-gradient(transparent 0 34px,rgba(179,166,138,.26) 34px 35px,transparent 35px 36px)}
+.jour-mots{display:block;width:100%;min-height:44px;border:0;margin-top:8px;padding:0 4px 0 6px;color:var(--accent-doux);text-align:left;cursor:pointer}
+.carnet-main{word-spacing:.22em} .carnet-lignes textarea::placeholder{word-spacing:normal;font-size:17px;color:var(--encre2)}
+.carnet-lignes textarea{border-radius:0;background-color:transparent}
+#vue-jour .carnet-lignes{margin-top:8px} #vue-jour .carnet-lignes textarea{min-height:108px}
+.jour-garder{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.jour-pages{margin-top:40px;display:flex;flex-wrap:wrap;column-gap:24px}
+.domaines{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));column-gap:16px}
+.domaines .angle-carte{background:none;border:0;border-radius:0;padding:0;margin:0!important;min-height:44px;display:flex;align-items:center}
+.domaines .tiroir-nom{font-size:17px} .domaines .angle-carte:hover .tiroir-nom{color:var(--accent-doux)}
+.cycle-nouveau{animation:none;background:none;border:0;border-radius:0;padding:12px 0;font-size:17px;line-height:24px;flex-wrap:wrap;color:var(--accent-doux)}
+.cycle-nouveau:hover{background:none} .cycle-nouveau .cycle-lire{font-style:italic;color:var(--encre2)}
+
+/* Le menu de la maquette : des mots, sans pictogramme ; un trait d'or sous la page ouverte. */
+#nav{gap:4px;padding:0 12px 0 20px;margin:0 -12px} #nav .ico{display:none}
+#nav button{min-height:48px;padding:0 10px;color:var(--encre2);letter-spacing:0;text-shadow:0 1px 6px #000} #nav button.actif{color:var(--encre)}
+#nav button.actif::after{left:10px;right:10px;bottom:9px;height:1px;width:auto;border-radius:0} #nav button .fil{left:10px;right:10px;bottom:9px;height:1px}
+.feuille details.aide,.lecture details.aide{margin-top:0}
+
+/* ═══ Tout : la table des matières de la personne (maquettes/tout_carnet.html) ═══ */
+.page-titre{font-weight:400;font-size:28px;line-height:34px}
+.chapitre{position:relative;margin-top:48px} #vue-apercu .chapitre{margin-top:28px}
+.chap-tete{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px} .chap-tete .titre-page{margin:0} .chap-tete .lien-page{flex:none;min-height:44px}
+.table{list-style:none;margin:0} .table li{position:relative} .table li+li{border-top:1px solid rgba(179,166,138,.16)}
+.table .entree{position:relative} .table .petit{margin-top:2px}
+#vue-apercu .entree{padding:9px 0}
+.chiffre{position:absolute;left:-52px;width:30px;text-align:right;font-size:24px;line-height:26px;color:var(--accent-doux);font-variant-numeric:oldstyle-nums}
+/* un cycle de neuf : neuf nœuds sur un anneau, le doré est le tien */
+.entree:has(.cycle){padding-right:104px!important;min-height:76px} .entree:has(.cycle) .rang::after{position:absolute;right:0}
+.entree .cycle{position:absolute;right:24px;top:50%;width:60px;height:60px;margin-top:-30px}
+.cycle{fill:none;overflow:visible} .cycle .tour9{stroke:rgba(179,166,138,.3);stroke-width:1} .cycle path{stroke:#a08f6b;stroke-width:1.3}
+.cycle circle.fait{fill:#8d7f62} .cycle .reste{fill:#26201a;stroke:rgba(179,166,138,.6);stroke-width:1} .cycle .ici{fill:var(--accent);filter:drop-shadow(0 0 3px rgba(217,185,92,.5))}
+.cycle text{font:22px var(--serif);fill:var(--accent-doux)} .cycle.grand{display:block;width:136px;height:136px;margin:24px auto 4px}
+.paire{display:grid;grid-template-columns:repeat(2,minmax(0,116px));gap:20px;margin-top:4px}
+.paire button,.voix-ciel,.faits button{background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.paire img{display:block;width:100%;aspect-ratio:256/450;border-radius:7px;box-shadow:0 4px 12px rgba(0,0,0,.45);margin-bottom:10px} .paire b{display:block;font-weight:400;font-size:18px;line-height:26px}
+.apres-table{border-top:1px solid rgba(179,166,138,.16);padding-top:14px}
+.ciel-mini{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:center;margin:4px 0 12px -8px} .ciel-mini>button{background:none;border:0;padding:0;cursor:pointer}
+.mini{display:block;width:100%;fill:none;stroke:#a8936a;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.mini .fin,.mini .mai{stroke-width:.8;opacity:.5} .mini .terre{fill:rgba(0,0,0,.2);stroke:none} .mini .hor{stroke:var(--accent);stroke-width:2}
+.mini .sg{stroke-width:2.2;color:#b3a68a;stroke:currentColor} .mini .as{color:#ece0bd;stroke:currentColor;stroke-width:2.4} .mini .voix{color:var(--accent);stroke:var(--accent);stroke-width:3}
+.mini .halo,.mini text{fill:none;stroke:none} .mini .li{stroke-width:1.2;opacity:.6} .mini .fluide{stroke:#9db383} .mini .tendu{stroke:#dfa277}
+.voix-ciel{display:block;width:100%;min-height:48px;padding:3px 0!important;white-space:nowrap} .voix-ciel b{display:block;font-weight:400;font-size:18px;line-height:24px} .voix-ciel .petit{display:block;line-height:20px}
+.faits{border-top:1px solid rgba(179,166,138,.16)} .faits button{display:flex;justify-content:space-between;align-items:baseline;gap:16px;width:100%;min-height:44px;padding:9px 0!important}
+.faits b{font-weight:400;font-size:18px;line-height:26px;text-align:right}
+.croise{font-size:21px;line-height:32px;text-wrap:pretty}
+.signet{margin:20px -8px 0 -16px}.signet svg{display:block;width:100%;max-width:400px;margin:0 auto;fill:none}.signet svg{cursor:pointer;touch-action:manipulation}
+.signet .chaine{stroke:#a39171;stroke-width:.7;opacity:.42}.signet .toile{stroke:#9c8a66;stroke-width:1.7;stroke-dasharray:3.9 1.1;opacity:.36}.signet .toile.b{stroke-dashoffset:2.5;opacity:.26}
+.signet .lisiere{stroke:#c9b888;stroke-width:2.4;stroke-dasharray:4 1.2;opacity:.75}.signet .barre{stroke:#c9b888;stroke-width:3.2;stroke-linecap:round}
+.signet .avenir path{stroke:#cdbd94;stroke-width:1.2;stroke-dasharray:1.4 2.6;opacity:.75}
+.signet text{font-family:var(--serif);font-variant-numeric:lining-nums}.signet .rep{font-size:14px;fill:#a39679}.signet .cn{font-size:17px}.signet .pn{font-size:14.5px}.signet .hn{font-size:12.5px;fill:#d3b9ab}.signet .en{font-size:22px;fill:#f1e6c6}
+.signet .el{transition:opacity .25s}.signet svg.vise .el{opacity:.24}.signet svg.vise .el.vu{opacity:1}
+.signet figcaption{margin:8px 8px 0 16px;min-height:80px}.signet .aide{margin:0 8px 0 16px}.signet .entree[disabled]{cursor:default}.signet .entree[disabled] .rang::after{content:none}
+.signet+.reprise-fil{padding:0;margin-top:8px} .signet figcaption .petit{display:inline} .signet+.reprise-fil .ou{text-decoration:none}
+.etat-ciel{display:table;position:relative;background:none;border:0;padding:0;text-align:left;cursor:pointer;font:italic 15px/22px var(--serif);margin-top:4px;color:var(--encre2)}
+.etat-ciel::after{content:'';position:absolute;inset:-11px -12px} .etat-ciel:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px;border-radius:3px}
+.etat-ciel span{text-decoration:underline dotted 1px var(--accent-doux);text-underline-offset:5px}
+.table .entree:has(+.etat-ciel){padding-bottom:0} .table .entree+.etat-ciel{margin-bottom:16px}
+.etat-ciel::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:8px;vertical-align:2px;background:#8a8078}
+.etat-ciel.resonance::before{background:#9db383} .etat-ciel.tension::before{background:#dfa277}
+.voix-ciel:focus-visible,.faits button:focus-visible,.paire button:focus-visible,.ciel-mini>button:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px;border-radius:3px}
+@media (max-width:350px){.ciel-mini{grid-template-columns:78px 1fr;gap:10px}.chiffre{left:-46px;font-size:21px}}
+
+/* ═══ Le Portrait : sept chapitres, un nœud sur la marge pour chacun (maquettes/portrait_carnet.html) ═══ */
+.chapitre[data-lu]{scroll-margin-top:14px} .chapitre[data-lu]+.chapitre[data-lu]{margin-top:48px}
+.chapitre>.titre-page{margin:0}
+.feuille .chapitre>.point{left:-39px;top:-8px;transform:none;width:44px;height:44px}
+.feuille .chapitre>.point i{width:11px;height:11px;border:1px solid var(--accent-doux);background:#211c16;transition:background .3s}
+.feuille .chapitre>.point[aria-pressed="true"] i{background:var(--accent)}
+.chapitre.lu::before{content:'';position:absolute;left:-17px;top:14px;bottom:-62px;width:1px;background:var(--accent);opacity:.75} .chapitre.lu.dernier::before{bottom:0}
+.intro{margin-top:6px}
+.carte-n{display:grid;grid-template-columns:104px 1fr;gap:18px;align-items:center;margin:16px 0 14px;width:100%;background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.carte-n img{display:block;width:104px;aspect-ratio:256/450;border-radius:7px;box-shadow:0 4px 12px rgba(0,0,0,.45)}
+.carte-n b{display:block;font-weight:400;font-size:22px;line-height:30px} .carte-n .petit{display:block}
+.carte-n:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px;border-radius:3px}
+.chantier{padding:14px 0} .chantier b{display:block;font-weight:400;font-size:18px;line-height:26px} .chantier .petit{display:block}
+
+@media (max-width:350px){.feuille .chapitre>.point{left:-35px}.chapitre.lu::before{left:-13px}.carte-n{grid-template-columns:84px 1fr;gap:14px}.carte-n img{width:84px}}
+
+/* ═══ Le Ciel : la planche, puis quatre chapitres (maquettes/ciel_carnet.html) ═══ */
+.planche{margin:20px -16px 0 -10px} .planche svg{display:block}
+.planche>svg{width:100%;max-width:420px;margin:0 auto;fill:none;stroke:#a8936a;stroke-width:.8;stroke-linecap:round;stroke-linejoin:round;cursor:pointer;touch-action:manipulation}
+.planche .fin{stroke-width:.45;opacity:.75} .planche .mai{stroke-width:.5;opacity:.6} .planche .li{stroke-width:.9;opacity:.62;transition:opacity .25s} .planche .fluide{stroke:#9db383} .planche .tendu{stroke:#dfa277}
+.planche .vise .li,.planche svg.vise .li{opacity:.13} .planche svg.vise .li.vu{opacity:1;stroke-width:1.5}
+.planche .terre{fill:rgba(0,0,0,.2);stroke:none} .planche .hor{stroke:var(--accent);stroke-width:1.1}
+.planche .sg{stroke-width:1.5;color:#b3a68a;stroke:currentColor;opacity:.85} .planche .as{stroke:#ece0bd;color:#ece0bd;stroke-width:1.55} .planche .voix{stroke:var(--accent);color:var(--accent);stroke-width:1.9}
+.planche text{font:italic 19px var(--serif);fill:currentColor;stroke:none} .planche .halo{fill:#28221a;stroke:none;transition:fill .2s} .planche .halo.bas{fill:#201b15} .planche .choisi .halo{fill:#4a3e24;stroke:var(--accent);stroke-width:.9}
+.planche figcaption{margin:8px 16px 0 10px;min-height:102px} .planche .aide{margin:0 16px 0 10px} .planche .entree[disabled]{cursor:default} .planche .entree[disabled] .rang::after{content:none}
+.planche figcaption .petit{display:inline} .planche figcaption .ou:not(:empty){display:block}
+.planche+.reprise-fil{padding:0;margin-top:8px} .planche+.reprise-fil .ou{text-decoration:none}
+#vue-ciel .table{margin-top:8px} .table .signe{top:17px;left:-46px}
+.mention{margin-top:48px;border-top:1px solid rgba(179,166,138,.16);padding-top:16px}
+/* ses pages de lecture : des plis, puis une question à emporter */
+.plis{margin-top:32px;border-bottom:1px solid rgba(179,166,138,.16)} .pli{border-top:1px solid rgba(179,166,138,.16)} .pli summary{list-style:none;cursor:pointer;min-height:48px;padding:12px 0} .pli summary::-webkit-details-marker{display:none}
+.pli .texte{padding:0 0 20px} .lecture h4{font-weight:400;font-style:italic;font-size:18px;line-height:26px;color:var(--accent-doux);margin:24px 0 6px} .pli h4:first-child{margin-top:0}
+.aere{margin-top:20px} .lecture h3+.aere{margin-top:0} .lecture .texte.aere p+p{text-indent:0;margin-top:12px}
+.invite{margin:24px 0 4px}
+.question{display:block;width:100%;padding:14px 0;min-height:48px;background:none;border:0;border-top:1px solid rgba(179,166,138,.16);font:inherit;color:inherit;text-align:left;cursor:pointer} .aere+.question{margin-top:28px}
+.question span{display:block} .question .q{font-size:20px;line-height:30px;color:var(--accent-doux);text-wrap:pretty} .question:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px;border-radius:3px}
+.degre{margin-top:32px}
+.trace{border-top:1px solid rgba(179,166,138,.16);padding-top:14px} .trace:empty{display:none} .trace .carnet-but{margin:4px 0 14px}
+@media (max-width:350px){.table .signe{left:-41px}}
+
+/* ═══ La page de lecture : la marge se dore à mesure qu'on lit ═══ */
+.lecture{position:fixed;inset:0;z-index:60;overflow-y:auto;overscroll-behavior:contain;padding:14px 18px 48px 12px;animation:page-tourne .35s ease-out;
+  background:linear-gradient(rgba(20,17,16,.6),rgba(20,17,16,.45)),url('/static/img/metierAtisser1_mobile.webp?v={{ vstat }}') center/cover}
+.lecture[hidden]{display:none}
+@keyframes page-tourne{from{opacity:0;transform:translateX(10px)}}
+.lecture .feuille{max-width:640px;margin:0 auto}
+.lecture .retour{position:sticky;top:-14px;z-index:3;margin:-32px -24px 12px calc(-1 * var(--corps));padding:0 16px 0 var(--corps);background:linear-gradient(#29231a 78%,transparent);border-radius:3px 6px 0 0}
+.retour .lien-page{padding-right:16px}
+.fil-lu{position:absolute;z-index:4;left:calc(var(--marge) - 1px);top:0;width:1px;height:0;background:var(--accent);box-shadow:0 0 6px rgba(217,185,92,.45)}
+.lecture h2{font-weight:400;font-size:32px;line-height:38px;letter-spacing:-.01em;text-wrap:balance}
+.lecture h2:focus{outline:0}
+.lecture .chapeau{font-size:21px;line-height:32px;margin-top:20px;text-wrap:pretty}
+.lecture h3{font-weight:400;font-style:italic;font-size:21px;line-height:28px;color:var(--accent-doux);margin:44px 0 10px}
+.lecture .texte p{font-size:18px;line-height:30px;text-wrap:pretty} .lecture .texte p+p{text-indent:1.4em}
+.lecture .grande{display:block;width:148px;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.5);margin-top:20px}
+.lecture .apres{margin-top:44px;border-top:1px solid rgba(179,166,138,.16);padding-top:8px} .lecture .ensuite{margin-top:32px}
+@media (min-width:600px){.lecture{padding-top:40px}.lecture .retour{top:-40px}.lecture .feuille{padding-right:56px}}
+@media (prefers-reduced-motion:reduce){.lecture{animation:none}}
+
+/* ═══ Les pages qui s'ouvrent ═══ */
+.accueil-jour{padding-left:12px;padding-right:12px} .accueil-carte{padding:0 7px 8px 0}
+.accueil-carte>.carte{margin:0}
+#accueil-jour .accueil-carte{max-width:467px} #accueil-jour .jour-message{font-size:25px;line-height:38px;margin-top:20px}
+#accueil-jour .carte{padding-bottom:20px} #accueil-jour .lien-page{margin-top:20px;font-size:18px}
+@media (max-width:350px){ #accueil-jour .jour-message{font-size:22px;line-height:34px}}
+.accueil-carte .miroir{font-size:21px;line-height:32px} .accueil-carte .chapo{font-size:23px;line-height:30px;margin-bottom:16px}
+.voile{padding:12px 18px 24px 12px} .panneau{max-width:560px;padding-top:0}
+.panneau-haut{top:-12px;margin:0 -24px 0 calc(-1 * var(--corps));padding:10px 14px 8px var(--corps);background:#29231a;border-color:rgba(179,166,138,.16);border-radius:3px 6px 0 0}
+@media (max-width:350px){.panneau-haut{margin-right:-18px}}
+.panneau-haut .chapo{margin:0} .fermer{min-width:44px;min-height:44px}
+.angle-plein-fermer{width:44px;height:44px;background:rgba(20,17,16,.8);color:var(--encre)}
+.journal-page{background:none;border-radius:0;padding:0} .journal-page::after{display:none}
+.journal-page textarea{border-radius:0;font-family:'Homemade Apple',var(--serif);font-size:18px;line-height:36px;word-spacing:.22em;min-height:144px;padding:0 4px;
+  background:repeating-linear-gradient(transparent 0 34px,rgba(179,166,138,.26) 34px 35px,transparent 35px 36px)}
+.journal-page textarea::placeholder{font-size:17px;word-spacing:normal;color:var(--encre2)}
+.journal-texte-lu{font-family:'Homemade Apple',var(--serif);font-size:16px;line-height:34px;word-spacing:.22em;color:var(--accent-doux);overflow-wrap:anywhere}
+.journal-entree,.journal-note,.journal-a-propos,.journal-source{background:none;border:0;border-radius:0;box-shadow:none;padding:0}
+.journal-entree{border-top:1px solid rgba(179,166,138,.16);padding:14px 36px 6px 0} .journal-entree:hover{outline:0}
+.journal-liste{gap:8px} .journal-suppr{top:4px;right:-10px;width:44px;height:44px;opacity:.7} .journal-deposer{min-height:44px}
+.journal-date{font-size:15px;color:var(--encre2)} .journal-pages-titre{text-align:left;font-size:17px}
+
+.journal-titre,.detail-titre{font-weight:400} .detail-titre::first-letter{text-transform:uppercase} .detail-nombre{letter-spacing:0}
+.journal-source{text-align:left;min-height:32px;color:var(--encre2)} .piste-fond-horizon{border:0;padding:0}
+
+/* les champs et les boutons */
+input:not([type=checkbox]),textarea,select,.chip-choix,.suggestions{font-size:17px;border-radius:4px;background-color:rgba(0,0,0,.18)}
+input:not([type=checkbox]),select{padding-left:10px;padding-right:10px} label{margin-bottom:4px} .bouton{border-radius:4px;font-size:17px;font-weight:400;min-height:48px}
 </style>
 </head>
 <body>
@@ -1548,12 +1738,6 @@ details.tiroir[open]>summary .tiroir-chev{transform:rotate(180deg)}
           naissent tes conseils du jour, tissés pour toi seul·e.</p>
       </div>
       <div class="outils-haut">
-        <button id="bouton-regles" class="outil ico-seule cacher" data-vue="regles" aria-label="Les Règles">
-          <span class="etiquette-survol">Les Règles</span>
-        </button>
-        <button id="bouton-feedback" class="outil ico-seule cacher" aria-label="Un commentaire pour Martin ?">
-          <span class="etiquette-survol">Un commentaire ?</span>
-        </button>
         <div id="puce-profil" class="outil cacher"></div>
       </div>
     </div>
@@ -1568,16 +1752,16 @@ details.tiroir[open]>summary .tiroir-chev{transform:rotate(180deg)}
     </nav>
   </header>
 
-  <section id="vue-accueil" class="cacher"></section>
-  <section id="vue-jour" class="cacher"></section>
-  <section id="vue-apercu" class="cacher"></section>
-  <section id="vue-portrait" class="cacher"></section>
-  <section id="vue-ciel" class="cacher"></section>
-  <section id="vue-relations" class="cacher"></section>
+  <section id="vue-accueil" class="feuille cacher"></section>
+  <section id="vue-jour" class="feuille cacher"></section>
+  <section id="vue-apercu" class="feuille cacher"></section>
+  <section id="vue-portrait" class="feuille cacher"></section>
+  <section id="vue-ciel" class="feuille cacher"></section>
+  <section id="vue-relations" class="feuille cacher"></section>
   <section id="vue-tarot" class="cacher"></section>
-  <section id="vue-regles" class="cacher"></section>
-  <section id="vue-profils" class="cacher"></section>
-  <section id="vue-connexion" class="cacher"></section>
+  <section id="vue-regles" class="feuille cacher"></section>
+  <section id="vue-profils" class="feuille cacher"></section>
+  <section id="vue-connexion" class="feuille cacher"></section>
 </div>
 
 <div id="voile" class="voile cacher"><div class="panneau" id="panneau"></div></div>
@@ -1788,36 +1972,94 @@ function aide(titre, texte, source) {
     <p>${T(texte)}${source ? ' <em>' + T(source) + '</em>' : ''}</p></details>`;
 }
 
-/* L'anneau d'un cycle (année sur 9, mois sur 9…) : le chiffre au centre, la
-   position dans le cycle en anneau autour — plus lisible d'un coup d'œil que
-   « 3 sur 9 », et ça reste sobre : un simple contour, une seule section
-   allumée, pas un graphique de jeu vidéo. */
-function anneauCycle(valeur, total, taille = 60) {
-  const cx = taille / 2, cy = taille / 2, r = taille / 2 - 6, epaisseur = 5;
-  const pas = 360 / total, ecart = 3; // degrés de vide entre deux sections
-
-  const polaire = (angle) => {
-    const a = (angle - 90) * Math.PI / 180; // -90° : la section 1 commence en haut
-    return { x: cx + r * Math.cos(a), y: cy + r * Math.sin(a) };
-  };
-  const arc = (debut, fin) => {
-    const p1 = polaire(debut), p2 = polaire(fin);
-    const grandArc = (fin - debut) > 180 ? 1 : 0;
-    return `M ${p1.x.toFixed(2)} ${p1.y.toFixed(2)} A ${r} ${r} 0 ${grandArc} 1 ${p2.x.toFixed(2)} ${p2.y.toFixed(2)}`;
-  };
-
-  let sections = '';
-  for (let i = 0; i < total; i++) {
-    const actif = (i + 1) === valeur;
-    sections += `<path d="${arc(i * pas + ecart, (i + 1) * pas - ecart)}" fill="none"
-      stroke="${actif ? 'var(--accent)' : 'var(--bord)'}"
-      stroke-width="${actif ? epaisseur + 1.5 : epaisseur}" stroke-linecap="butt"/>`;
-  }
-  return `<svg viewBox="0 0 ${taille} ${taille}" width="${taille}" height="${taille}" class="anneau-cycle">
-    ${sections}
-    <text x="${cx}" y="${cy}" text-anchor="middle" dominant-baseline="central" class="anneau-cycle-chiffre">${valeur}</text>
-  </svg>`;
+/* Un cycle de neuf (l'année, le mois) : neuf nœuds sur un anneau. Le premier
+   est en haut, on tourne vers la droite, le doré est le tien. En rond, jamais
+   en ligne : après le neuvième, un nouveau cycle commence (Martin, 2026-12-29). */
+function cycleNeuf(n, grand = false) {
+  const pts = [...Array(9)].map((_, k) => [32 + 25 * Math.sin(k * 40 * Math.PI / 180), 32 - 25 * Math.cos(k * 40 * Math.PI / 180)]);
+  const [x, y] = pts[n - 1];
+  return `<svg class="cycle${grand ? ' grand' : ''}" viewBox="0 0 64 64" role="img" aria-label="${n} sur 9"><circle class="tour9" cx="32" cy="32" r="25"/>
+    ${n > 1 ? `<path class="fait" d="M32 7A25 25 0 ${n > 5 ? 1 : 0} 1 ${x.toFixed(1)} ${y.toFixed(1)}"/>` : ''}
+    ${pts.map(([a, b], k) => `<circle class="${k + 1 === n ? 'ici' : k + 1 < n ? 'fait' : 'reste'}" cx="${a.toFixed(1)}" cy="${b.toFixed(1)}" r="${k + 1 === n ? 4.6 : 2.5}"/>`).join('')}
+    ${grand ? `<text x="32" y="39.5" text-anchor="middle">${n}</text>` : ''}</svg>`;
 }
+
+/* Les lettres de livre : apostrophe courbe, espace insécable devant « ? ! : ; ». */
+const TY = x => T(x).replace(/'/g, '’').replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
+const maj = x => { const t = String(x ?? ''); return t.charAt(0).toUpperCase() + t.slice(1); };
+
+/* Un long texte, en paragraphes de 45 à 70 mots, coupés en fin de phrase. */
+function enParagraphes(texte) {
+  return String(texte || '').split('\n\n').filter(x => x.trim()).map(bloc => {
+    const mots = x => x.split(/\s+/).length, total = mots(bloc.trim()), out = [[]];
+    let vu = 0;
+    for (const ph of bloc.trim().split(/(?<=[.!?])\s+/)) {
+      if (out.at(-1).reduce((n, x) => n + mots(x), 0) >= 42 && total - vu >= 22) out.push([]);
+      out.at(-1).push(ph); vu += mots(ph);
+    }
+    return out.map(p => `<p>${TY(p.join(' '))}</p>`).join('');
+  }).join('');
+}
+
+/* Un signe, un astre ou un élément avec son article, puis « à la Vierge », « du Bélier ». */
+const ART_ELEMENT = { Eau: "l'Eau", Feu: 'le Feu', Air: "l'Air", Terre: 'la Terre' };
+const nomCiel = x => ART_ELEMENT[x] || (LEX.planetes?.[x] ? nomPlanete(x) : ({ Vierge: 'la ', Balance: 'la ', Gémeaux: 'les ', Poissons: 'les ' }[x] || 'le ') + x);
+const aLe = x => x.startsWith('le ') ? 'au ' + x.slice(3) : x.startsWith('les ') ? 'aux ' + x.slice(4) : 'à ' + x;
+const deLe = x => x.startsWith('le ') ? 'du ' + x.slice(3) : x.startsWith('les ') ? 'des ' + x.slice(4) : 'de ' + x;
+const deNom = nom => (/^[aeiouyàâäéèêëîïôöùûü]/i.test(nom) ? 'd’' : 'de ') + nom;
+/* Le lexique ponctue au tiret long ; la page, elle, prend des parenthèses ou un deux-points. */
+const sansTiret = x => String(x || '').replace(/ — ([^—]+?) — /g, ' ($1) ').replace(/ — /g, ' : ');
+
+/* Une page de lecture. `pages` : {id: () => {sur, titre, corps, suite, ensuite, pret}} ; la
+   suite mène à une autre page du même groupe. Fermer ramène là où on était. */
+let lectureOu = null;
+function ouvrirLecture(pages, id, retour) {
+  let e = $('#lecture');
+  if (!e) {
+    e = document.createElement('div');
+    e.id = 'lecture'; e.className = 'lecture'; e.hidden = true;
+    e.setAttribute('role', 'dialog'); e.setAttribute('aria-modal', 'true');
+    document.body.appendChild(e);
+    e.addEventListener('scroll', lectureFil, { passive: true });
+    e.addEventListener('click', x => { if (x.target === e) fermerLecture(); });
+    e.addEventListener('toggle', lectureFil, true);
+  }
+  if (e.hidden) lectureOu = document.activeElement;
+  const p = pages[id](), s = p.suite && pages[p.suite] ? pages[p.suite]() : null;
+  e.setAttribute('aria-label', p.titre);
+  e.innerHTML = `<div class="feuille"><span class="fil-lu"></span>
+    <div class="retour"><button type="button" class="lien-page" id="lecture-fermer">‹\u00a0 ${T(retour)}</button></div>
+    <p class="petit ital">${TY(p.sur)}</p><h2>${TY(maj(p.titre))}</h2>${p.corps}
+    ${s ? `<div class="ensuite"><p class="petit ital">${p.ensuite || 'Ensuite'}</p><button type="button" class="entree" id="lecture-suite">
+      <span class="rang"><b>${TY(maj(s.titre))}</b></span><span class="petit">${TY(maj(s.sous || s.sur))}</span></button></div>` : ''}</div>`;
+  e.hidden = false; e.scrollTop = 0;
+  document.body.style.overflow = 'hidden';
+  $('#lecture-fermer').onclick = fermerLecture;
+  e.querySelectorAll('[data-en-grand]').forEach(b => b.onclick = () => carteEnGrand());
+  if (s) $('#lecture-suite').onclick = () => ouvrirLecture(pages, p.suite, retour);
+  p.pret?.(e);
+  $('#lecture-fermer').focus({ preventScroll: true });
+  lectureFil();
+}
+function lectureFil() {
+  const e = $('#lecture'), f = e?.querySelector('.feuille');
+  if (!f) return;
+  const reste = e.scrollHeight - e.clientHeight;
+  e.querySelector('.fil-lu').style.height = f.offsetHeight * (reste > 0 ? Math.min(1, e.scrollTop / reste) : 1) + 'px';
+}
+function fermerLecture() {
+  const e = $('#lecture');
+  if (!e || e.hidden) return;
+  e.hidden = true;
+  document.body.style.overflow = '';
+  lectureOu?.focus({ preventScroll: true });
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#carte-plein')?.classList.contains('ouvert') && !$('#angle-plein')?.classList.contains('ouvert')) fermerLecture(); });
+const sectionsLecture = (d, liste) => liste.filter(([k]) => d?.[k])
+  .map(([k, nom]) => `<h3>${TY(nom)}</h3><div class="texte">${enParagraphes(d[k])}</div>`).join('');
+const chapeau = x => x ? `<p class="chapeau">${TY(x)}</p>` : '';
+const aideLivre = (titre, ...textes) => `<details class="aide"><summary>${TY(titre)}</summary>${textes.filter(Boolean).map(x => `<p>${TY(x)}</p>`).join('')}</details>`;
+
 
 /* ═══════════════════════════════════════════════════════════
    PROFILS — créer, changer, MODIFIER, supprimer.
@@ -2081,11 +2323,9 @@ function ouvrirFormulaire(profil = null) {
   $('#vue-accueil').innerHTML = `<div class="carte">
     <div class="chapo">${profil ? 'Modifier le profil' : 'Pour commencer'}</div>
     ${profil ? '' : `<p style="font-family:var(--serif);font-size:18px;margin-bottom:6px">
-        Ta Trame ne prédit rien. Elle tend un miroir.</p>
+        Ta date de naissance est un point de départ.</p>
       <p style="font-size:14px;color:var(--encre2)">
-        Ta date de naissance n'est pas un destin : c'est un point de départ.
-        Ce que tu vas lire décrit un schéma que tu as reçu — non pour t'y enfermer,
-        mais pour que tu le voies.</p>`}
+        Ce que tu vas lire t'aide à mieux te connaître, à ton rythme.</p>`}
     ${!profil && profils.length ? `<p class="quoi" style="margin-bottom:12px">
       Tu es connecté à « ${T(nomCompteActif())} » : le profil créé ici deviendra un
       <b>thème de ce compte</b>, pas un nouveau compte (pas de mot de passe propre).
@@ -2474,7 +2714,6 @@ function montrerAccueilJour(force) {
   acc.classList.add('ouvert');
   acc.setAttribute('aria-hidden', 'false');
   document.body.style.overflow = 'hidden';            // pas de scroll derrière
-  $('#accueil-fermer').onclick = fermerAccueilJour;
   return true;
 }
 
@@ -2718,27 +2957,41 @@ function fermerBullePlace() {
 }
 function ouvrirPlaceCarteJour(idZone, pilule) {
   const place = PLACES_CARTES_JOUR[idZone];
-  if (!place) return;
-  const meme = bullePlace && bullePlace.dataset.zone === idZone;
+  if (place) ouvrirBulle(idZone, place.titre, place.texte, pilule);
+}
+function ouvrirBulle(cle, titre, texte, ancre) {
+  const meme = bullePlace && bullePlace.dataset.zone === cle;
   fermerBullePlace();
-  if (meme || !pilule) return;
+  if (meme || !ancre) return;
   const b = document.createElement('div');
   b.className = 'bulle-trame bulle-place';
-  b.dataset.zone = idZone;
+  b.dataset.zone = cle;
   b.setAttribute('role', 'dialog');
-  b.setAttribute('aria-label', place.titre);
-  b.innerHTML = `<h3>${T(place.titre)}</h3><p>${T(place.texte)}</p>`;
+  b.setAttribute('aria-label', titre);
+  b.innerHTML = `<h3>${T(titre)}</h3><p>${T(texte)}</p>`;
   document.body.appendChild(b);
-  const r = pilule.getBoundingClientRect(), l = b.offsetWidth;
+  const r = ancre.getBoundingClientRect(), l = b.offsetWidth;
   const centre = r.left + r.width / 2;
   const gauche = Math.max(12, Math.min(centre - l / 2, document.documentElement.clientWidth - l - 12));
   b.style.left = (gauche + scrollX) + 'px';
   b.style.top = (r.bottom + scrollY + 10) + 'px';
   b.style.setProperty('--fleche', (centre - gauche) + 'px');
   bullePlace = b;
+  // Tout en bas de l'écran, la page monte juste assez pour lire la bulle.
+  const manque = b.getBoundingClientRect().bottom + 12 - innerHeight;
+  if (manque > 0) scrollBy({ top: manque, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
 }
+
+/* « Ton ciel appuie / te met au défi / est neutre » : touché, l'état s'explique
+   sur place dans la même bulle que Le Jour (Martin, 2026-12-29). Le texte vient
+   du lexique, un seul endroit à corriger. `cle` distingue deux états identiques. */
+const etatCiel = (e, cle) => e ? `<button type="button" class="etat-ciel ${T(e)}" data-etat="${T(e)}" data-bulle="${T(cle)}" aria-haspopup="dialog"><span>${TY(maj(nomEtat(e)))}</span></button>` : '';
+document.addEventListener('click', ev => {
+  const el = ev.target.closest('[data-etat]');
+  if (el) ouvrirBulle('etat-' + el.dataset.bulle, maj(nomEtat(el.dataset.etat)), String(terme(el.dataset.etat).quoi || '').replace(/'/g, '’'), el);
+});
 document.addEventListener('click', e => {
-  if (bullePlace && !bullePlace.contains(e.target) && !e.target.closest('.carte-jour-place')) fermerBullePlace();
+  if (bullePlace && !bullePlace.contains(e.target) && !e.target.closest('.carte-jour-place,[data-etat]')) fermerBullePlace();
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') fermerBullePlace(); });
 
@@ -2785,7 +3038,8 @@ function fermerCartePlein() {
   const fini = () => {
     vue.classList.remove('ouvert', 'fermant');
     vue.setAttribute('aria-hidden', 'true');
-    document.body.style.overflow = '';
+    // Une page de lecture peut être ouverte dessous : la feuille reste alors immobile.
+    document.body.style.overflow = $('#lecture')?.hidden === false ? 'hidden' : '';
     fermetureCartePleinEnCours = false;
     // Le texte n'existe qu'ici, jamais en ligne — pas de retour à faire sur la
     // zone d'origine : elle est déjà réduite à l'image seule (voir ligneCarte).
@@ -2934,7 +3188,7 @@ function fermerAnglePlein() {
   const fini = () => {
     vue.classList.remove('ouvert', 'fermant');
     vue.setAttribute('aria-hidden', 'true');
-    document.body.style.overflow = '';
+    document.body.style.overflow = $('#lecture') && !$('#lecture').hidden ? 'hidden' : '';   // une page de lecture attend peut-être dessous
     fermetureAnglePleinEnCours = false;
   };
   const reduit = matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -2980,7 +3234,6 @@ function momentDuJour() {
   return 'ce soir';
 }
 function dateDuJourJournal() {
-  const JOURS = ['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
   const d = new Date();
   return `${momentDuJour()} · ${JOURS[d.getDay()]} ${d.getDate()} ${MOIS[d.getMonth()]}`;
 }
@@ -3122,7 +3375,7 @@ function ouvrirJournal(nomOrigine, texteOrigine, miroirOrigine) {
 /* Une carte cliquable d'angle du jour : même bloc .pont que partout
    ailleurs (icône + titre + résumé), mais un clic ouvre le PLEIN ÉCRAN
    (titre + corps complet) au lieu de déplier un tiroir. */
-function angleCarte({nom, resume, ico, corpsHTML}) {
+function angleCarte({nom, resume, quand = '', corpsHTML}) {
   const id = 'ac-' + Math.random().toString(36).slice(2, 9);
   // Le plein écran doit montrer le message PRINCIPAL (resume, déjà visible
   // sur la tuile repliée) en plus des détails (corpsHTML, jusque-là
@@ -3132,19 +3385,12 @@ function angleCarte({nom, resume, ico, corpsHTML}) {
     const el = document.getElementById(id);
     if (el) el.onclick = () => ouvrirAnglePlein(nom, corpsComplet);
   }, 0);
-  // Même rangée qu'un tiroir (padding, typo, hover) — clique = plein écran
-  // au lieu d'un dépli inline. Se mêle donc sans couture à des tiroirs dans
-  // le même groupe (voir « Explorer », chargerJour). Les tiroirs imbriqués
-  // dans corpsHTML (ex. « Dans le ciel ») ne deviennent visibles/dépliables
-  // qu'une fois là — jamais avant, dans la liste principale.
-  return `<div class="rangee-angle" id="${id}">
-    ${ico ? `<span class="tiroir-ico">${ico}</span>` : ''}
-    <span class="tete">
-      <span class="tiroir-nom">${T(nom)}</span>
-      ${resume ? `<span class="tiroir-resume compact">${resume}</span>` : ''}
-    </span>
-    <span class="chev-plein" aria-hidden="true">⌄</span>
-  </div>`;
+  // Une rangée de table des matières : le nom, la première phrase, et toute la
+  // page au toucher. Les détails de corpsHTML n'apparaissent qu'une fois là.
+  return `<button type="button" class="entree" id="${id}">
+    <span class="rang"><b>${T(nom)}</b>${quand ? `<i>${quand}</i>` : ''}</span>
+    ${resume ? `<span class="petit">${premierePhrase(resume)}</span>` : ''}
+  </button>`;
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -3384,10 +3630,6 @@ const iconoSigne = (nom, taille = 20) => {
   const inner = ICONES_ZODIAQUE[nom];
   return inner ? icono(inner, taille) : '';
 };
-/* Un nom de signe précédé de son glyphe — l'usage inline le plus fréquent
-   (« en Bélier », « tous en Lion »). Le glyphe est absent si le signe
-   n'est pas dans la table (corpus en construction). */
-const signeOrne = (nom, taille = 17) => `${iconoSigne(nom, taille) ? `<span class="signe-ico">${iconoSigne(nom, taille)}</span>` : ''}${T(nom)}`;
 
 function tiroir({nom, resume, corps, open = false, ico = ''}) {
   return `<details class="tiroir"${open ? ' open' : ''}>
@@ -3454,8 +3696,8 @@ function domaineCarte(domaine, label) {
 // nombres et n'affiche jamais ce message (voir vuePortrait).
 function msgThemeIncomplet() {
   return `<div class="carte">
-    <p class="quoi">Cette lecture demande l'heure et le lieu de naissance
-      (Ascendant, maisons) — pour l'instant, seule la date est connue.</p>
+    <p class="quoi">Cette lecture demande l'heure et le lieu de naissance.
+      Pour l'instant, seule la date est connue.</p>
     <button class="bouton discret" id="mti-completer">Ajouter l'heure et le lieu</button>
   </div>`;
 }
@@ -3477,26 +3719,61 @@ function rendreSqueletteJour() {
   const carteDos = v => `<div class="carte-jour-zone" style="cursor:default">` +
     `<span class="carte-jour"><img class="dos" src="/static/cartes/mini/dos_${v}.webp?v={{ vstat }}" alt=""></span></div>`;
   $('#vue-jour').innerHTML = `
-    <div class="carte" style="text-align:center;padding:20px 22px 18px">
-      <div class="squelette-ligne" style="width:42%;margin:4px auto 0"></div>
-      <div class="squelette-ligne courte" style="width:26%;margin:10px auto 0"></div>
-    </div>
-    <div class="jour-section">Tes cartes du jour</div>
-    <div class="jour-groupe" style="padding:2px 2px 8px">
-      <div class="pont carte-jour-paire" style="margin-top:14px">${[2, 4, 1].map(carteDos).join('')}</div>
-    </div>
-    <div class="carte" style="margin-top:14px">
-      <div class="squelette-ligne" style="width:70%"></div>
-      <div class="squelette-ligne"></div>
-      <div class="squelette-ligne"></div>
-      <div class="squelette-ligne courte"></div>
-    </div>`;
+    <div class="squelette-ligne courte" style="height:26px;margin-top:4px"></div>
+    <div class="squelette-ligne" style="width:70%"></div>
+    <div style="margin-top:32px">${'<div class="squelette-ligne" style="height:20px"></div>'.repeat(3)}
+      <div class="squelette-ligne courte" style="height:20px"></div></div>
+    <div class="jour-partie">${signe(ICONES_NAV.tarot)}<h2 class="titre-page">Tes cartes du jour</h2>
+      <div class="jour-cartes">${[2, 4, 1].map(carteDos).join('')}</div></div>`;
+}
+
+/* Un repère dans la marge, à côté d'un titre de la page. */
+const signe = (trait, taille = 20) => `<span class="signe" aria-hidden="true">${icono(trait, taille)}</span>`;
+const JOURS = ['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+const dateLongue = d => { const x = `${JOURS[d.getDay()]} ${d.getDate() === 1 ? '1er' : d.getDate()} ${MOIS[d.getMonth()]}`; return x[0].toUpperCase() + x.slice(1); };
+
+/* Le bas de la page du Jour : les réglages et les pages de service. */
+function piedJour(rappels) {
+  return `<div class="jour-pages">
+    ${rappels ? '<button type="button" class="lien-page petit ital" id="bouton-notifs">Régler tes rappels</button>' : ''}
+    <button type="button" class="lien-page petit ital" onclick="montrerVue('regles')">Les Règles</button>
+    <button type="button" class="lien-page petit ital" onclick="ouvrirFeedback()">Un commentaire pour Martin</button></div>`;
+}
+
+/* Écrire à même la page du Jour. Les mots rejoignent le journal ; en cas
+   d'échec, ils restent sur la page. */
+function brancherMotsJour(brouillon) {
+  const c = $('#jour-mots'), b = $('#jour-garder'), etat = $('#jour-mots-etat'), pid = profilId;
+  const suivre = () => {
+    c.style.height = 'auto';
+    if (c.scrollHeight) c.style.height = Math.max(3, Math.ceil(c.scrollHeight / 36)) * 36 + 'px';
+    b.disabled = !c.value.trim();
+  };
+  c.value = brouillon; suivre();
+  c.oninput = () => { etat.textContent = ''; suivre(); };
+  b.onclick = async () => {
+    const texte = c.value.trim();
+    if (!texte) return;
+    b.disabled = true;
+    try {
+      const rep = await fetch(`/api/journal/${pid}`, {
+        method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({texte}) });
+      const r = await rep.json();
+      if (!rep.ok || r.erreur) throw new Error(r.erreur || '');
+      if (c.value.trim() === texte) c.value = '';
+      etat.textContent = "C'est dans ton journal.";
+    } catch (e) {
+      etat.textContent = e.message === 'verrouille' ? 'Reconnecte-toi à ton compte pour garder ces mots.'
+        : "Tes mots sont encore sur la page : ils n'ont pas pu être gardés. Réessaie dans un instant.";
+    }
+    suivre();
+  };
 }
 
 async function chargerJour(donnees) {
   const j = donnees || await (await fetch(`/api/jour/${profilId}`)).json();
   if (j.complet === false) {
-    $('#vue-jour').innerHTML = msgThemeIncomplet();
+    $('#vue-jour').innerHTML = msgThemeIncomplet() + piedJour(false);
     câblerMsgThemeIncomplet();
     return;
   }
@@ -3574,9 +3851,6 @@ async function chargerJour(donnees) {
      date + la mini-lune ouvre le détail de la phase — c'est littéralement ce
      que cette ligne annonce (demande de Martin, 2026-09-15). */
   const lm = t.lune_maison, ph = t.phase;
-  const enteteJour = `<div class="date">${miniLune}${d.getDate()} ${MOIS[d.getMonth()]} ${d.getFullYear()}</div>
-      <div class="lune">La Lune éclaire ${T(nomMaison(lune.maison))} · ${T(nomPhase(phase))}</div>`;
-
   const corpsPhase = (ph && ph.miroir) ? `
       <div class="miroir" style="font-size:16px">${T(ph.miroir)}</div>
       <p class="quoi" style="margin:4px 0 10px">${nomPhase(phase)} — ${quoiPhase(phase)}</p>
@@ -3590,11 +3864,11 @@ async function chargerJour(donnees) {
     }, 0);
   }
 
-  let html = `<div class="carte" id="${corpsPhase ? idEntete : ''}"
-      style="text-align:center;padding:20px 22px 18px${corpsPhase ? ';cursor:pointer;position:relative' : ''}">
-      <div class="jour-entete" style="margin-bottom:0;padding-bottom:0;border-bottom:0">${enteteJour}</div>
-      ${corpsPhase ? `<span class="chev-plein" aria-hidden="true" style="position:absolute;right:18px;top:50%">⌄</span>` : ''}
-    </div>`;
+  const nomP = nomPhase(phase);
+  const ligneLune = `<span class="signe" aria-hidden="true">${miniLune}</span>${T(nomP)}. ${/Lune/.test(nomP) ? 'Elle' : 'La Lune'} éclaire ${T(nomMaison(lune.maison))}.`;
+  let html = `<h2 class="jour-date">${dateLongue(d)}</h2>
+    ${corpsPhase ? `<button type="button" class="jour-lune petit ital" id="${idEntete}">${ligneLune}</button>`
+      : `<p class="jour-lune petit ital">${ligneLune}</p>`}`;
 
   /* ═══ LE CHANGEMENT DE CYCLE — un indicateur, PAS un second message du jour.
      Le mois personnel tourne le 1er du mois, l'année personnelle le 1er
@@ -3636,6 +3910,7 @@ async function chargerJour(donnees) {
      horloges, trois cartes : le calendrier (le monde), le ciel élu + les
      nombres (l'arcane perso), les luminaires (la mineure) — aucune ne double
      l'autre. */
+  let cartesJour = '';
   if (j.carte_min || j.carte_jour || j.carte_perso) {
     const cj = j.carte_jour, cp = j.carte_perso, cm = j.carte_min;
     /* Chaque carte affiche son dos en grille (le dos seul, jamais de texte en
@@ -3648,7 +3923,7 @@ async function chargerJour(donnees) {
        chaque visite. Le dos d'origine reste le repli des faces manquantes. */
     const DOS_PAR_ZONE = { 'z-carte-maj': 2, 'z-carte-perso': 4, 'z-carte-min': 1 };
     const dosZone = zoneId => `/static/cartes/mini/dos_${DOS_PAR_ZONE[zoneId] || 1}.webp?v={{ vstat }}`;
-    const ligneCarte = (zoneId, src, badge, badgeCol, nom, invitation, alt, cause, lecture) => `
+    const ligneCarte = (zoneId, src, badge, nom, invitation, alt, cause, lecture) => `
       <div class="carte-jour-zone" id="${zoneId}" title="Clique pour l'agrandir"
            data-jour="${j.date}"
            data-src="${avecV(src)}" data-nom="${T(nom)}" data-invitation="${T(invitation || '')}"
@@ -3658,20 +3933,18 @@ async function chargerJour(donnees) {
                onerror="this.onerror=null;this.src='/static/cartes/mini/dos.webp?v={{ vstat }}'">
           <img class="dos" src="${dosZone(zoneId)}" alt="">
         </span>
-        <span class="carte-jour-place" role="button" tabindex="0" title="Ce que signifie cette place"
-              style="display:inline-block;font-size:9.5px;text-transform:uppercase;letter-spacing:.12em;color:${badgeCol};border:1px solid ${badgeCol};border-radius:12px;padding:4px 10px;cursor:pointer">${badge}</span>
+        <span class="carte-jour-place" role="button" tabindex="0" title="Ce que signifie cette place">${badge}</span>
       </div>`;
     /* Résonance : le monde et toi lisez la même arcane aujourd'hui (~5 % des
        jours). Dite une fois, sous le rang — pas un état, une rencontre. */
     const memeCarte = (cj && cp && (cp.numero % 22) === (cj.numero % 22))
-      ? `<p style="margin:10px 0 0;font-size:13.5px;color:var(--encre2);text-align:center">Le monde lit la même carte que toi aujourd'hui.</p>` : '';
-    html += `<div class="jour-section">Tes cartes du jour</div>
-      <div class="jour-groupe" style="padding:2px 2px 8px">
-        <div class="pont carte-jour-paire" style="margin-top:14px">
-          ${cj ? ligneCarte('z-carte-maj', urlCarte(cj.numero), 'Le pouls du monde', 'var(--accent)', cj.nom, cj.invitation, T(cj.nom),
+      ? `<p class="petit" style="margin-top:12px">Le monde lit la même carte que toi aujourd'hui.</p>` : '';
+    cartesJour = `<div class="jour-partie">${signe(ICONES_NAV.tarot)}<h2 class="titre-page">Tes cartes du jour</h2>
+        <div class="jour-cartes">
+          ${cj ? ligneCarte('z-carte-maj', urlCarte(cj.numero), 'Le pouls du monde', cj.nom, cj.invitation, T(cj.nom),
               "Calculée sur la date du jour seule — comme une carte de naissance se calcule sur une date de naissance. Le monde entier la partage.", cj.lecture) : ''}
-          ${cp ? ligneCarte('z-carte-perso', urlCarte(cp.numero), 'Ton arcane du jour', 'var(--accent)', cp.nom, cp.invitation, T(cp.nom), cp.cause_texte, cp.lecture) : ''}
-          ${cm ? ligneCarte('z-carte-min', urlCarteMineur(cm.suit, cm.rang), 'Ta couleur du jour', 'var(--accent)', cm.nom, cm.invitation, cm.nom,
+          ${cp ? ligneCarte('z-carte-perso', urlCarte(cp.numero), 'Ton arcane du jour', cp.nom, cp.invitation, T(cp.nom), cp.cause_texte, cp.lecture) : ''}
+          ${cm ? ligneCarte('z-carte-min', urlCarteMineur(cm.suit, cm.rang), 'Ta couleur du jour', cm.nom, cm.invitation, cm.nom,
               "La Lune du jour donne la couleur ; le Soleil, mesuré depuis ton Ascendant de naissance, donne le rang.", cm.comprendre) : ''}
         </div>
         ${memeCarte}
@@ -3728,14 +4001,12 @@ async function chargerJour(donnees) {
     // 2026-12-07 : la phrase ENTIÈRE du pas du jour, la même que la carte du
     // matin — on la reconnaît, et toucher l'approfondit.
     const apercuAujourdhui = conseilAujourdhui(titre) || premierePhrase(titre.miroir);
-    html += `<div class="carte carte-jour-hero carte-jour-hero--entree" id="${idAuj}" title="Toucher pour lire">
-      <div class="chapo">Aujourd'hui</div>
-      ${titre.sous_titre ? `<p class="quoi" style="margin:-4px 0 0">${T(titre.sous_titre)}</p>` : ''}
-      <p class="apercu-message">${T(apercuAujourdhui)}</p>
+    html += `<p class="jour-message">${T(apercuAujourdhui)}</p>
+      ${titre.sous_titre ? `<p class="petit ital">${T(titre.sous_titre)}</p>` : ''}
       ${noteRepHeros}
-      <span class="chev-plein" aria-hidden="true">⌄</span>
-    </div>`;
+      <button type="button" class="lien-page" id="${idAuj}">Lire la suite</button>`;
   }
+  html += cartesJour;
 
   // La page de la semaine : remplie par carnetRafraichir() (static/carnet.js).
   html += `<div id="carnet-jour"></div>`;
@@ -3752,7 +4023,6 @@ async function chargerJour(donnees) {
     angles += `<div class="jour-groupe">${angleCarte({
       nom: "Ce qui domine aujourd'hui",
       resume: t.transit?.miroir ? T(t.transit.miroir) : domPhrase.replace(/<[^>]*>/g, ''),
-      ico: icono(ICONES_JOUR.domine),
       // domPhrase contient du HTML (des <b> pour les noms de planètes) — on ne
       // passe PAS par aide() ici, elle échapperait ces balises via T(). On
       // reprend directement la classe .aide (même rendu discret replié) pour
@@ -3774,7 +4044,6 @@ async function chargerJour(donnees) {
     angles += `<div class="jour-groupe">${angleCarte({
       nom: 'La Lune aujourd\'hui',
       resume: T(lm.miroir),
-      ico: icono(ICONES_JOUR.lune_maison),
       corpsHTML: `
         <details class="aide"><summary>Dans le ciel</summary><p>La Lune traverse ta maison ${lune.maison} aujourd'hui.</p></details>
         <p class="quoi" style="margin:4px 0 12px">${nomMaison(lune.maison)} — ${quoiMaison(lune.maison)}</p>
@@ -3807,10 +4076,10 @@ async function chargerJour(donnees) {
   if (t.fil && t.fil.miroir) {
     filDuJour = tiroir({
       nom: 'Le fil du jour',
-      resume: '<em>Choisis quel fil tu veux suivre aujourd\'hui.</em>',
+      resume: 'Choisis quel fil tu veux suivre aujourd\'hui.',
       ico: icono(ICONES_JOUR.fil),
       corps: `
-        ${DOMAINES_JOUR.map(([d, l]) => domaineCarte(d, l)).join('')}
+        <div class="domaines">${DOMAINES_JOUR.map(([d, l]) => domaineCarte(d, l)).join('')}</div>
         ${aide("D'où vient ce fil ?", "Une strate de coaching distillée de nombreux ouvrages de développement personnel, réécrite dans la voix de Ta Trame. Choisis un domaine ; le transit dominant du jour et la phase ou la tonalité choisissent l'entrée à l'intérieur. C'est le ciel qui décide — reviens demain, ce ne sera pas la même.")}`
     });
   }
@@ -3824,7 +4093,6 @@ async function chargerJour(donnees) {
     angles += `<div class="jour-groupe">${angleCarte({
       nom: 'Nuance',
       resume: "Le ton de la Lune est contrarié aujourd'hui — ce qui semble facile demande un peu plus d'effort.",
-      ico: icono(ICONES_JOUR.nuance),
       corpsHTML: `${nuPhrase ? `<p style="font-size:15px;color:var(--encre2)">${nuPhrase}</p>` : ''}
         ${aide("D'où vient cette nuance ?", "Le signe et la maison de la Lune donnent en général le ton du jour — mais quand la Lune du jour fait elle-même un aspect dur (carré ou opposition) très exact à une planète de ton thème de naissance, cet aspect prend le dessus. Le ton habituel de la Lune ne disparaît pas : il se complique, et demande plus d'effort que d'habitude.")}`
     })}</div>`;
@@ -3897,7 +4165,8 @@ async function chargerJour(donnees) {
   // liseré doré (.jour-groupe-fil) le distingue des tiroirs neutres d'Explorer.
   // Le guide de lecture (static/guide.js, 2026-12-07) : la question du jour
   // pour lire les textes sur soi — rempli par guideRafraichir() plus bas.
-  html += `<div id="guide-jour"></div>`;
+  html += `<div class="jour-partie">${signe(ICONES_NAV.apercu)}<h2 class="titre-page">À lire aujourd'hui</h2>
+    <div class="table-jour"><div id="guide-jour"></div>`;
   if (filDuJour) {
     html += `<div class="jour-groupe jour-groupe-fil">${filDuJour}</div>`;
   }
@@ -3919,8 +4188,7 @@ async function chargerJour(donnees) {
   if (t.transit?.pensee_soir) {
     html += `<div class="jour-groupe" id="c-mediter">${angleCarte({
       nom: 'À méditer',
-      resume: 'à lire en fin de journée',
-      ico: icono(ICONES_JOUR.mediter),
+      quand: 'en fin de journée',
       corpsHTML: `<div class="miroir" style="margin-bottom:0">${T(t.transit.pensee_soir)}</div>
         ${aide("D'où vient cette pensée ?", "Elle prolonge le ciel du jour — le transit dominant qui a coloré ta journée. Là où le matin invitait à agir, celle-ci invite à regarder en arrière, une fois la journée passée. Toujours calculée sur ton thème, différente d'un jour à l'autre.")}`,
     })}</div>`;
@@ -3934,40 +4202,32 @@ async function chargerJour(donnees) {
   // déclencheur — un clic de plus qu'Explorer, cohérent avec « consulté
   // rarement ».
   if (cycles) {
-    html += `<details class="jour-section-temps-details">
-      <summary class="jour-section jour-section-temps">Le fond du temps</summary>
-      <div class="jour-groupe jour-groupe-temps">${cycles}</div>
-    </details>`;
+    html += `<div class="jour-groupe jour-groupe-temps">${tiroir({nom: 'Le fond du temps',
+      resume: 'Ton mois, ton année et ta traversée.', corps: cycles})}</div>`;
   }
+  html += '</div></div>';
 
-  /* ═══ TON JOURNAL — même registre utilitaire/dés-accentué que Rappels
-     ci-dessous : l'app suggère souvent d'écrire (les « En action »), ce lien
-     est le point d'entrée permanent vers cet espace, pas juste le crayon à
-     côté de chaque geste (blocGeste). ═══ */
-  html += `<div class="jour-pied" id="c-journal">
-    <div class="chapo"><span class="chapo-ico">${icono(ICONE_CRAYON, 15)}</span>Ton journal</div>
-    <p class="quoi" style="margin:-4px 0 14px">Un petit espace à toi pour écrire ce que
-      la journée t'inspire.</p>
-    <button class="bouton discret" id="bouton-journal">Écrire</button>
-  </div>`;
-
-  /* ═══ RAPPELS — un utilitaire, PAS du contenu : sorti du flux de lecture, en
-     pied de page discret et dés-accentué. Un matin (l'observation), un soir (le
-     geste), aux mêmes heures pour tout le monde — jamais réglés pour maximiser
-     les ouvertures (sobriété plutôt que manipulation). ═══ */
-  html += `<div class="jour-pied" id="c-notifs">
-    <div class="chapo"><span class="chapo-ico">${icono(ICONES_JOUR.rappel, 15)}</span>Rappels du jour</div>
-    <p class="quoi" style="margin:-4px 0 14px">Le matin, le midi, le soir — chacun réglable,
-      jamais optimisés pour te faire ouvrir l'app plus souvent.</p>
-    <button class="bouton discret" id="bouton-notifs">Configurer les rappels</button>
-  </div>`;
+  /* ═══ TON JOURNAL — on écrit à même la page ; les pages passées s'ouvrent
+     d'un lien. ═══ */
+  html += `<div class="jour-partie" id="c-journal">${signe(ICONE_CRAYON)}<h2 class="titre-page">Ton journal</h2>
+    <div class="carnet-lignes"><textarea id="jour-mots" class="carnet-main" rows="3" aria-label="Écrire dans ton journal"
+      placeholder="Ce que la journée t'inspire…"></textarea></div>
+    <div class="jour-garder"><button type="button" class="lien-page petit ital" id="bouton-journal">Relire ton journal</button>
+      <button type="button" class="lien-page" id="jour-garder" disabled>Garder ces mots</button></div>
+    <p class="petit" id="jour-mots-etat" role="status"></p></div>`;
+  html += piedJour(true);
 
   if (j.manque && j.manque.length) {
     html += `<div class="trou">Corpus en construction — rien d'écrit pour :
       ${j.manque.map(T).join(', ')}.</div>`;
   }
 
-  $('#vue-jour').innerHTML = html;
+  // Un nouveau rendu ne doit jamais effacer des mots en cours d'écriture.
+  const vueJour = $('#vue-jour');
+  const brouillon = vueJour.dataset.profil === profilId ? $('#jour-mots')?.value || '' : '';
+  vueJour.innerHTML = html;
+  vueJour.dataset.profil = profilId;
+  brancherMotsJour(brouillon);
   $('#bouton-journal').onclick = () => ouvrirJournal();
 
   /* Le contenu de l'écran d'accueil : l'essentiel seulement (date, chapô,
@@ -3984,9 +4244,9 @@ async function chargerJour(donnees) {
       carteAccueil.dataset.jour = j.date;
       carteAccueil.dataset.periode = 'soir';
       carteAccueil.innerHTML = `<div class="carte">
-        <div class="accueil-date">${d.getDate()} ${MOIS[d.getMonth()]} ${d.getFullYear()}</div>
-        <div class="chapo">À méditer</div>
-        <div class="miroir">${T(t.transit.pensee_soir)}</div>
+        <p class="petit ital">${dateLongue(d)}, à méditer</p>
+        <p class="jour-message">${T(t.transit.pensee_soir)}</p>
+        <button type="button" class="lien-page" onclick="fermerAccueilJour()">Retrouver ta journée</button>
       </div>`;
     } else if (titre && titre.miroir) {
       carteAccueil.dataset.jour = j.date;   // clé « une fois par moment »
@@ -3998,11 +4258,10 @@ async function chargerJour(donnees) {
          conseil introuvable ensuite dans le Jour. Le plein écran, lui, ne la
          répète plus depuis le 2026-12-10.) */
       carteAccueil.innerHTML = `<div class="carte">
-        <div class="chapo">Aujourd'hui</div>
-        ${titre.sous_titre ? `<p class="quoi" style="margin:-4px 0 12px">${T(titre.sous_titre)}</p>` : ''}
-        ${/* L'amorce du matin : le cœur du message, rien d'autre — ni date ni
-           geste (demande de Martin, 2026-10-17). */''}
-        <div class="miroir">${T(conseilAujourdhui(titre))}</div>
+        <p class="petit ital">${dateLongue(d)}</p>
+        <p class="jour-message">${T(conseilAujourdhui(titre))}</p>
+        ${titre.sous_titre ? `<p class="petit ital">${T(titre.sous_titre)}</p>` : ''}
+        <button type="button" class="lien-page" onclick="fermerAccueilJour()">Ouvrir ta journée</button>
       </div>`;
     } else {
       delete carteAccueil.dataset.jour;   // rien à montrer, ni jour ni soir
@@ -4296,159 +4555,173 @@ function fermerReglagesRappels() {
   document.body.style.overflow = '';
 }
 
+/* ═══ LA CARTE DU CIEL — positions réelles de la naissance, tracées à partir de
+   /api/ciel. Deux signes d'astre ne se touchent jamais : un fil les relie à leur
+   vraie place, et chacun reste de son côté de l'horizon. Les traits du centre
+   sont les mêmes liens que dans les textes de chaque astre. ═══ */
+const SIGNES_ORDRE = ['Bélier','Taureau','Gémeaux','Cancer','Lion','Vierge','Balance','Scorpion','Sagittaire','Capricorne','Verseau','Poissons'];
+const ICONES_ASTRES = {
+  soleil: '<circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r=".9" fill="currentColor"/>',
+  lune: '<path d="M15.5 4.2a8.2 8.2 0 1 0 0 15.6 9.6 9.6 0 0 1 0-15.6Z"/>',
+  mercure: '<circle cx="12" cy="10.6" r="3.8"/><path d="M8 3.4a4 3.4 0 0 0 8 0M12 14.4V21M9 18h6"/>',
+  venus: '<circle cx="12" cy="8.2" r="4.6"/><path d="M12 12.8V21M8.6 17h6.8"/>',
+  mars: '<circle cx="10" cy="14" r="5.2"/><path d="M13.7 10.3 19 5M14.4 5H19v4.6"/>',
+  jupiter: '<path d="M6.4 8.2C6.4 5.6 8 4 9.8 4s3.2 1.5 3.2 3.6c0 3.6-3.4 6.6-7 8h12.6M15.6 5.6V20.6"/>',
+  saturne: '<path d="M9 3.6v13.6M6 6.8h7M9 12.2c1.6-2.6 6.6-2.6 6.6 1 0 2.8-2.8 3.6-2.6 5.8.1 1.2 1.4 1.7 2.6 1"/>',
+  uranus: '<circle cx="12" cy="18" r="2.6"/><path d="M12 3.8v11.6M7 4v8M17 4v8M7 8h10"/>',
+  neptune: '<path d="M6 4.6v4.2a6 6 0 0 0 12 0V4.6M12 3.8V21M9 17.4h6"/>',
+  pluton: '<circle cx="12" cy="6.6" r="3"/><path d="M6.4 6.8a5.6 5.6 0 0 0 11.2 0M12 12.4V21M8.8 17h6.4"/>'
+};
+function roueDuCiel(d) {
+  const C = 170, asc = d.astres.asc.lon, mod = (a, n) => ((a % n) + n) % n;
+  const pt = (lon, r) => { const a = (180 + lon - asc) * Math.PI / 180; return [C + r * Math.cos(a), C - r * Math.sin(a)]; };
+  const f = (lon, r) => pt(lon, r).map(x => x.toFixed(1)).join(' ');
+  const planetes = Object.keys(ICONES_ASTRES).filter(k => d.astres[k]);
+  const pos = Object.fromEntries(planetes.map(k => [k, d.astres[k].lon])), place = { ...pos };
+  const sousHorizon = k => mod(pos[k] - asc, 360) < 180;
+  for (let tour = 0; tour < 400; tour++) {
+    const o = [...planetes].sort((a, b) => place[a] - place[b]);
+    o.forEach((a, i) => {
+      const b = o[(i + 1) % o.length], e = mod(place[b] - place[a], 360);
+      if (e < 15) { place[a] -= (15 - e) / 2; place[b] += (15 - e) / 2; }
+    });
+    planetes.forEach(k => {
+      const c = sousHorizon(k) ? 90 : -90, v = mod(place[k] - asc + c, 360) - c;
+      place[k] = asc + (sousHorizon(k) ? Math.min(170, Math.max(10, v)) : Math.min(350, Math.max(190, v)));
+    });
+  }
+  const W = [`<path class="terre" d="M${f(asc, 122)}A122 122 0 0 0 ${f(asc + 180, 122)}Z"/><circle cx="170" cy="170" r="160"/><circle cx="170" cy="170" r="156" class="fin"/><circle cx="170" cy="170" r="126"/><circle cx="170" cy="170" r="122" class="fin"/>`];
+  for (let i = 0; i < 72; i++) W.push(`<path class="fin" d="M${f(i * 5, 126)}L${f(i * 5, i % 2 ? 122 : 119)}"/>`);
+  SIGNES_ORDRE.forEach((n, i) => {
+    const [x, y] = pt(i * 30 + 15, 141);
+    W.push(`<path d="M${f(i * 30, 126)}L${f(i * 30, 156)}"/><g class="sg" transform="translate(${(x - 8.5).toFixed(1)} ${(y - 8.5).toFixed(1)}) scale(.71)">${ICONES_ZODIAQUE[n] || ''}</g>`);
+  });
+  W.push('<circle cx="170" cy="170" r="76" class="fin"/>');
+  (d.theme?.maisons?.cuspides || []).forEach((c, i) => { if (i !== 0 && i !== 6) W.push(`<path class="mai" d="M${f(c, 122)}L${f(c, 76)}"/>`); });
+  const liens = {};
+  planetes.forEach(k => (d.astres[k].textes?.aspects || []).forEach(l => {
+    if (ICONES_ASTRES[l.autre]) liens[[k, l.autre].sort().join(' ')] = l.classe; }));
+  for (const [l, classe] of Object.entries(liens)) {
+    const [u, v] = l.split(' ');
+    W.push(`<path class="li ${classe === 'sextile-trigone' ? 'fluide' : classe === 'carre-opposition' ? 'tendu' : 'uni'}" data-l="${l}" d="M${f(place[u], 76)}L${f(place[v], 76)}"/>`);
+  }
+  W.push(`<path class="hor" d="M${f(asc, 160)}L${f(asc + 180, 122)}"/>`);
+  planetes.forEach(k => {
+    const [x, y] = pt(place[k], 94);
+    W.push(`<path class="fin" d="M${f(pos[k], 119)}L${f(place[k], 107)}"/><g class="as${k === 'soleil' || k === 'lune' ? ' voix' : ''}" data-a="${k}" transform="translate(${(x - 10).toFixed(1)} ${(y - 10).toFixed(1)}) scale(.835)"><circle class="halo${sousHorizon(k) ? ' bas' : ''}" cx="12" cy="12" r="13"/>${ICONES_ASTRES[k]}</g>`);
+  });
+  return W.join('');
+}
+
 /* ═══════════════════════════════════════════════════════════
    TOUT — le thème entier d'un coup d'œil.
    « Il faut pouvoir bien comprendre facilement tout son thème, tous ces
    chiffres, numéros, et sa carte du ciel. »
    Une seule vue, rien de nu, tout cliquable.
    ═══════════════════════════════════════════════════════════ */
+/* Tout suit sa maquette (maquettes/tout_carnet.html) : une table des matières,
+   où chaque ligne ouvre une page de lecture ou mène au bon endroit de l'app. */
 async function chargerApercu(donnees) {
   const d = donnees || await (await fetch(`/api/apercu/${profilId}`)).json();
+  const vue = $('#vue-apercu');
   if (d.complet === false) {
-    $('#vue-apercu').innerHTML = msgThemeIncomplet();
+    vue.innerHTML = msgThemeIncomplet();
     câblerMsgThemeIncomplet();
     return;
   }
-  const p = d.profil;
+  const p = d.profil, t = d.temps, vie = t.vie?.corpus, na = d.cartes.naissance, ca = d.cartes.annee;
+  const J = window.TRAME_BUNDLE?.jour || {}, C = window.TRAME_BUNDLE?.ciel;
+  const an = J.textes?.annee_perso?.detail, mo = J.textes?.mois_perso?.detail, cy = J.carte_annee, ch = d.chinois;
 
-  const tuile = (haut, gros, bas, action, grosBrut = false) => `
-    <div class="tuile"${action ? ` data-va="${action}"` : ''}>
-      <div class="tuile-haut">${T(haut)}</div>
-      <div class="tuile-gros">${grosBrut ? gros : T(gros)}</div>
-      <div class="tuile-bas">${T(bas || '')}</div>
-    </div>`;
+  /* ── Les pages de lecture ── */
+  const pages = {};
+  if (vie) pages.vie = () => ({ sur: `Ta traversée, ${t.vie.age_ans} ans`, titre: vie.en_un_mot, corps: chapeau(vie.resume)
+    + sectionsLecture(vie, [['de_quoi_il_s_agit', "De quoi il s'agit"], ['ce_qui_aide', 'Ce qui aide'], ['le_ciel_derriere', 'Le ciel derrière']])
+    + (vie.si_tu_ne_te_reconnais_pas ? `<div class="apres">${aideLivre("Et si tu ne t'y reconnais pas ?", vie.si_tu_ne_te_reconnais_pas)}</div>` : '') });
+  if (an) pages.annee = () => ({ sur: `Ton année, ${t.annee.valeur} sur 9`, titre: an.en_un_mot, corps: cycleNeuf(t.annee.valeur, true) + chapeau(an.resume)
+    + sectionsLecture(an, [['de_quoi_il_s_agit', "De quoi il s'agit"], ['ce_qui_arrive_souvent', 'Ce qui arrive souvent'], ['ce_qui_aide', 'Ce qui aide'],
+      ['ce_qui_nuit', 'Ce qui nuit'], ['comment_savoir_que_c_est_reussi', "Comment savoir que c'est réussi"], ['la_place_dans_le_cycle', 'Sa place dans le cycle']]) });
+  if (mo) pages.mois = () => ({ sur: `Ton mois, ${t.mois.valeur} sur 9`, titre: mo.en_un_mot, corps: cycleNeuf(t.mois.valeur, true) + chapeau(mo.miroir)
+    + sectionsLecture(mo, [['ce_qui_arrive_souvent', 'Ce qui arrive souvent'], ['geste', 'Un geste à essayer'], ['de_quoi_il_s_agit', "De quoi il s'agit"],
+      ['la_place_dans_l_annee', "Sa place dans l'année"]]) });
+  if (cy) pages.carte = () => ({ sur: 'Ta carte cette année', titre: cy.nom, corps: `<img class="grande" src="${miniUrl(urlCarte(cy.numero))}" alt="">${chapeau(cy.message)}`
+    + sectionsLecture(cy, [['lecture', 'La carte']]) });
+  if (ch?.portrait) pages.chinois = () => ({ sur: 'Ton signe chinois', sous: ch.portrait.en_un_mot, titre: ch.signe, corps: chapeau(ch.portrait.resume)
+    + sectionsLecture(ch.portrait, [['portrait', 'Le portrait']])
+    + (ch.nuance ? sectionsLecture(ch.nuance, [['nuance', `L'élément : ${ch.nuance.en_un_mot || ch.element}`]]) : '')
+    + `<div class="apres">${aideLivre("D'où vient ce signe ?", "L'animal vient de ton année de naissance, l'élément le colore.")}</div>` });
+  const ordre = Object.keys(pages);
+  ordre.forEach((k, i) => { const f = pages[k]; pages[k] = () => ({ ...f(), suite: ordre.length > 1 ? ordre[(i + 1) % ordre.length] : '' }); });
 
-  // La position dans un cycle de 9 (année, mois) se voit d'un coup d'œil dans
-  // l'anneau plutôt que de se lire dans « 3 sur 9 ».
-  const tuileCycle = (haut, valeur, total, bas, action) => `
-    <div class="tuile"${action ? ` data-va="${action}"` : ''}>
-      <div class="tuile-haut">${T(haut)}</div>
-      ${anneauCycle(valeur, total)}
-      <div class="tuile-bas">${T(bas || '')}</div>
-    </div>`;
+  /* ── La table ── */
+  const rang = (nom, sous, va, num = '', extra = '') => `<li><button type="button" class="entree" data-va="${va}">
+    ${num !== '' ? `<span class="chiffre">${num}</span>` : ''}<span class="rang"><b>${TY(maj(nom))}</b></span><span class="petit">${TY(sous)}</span>${extra}</button></li>`;
+  const table = x => `<ul class="table">${x}</ul>`;
+  const chapitre = (nom, corps, vers = '', ou = '') => `<div class="chapitre"><div class="chap-tete"><h2 class="titre-page">${nom}</h2>
+    ${vers ? `<button type="button" class="lien-page petit ital" data-va="vue:${vers}">${ou}\u00a0›</button>` : ''}</div>${corps}</div>`;
 
-  let html = `<div class="carte">
-    <div class="chapo">${T(p.nom)}</div>
-    <p class="quoi" style="margin:-6px 0 0">${T(p.naissance)} à ${T(p.heure)} · ${T(p.lieu)}</p>
-  </div>`;
+  const [jj, mm, aa] = p.naissance.split('/').map(Number), h = p.heure.split('h');
+  let html = `<h2 class="page-titre">Toute la trame ${TY(deNom(p.nom))}</h2>
+    <p class="petit ital" style="margin-top:8px">${jj === 1 ? '1er' : jj} ${MOIS[mm - 1]} ${aa}, ${+h[0]}\u00a0h\u00a0${h[1]}, ${TY(p.lieu)}</p>`;
 
-  /* Les échelles de temps — de la plus lente à la plus rapide.
-     C'est ce qui bouge, donc ce qu'on regarde en premier. */
-  const t = d.temps;
-  const vieMot = t.vie?.corpus?.en_un_mot;
-  html += `<div class="carte" data-lu="ou">
-    <div class="chapo">Où tu en es</div>
-    <div class="grille">
-      ${t.vie ? tuile('Ta traversée', t.vie.age_ans + ' ans', vieMot || '—', 'vie') : ''}
-      ${tuileCycle('Ton année', t.annee.valeur, 9, t.annee.en_un_mot, 'annee')}
-      ${tuileCycle('Ton mois', t.mois.valeur, 9, t.mois.en_un_mot || '—', 'mois')}
-      ${tuile('Ta carte', d.cartes.naissance.nom, 'depuis toujours', 'carte')}
-    </div>
-    <p class="quoi" style="margin-top:12px">La traversée donne l'âge de la vie, l'année le chapitre,
-      le mois la saison. Le jour, lui, vient du ciel — il change tout seul.</p>
-  </div>`;
+  /* Où tu en es : du plus lent au plus rapide. */
+  html += chapitre('Où tu en es', table(
+    (vie ? rang(vie.en_un_mot, "Ta traversée : l'âge de ta vie", 'lire:vie', t.vie.age_ans) : '')
+    + rang(t.annee.en_un_mot || 'Ton année', 'Ton année : le chapitre', 'lire:annee', t.annee.valeur, cycleNeuf(t.annee.valeur))
+    + rang(t.mois.en_un_mot || 'Ton mois', 'Ton mois : la saison', 'lire:mois', t.mois.valeur, cycleNeuf(t.mois.valeur)))
+    + aideLivre('Pourquoi neuf nœuds ?', 'Ton année et ton mois avancent par cycles de neuf. Le premier nœud est en haut, et on tourne vers la droite. Le nœud doré montre où tu en es.',
+      'Après le neuvième, un nouveau cycle commence.', 'Le jour, lui, vient du ciel. Il change tout seul.'));
 
-  /* Les nombres — jamais nus. */
-  html += `<div class="carte" data-lu="nombres">
-    <div class="chapo">Tes nombres</div>
-    <div class="grille">
-      ${['cap','voix','foyer','elan'].map(c => {
-        const n = d.nombres[c], nom = (LEX.termes?.[c]?.nom) || c;
-        return tuile(nom, n.valeur + (n.maitre ? '' : ''), n.en_un_mot || '—', 'nombre:' + c);
-      }).join('')}
-    </div>
-    ${d.chantiers.length ? `<p class="quoi" style="margin-top:12px">
-      Tes chantiers : ${d.chantiers.join(', ')} — les qualités à bâtir plutôt qu'à déplorer.</p>` : ''}
-  </div>`;
+  const carte = (c, quand, va) => `<button type="button" data-va="${va}"><img src="${miniUrl(urlCarte(c.numero))}" alt=""><b>${TY(c.nom)}</b><span class="petit ital">${quand}</span></button>`;
+  html += chapitre('Tes cartes', `<div class="paire">${carte(na, 'depuis toujours', 'carte')}${ca ? carte(ca, 'cette année', 'lire:carte') : ''}</div>`);
 
-  /* Le ciel — l'essentiel, pas le tableau. */
-  html += `<div class="carte" data-lu="ciel">
-    <div class="chapo">Ton ciel</div>
-    <div class="grille">
-      ${tuile('Le Soleil', signeOrne(d.trio.soleil.signe, 22), 'ce que tu es', 'astre:soleil', true)}
-      ${tuile('La Lune', signeOrne(d.trio.lune.signe, 22), 'ce dont tu as besoin', 'astre:lune', true)}
-      ${tuile('Ascendant', signeOrne(d.trio.asc.signe, 22), 'ta porte d\'entrée', 'astre:asc', true)}
-    </div>
-    <table style="margin-top:16px">
-      ${d.element_dominant ? `<tr><td>Ce qui domine</td><td><b>${T(d.element_dominant)}</b></td>
-        <td>ta couleur de fond</td></tr>` : ''}
-      ${d.element_creux ? `<tr><td>En creux</td><td><b>${T(d.element_creux)}</b></td>
-        <td>moins spontané, pas absent</td></tr>` : ''}
-      ${d.equilibre ? `<tr><td>Équilibre</td><td><b>réparti</b></td>
-        <td>aucune couleur ne domine</td></tr>` : ''}
-      ${d.modalite ? `<tr><td>Ta façon</td><td><b>${T(d.modalite)}</b></td>
-        <td>${T({Cardinal:'lancer', Fixe:'tenir', Mutable:'s\'adapter'}[d.modalite] || '')}</td></tr>` : ''}
-      ${d.maitre_theme ? `<tr><td>Qui mène</td><td><b>${T(nomPlanete(d.maitre_theme.planete))}</b></td>
-        <td>${T({solide: 'un appui solide', moyen: 'un appui correct, sans plus',
-                 'en peine': 'un appui qui peine, pas un mauvais signe'}[d.maitre_theme.etat]
-                 || d.maitre_theme.etat)}</td></tr>` : ''}
-      ${d.en_vue ? `<tr><td>Ce qui se voit</td><td><b>${T(nomPlanete(d.en_vue.planete))}</b></td>
-        <td>le plus fort du thème</td></tr>` : ''}
-    </table>
-  </div>`;
+  const quoi = { cap: 'Le Cap : ta direction', voix: 'La Voix : ce que tu exprimes', foyer: 'Le Foyer : ton centre intérieur', elan: "L'Élan : l'énergie de l'ensemble" };
+  const co = d.chantiers;
+  html += chapitre('Tes nombres', table(Object.keys(quoi).map(c => rang(d.nombres[c].en_un_mot || quoi[c].split(' :')[0], quoi[c], 'nombre:' + c, d.nombres[c].valeur)).join(''))
+    + (co.length ? `<p class="petit apres-table">${co.length > 1
+      ? `Tes chantiers\u00a0: ${co.slice(0, -1).join(', ')} et ${co.at(-1)}. Ce sont des qualités à bâtir.`
+      : `Ton chantier\u00a0: ${co[0]}. C’est une qualité à bâtir.`}</p>` : ''), 'portrait', 'Le Portrait');
 
-  /* Le signe chinois — 4e axe d'identité, après le ciel. */
-  if (d.chinois) {
-    const ch = d.chinois, mot = ch.portrait?.en_un_mot;
-    html += `<div class="carte" id="c-chinois" data-lu="chinois"${ch.portrait ? ' style="cursor:pointer"' : ''}>
-      <div class="chapo">Ton signe chinois</div>
-      <div style="font-family:var(--serif);font-size:26px;margin:6px 0 2px">${T(ch.signe)}</div>
-      ${mot ? `<div class="motcle">${T(mot)}</div>` : ''}
-      <p class="quoi" style="margin-top:10px">L'animal vient de ton année de naissance, l'élément le colore.${ch.portrait ? ' Touche pour le portrait.' : ''}</p>
-    </div>`;
-  }
+  const ART = ART_ELEMENT;
+  const nu = k => nomPlanete(k).replace(/^(le |la |l')/i, '');
+  const faits = [];
+  if (d.element_dominant) faits.push(['Ta couleur de fond', ART[d.element_dominant] || d.element_dominant, 'element_dominant']);
+  if (d.equilibre) faits.push(['Tes quatre éléments', 'bien répartis', 'equilibre']);
+  if (d.element_creux) faits.push(['Ton élément plus discret', ART[d.element_creux] || d.element_creux, 'element_creux']);
+  if (d.modalite) faits.push(['Ta façon d’avancer', { Cardinal: 'lancer les choses', Fixe: 'tenir dans la durée', Mutable: "t'adapter" }[d.modalite] || d.modalite, 'modalite_dominante']);
+  if (d.maitre_theme) faits.push(['L’astre qui donne le la', nu(d.maitre_theme.planete), 'maitre']);
+  if (d.en_vue) faits.push(['Celui qu’on voit d’abord', nu(d.en_vue.planete), 'en_vue']);
+  const voix = [['soleil', 'Soleil : ce que tu es'], ['lune', 'Lune : ton besoin'], ['asc', 'Ascendant : ta porte']]
+    .map(([k, q]) => `<button type="button" class="voix-ciel" data-va="astre:${k}"><b>${T(d.trio[k].signe)}</b><span class="petit">${TY(q)}</span></button>`).join('');
+  html += chapitre('Ton ciel', `<div class="ciel-mini">${C?.astres?.asc
+      ? `<button type="button" data-va="vue:ciel" aria-label="Ouvrir ta carte du ciel"><svg class="mini" viewBox="-14 -14 368 368" aria-hidden="true">${roueDuCiel(C)}</svg></button>` : '<span></span>'}<div>${voix}</div></div>
+    <ul class="table faits">${faits.map(([a, x, ou]) => `<li><button type="button" data-va="bloc:${ou}"><span class="petit ital">${a}</span><b>${TY(x)}</b></button></li>`).join('')}</ul>`, 'ciel', 'Le Ciel');
 
-  /* Le croisement — le seul endroit où les trois se parlent. */
+  if (ch) html += chapitre('Ton signe chinois', ch.portrait ? table(rang(ch.signe, maj(ch.portrait.en_un_mot || 'Lire le portrait'), 'lire:chinois')) : `<p>${TY(ch.signe)}</p>`);
+
   if (d.pont) {
-    html += `<div class="carte" data-lu="croisement">
-      <div class="chapo">Le croisement</div>
-      <p style="font-size:15px;color:var(--encre2)">
-        Ta carte <b style="color:var(--encre)">${T(d.cartes.naissance.nom)}</b>
-        pointe vers <b style="color:var(--encre)">${T(d.pont.cible)}</b>,
-        et dans ton ciel réel : <span class="etat ${T(d.pont.etat)}">${T(nomEtat(d.pont.etat))}</span></p>
-      <p class="quoi" style="margin-top:10px">C'est le seul endroit où tes nombres, tes cartes
-        et ton ciel se parlent au lieu d'être posés côte à côte.</p>
-      ${aide(`« ${nomEtat(d.pont.etat)} », ça veut dire quoi ?`, terme(d.pont.etat).quoi)}
-    </div>`;
+    const cible = nomCiel(d.pont.cible);
+    html += chapitre('Le croisement', `<p class="croise">Ta carte, ${TY(na.nom)}, pointe vers ${TY(cible)}. Et dans ton ciel de naissance\u00a0?</p>
+      ${etatCiel(d.pont.etat, 'pont')}<p class="petit" style="margin-top:12px">Ici, tes nombres, tes cartes et ton ciel se parlent.</p>`);
   }
+  for (const av of (d.avis || [])) html += `<div class="avis" style="margin-top:28px"><b>À trancher</b>\u00a0: ${T(av.message)}</div>`;
+  vue.innerHTML = html;
 
-  for (const av of (d.avis || [])) {
-    html += `<div class="avis"><b>À trancher</b> — ${T(av.message)}</div>`;
-  }
-  $('#vue-apercu').innerHTML = html;
-
-  $('#vue-apercu').querySelectorAll('[data-va]').forEach(el => el.onclick = () => {
+  vue.querySelectorAll('[data-va]').forEach(el => el.onclick = () => {
     const [quoi, cle] = el.dataset.va.split(':');
-    if (quoi === 'astre') { montrerVue('ciel'); setTimeout(() => ouvrirAstre(cle), 120); }
-    else if (quoi === 'nombre') { montrerVue('portrait'); setTimeout(() =>
-      $(`#vue-portrait [data-nombre="${cle}"]`)?.click(), 120); }
-    else if (quoi === 'carte') { montrerVue('portrait'); setTimeout(() =>
-      $('#vue-portrait #c-arcane')?.click(), 120); }
-    else if (quoi === 'vie' || quoi === 'annee' || quoi === 'mois') { montrerVue('jour'); setTimeout(() =>
-      $(`#vue-jour .tout-lire[data-cible="${quoi}"]`)?.click(), 120); }
-    else { montrerVue('jour'); }
+    if (quoi === 'lire') { if (pages[cle]) ouvrirLecture(pages, cle, 'Tout'); }
+    else if (quoi === 'vue') montrerVue(cle);
+    else if (quoi === 'astre') { montrerVue('ciel'); ouvrirPageCiel(cle); }
+    else if (quoi === 'nombre') { montrerVue('portrait'); ouvrirPagePortrait(cle); }
+    else if (quoi === 'carte') { montrerVue('portrait'); ouvrirPagePortrait('carte'); }
+    else if (quoi === 'bloc') { montrerVue('ciel'); ouvrirPageCiel(Object.keys(pagesCiel).find(id => id.startsWith('g-' + cle))); }
   });
-
-  const cch = $('#c-chinois');
-  if (cch && d.chinois?.portrait) cch.onclick = () => {
-    const ch = d.chinois;
-    ouvrirDetail({
-      surtitre: 'Ton signe chinois',
-      titre: ch.signe,
-      motcle: ch.portrait.en_un_mot,
-      resume: ch.portrait.resume,
-      extra: `<div class="section"><h4>Le portrait</h4><p>${T(ch.portrait.portrait)}</p></div>`
-        + (ch.nuance ? `<div class="section"><h4>L'élément ${T(ch.element)}${ch.nuance.en_un_mot ? ' · ' + T(ch.nuance.en_un_mot) : ''}</h4><p>${T(ch.nuance.nuance)}</p></div>` : ''),
-    });
-  };
-
-  filInstaller('apercu');
 }
 
 /* ═══════════════════════════════════════════════════════════
    LE FIL DE LECTURE (2026-11-17 — maquette maquettes/fil_de_lecture.html)
-   Un repère discret : qu'est-ce que j'ai déjà lu dans Tout, Le Portrait
-   et Le Ciel — et où reprendre, quand on ne lit pas tout d'un coup.
+   Un repère discret : qu'est-ce que j'ai déjà lu dans Le Portrait et Le Ciel
+   (Tout est devenu une table des matières, sans fil, 2026-12-29) — et où reprendre, quand on ne lit pas tout d'un coup.
    Trois gestes (voir le bloc CSS plus haut) : le point par bloc, la
    ligne de reprise par section, le fil sous l'onglet.
    HONNÊTETÉ DU MARQUAGE : défiler ≠ lire. Un bloc ne se compte lu que
@@ -4491,7 +4764,7 @@ function filVueDe(bloc) {
   return bloc.closest('#vue-apercu,#vue-portrait,#vue-ciel')?.id.replace('vue-', '');
 }
 function filBlocsDe(vue) {
-  return [...document.querySelectorAll(`#vue-${vue} .carte[data-lu]`)];
+  return [...document.querySelectorAll(`#vue-${vue} :is(.carte,.chapitre)[data-lu]`)];
 }
 
 /* Poser le décor sur une vue qui vient d'être rendue : la ligne de
@@ -4502,10 +4775,11 @@ function filInstaller(vue) {
   if (!racine) return;
   filCharger();
   racine.querySelector('.reprise-fil')?.remove();
-  racine.insertAdjacentHTML('afterbegin', '<p class="reprise-fil"></p>');
-  const blocs = [...racine.querySelectorAll('.carte[data-lu]')];
+  const titre = racine.querySelector('.signet, .planche') || racine.querySelector('.page-titre'), ligne = '<p class="reprise-fil"></p>';
+  if (titre) titre.insertAdjacentHTML('afterend', ligne); else racine.insertAdjacentHTML('afterbegin', ligne);
+  const blocs = filBlocsDe(vue);
   blocs.forEach(b => {
-    const chapo = b.querySelector('.chapo');
+    const chapo = b.matches('.chapitre') ? b : b.querySelector('.chapo');
     if (!chapo || chapo.querySelector('.point')) return;
     chapo.insertAdjacentHTML('afterbegin',
       '<button class="point" type="button" aria-pressed="false" aria-label="Marquer comme lu"><i></i></button>');
@@ -4582,6 +4856,7 @@ function filRafraichir() {
     blocs.forEach(b => {
       const p = b.querySelector('.point');
       if (!p) return;
+      b.classList.toggle('lu', filLu(vue, b.dataset.lu));
       p.setAttribute('aria-pressed', filLu(vue, b.dataset.lu) ? 'true' : 'false');
       p.setAttribute('aria-label', filLu(vue, b.dataset.lu) ? 'Marquer comme non lu' : 'Marquer comme lu');
     });
@@ -4596,19 +4871,14 @@ function filLigneRafraichir(vue, blocs) {
   if (!ligne) return;
   const lu = blocs.filter(b => filLu(vue, b.dataset.lu)).length;
   if (!blocs.length) { ligne.innerHTML = ''; return; }
+  const compte = lu ? `Tu as lu ${lu} chapitre${lu > 1 ? 's' : ''} sur ${blocs.length}. ` : `${blocs.length} chapitres, à ton rythme. `;
   if (lu === blocs.length) {
-    ligne.innerHTML = lu === 1
-      ? `<b>Le fil est tissé</b> — la trame t'attend quand tu veux la relire.`
-      : `<b>Les ${lu} fils sont tissés</b> — la trame t'attend quand tu veux la relire.`;
+    ligne.textContent = compte + 'La trame t’attend quand tu veux la relire.';
     return;
   }
   const suivant = blocs.find(b => !filLu(vue, b.dataset.lu));
-  const titre = (suivant.querySelector('.chapo')?.textContent || '').trim();
-  const mins = Math.max(1, Math.round((blocs.length - lu) * 1.5));  // ≈ 1,5 min par bloc
-  const verbe = lu ? 'Reprendre' : 'Commencer';
-  ligne.innerHTML = `Ta trame ici : <b>${lu} fil${lu > 1 ? 's' : ''} sur ${blocs.length}</b>` +
-    ` · il reste ≈ ${mins} min · ` +
-    `<button class="ou" type="button">${verbe} ${lu ? 'à' : 'par'} « ${T(titre)} » →</button>`;
+  const titre = (suivant.querySelector('.chapo,.titre-page')?.textContent || '').trim();
+  ligne.innerHTML = `${compte}<button class="ou" type="button">${lu ? 'Reprendre à' : 'Commencer par'} «\u00a0${TY(titre)}\u00a0»</button>`;
   ligne.querySelector('.ou').onclick = () => {
     if (document.querySelector('#nav button.actif')?.dataset.vue !== vue) montrerVue(vue);
     suivant.scrollIntoView({ behavior: FIL_MOUVEMENT.matches ? 'auto' : 'smooth', block: 'start' });
@@ -4620,297 +4890,215 @@ function filLigneRafraichir(vue, blocs) {
 /* ═══════════════════════════════════════════════════════════
    LE PORTRAIT
    ═══════════════════════════════════════════════════════════ */
+/* Le Portrait suit sa maquette (maquettes/portrait_carnet.html) : sept chapitres
+   sur une feuille, et une page de lecture pour chaque ligne. */
+/* Le signet tissé : neuf colonnes (1 à 9), un motif brodé par lettre du nom, un dessin par chiffre ;
+   trois fils teints (Cap, Voix, Foyer) traversent le tissu et se nouent : c'est l'Élan. */
+const SIG_COUL={cap:'#dcbc5f',voix:'#cd8259',foyer:'#92ad7b',source:'#cf949c',trace:'#8aa9bf',reflet:'#b4a2cb',geste:'#dccfac'};
+const SIG_PETITS=['source','trace','reflet','geste'];
+/* le dessin de chaque chiffre : pour une hauteur t de -1 à 1, les segments brodés (de -1 à 1) */
+const SIG_DESSIN={1:t=>[[-.34*(1-t*t*.6),.34*(1-t*t*.6)]],2:t=>{const w=.44*(1-Math.abs(t));return[[-.52-w,-.52+w],[.52-w,.52+w]]},3:t=>[[-(t+1)/2,(t+1)/2]],
+ 4:t=>Math.abs(t)>.62?[[-.86,.86]]:[[-.86,-.42],[.42,.86]],5:t=>Math.abs(t)<.2?[[-.95,.95]]:[[-Math.abs(t)*.72-.2,-Math.abs(t)*.72+.2],[Math.abs(t)*.72-.2,Math.abs(t)*.72+.2]],
+ 6:t=>{const w=Math.min(1,1.45-Math.abs(t));return Math.abs(t)<.3?[[-w,-.32],[.32,w]]:[[-w,w]]},7:t=>{const c=.78*(1-(t+1)/2);return c<.22?[[-.3,.3]]:[[-c-.2,-c+.2],[c-.2,c+.2]]},
+ 8:t=>[[-.14-.8*Math.abs(t),.14+.8*Math.abs(t)]],9:t=>{const w=1-Math.abs(t)*.92;return Math.abs(t)<.36?[[-w,-.3],[.3,w]]:[[-w,w]]}};
+function signetTisse(p){
+ const n=p.nombres,compte=n.appuis.compte,voy=n.appuis.voyelles||{},X=c=>30+(c-1)*35,pts=[],o=[];
+ const f=x=>(+x).toFixed(1),tri=['cap','voix','foyer'],fort=k=>n[k].valeur>9;
+ // chaque nombre se pose au-dessus de sa colonne : ceux qui se répètent s'empilent, reliés d'or
+ const pile={},ecart=k=>tri.includes(k)?36:29;[...tri,...SIG_PETITS].forEach(k=>{if(n[k]&&n[k].base)(pile[n[k].base]??=[]).push(k)});
+ const pos={};for(const c in pile){let d=0;pile[c].forEach((k,i,l)=>{const r=tri.includes(k)?19:15;d+=i?(tri.includes(l[i-1])?19:15)+r+7:r;pos[k]=d})}
+ const her=Object.values(pile).flat().some(k=>(n[k].heritages||[]).length);
+ const y0=(her?46:14)+Math.max(...Object.entries(pile).map(([c,l])=>pos[l.at(-1)]+(tri.includes(l.at(-1))?20:16))),yT=y0+8,max=Math.max(3,...Object.values(compte)),h=Math.min(32,196/max),yB=yT+max*h+10,yE=yB+84,xE=170;
+ const cols=[...Array(9)].map((_,i)=>i+1),nu=c=>!compte[c];let toile=['',''],ch='';
+ for(let y=yT,i=0;y<=yB;y+=3,i++)for(let c=1;c<=9;c++)if(!nu(c))toile[i%2]+=`M${f(X(c)-17.5)} ${f(y)}h35`;
+ cols.forEach(c=>{for(let j=-3;j<=3;j++)ch+=`M${f(X(c)+j*5)} ${f(y0)}V${f(yB+9+((c*7+j*5+30)%7))}`});
+ o.push(`<path class="chaine" d="${ch}"/><path class="toile" d="${toile[0]}"/><path class="toile b" d="${toile[1]}"/><path class="lisiere" d="M12 ${f(yB+2)}H328"/><path class="barre" d="M8 ${f(y0)}H332"/>`);
+ const fil=(d,coul,l,cl,a)=>`<g class="${cl}" ${a}><path d="${d}" stroke="#14110e" stroke-width="${l+2}"/><path d="${d}" stroke="${coul}" stroke-width="${l}"/><path d="${d}" stroke="#1a1510" stroke-opacity=".38" stroke-width="${l}" stroke-dasharray="1 2.6"/></g>`;
+ const motif=(c,x,y,rx,ry,pas=2.5)=>{let d='';const k=Math.max(2,Math.floor(ry/pas));for(let i=-k;i<=k;i++)for(const[a,b]of SIG_DESSIN[c](i/k))if(b-a>.04)d+=`M${f(x+a*rx)} ${f(y+i*ry/k)}h${f(Math.max(1.6,(b-a)*rx))}`;return d};
+ const dep={};for(const c in pile){const g=pile[c].filter(k=>tri.includes(k));pile[c].forEach(k=>{const i=g.indexOf(k);dep[k]={x:X(+c)+(i<0?0:(i-(g.length-1)/2)*9),y:y0-pos[k],c:+c}})}
+ const OR='#f7eccb',or=d=>`<path d="${d}" stroke="#14110e" stroke-width="5"/><path d="${d}" stroke="${OR}" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4 4.4"/>`;
+ tri.slice().sort((a,b)=>dep[a].x-dep[b].x).forEach((k,i)=>{const{x,y}=dep[k],arr=xE+(1-i)*9;
+  (fort(k)?[-2.6,2.6]:[0]).forEach(e=>o.push(fil(`M${f(x+e)} ${f(y)}V${f(yB+4)}C${f(x+e)} ${f(yB+46)} ${f(arr+e)} ${f(yB+26)} ${f(arr+e)} ${f(yE-23)}`,SIG_COUL[k],fort(k)?3:3.6,'el',`data-k="${k}"`)))});
+ cols.forEach(c=>{const ici=pile[c]||[];
+  for(let i=0;i<compte[c];i++){const y=yT+5+h*(i+.5),v=i<voy[c],coul=SIG_COUL[v?'source':'trace'],d=motif(c,X(c),y,14,h/2-3);
+   o.push(`<g class="el lettre" data-k="q${c}" data-l="${v?'source':'trace'}"><path d="${d}" stroke="#17130f" stroke-width="4"/><path d="${d}" stroke="${coul}" stroke-width="${f(Math.min(2.1,h/9))}"/></g>`)}
+  if(nu(c))o.push(`<g class="el avenir" data-k="q${c}">${[0,1,2].map(i=>`<path d="${motif(c,X(c),yT+5+h*(i+.5),13,h/2-4,4.4)}"/>`).join('')}</g>`);
+  if(!ici.length)o.push(`<text class="rep" x="${X(c)}" y="${f(y0-9)}" text-anchor="middle">${c}</text>`)});
+ const VX='#a88a7c',noeud=(x,y,v)=>`<g class="el" data-k="h${v}"><circle cx="${f(x)}" cy="${f(y)}" r="11" fill="#211b15" stroke="${VX}" stroke-width="1.2"/><text class="hn" x="${f(x)}" y="${f(y+4.6)}" text-anchor="middle">${v}</text></g>`;
+ for(const c in pile){const l=pile[c],hs=[...new Set(l.flatMap(k=>n[k].heritages||[]))],yh=y0-pos[l.at(-1)];
+  hs.forEach((v,i)=>{const x=X(+c)+(i-(hs.length-1)/2)*24,yy=yh-37;o.push(fil(`M${f(x)} 0V${f(yy)}Q${f(x)} ${f(yy+16)} ${X(+c)} ${f(yh)}`,VX,2.4,'el',`data-k="h${v}"`),noeud(x,yy,v));pts.push(['h'+v,x,yy])})}
+ // le fil d'or : du tissu jusqu'au plus haut des nombres pareils ; et de l'Élan à sa colonne
+ for(const c in pile)if(pile[c].length>1)o.push(`<g class="el or" data-k="q${c}">${or(`M${X(+c)} ${f(y0-2)}V${f(y0-pos[pile[c].at(-1)])}`)}</g>`);
+ {const c=n.elan.base,x=X(c);if(pile[c]){const s=x<xE?-1:1,d=Math.abs(x-xE)<20?null:`M${f(xE+s*30)} ${f(yE)}C${f(x)} ${f(yE)} ${x} ${f(yE-14)} ${x} ${f(yB+5)}`;if(d)o.push(`<g class="el or" data-k="q${c}">${or(d)}</g>`)}}
+ SIG_PETITS.forEach(k=>{if(!dep[k])return;const x=X(dep[k].c),y=dep[k].y,ft=n[k].valeur>9;
+  o.push(`<g class="el" data-k="${k}"><circle cx="${x}" cy="${f(y)}" r="12.5" fill="#241d15" stroke="${SIG_COUL[k]}" stroke-width="1.8" stroke-dasharray="2.6 1"/>${ft?`<circle cx="${x}" cy="${f(y)}" r="15.2" stroke="${SIG_COUL[k]}" stroke-width=".9"/>`:''}<text class="pn" x="${x}" y="${f(y+5)}" text-anchor="middle" fill="${SIG_COUL[k]}">${n[k].valeur}</text></g>`);pts.push([k,x,y])});
+ tri.forEach(k=>{const x=X(dep[k].c),y=dep[k].y,r=17,l=q=>`M${x} ${f(y-q)}L${x+q} ${f(y)}L${x} ${f(y+q)}L${x-q} ${f(y)}Z`;
+  o.push(`<g class="el" data-k="${k}"><path d="${l(r)}" fill="#241d15" stroke="${SIG_COUL[k]}" stroke-width="2" stroke-dasharray="3.2 1"/>${fort(k)?`<path d="${l(r+3.6)}" stroke="${SIG_COUL[k]}" stroke-width="1"/>`:''}<text class="cn" x="${x}" y="${f(y+6)}" text-anchor="middle" fill="${SIG_COUL[k]}">${n[k].valeur}</text></g>`);pts.push([k,x,y])});
+ let E='',gl='';const R=33;[[R,'cap'],[R-5.5,'voix'],[R-11,'foyer']].forEach(([r,k])=>E+=`<path d="M${xE} ${f(yE-r)}L${xE+r} ${f(yE)}L${xE} ${f(yE+r)}L${xE-r} ${f(yE)}Z" fill="#1d1813" stroke="${SIG_COUL[k]}" stroke-width="3.6" stroke-dasharray="3 .8"/>`);
+ const yC=yE+R,yG=yC+30;
+ for(let i=-8;i<=8;i++)gl+=`<path d="M${f(xE+i*.7)} ${f(yG+8)}Q${f(xE+i*1.5)} ${f(yG+22)} ${f(xE+i*1.75)} ${f(yG+44-(i*i)%5)}" stroke="${SIG_COUL[tri[(i+9)%3]]}" stroke-width="1.5"/>`;
+ const tresse=tri.map((k,j)=>{let d='';for(let y=yC;y<=yG+3;y+=1.5)d+=(d?'L':'M')+f(xE+4*Math.sin((y-yC)/4.8+j*2.094))+' '+f(y);return `<path d="${d}" stroke="${SIG_COUL[k]}" stroke-width="2.8"/>`}).join('');
+ (n.elan.heritages||[]).forEach((v,i)=>{const x=xE+64+i*26;o.push(fil(`M340 ${f(yE+16)}Q${f(x+20)} ${f(yE+18)} ${xE+20} ${f(yE)}`,VX,2.4,'el',`data-k="h${v}"`),noeud(x,yE+13,v));pts.push(['h'+v,x,yE+13])});
+ o.push(`<g class="el" data-k="elan">${tresse}${gl}<path d="M${xE-6.5} ${f(yG+4)}h13M${xE-6.5} ${f(yG+7)}h13M${xE-6} ${f(yG+10)}h12" stroke="#e9dcb4" stroke-width="2.3"/>${E}<text class="en" x="${xE}" y="${f(yE+7.5)}" text-anchor="middle">${n.elan.valeur}</text></g>`);pts.push(['elan',xE,yE]);
+ return{svg:o.join(''),pts,haut:yG+50,yT,yB};
+}
+
+/* Le signet dans la page : toucher un fil, un rond ou un motif montre ses liens.
+   `ouvrir(cle)` rend l'action de la flèche, ou rien si le nombre n'a pas de page. */
+const SIG_NOMS = { cap: 'le Cap', voix: 'la Voix', foyer: 'le Foyer', elan: "l'Élan", source: 'la Source', trace: 'la Trace', reflet: 'le Reflet', geste: 'le Geste' };
+const signetDonnees = n => ({ nombres: { ...n, reflet: { valeur: n.reflet, base: n.reflet, heritages: [] }, geste: { valeur: n.geste, base: n.geste, heritages: [] } } });
+const signetFigure = nb => {
+  const n = signetDonnees(nb).nombres;
+  return `<figure class="signet"><svg role="img" aria-label="${TY(`Tes nombres, tissés en signet : ${Object.keys(SIG_NOMS).map(k => `${SIG_NOMS[k]}, ${n[k].valeur}`).join(' ; ')}.`)}"></svg>
+    <figcaption><button type="button" class="entree" aria-live="polite"><span class="rang"><b></b></span><span class="petit"></span></button></figcaption>
+    ${aideLivre('Comment lire ce signet ?', "Le tissu, c'est ton nom. Chaque motif brodé est une lettre, placée sous la qualité qu'elle nourrit, de 1 à 9. Les voyelles sont en rose et donnent ta Source. Les consonnes sont en bleu et donnent ta Trace.",
+      n.appuis.chantiers.length ? 'Les colonnes en pointillé sont tes chantiers : des places encore à broder.' : '',
+      'Les trois fils de couleur sont ton Cap, ta Voix et ton Foyer. Un nombre fort, comme 11, 22 ou 33, a un fil doublé.',
+      "Les trois fils traversent le tissu et se nouent en bas : ce nœud, c'est ton Élan.",
+      'Les petits ronds sont ta Source, ta Trace, ton Reflet et ton Geste. Quand plusieurs de tes nombres sont pareils, un fil pâle, à points espacés, les relie : ils se renforcent.',
+      ['cap', 'voix', 'foyer', 'elan', 'source', 'trace'].some(k => n[k].heritages?.length) ? "Un fil plus ancien qui arrive d'en haut ou du côté est un héritage : tu l'as reçu, tu ne l'as pas choisi." : '')}</figure>`;
+};
+function signetInstaller(fig, nb, titres, ouvrir) {
+  const P = signetDonnees(nb), n = P.nombres, s = fig.querySelector('svg'), leg = fig.querySelector('.entree'), r = signetTisse(P);
+  const NB = ['Aucune', 'Une', 'Deux', 'Trois', 'Quatre', 'Cinq', 'Six', 'Sept', 'Huit', 'Neuf', 'Dix', 'Onze', 'Douze'];
+  const liste = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' et ' + l.at(-1);
+  const pareils = c => Object.keys(SIG_NOMS).filter(k => n[k].base === c);
+  s.setAttribute('viewBox', '0 0 340 ' + r.haut); s.innerHTML = r.svg;
+  let choix = null;
+  const info = k => {
+    if (!k) return ['Tes nombres, tissés ensemble', 'Touche un fil ou un motif pour savoir de quoi il parle.'];
+    if (SIG_NOMS[k]) {
+      const a = pareils(n[k].base).filter(x => x !== k);
+      return [maj(titres[k] || SIG_NOMS[k]), `${maj(SIG_NOMS[k])}, ton ${n[k].valeur}${k === 'elan' ? ' : le nœud de tes trois fils' : ''}`
+        + (a.length ? `. Un fil ${['voix', 'source', 'trace'].includes(k) ? 'la' : 'le'} relie ${liste(a.map(x => ('à ' + SIG_NOMS[x]).replace('à le ', 'au ')))}.` : '')];
+    }
+    if (k[0] === 'h') return [maj(titres[k] || 'Un héritage'), `Héritage ${k.slice(1)} : un fil reçu`];
+    const c = +k.slice(1), l = n.appuis.compte[c], m = pareils(c), nom = LEX.qualites?.[c]?.nom || String(c);
+    if (m.length > 1) return [nom, `Le ${c} revient ${m.length} fois : ${liste(m.map(x => SIG_NOMS[x]))}`];
+    return [nom, l ? `${NB[l] || l} lettre${l > 1 ? 's' : ''} de ton nom nourri${l > 1 ? 'ssen' : ''}t cette qualité` : 'Un chantier : une place encore à broder'];
+  };
+  const voir = k => {
+    choix = k;
+    const [a, b] = info(k), base = SIG_NOMS[k] ? n[k].base : 0;
+    leg.querySelector('b').innerHTML = TY(a); leg.querySelector('.petit').innerHTML = TY(b);
+    leg.disabled = !(k && ouvrir(k));
+    s.classList.toggle('vise', !!k);
+    const amis = new Set([k, ...(k === 'elan' ? ['cap', 'voix', 'foyer'] : []), ...(k?.[0] === 'q' ? pareils(+k.slice(1)) : []), ...(base ? pareils(base) : [])]);
+    s.querySelectorAll('.el').forEach(e => { const q = e.dataset.k; e.classList.toggle('vu', amis.has(q)
+      || (e.classList.contains('lettre') && (k === 'voix' || k === e.dataset.l || (k === 'geste' && q === 'q1')))
+      || (e.classList.contains('or') && base === +q.slice(1))); });
+  };
+  s.onclick = e => {
+    const b = s.getBoundingClientRect(), x = (e.clientX - b.left) / b.width * 340, y = (e.clientY - b.top) / b.height * r.haut;
+    let m = null, d = 20 / b.width * 340;
+    for (const [k, a, c] of r.pts) { const z = Math.hypot(a - x, c - y); if (z < d) { d = z; m = k; } }
+    if (!m && y > r.yT - 22 && y < r.yB + 6) { const c = Math.round((x - 30) / 35) + 1; if (c > 0 && c < 10) m = 'q' + c; }
+    if (!m) m = document.elementFromPoint(e.clientX, e.clientY)?.closest('.el')?.dataset.k || null;
+    voir(m === choix ? null : m);
+  };
+  leg.onclick = () => ouvrir(choix)?.();
+  voir(null);
+}
+
 async function chargerPortrait(donnees) {
   const p = donnees || await (await fetch(`/api/portrait/${profilId}`)).json();
-  const tx = p.textes || {};
-  let html = '';
+  const vue = $('#vue-portrait'), tx = p.textes || {};
+  const na = p.cartes.naissance, an = tx.arcane_naissance, numero = na.numero === 22 ? 0 : na.numero;
+  const CLES = ['cap', 'voix', 'foyer', 'elan'];
+  const heritages = [...new Set([...CLES, 'source', 'trace'].flatMap(c => p.nombres[c].heritages || []))];
+  const per = tx.periode_soleil, ax = tx.noeuds?.sud?.texte && tx.noeuds?.nord?.texte ? tx.noeuds : null, lois = tx.lois || [];
+  const nomAxe = ax ? `${maj(deLe(nomCiel(ax.sud.signe)))} ${aLe(nomCiel(ax.nord.signe))}` : '';
+  const COURT = [['anime', 'Ce qui pousse'], ['alimenter', "Comment l'alimenter"], ['contrarie', "Quand ce n'est pas alimenté"], ['conditionnement', 'Le schéma']];
 
-  for (const av of (p.theme?.avis || [])) {
-    html += `<div class="avis"><b>À trancher</b> — ${T(av.message)}</div>`;
+  /* ── Les pages de lecture ── */
+  const pages = {};
+  const page = (id, sous, titre, corps, apres = '') => {
+    const minutes = Math.max(1, Math.round(corps.replace(/<[^>]+>/g, ' ').trim().split(/\s+/).length / 200));
+    pages[id] = () => ({ sous, sur: `${sous} · ${minutes} min`, titre, corps: corps + (apres ? `<div class="apres">${apres}</div>` : '') });
+  };
+  if (an) page('carte', 'Ta carte', na.nom, sectionsLecture(an, [...COURT, ['lecture_etat', 'Dans ton ciel']]),
+    '<button type="button" class="lien-page petit ital" data-en-grand>Voir la carte en grand</button>');
+  for (const c of CLES) {
+    const n = p.nombres[c], k = terme(c), d = tx[c]?.detail, co = tx[c]?.court;
+    if (!d && !co) continue;
+    page(c, `${k.nom}, ton ${n.valeur}`, d?.en_un_mot || k.nom, chapeau(d?.resume)
+      + (d ? sectionsLecture(d, ORDRE_DETAIL) : sectionsLecture(co, COURT)),
+      (d?.si_tu_ne_te_reconnais_pas ? aideLivre("Et si tu ne t'y reconnais pas ?", d.si_tu_ne_te_reconnais_pas) : '')
+      + (d && co ? `<details class="aide"><summary>Le même portrait, en plus court</summary>${COURT.filter(([x]) => co[x]).map(([x, nom]) => `<p><i>${TY(nom)}.</i> ${TY(co[x])}</p>`).join('')}</details>` : '')
+      + aideLivre("D'où vient ce nombre", k.d_ou, n.maitre ? `Ce nombre vibre fort : il se lit ${n.maitre}, et se ramène à ${n.base}.` : '',
+        ...(n.heritages || []).map(h => `Il porte aussi un héritage, le ${h}${tx.heritages?.[h]?.en_un_mot ? ' : ' + tx.heritages[h].en_un_mot : ''}.`)));
   }
-  if (p.complet === false) {
-    html += `<div class="avis"><b>Lecture partielle</b> — sans heure ni lieu de naissance,
-      pas d'Ascendant ni de maisons : ce portrait s'en tient aux nombres et aux cartes.
-      <button class="bouton discret" id="pf-completer" style="margin-top:8px">Ajouter l'heure et le lieu</button></div>`;
+  for (const h of heritages) {
+    const ht = tx.heritages?.[h];
+    if (ht) page('heritage-' + h, `Héritage ${h}`, ht.en_un_mot, chapeau(ht.resume) + sectionsLecture(ht, ORDRE_DETAIL),
+      (ht.si_tu_ne_te_reconnais_pas ? aideLivre("Et si tu ne t'y reconnais pas ?", ht.si_tu_ne_te_reconnais_pas) : '')
+      + aideLivre('Un héritage, pas une dette', sansTiret(terme('heritages').pourquoi_ce_mot)));
   }
+  if (per) page('periode', 'Ta période', per.nom, chapeau(per.essence) + `<div class="texte" style="margin-top:28px">${enParagraphes(per.texte)}</div>`,
+    aideLivre("D'où vient cette lecture", "Le Soleil ne dit pas qu'un signe : sa position précise le place dans l'une des 48 sous-périodes du zodiaque, qui affine ton signe sans le remplacer. Ce n'est jamais un remplacement du portrait de ton signe, seulement un cran de plus."));
+  if (ax) page('axe', 'Ton axe', nomAxe, chapeau("D'où tu viens, où tu vas.")
+    + sectionsLecture({ sud: ax.sud.texte, nord: ax.nord.texte }, [['sud', `D'où tu viens : ${nomCiel(ax.sud.signe)}`], ['nord', `Où tu vas : ${nomCiel(ax.nord.signe)}`]]),
+    aideLivre("C'est quoi, cet axe ?", "Deux points opposés du ciel, calculés à ta naissance. Le premier est un acquis, un sillon déjà creusé et confortable. Le second est un cap, pas une obligation : une direction où grandir. Les deux comptent. On n'abandonne pas l'un pour l'autre, on les tient ensemble."));
+  lois.forEach((l, i) => page('loi-' + i, 'Ton levier', l.nom, chapeau(maj(l.en_un_mot))
+    + sectionsLecture(l, [['le_principe', 'Le principe'], ['le_pas', 'Le pas']]),
+    aideLivre("D'où vient cette lecture", "Ces leviers relient ta date de naissance à ta direction de fond. Ce ne sont pas des consignes, seulement des appuis à essayer quand le moment s'y prête.")));
+  const ordre = Object.keys(pages);
+  ordre.forEach((k, i) => { const f = pages[k]; pages[k] = () => ({ ...f(), suite: ordre.length > 1 ? ordre[(i + 1) % ordre.length] : '' }); });
 
-  /* La carte */
-  const na = p.cartes.naissance, pont = p.ponts.naissance;
-  html += `<div class="carte" data-lu="carte">
-    <div class="chapo">Ta carte</div>
-    <div class="arcane" id="c-arcane">
-      <img class="vignette" src="${miniUrl(urlCarte(na.numero))}" alt="${T(na.nom)}">
-      <div class="corps">
-        <div class="num">${na.numero === 22 ? 0 : na.numero}</div>
-        <div class="nom">${T(na.nom)}</div>
-        <div class="corr">côté ciel : ${T(na.correspondance[1])}</div>
-        <div class="plus" style="margin-top:10px">tout lire →</div>
-      </div>
-    </div>
-    ${aide("C'est quoi, « ta carte » ?", terme('carte_naissance').quoi, terme('carte_naissance').d_ou)}`;
+  /* ── La feuille ── */
+  const rang = (id, nom, sous, num = '', extra = '') => `<li><button type="button" class="entree" data-lire="${id}"${pages[id] ? '' : ' disabled'}>
+    ${num !== '' ? `<span class="chiffre">${num}</span>` : ''}<span class="rang"><b>${TY(maj(nom))}</b></span><span class="petit">${TY(sous)}</span></button>${extra}</li>`;
+  const table = x => `<ul class="table">${x}</ul>`;
+  const intro = x => `<p class="petit intro">${TY(sansTiret(x))}</p>`;
+  const chapitres = [];
+  const chapitre = (id, nom, corps) => chapitres.push([id, nom, corps]);
 
-  if (pont) {
-    html += `<div class="pont">
-      <span class="etat ${T(pont.etat)}">${T(nomEtat(pont.etat))}</span>
-      <p style="margin-top:8px">Ta carte pointe vers <span class="cible">${T(pont.cible)}</span>.
-        Dans ton ciel de naissance : ${T(traduireRaisons(pont.raisons))}.</p>
-      ${tx.arcane_naissance?.lecture_etat
-        ? `<p style="margin-top:10px">${T(tx.arcane_naissance.lecture_etat)}</p>` : ''}
-      ${aide(`« ${nomEtat(pont.etat)} », ça veut dire quoi ?`, terme(pont.etat).quoi)}
-    </div>`;
-  }
-  html += `</div>`;
+  chapitre('carte', 'Ta carte', `<button type="button" class="carte-n" id="c-arcane" data-lire="carte"><img src="${miniUrl(urlCarte(na.numero))}" alt="">
+      <span><b>${TY(na.nom)}</b><span class="petit">Ta carte porte le ${numero}. Côté ciel, elle répond ${TY(aLe(nomCiel(na.correspondance[1])))}.</span></span></button>
+    ${an?.lecture_etat ? `<p>${TY(an.lecture_etat)}</p>` : ''}${etatCiel(p.ponts?.naissance?.etat, 'carte')}
+    ${an ? '<button type="button" class="lien-page" data-lire="carte">Lire la page de ta carte</button>' : ''}
+    ${aideLivre("C'est quoi, « ta carte » ?", terme('carte_naissance').quoi, terme('carte_naissance').d_ou)}`);
 
-  /* Les nombres — chacun nommé, chacun cliquable */
-  html += `<div class="carte" data-lu="nombres"><div class="chapo">Tes nombres</div>`;
-  for (const cle of ['cap','voix','foyer','elan']) {
-    const n = p.nombres[cle], a = p.accords[cle], t = terme(cle);
-    const det = tx[cle]?.detail;
-    const motcle = det?.en_un_mot;
-    const her = (n.heritages || []).map(h =>
-      `<span class="heritage">héritage ${h}</span>`).join('');
-    html += `<div class="nombre" data-nombre="${cle}">
-      <div class="val">${n.valeur}</div>
-      <div style="flex:1">
-        <div class="nom">${T(t.nom || cle)}</div>
-        ${motcle ? `<div class="motcle">${T(motcle)}</div>` : ''}
-        <div class="txt">${T(t.quoi || '')}</div>
-        ${n.maitre ? `<div class="txt" style="margin-top:4px">Ce nombre vibre fort :
-          il se lit ${n.maitre}, et se ramène à ${n.base}.</div>` : ''}
-        <div style="margin-top:8px">
-          ${a ? `<span class="etat ${T(a.etat)}">${T(nomEtat(a.etat))}</span>` : ''}
-          ${her}
-        </div>
-      </div>
-      <div class="plus">${det ? 'tout lire →' : ''}</div>
-    </div>`;
-  }
-  html += `${aide("C'est quoi, ces nombres ?",
-    "Ils se calculent à partir de ta date de naissance et des lettres de ton nom. Chacun éclaire une facette : ta direction, ta façon de t'exprimer, ton centre, ton énergie d'ensemble.")}
-    ${aide("Et le petit badge « ton ciel appuie » ?",
-      "À côté de chaque nombre, Ta Trame regarde ton ciel de naissance et dit s'il le renforce (il appuie), le complique (il te bouscule), ou reste neutre. Aucun des trois n'est un verdict. C'est juste là qu'il y a du travail, donc là que c'est intéressant.")}
-  </div>`;
+  chapitre('nombres', 'Tes nombres', table(CLES.map(c => rang(c, tx[c]?.detail?.en_un_mot || terme(c).nom, `${terme(c).nom}. ${sansTiret(terme(c).quoi)}`,
+      p.nombres[c].valeur, etatCiel(p.accords?.[c]?.etat, c))).join(''))
+    + aideLivre("C'est quoi, ces nombres ?", "Ils se calculent à partir de ta date de naissance et des lettres de ton nom. Chacun éclaire une facette : ta direction, ta façon de t'exprimer, ton centre, ton énergie d'ensemble."));
 
-  /* Les héritages — jamais un nombre nu */
-  const tousHeritages = [...new Set(['cap','voix','foyer','elan']
-    .flatMap(c => p.nombres[c].heritages || []))];
-  if (tousHeritages.length) {
-    const th = terme('heritages');
-    html += `<div class="carte" data-lu="heritages">
-      <div class="chapo">${T(th.nom)}</div>
-      <p style="font-size:15px;color:var(--encre2)">${T(th.quoi)}</p>
-      <p class="quoi" style="margin-top:8px">${T(th.pourquoi_ce_mot || '')}</p>
-      <div style="margin-top:14px">`;
-    for (const h of tousHeritages) {
-      const ht = tx.heritages?.[h];
-      html += `<div class="nombre" data-heritage="${h}"${ht ? ' style="cursor:pointer"' : ''}>
-        <div class="val">${h}</div>
-        <div style="flex:1">
-          <div class="nom">Héritage ${h}</div>
-          ${ht?.en_un_mot ? `<div class="motcle">${T(ht.en_un_mot)}</div>` : ''}
-          ${ht?.resume ? `<div class="txt">${T(ht.resume)}</div>` : ''}
-        </div>
-        <div class="plus">${ht ? 'tout lire →' : ''}</div>
-      </div>`;
-    }
-    html += `</div>`;
-    if (!tx.heritages || !Object.keys(tx.heritages).length)
-      html += `<div class="trou">Le détail de chaque héritage n'est pas encore écrit.</div>`;
-    html += `</div>`;
-  }
+  if (heritages.length) chapitre('heritages', 'Les héritages', intro(String(terme('heritages').quoi || '').replace(' — de ta', ' de ta').replace(' — que', ', que'))
+    + table(heritages.map(h => rang('heritage-' + h, tx.heritages?.[h]?.en_un_mot || `Héritage ${h}`, tx.heritages?.[h]?.resume || '', h)).join('')));
+  if (per) chapitre('periode', 'Ta période', table(rang('periode', per.nom, per.essence)));
+  if (ax) chapitre('axe', 'Ton axe', table(rang('axe', nomAxe, "D'où tu viens, où tu vas.")));
+  if (lois.length) chapitre('leviers', 'Tes leviers', intro('Des points de repère qui travaillent ta direction de fond. On les actionne quand on veut, ce ne sont pas des consignes.')
+    + table(lois.map((l, i) => rang('loi-' + i, l.nom, maj(l.en_un_mot))).join('')));
+  const ch = p.nombres.appuis.chantiers;
+  if (ch.length) chapitre('chantiers', 'Les chantiers', intro(terme('chantiers').quoi) + table(ch.map(v => {
+    const q = LEX.qualites?.[v] || {};
+    return `<li class="chantier"><span class="chiffre">${v}</span><b>${TY(q.nom || v)}</b><span class="petit">${TY(sansTiret(q.quoi))}</span></li>`;
+  }).join('')));
 
-  /* Ta période — le Soleil affiné en 48 sous-périodes (additif au signe) */
-  const per = tx.periode_soleil;
-  if (per) {
-    html += `<div class="carte" data-lu="periode" data-periode="1" style="cursor:pointer">
-      <div class="chapo">Ta période</div>
-      <div class="nombre">
-        <div style="flex:1">
-          <div class="nom">${T(per.nom)}</div>
-          <div class="txt">${T(per.essence)}</div>
-        </div>
-        <div class="plus">tout lire →</div>
-      </div>
-    </div>`;
-  }
+  vue.innerHTML = `<h2 class="page-titre">Le portrait ${TY(deNom(p.profil?.nom_affiche || (p.profil?.prenoms_nom || []).join(' ')))}</h2>
+    ${(p.theme?.avis || []).map(av => `<div class="avis" style="margin-top:24px"><b>À trancher</b>\u00a0: ${T(av.message)}</div>`).join('')}
+    ${p.complet === false ? `<p class="petit" style="margin-top:20px">Sans heure ni lieu de naissance, ce portrait s’en tient aux nombres et aux cartes.</p>
+      <button type="button" class="lien-page petit ital" id="pf-completer">Ajouter l’heure et le lieu</button>` : ''}
+    ${signetFigure(p.nombres)}
+    ${chapitres.map(([id, nom, corps], i) => `<div class="chapitre${i === chapitres.length - 1 ? ' dernier' : ''}" data-lu="${id}" style="margin-top:48px"><h2 class="titre-page">${nom}</h2>${corps}</div>`).join('')}`;
 
-  /* Ton axe — d'où tu viens (nœud sud) vers où tu vas (nœud nord) */
-  const ax = tx.noeuds;
-  if (ax && ax.sud?.texte && ax.nord?.texte) {
-    html += `<div class="carte" data-lu="axe" data-axe="1" style="cursor:pointer">
-      <div class="chapo">Ton axe</div>
-      <div class="nombre">
-        <div style="flex:1">
-          <div class="nom">${signeOrne(ax.sud.signe)} → ${signeOrne(ax.nord.signe)}</div>
-          <div class="txt">D'où tu viens, où tu vas.</div>
-        </div>
-        <div class="plus">tout lire →</div>
-      </div>
-    </div>`;
-  }
-
-  /* Tes leviers — les lois-appuis du but de vie (distillées de Millman),
-     routées par la base du Cap. Ce ne sont pas des règles : des points sur
-     lesquels agir quand le moment s'y prête. */
-  const lois = tx.lois || [];
-  if (lois.length) {
-    html += `<div class="carte" data-lu="leviers">
-      <div class="chapo">Tes leviers</div>
-      <p style="font-size:15px;color:var(--encre2)">Des points de repère qui
-        travaillent ta direction de fond. On les actionne quand on veut, ce ne
-        sont pas des consignes.</p>
-      <div style="margin-top:14px">`;
-    lois.forEach((L, i) => {
-      html += `<div class="nombre" data-loi="${i}" style="cursor:pointer">
-        <div style="flex:1">
-          <div class="nom">${T(L.nom)}</div>
-          <div class="txt">${T(L.en_un_mot)}</div>
-        </div>
-        <div class="plus">tout lire →</div>
-      </div>`;
-    });
-    html += `</div></div>`;
-  }
-
-  /* Les chantiers — chacun nommé, jamais un chiffre nu */
-  const ch = p.nombres.appuis.chantiers, tc = terme('chantiers');
-  if (ch.length) {
-    html += `<div class="carte" data-lu="chantiers">
-      <div class="chapo">${T(tc.nom)}</div>
-      <p style="font-size:15px;color:var(--encre2)">${T(tc.quoi)}</p>
-      <div style="margin-top:14px">`;
-    for (const v of ch) {
-      const q = LEX.qualites?.[v] || {};
-      html += `<div class="nombre">
-        <div class="val">${v}</div>
-        <div style="flex:1">
-          <div class="nom">${T(q.nom || v)}</div>
-          ${q.quoi ? `<div class="txt">${T(q.quoi)}</div>` : ''}
-        </div>
-      </div>`;
-    }
-    html += `</div>
-      <p class="quoi" style="margin-top:10px">${T(tc.pourquoi_ce_mot || '')}</p>
-      ${aide("D'où ça vient ?", tc.d_ou)}
-    </div>`;
-  }
-
-  html += `<div class="note">${T(p.attribution)}<br>
-    Ta Trame ne prédit pas. L'astrologie n'a aucune validité prédictive démontrée —
-    ce que tu lis est un miroir pour t'examiner, et sa valeur est dans la
-    réflexion qu'il déclenche.</div>`;
-
-  $('#vue-portrait').innerHTML = html;
-
-  const pfCompleter = $('#pf-completer');
-  if (pfCompleter) pfCompleter.onclick = async () => {
+  if ($('#pf-completer')) $('#pf-completer').onclick = async () => {
     editionDe = profilId;
     ouvrirFormulaire(await (await fetch(`/api/profil/${profilId}`)).json());
   };
-
-  /* les clics */
-  $('#vue-portrait').querySelectorAll('[data-nombre]').forEach(el => el.onclick = () => {
-    const cle = el.dataset.nombre, n = p.nombres[cle], t = terme(cle);
-    const d = tx[cle];
-    ouvrirDetail({
-      surtitre: `${t.nom} · ${n.valeur}`,
-      titre: t.nom,
-      motcle: d?.detail?.en_un_mot,
-      intro: t.quoi,
-      resume: d?.detail?.resume,
-      detail: d?.detail,
-      court: d?.court,
-      avant: `<div class="section douce"><h4>D'où vient ce nombre</h4><p>${T(t.d_ou || '')}</p></div>`,
-    });
-  });
-  $('#vue-portrait').querySelectorAll('[data-heritage]').forEach(el => el.onclick = () => {
-    const ht = tx.heritages?.[el.dataset.heritage];
-    if (!ht) return;
-    ouvrirDetail({
-      surtitre: `Héritage ${el.dataset.heritage}`,
-      titre: `Héritage ${el.dataset.heritage}`,
-      motcle: ht.en_un_mot,
-      resume: ht.resume,
-      detail: ht,
-      extra: `<div class="section douce"><h4>Un héritage, pas une dette</h4>
-        <p>${T(terme('heritages').pourquoi_ce_mot || '')}</p></div>`,
-    });
-  });
-  const carPeriode = $('#vue-portrait [data-periode]');
-  if (carPeriode) carPeriode.onclick = () => ouvrirDetail({
-    surtitre: 'Ta période',
-    titre: per.nom,
-    motcle: per.nom,
-    intro: per.essence,
-    resume: per.texte,
-    detail: {},
-    extra: `<div class="section douce"><h4>D'où vient cette lecture</h4>
-      <p>Le Soleil ne dit pas qu'un signe : sa position précise le place dans
-      l'une des 48 sous-périodes du zodiaque, qui affine ton signe sans le
-      remplacer. Ce n'est jamais un remplacement du portrait de ton signe,
-      seulement un cran de plus.</p></div>`,
-  });
-  const carAxe = $('#vue-portrait [data-axe]');
-  if (carAxe) carAxe.onclick = () => ouvrirDetail({
-    surtitre: 'Ton axe',
-    titre: `${T(ax.sud.signe)} → ${T(ax.nord.signe)}`,
-    motcle: `${T(ax.sud.signe)} → ${T(ax.nord.signe)}`,
-    intro: "D'où tu viens, où tu vas.",
-    detail: {},
-    extra: `<div class="section douce"><h4>D'où tu viens (${T(ax.sud.signe)})</h4>
-        <p>${T(ax.sud.texte)}</p></div>
-      <div class="section douce"><h4>Où tu vas (${T(ax.nord.signe)})</h4>
-        <p>${T(ax.nord.texte)}</p></div>
-      <div class="section douce"><h4>C'est quoi, cet axe ?</h4>
-        <p>Deux points opposés du ciel, calculés à ta naissance. Le premier
-        est un acquis, un sillon déjà creusé et confortable. Le second est un
-        cap, pas une obligation : une direction où grandir. Les deux
-        comptent — on n'abandonne pas l'un pour l'autre, on les tient
-        ensemble.</p></div>`,
-  });
-  $('#vue-portrait').querySelectorAll('[data-loi]').forEach(el => el.onclick = () => {
-    const L = (tx.lois || [])[el.dataset.loi];
-    if (!L) return;
-    ouvrirDetail({
-      surtitre: 'Ton levier',
-      titre: L.nom,
-      motcle: L.en_un_mot,
-      extra: `<div class="section"><h4>Le principe</h4><p>${T(L.le_principe)}</p></div>
-        <div class="section"><h4>Le pas</h4><p>${T(L.le_pas)}</p></div>
-        <div class="section douce"><h4>D'où vient cette lecture</h4>
-          <p>Ces leviers relient ta date de naissance à ta direction de fond.
-          Ce ne sont pas des consignes, seulement des appuis à essayer quand le
-          moment s'y prête.</p></div>`,
-    });
-  });
-  const arc = $('#c-arcane');
-  if (arc) arc.onclick = () => ouvrirDetail({
-    surtitre: 'Ta carte',
-    titre: na.nom,
-    motcle: na.nom,
-    court: tx.arcane_naissance,
-    extra: `<div class="section" style="display:flex;gap:16px;align-items:flex-start">
-        <img class="vignette-zoomable" src="${miniUrl(urlCarte(na.numero))}" alt="${T(na.nom)}"
-             data-plein="${avecV(urlCarte(na.numero))}"
-             data-nom="${T(na.nom)}" data-signe="${T(na.correspondance[1])}"
-             style="width:72px;height:126px;object-fit:cover;border-radius:8px;border:1px solid var(--bord);flex:none;cursor:zoom-in">
-        ${tx.arcane_naissance?.lecture_etat
-          ? `<div><h4 style="margin-top:0">Dans ton ciel</h4><p>${T(tx.arcane_naissance.lecture_etat)}</p></div>` : ''}
-      </div>`,
-  });
-  /* Un clic sur la vignette ouvre la carte en plein écran, AVEC « Comprendre
-     cette carte » (sans ouvrir le panneau détaillé) — Martin, 2026-09-15. */
-  const vignetteArc = $('#c-arcane .vignette');
-  if (vignetteArc) vignetteArc.onclick = e => {
-    e.stopPropagation();
-    ouvrirCartePleinDonnees({
-      src: urlCarte(na.numero), nom: T(na.nom),
-      invitation: `Côté ciel · ${T(na.correspondance[1])}`, lecture: T(tx.arcane_naissance?.lecture || ''),
-    });
-  };
-
+  vue.querySelectorAll('[data-lire]').forEach(el => el.onclick = () => { if (pages[el.dataset.lire]) ouvrirLecture(pages, el.dataset.lire, 'Le Portrait'); });
+  ouvrirPagePortrait = (id, retour) => { if (pages[id]) ouvrirLecture(pages, id, retour || 'Le Portrait'); };
+  signetInstaller(vue.querySelector('.signet'), p.nombres,
+    { source: 'Ce qui te nourrit', trace: 'Ce que tu cherches à accomplir', reflet: "L'image que tu renvoies", geste: "Ta manière d'agir",
+      ...Object.fromEntries(CLES.map(c => [c, tx[c]?.detail?.en_un_mot || terme(c).nom])), ...Object.fromEntries(heritages.map(h => ['h' + h, tx.heritages?.[h]?.en_un_mot])) },
+    k => { const id = k[0] === 'h' ? 'heritage-' + k.slice(1) : k;
+      if (pages[id]) return () => ouvrirLecture(pages, id, 'Le Portrait');
+      if (k[0] === 'q' && ch.includes(+k.slice(1))) return () => vue.querySelector('[data-lu="chantiers"]').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  carteEnGrand = () => ouvrirCartePleinDonnees({ src: urlCarte(na.numero), nom: T(na.nom),
+    invitation: `Côté ciel · ${T(maj(nomCiel(na.correspondance[1])))}`, lecture: T(an?.lecture || '') });
   filInstaller('portrait');
 }
+let ouvrirPagePortrait = () => {}, carteEnGrand = () => {};
 
 /* Les raisons viennent du moteur en langage technique — on les traduit. */
 function traduireRaisons(raisons) {
@@ -4927,240 +5115,178 @@ function traduireRaisons(raisons) {
    « Une idée globale, mais qu'on peut facilement aller en demander plus. »
    Le tableau seul ne disait rien : treize lignes de chiffres, aucun sens.
    ═══════════════════════════════════════════════════════════ */
-let CIEL = null;
-
-async function chargerCiel(donnees) {
-  const d = donnees || await (await fetch(`/api/ciel/${profilId}`)).json();
-  if (d.complet === false) {
-    $('#vue-ciel').innerHTML = msgThemeIncomplet();
-    câblerMsgThemeIncomplet();
-    return;
-  }
-  CIEL = d;
-  const t = d.theme, s = d.synthese, g = d.globaux || {};
-  let html = '';
-
-  /* 1 — LE TRIO. Le plus parlant, donc le premier. */
-  const tr = s.trio;
-  html += `<div class="carte" data-lu="trio">
-    <div class="chapo">L'essentiel, en trois traits</div>
-    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px">
-      ${[['soleil', tr.soleil.signe, 'ce que tu es au fond'],
-         ['lune', tr.lune.signe, 'ce dont tu as besoin'],
-         ['asc', tr.asc.signe, 'la porte que les autres voient']].map(([cle, signe, quoi]) =>
-        `<div class="trio-bloc" data-astre="${cle}">
-          <div class="trio-nom">${T(nomPlanete(cle))}</div>
-          ${iconoSigne(signe, 28) ? `<div class="trio-glyphe">${iconoSigne(signe, 28)}</div>` : ''}
-          <div class="trio-signe">${T(signe)}</div>
-          <div class="trio-quoi">${T(quoi)}</div>
-        </div>`).join('')}
-    </div>
-    ${g.trio ? `<p style="font-size:14px;color:var(--encre2)">${T(g.trio.texte)}</p>` : ''}
-  </div>`;
-
-  /* 1 bis — L'ACCORD DE TES TROIS VOIX : comment ces trois-là s'entendent. */
-  if (d.accord?.length) html += `<div class="carte" data-lu="accord">
-    <div class="chapo">L'accord de tes trois voix</div>
-    <p style="font-size:14px;color:var(--encre2);margin-bottom:14px">Ces trois côtés de toi vivent ensemble. Voici comment ils s'entendent, deux par deux.</p>
-    ${d.accord.map(l => `<button type="button" class="accord-lien" data-accord="${l.lien}">
-      <span class="accord-nom">${NOM_ACCORD[l.lien]}</span><span class="accord-bref">${T(l.en_bref)}</span></button>`).join('')}
-  </div>`;
-
-  /* 2 — CE QUI DOMINE, CE QUI MANQUE. */
-  for (const [cle, bloc] of Object.entries(g)) {
-    if (!bloc || !cle.includes('.')) continue;
-    html += `<div class="carte" data-lu="g-${T(cle)}">
-      <div class="chapo">${T(bloc.titre || '')}</div>
-      <p style="font-size:15px;color:var(--encre2)">${T(bloc.texte)}</p>
-    </div>`;
-  }
-
-  /* 3 — LES CONCENTRATIONS. */
-  if (s.stelliums.length && g.stellium) {
-    html += `<div class="carte" data-lu="stellium">
-      <div class="chapo">${T(g.stellium.titre || 'Une concentration')}</div>
-      ${s.stelliums.map(st => `<p style="font-family:var(--serif);font-size:18px;margin-bottom:8px">
-        ${st.corps.map(c => T(nomPlanete(c))).join(', ')} — tous en ${T(st.signe)}</p>`).join('')}
-      <p style="font-size:14px;color:var(--encre2)">${T(g.stellium.texte)}</p>
-    </div>`;
-  }
-
-  /* 4 — QUI MÈNE, QUI SE VOIT. */
-  if (s.maitre && g.maitre) {
-    html += `<div class="carte" data-lu="maitre" data-astre="${T(s.maitre.planete)}" style="cursor:pointer">
-      <div class="chapo">${T(g.maitre.titre || 'Qui mène')}</div>
-      <p style="font-family:var(--serif);font-size:18px;margin-bottom:8px">
-        ${T(nomPlanete(s.maitre.planete))}, en ${T(s.maitre.signe)},
-        dans ${T(nomMaison(s.maitre.maison))} — ${T(s.maitre.etat)}</p>
-      <p style="font-size:14px;color:var(--encre2)">${T(g.maitre.texte)}</p>
-      <div class="plus" style="margin-top:10px">tout lire →</div>
-    </div>`;
-  }
-  if (s.en_vue && g.en_vue) {
-    html += `<div class="carte" data-lu="en_vue" data-astre="${T(s.en_vue.planete)}" style="cursor:pointer">
-      <div class="chapo">${T(g.en_vue.titre || 'Ce qui se voit le plus')}</div>
-      <p style="font-family:var(--serif);font-size:18px;margin-bottom:8px">
-        ${T(nomPlanete(s.en_vue.planete))}, en ${T(s.en_vue.signe)},
-        dans ${T(nomMaison(s.en_vue.maison))}</p>
-      <p style="font-size:14px;color:var(--encre2)">${T(g.en_vue.texte)}</p>
-      <div class="plus" style="margin-top:10px">tout lire →</div>
-    </div>`;
-  }
-
-  /* 5 — LE DÉTAIL, à la demande. Chaque ligne se lit. */
-  html += `<div class="carte" data-lu="astres">
-    <div class="chapo">Chaque astre, un par un</div>
-    <p class="quoi" style="margin:-4px 0 14px">Touche une ligne pour la lire en entier.</p>`;
-  for (const [nom, a] of Object.entries(d.astres)) {
-    const dispo = a.textes.signe || a.textes.maison;
-    html += `<div class="nombre" data-astre="${T(nom)}" style="gap:12px;padding:12px;margin:0 -12px">
-      <div style="flex:1">
-        <div class="motcle" style="font-size:16px">${T(nomPlanete(nom))} en ${T(a.signe)}
-          ${a.retrograde ? '<span class="retro">℞</span>' : ''}</div>
-        <div class="txt">${T(quoiPlanete(nom))}${a.maison ? ' · ' + T(nomMaison(a.maison)) : ''}</div>
-      </div>
-      <div class="plus">${dispo ? 'lire →' : ''}</div>
-    </div>`;
-  }
-  html += `${aide('Comment lire cette liste ?',
-    "Chaque ligne dit trois choses : l'astre (la fonction), son signe (comment elle s'exprime) et le domaine de ta vie où elle se joue. Le signe ℞ veut dire que l'astre semblait reculer dans le ciel ce jour-là.")}
-  </div>`;
-
-  if (d.manque && d.manque.length) {
-    html += `<div class="trou">Corpus en construction — rien d'écrit pour : ${d.manque.map(T).join(', ')}.</div>`;
-  }
-  if (t.maisons.repli) {
-    html += `<div class="avis"><b>Découpage dégradé</b> — ${T(t.maisons.repli)}.
-      Ton lieu de naissance est trop au nord : le découpage habituel n'y est pas
-      défini mathématiquement. On a basculé sur une méthode toujours valide —
-      les angles, eux, restent exacts.</div>`;
-  }
-  for (const l of (t.limites || [])) html += `<div class="trou">${T(l)}</div>`;
-  html += `<div class="note">${T(d.attribution)}</div>`;
-
-  $('#vue-ciel').innerHTML = html;
-  $('#vue-ciel').querySelectorAll('[data-astre]').forEach(el =>
-    el.onclick = e => { if (!e.target.closest('details')) ouvrirAstre(el.dataset.astre); });
-  $('#vue-ciel').querySelectorAll('[data-accord]').forEach(el => { el.onclick = () => ouvrirAccord(el.dataset.accord); });
-
-  filInstaller('ciel');
-}
-
-/* La page de « L'accord de tes trois voix » (2026-12-29).
-   Maquette approuvée : maquettes/accord_trois_voix_signes.html. Trois liens à
-   déplier ; chacun finit par une question à emporter dans le carnet, et les
-   mots de la personne reviennent sous leur lien. */
-const NOM_ACCORD = {
-  al: 'Ce que les autres voient et ce que tu es au fond',
-  ab: 'Ce que tu es au fond et ce dont tu as besoin',
-  vb: 'Ce que les autres voient et ce dont tu as besoin',
-};
-
-function ouvrirAccord(choisi, versMesMots = false) {
-  const liens = CIEL?.accord;
-  if (!liens?.length) return;
-  const signes = l => l.astres.map((a, i) => `${nomPlanete(a).replace(/^(le |la |l')/i, '')} en ${l.signes[i]}`).join(', ');
-  ouvrirAnglePlein('', `<div class="carnet-tranche"><div class="carnet-feuille">
-    <h2 class="astre-titre">L'accord de tes trois voix</h2>
-    <p class="carnet-ctx astre-quoi">Ces trois côtés de toi vivent ensemble. Voici comment ils s'entendent, deux par deux.</p>
-    <div class="astre-plis accord-plis">${liens.map(l => `<details data-lien="${l.lien}"${l.lien === choisi ? ' open' : ''}>
-      <summary><span><span class="accord-nom">${NOM_ACCORD[l.lien]}</span><span class="accord-signes">${T(signes(l))}</span>
-        <span class="accord-bref">${T(l.en_bref)}</span></span></summary>
-      ${[...l.situations, l.texte].map(t => `<p>${T(t)}</p>`).join('')}
-      <button type="button" class="astre-question"><span class="carnet-ctx">Une question pour ton carnet</span>
-        <span class="carnet-q">${T(l.question).replace(/ ([?!:;»])/g, '\u00a0$1')}</span></button>
-      <p class="carnet-msg" role="status"></p><div class="accord-trace"></div></details>`).join('')}</div>
-  </div></div>`, 'carnet');
-  $('.angle-plein-corps').scrollTop = 0;
-  const pli = lien => document.querySelector(`.accord-plis [data-lien="${lien}"]`);
-  if (!versMesMots) pli(choisi)?.scrollIntoView({ block: 'nearest' });
-  for (const l of liens) {
-    const zone = pli(l.lien), bouton = zone.querySelector('.astre-question');
-    bouton.onclick = async () => {
-      bouton.disabled = true;
-      const raison = await carnetEmporter({ origine: { accord: l.lien, signes: l.signes }, cle: `accord-${l.lien}`,
-        question: l.question, nom: signes(l), de: "l'accord de tes trois voix", retour: 'Revenir à tes trois voix',
-        revenir: garde => ouvrirAccord(l.lien, garde) });
-      bouton.disabled = false;
-      if (raison && zone.isConnected) zone.querySelector('.carnet-msg').textContent = raison;
-    };
-    motsTrace(zone.querySelector('.accord-trace'), o => o.accord === l.lien, versMesMots && l.lien === choisi);
-  }
-}
-
-/* La page d'un astre, comme une page de carnet (2026-12-29).
-   Maquette approuvée : maquettes/portrait_vers_carnet.html. Elle s'ouvre sur le
-   court résumé ; ses DEUX lectures additionnées et ses liens se déplient.
-   Signe = comment · Maison = où. Jamais leur produit — ce serait 120 × 120.
-   Puis « Ce que tu peux travailler » : une question touchée s'emporte dans le
-   carnet (static/carnet.js), et les mots de la personne reviennent ici. */
+let CIEL = null, pagesCiel = {};
 const ORDRE_ASTRES = ['soleil', 'lune', 'asc', 'mercure', 'venus', 'mars', 'jupiter', 'saturne', 'uranus', 'neptune', 'pluton', 'mc'];
 const QUOI_ASTRE = {
   soleil: 'ce que tu es au fond', lune: 'ce dont tu as besoin', asc: 'la porte que les autres voient',
   mercure: 'ta façon de penser et de parler', venus: "ta façon d'aimer", mars: "ta façon d'agir",
 };
-const VERS_QUI = [['avec_toi', 'Avec toi'], ['avec_les_autres', 'Avec les autres']];
+const NOM_ACCORD = {
+  al: 'Ce que les autres voient et ce que tu es au fond',
+  ab: 'Ce que tu es au fond et ce dont tu as besoin',
+  vb: 'Ce que les autres voient et ce dont tu as besoin',
+};
+const astreCourt = k => nomPlanete(k).replace(/^(le |la |l')/i, '');
 
-function ouvrirAstre(nom, versMesMots = false) {
-  const a = CIEL?.astres[nom];
-  if (!a) return;
-  const ts = a.textes.signe, tm = a.textes.maison, tt = a.textes.travailler, liens = a.textes.aspects || [];
-  const court = nomPlanete(nom).replace(/^(le |la |l')/i, ''), titre = `${court} en ${a.signe}`;
-  const suite = [...ORDRE_ASTRES.filter(n => CIEL.astres[n]), ...Object.keys(CIEL.astres).filter(n => !ORDRE_ASTRES.includes(n))];
-  const rang = suite.indexOf(nom);
-  const pli = (libelle, corps) => corps ? `<details><summary>${libelle}</summary>${corps}</details>` : '';
-  const par = t => t ? `<p>${T(t)}</p>` : '';
-  const sous = (h, t) => t ? `<h3>${h}</h3><p>${T(t)}</p>` : '';
-  const lien = l => {
-    const n = `${nomPlanete(nom)} ${nomAspect(l.classe)} ${nomPlanete(l.autre)}`;
-    return `<h3>${T(n[0].toUpperCase() + n.slice(1))}</h3>
-      <p>${T(l.corpus ? `${l.corpus.en_bref || ''} ${l.corpus.texte}`.trim() : LEX.aspects?.[l.classe]?.quoi || '')}</p>`;
+/* Le Ciel suit sa maquette (maquettes/ciel_carnet.html) : la planche d'abord,
+   puis quatre chapitres, et une page de lecture par ligne. Les icônes sont
+   celles de Ta Trame (ICONES_ZODIAQUE) : devant un astre, le signe où il est. */
+async function chargerCiel(donnees) {
+  const d = donnees || await (await fetch(`/api/ciel/${profilId}`)).json();
+  const vue = $('#vue-ciel');
+  pagesCiel = {};
+  if (d.complet === false) {
+    vue.innerHTML = msgThemeIncomplet();
+    câblerMsgThemeIncomplet();
+    return;
+  }
+  CIEL = d;
+  const s = d.synthese, g = d.globaux || {}, A = d.astres, pages = pagesCiel;
+  const astres = ORDRE_ASTRES.filter(k => A[k]);
+  const titre = k => `${astreCourt(k)} en ${A[k].signe}`;
+  const quoi = k => maj(QUOI_ASTRE[k] || quoiPlanete(k));
+  const suivre = cles => (k, i) => cles.length > 1 ? cles[(i + 1) % cles.length] : '';
+
+  /* ── Ce qui ressort : un fait vérifiable sous chaque titre ── */
+  const NB = ['', '', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf'];
+  const compte = (n, ou) => n > 9 ? `Tous tes astres ${ou}` : n ? `${n > 1 ? maj(NB[n]) : 'Un seul'} astre${n > 1 ? 's' : ''} sur dix ${ou}` : `Aucun astre ${ou}`;
+  const eq = s.equilibres, h = s.hemispheres;
+  const signeDe = e => `dans un signe ${/^[AE]/.test(e) ? "d'" : 'de '}${e}`;
+  const lister = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' et ' + l.at(-1);
+  const FAITS = {
+    element_dominant: () => compte(eq.elements[eq.element_dominant], signeDe(eq.element_dominant)),
+    element_creux: () => compte(eq.elements[eq.element_creux], signeDe(eq.element_creux)),
+    modalite_dominante: c => compte(eq.modalites[eq.modalite_dominante], { cardinal: 'dans un signe qui lance les choses',
+      fixe: 'dans un signe qui tient dans la durée', mutable: "dans un signe qui s'adapte" }[c]),
+    equilibre: () => 'Deux ou trois astres dans chaque élément',
+    hemisphere: c => compte(h[c], { haut: "au-dessus de l'horizon", bas: "sous l'horizon", est: 'du côté du levant', ouest: 'du côté du couchant' }[c]),
+    stellium: () => s.stelliums.map(x => `${lister([...x.corps].sort((a, b) => ORDRE_ASTRES.indexOf(a) - ORDRE_ASTRES.indexOf(b)).map(astreCourt))}, tous en ${x.signe}`).join(' ; '),
+    maitre: () => `${astreCourt(s.maitre.planete)} en ${s.maitre.signe}`,
+    en_vue: () => `${astreCourt(s.en_vue.planete)} en ${s.en_vue.signe}`,
   };
+  const la = { stellium: s.stelliums.length, maitre: s.maitre, en_vue: s.en_vue };
+  const dernier = c => (c === 'maitre') + 2 * (c === 'en_vue');
+  const faits = Object.keys(g).filter(c => g[c] && c !== 'trio' && (!(c in la) || la[c]) && FAITS[c.split('.')[0]])
+    .sort((a, b) => dernier(a) - dernier(b))
+    .map(c => ({ id: 'g-' + c, titre: g[c].titre, texte: g[c].texte, fait: FAITS[c.split('.')[0]](c.split('.')[1]),
+      astre: c === 'maitre' ? s.maitre.planete : c === 'en_vue' ? s.en_vue.planete : '' }));
 
-  ouvrirAnglePlein('', `<div class="carnet-tranche"><div class="carnet-feuille">
-    <div class="astre-choix"><button type="button" id="astre-avant" aria-label="Astre précédent"${rang ? '' : ' disabled'}>‹</button>
-      <span class="carnet-ctx">${rang + 1} sur ${suite.length}</span>
-      <button type="button" id="astre-apres" aria-label="Astre suivant"${rang < suite.length - 1 ? '' : ' disabled'}>›</button></div>
-    <h2 class="astre-titre">${T(titre)}</h2>
-    <p class="carnet-ctx astre-quoi">${T(QUOI_ASTRE[nom] || quoiPlanete(nom))}</p>
-    ${ts?.resume ? `<p class="astre-resume">${T(ts.resume)}</p>` : ''}
-    ${ts || tm || liens.length ? `<div class="astre-plis">
-      ${pli('Comment ça marche', par(ts?.comment_ca_marche))}
-      ${pli('Au quotidien', par(ts?.au_quotidien))}
-      ${pli('Le revers', par(ts?.le_revers))}
-      ${pli("À savoir : ce n'est pas personnel", par(ts?.generationnel))}
-      ${tm ? pli(`Où ça se joue : ${T(nomMaison(a.maison))}`, par(tm.ou_ca_se_joue)
-        + sous('Au quotidien, sur ce terrain', tm.au_quotidien) + sous('Quand ce terrain sature', tm.le_revers)
-        + sous("Pourquoi ceci, c'est vraiment à toi", tm.pourquoi_c_est_personnel)) : ''}
-      ${pli('Ses liens dans ton ciel', liens.map(lien).join(''))}
-    </div>` : ''}
-    ${!ts && !tm ? `<p class="carnet-ctx">Le texte détaillé n'est pas encore écrit pour cet astre.</p>` : ''}
-    ${tt ? `<h3 class="astre-travailler">Ce que tu peux travailler</h3>
-      <p class="astre-dit">${T(tt.force)}</p><p class="astre-dit">${T(tt.arrive)}</p>
-      <p class="carnet-ctx astre-invite">Si une question te parle, touche-la pour l'emporter dans ton carnet.</p>
-      ${VERS_QUI.map(([v, qui]) => `<button type="button" class="astre-question" data-vers="${v}"><span class="carnet-ctx">${qui}</span>
-        <span class="carnet-q">${T(tt[v]).replace(/ ([?!:;»])/g, '\u00a0$1')}</span></button>`).join('')}
-      <p class="carnet-msg" id="astre-msg" role="status"></p><div id="astre-trace"></div>` : ''}
-    <p class="carnet-ctx astre-degre">À ta naissance : ${a.degre}° ${a.minute}' en ${T(a.signe)}${a.retrograde ? ' <span class="retro">℞</span>' : ''}</p>
-  </div></div>`, 'carnet');
-  $('.angle-plein-corps').scrollTop = 0;
-  const tourner = (id, pas) => { $('#' + id).onclick = () => { ouvrirAstre(suite[rang + pas]); const b = $('#' + id); if (!b.disabled) b.focus({ preventScroll: true }); }; };
-  tourner('astre-avant', -1);
-  tourner('astre-apres', 1);
-  if (!tt) return;
-  document.querySelectorAll('.astre-question').forEach(b => {
-    b.onclick = async () => {
-      const boutons = document.querySelectorAll('.astre-question');
-      boutons.forEach(x => { x.disabled = true; });
-      const vers = b.dataset.vers;
-      const raison = await carnetEmporter({ origine: { astre: nom, signe: a.signe, vers }, cle: `${nom}-${vers}`,
-        question: tt[vers], nom: titre, de: `${['lune', 'venus'].includes(nom) ? 'ta' : 'ton'} ${titre}`,
-        retour: 'Revenir au portrait', revenir: garde => ouvrirAstre(nom, garde) });
-      boutons.forEach(x => { x.disabled = false; });
-      if (raison && $('#astre-msg')) $('#astre-msg').textContent = raison;
-    };
+  /* ── Les pages de lecture ── */
+  const pli = (nom, corps) => corps ? `<details class="pli"><summary><span class="rang"><b>${TY(nom)}</b></span></summary><div class="texte">${corps}</div></details>` : '';
+  const sous = (nom, t) => t ? `<h4>${TY(nom)}</h4>${enParagraphes(t)}` : '';
+  const question = (q, qui, cle) => `<button type="button" class="question" data-q="${cle}"><span class="petit ital">${qui}</span><span class="q">${TY(q)}</span></button>`;
+  const trace = '<p class="carnet-msg" role="status"></p><div class="trace"></div>';
+  const lienDe = (k, l) => sous(maj(`${nomPlanete(k)} ${nomAspect(l.classe)} ${nomPlanete(l.autre)}`), l.corpus
+    ? `${l.corpus.en_bref || ''} ${l.corpus.texte}`.trim() : maj(sansTiret(LEX.aspects?.[l.classe]?.quoi)) + '.');
+
+  astres.forEach((k, i) => {
+    const a = A[k], ts = a.textes.signe, tm = a.textes.maison, tt = a.textes.travailler;
+    const plis = pli('Comment ça marche', enParagraphes(ts?.comment_ca_marche)) + pli('Au quotidien', enParagraphes(ts?.au_quotidien))
+      + pli('Le revers', enParagraphes(ts?.le_revers)) + pli("À savoir : ce n'est pas personnel", enParagraphes(ts?.generationnel))
+      + (tm ? pli(`Où ça se joue : ${nomMaison(a.maison)}`, enParagraphes(tm.ou_ca_se_joue) + sous('Au quotidien, sur ce terrain', tm.au_quotidien)
+        + sous('Quand ce terrain sature', tm.le_revers) + sous("Pourquoi ceci, c'est vraiment à toi", tm.pourquoi_c_est_personnel)) : '')
+      + pli('Ses liens dans ton ciel', (a.textes.aspects || []).map(l => lienDe(k, l)).join(''));
+    pages[k] = () => ({
+      sur: quoi(k), titre: titre(k), suite: suivre(astres)(k, i),
+      corps: chapeau(ts?.resume) + (plis ? `<div class="plis">${plis}</div>` : '')
+        + (tt ? `<h3>Ce que tu peux travailler</h3><div class="texte aere"><p>${TY(tt.force)}</p><p>${TY(tt.arrive)}</p></div>
+          <p class="petit ital invite">Si une question te parle, touche-la pour l’emporter dans ton carnet.</p>
+          ${question(tt.avec_toi, 'Avec toi', 'avec_toi')}${question(tt.avec_les_autres, 'Avec les autres', 'avec_les_autres')}${trace}` : '')
+        + `<p class="petit degre">À ta naissance : ${a.degre}° ${String(a.minute).padStart(2, '0')}′ en ${T(a.signe)}${a.retrograde ? ', en recul apparent' : ''}</p>`,
+      pret: tt && (e => questionsVersCarnet(e, vers => ({ origine: { astre: k, signe: a.signe, vers }, cle: `${k}-${vers}`,
+        question: tt[vers], nom: titre(k), de: `${['lune', 'venus'].includes(k) ? 'ta' : 'ton'} ${titre(k)}` }), o => o.astre === k)),
+    });
   });
-  motsTrace($('#astre-trace'), o => o.astre === nom, versMesMots);
+  const accord = d.accord || [];
+  accord.forEach((l, i) => {
+    const signes = x => x.astres.map((a, n) => `${astreCourt(a)} en ${x.signes[n]}`);
+    pages['accord-' + l.lien] = () => ({
+      sur: signes(l).join(' et '), titre: NOM_ACCORD[l.lien], sous: l.en_bref, suite: suivre(accord.map(x => 'accord-' + x.lien))(l, i),
+      corps: chapeau(l.en_bref) + `<div class="texte aere">${[...l.situations, l.texte].map(x => `<p>${TY(x)}</p>`).join('')}</div>`
+        + question(l.question, 'Une question pour ton carnet', 'accord') + trace,
+      pret: e => questionsVersCarnet(e, () => ({ origine: { accord: l.lien, signes: l.signes }, cle: `accord-${l.lien}`,
+        question: l.question, nom: signes(l).join(', '), de: "l'accord de tes trois voix" }), o => o.accord === l.lien),
+    });
+  });
+  faits.forEach((x, i) => {
+    pages[x.id] = () => ({ sur: x.fait, titre: x.titre, corps: `<div class="texte" style="margin-top:20px">${enParagraphes(x.texte)}</div>`,
+      suite: x.astre || suivre(faits.map(y => y.id))(x, i), ensuite: x.astre ? 'Lire cet astre' : '' });
+  });
+
+  /* ── La feuille ── */
+  const rang = (id, nom, dit, signe = '') => `<li><button type="button" class="entree" data-lire="${id}">${signe ? `<span class="signe">${iconoSigne(signe)}</span>` : ''}<span class="rang"><b>${TY(maj(nom))}</b></span><span class="petit">${TY(dit)}</span></button></li>`;
+  const table = x => `<ul class="table">${x.join('')}</ul>`;
+  const lignes = l => table(l.map(k => rang(k, titre(k), quoi(k), A[k].signe)));
+  const chapitres = [['trio', "L'essentiel, en trois traits", lignes(astres.slice(0, 3)) + (g.trio ? aideLivre('Pourquoi ces trois-là ?', g.trio.texte) : '')]];
+  if (accord.length) chapitres.push(['accord', "L'accord de tes trois voix", '<p class="petit intro">Ces trois côtés de toi vivent ensemble. Voici comment ils s’entendent, deux par deux.</p>'
+    + table(accord.map(l => rang('accord-' + l.lien, NOM_ACCORD[l.lien], l.en_bref)))]);
+  if (faits.length) chapitres.push(['ressort', 'Ce qui ressort de ton ciel', table(faits.map(x => rang(x.id, x.titre, x.fait)))]);
+  chapitres.push(['astres', 'Tes autres astres', lignes(astres.slice(3))
+    + aideLivre('Comment lire cette liste ?', "Chaque ligne dit d'abord l'astre, puis son signe : la façon dont cet astre s'exprime chez toi. Le dessin dans la marge est celui du signe.", 'Sa page dit aussi dans quel domaine de ta vie il se joue.')]);
+
+  const nom = profils.find(x => x.id === profilId)?.nom_affiche || '';
+  vue.innerHTML = `<h2 class="page-titre">${nom ? `Le ciel ${TY(deNom(nom))}` : 'Ton ciel'}</h2>
+    <figure class="planche"><svg viewBox="-14 -14 368 368" role="img" aria-label="Ton ciel au moment de ta naissance. Chaque astre se lit aussi dans la liste, plus bas.">${roueDuCiel(d)}${anglesDuCiel(d)}</svg>
+      <figcaption><button type="button" class="entree" aria-live="polite"><span class="rang"><b></b></span><span class="petit"></span><span class="petit ou"></span></button></figcaption>
+      ${aideLivre('Comment lire cette planche ?', "C'est le ciel tel qu'il était à l'heure et à l'endroit de ta naissance. Les douze signes en font le tour.",
+        "La ligne dorée, c'est l'horizon. Les astres au-dessus étaient levés. Ceux du dessous étaient cachés sous l'horizon.",
+        'Les traits fins partagent le ciel en douze maisons : les domaines de ta vie.',
+        "Les lignes du centre relient les astres entre eux. En vert, ils s'entendent. En orangé, ils se mettent au défi. Touche un astre pour ne voir que ses liens.",
+        'As marque ton Ascendant, le signe qui se levait. Mc marque le Milieu du Ciel, le point le plus haut du parcours des astres.')}</figure>
+    ${chapitres.map(([id, t, corps], i) => `<div class="chapitre${i === chapitres.length - 1 ? ' dernier' : ''}" data-lu="${id}" style="margin-top:48px"><h2 class="titre-page">${TY(t)}</h2>${corps}</div>`).join('')}
+    <div class="mention">${d.theme.maisons.repli ? aideLivre('À savoir sur tes maisons', 'Ton lieu de naissance est très au nord. Le découpage habituel des maisons ne s\'y calcule pas, alors Ta Trame en utilise un autre, qui fonctionne partout.', "Ton Ascendant et ton Milieu du Ciel restent exacts.") : ''}
+      ${(d.theme.limites || []).length ? aideLivre('À savoir sur ton heure de naissance', "À l'époque de ta naissance, l'heure officielle n'était pas la même partout. Un écart d'une heure peut changer ton Ascendant et tes maisons.", 'Tes astres, eux, bougent très peu en une heure.') : ''}
+      <p class="petit">${TY(d.attribution)}</p></div>`;
+
+  vue.querySelectorAll('[data-lire]').forEach(el => { el.onclick = () => ouvrirPageCiel(el.dataset.lire); });
+  plancheInstaller(vue.querySelector('.planche'), k => [titre(k), quoi(k), A[k].textes.maison ? `Où ça se joue : ${nomMaison(A[k].maison)}` : ''], ouvrirPageCiel);
+  filInstaller('ciel');
+}
+const ouvrirPageCiel = (id, retour = 'Le Ciel') => { if (pagesCiel[id]) ouvrirLecture(pagesCiel, id, retour); };
+
+/* L'Ascendant et le Milieu du Ciel, au bord de la roue. */
+function anglesDuCiel(d) {
+  return ['asc', 'mc'].map(k => {
+    const a = (180 + d.astres[k].lon - d.astres.asc.lon) * Math.PI / 180, x = 170 + 172 * Math.cos(a) - 10, y = 170 - 172 * Math.sin(a) - 10;
+    return `<g class="as${k === 'asc' ? ' voix' : ''}" data-a="${k}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(.835)"><circle class="halo" cx="12" cy="12" r="16"/><text x="12" y="18" text-anchor="middle">${k === 'asc' ? 'As' : 'Mc'}</text></g>`;
+  }).join('');
+}
+
+/* On touche où on veut : l'astre le plus proche répond, et ses liens s'allument. */
+function plancheInstaller(fig, info, ouvrir) {
+  const roue = fig.querySelector('svg'), leg = fig.querySelector('.entree'), astres = [...roue.querySelectorAll('.as')], fils = [...roue.querySelectorAll('.li')];
+  const pts = astres.map(a => [a.dataset.a, ...a.getAttribute('transform').match(/-?[\d.]+/g).slice(0, 2).map(x => +x + 10)]);
+  let choix = null;
+  const voir = k => {
+    choix = k;
+    astres.forEach(a => a.classList.toggle('choisi', a.dataset.a === k));
+    fils.forEach(l => l.classList.toggle('vu', l.dataset.l.split(' ').includes(k)));
+    roue.classList.toggle('vise', fils.some(l => l.classList.contains('vu')));
+    const [a, b, c] = k ? info(k) : ['Ton ciel de naissance', 'Touche un astre pour savoir de quoi il parle.', ''];
+    leg.disabled = !k;
+    leg.querySelector('b').innerHTML = TY(a); leg.querySelector('.petit').innerHTML = TY(b); leg.querySelector('.ou').innerHTML = TY(c);
+  };
+  roue.onclick = e => {
+    const r = roue.getBoundingClientRect(), x = -14 + (e.clientX - r.left) / r.width * 368, y = -14 + (e.clientY - r.top) / r.height * 368;
+    const [k, dist] = pts.map(([n, a, b]) => [n, Math.hypot(a - x, b - y)]).sort((a, b) => a[1] - b[1])[0];
+    voir(dist < 34 ? k : null);
+  };
+  leg.onclick = () => choix && ouvrir(choix);
+  voir(null);
+}
+
+/* Une question touchée s'emporte dans le carnet (static/carnet.js) ; la page de
+   lecture attend dessous, et les mots de la personne y reviennent. */
+function questionsVersCarnet(page, emporter, deLa) {
+  const boutons = [...page.querySelectorAll('.question')], msg = page.querySelector('.carnet-msg'), zone = page.querySelector('.trace');
+  boutons.forEach(b => { b.onclick = async () => {
+    boutons.forEach(x => { x.disabled = true; });
+    const raison = await carnetEmporter({ ...emporter(b.dataset.q), retour: 'Revenir à la lecture',
+      revenir: garde => { fermerAnglePlein(); if (garde) motsTrace(zone, deLa, true); if (b.isConnected) b.focus({ preventScroll: true }); } });
+    boutons.forEach(x => { x.disabled = false; });
+    if (msg.isConnected) msg.textContent = raison || '';
+  }; });
+  motsTrace(zone, deLa);
 }
 
 /* Les mots de la personne, nés d'une question de cette page. `deLa` reconnaît leur origine. */
@@ -5264,7 +5390,7 @@ async function vueRelations() {
     <div class="chapo">${icono(ICONES_NAV.relations, 17)}Relations</div>
     <p class="quoi" style="margin:-2px 0 12px">Compare ton thème à celui d'une autre personne :
       les nombres, les éléments, le signe chinois, et le ciel entre vous.</p>
-    <label style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--encre3);margin-bottom:6px">Avec qui ?</label>
+    <label>Avec qui ?</label>
     <select id="rel-b" style="width:100%">
       <option value="">— choisir —</option>
       ${autresProfils.length ? `<optgroup label="Tes profils">${autresProfils.map(p =>
@@ -5293,12 +5419,12 @@ async function vueRelations() {
       </div>
       <button class="bouton" id="rc-creer" style="flex:none">Créer</button>
     </div>
-    <label style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--encre3);margin:16px 0 6px">Quel genre de lien ?</label>
+    <label>Quel genre de lien ?</label>
     <div id="rel-types" style="display:flex;flex-wrap:wrap;gap:8px">
       ${REL_TYPES.map(([v, l]) => `<button class="chip-choix rel-type-b${v===relType ? ' actif' : ''}" data-type="${v}">${icono(ICONES_REL[v], 16)}${l}</button>`).join('')}
     </div>
     <div id="rel-role" class="${relType==='parent_enfant' ? '' : 'cacher'}" style="margin-top:12px">
-      <label style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--encre3);margin-bottom:6px">Qui est le parent&#8239;?</label>
+      <label>Qui est le parent&#8239;?</label>
       <div style="display:flex;flex-wrap:wrap;gap:8px">
         <button class="chip-choix rel-role-b${relRole==='parent' ? ' actif' : ''}" data-role="parent">Je suis le parent</button>
         <button class="chip-choix rel-role-b${relRole==='enfant' ? ' actif' : ''}" data-role="enfant">Je suis l'enfant</button>
@@ -5899,6 +6025,10 @@ function montrerVue(vue) {
   montrer(vue);
   document.querySelectorAll('#nav button').forEach(b =>
     b.classList.toggle('actif', b.dataset.vue === vue));
+  // L'onglet ouvert reste visible dans la barre qui défile.
+  // (On déplace la barre seule : scrollIntoView décalait aussi toute la page.)
+  const barre = $('#nav'), ouvert = barre.querySelector('.actif');
+  if (ouvert) barre.scrollLeft += ouvert.getBoundingClientRect().left - barre.getBoundingClientRect().left - (barre.clientWidth - ouvert.offsetWidth) / 2;
   journalActivite('nav', vue);   // popularité des sections (tableau de bord admin)
 }
 
@@ -5934,7 +6064,7 @@ async function ouvrirCartePourRappel(carte, domaine, profil) {
   if (carte === 'mediter') {
     // L'onclick de la carte est câblé en setTimeout(0) au rendu du Jour ; on
     // diffère d'un tick pour cliquer une fois le câblage posé.
-    setTimeout(() => document.querySelector('#c-mediter .rangee-angle')?.click(), 0);
+    setTimeout(() => document.querySelector('#c-mediter .entree')?.click(), 0);
   }
 }
 
@@ -5982,8 +6112,6 @@ async function demarrer() {
   }
   if (!profilId) { ouvrirFormulaire(); return; }
   $('#nav').classList.remove('cacher');
-  $('#bouton-regles').classList.remove('cacher');
-  $('#bouton-feedback').classList.remove('cacher');
   dessinerPuce();
   journalActivite('ouverture');   // « quand » : début d'une session (tableau de bord)
   journalActivite('nav', 'jour'); // la 1re section vue (montrer(), pas montrerVue())
@@ -6025,7 +6153,7 @@ async function demarrer() {
   }
 }
 
-document.querySelectorAll('#nav button[data-vue], #bouton-regles[data-vue]').forEach(b => {
+document.querySelectorAll('#nav button[data-vue]').forEach(b => {
   const ic = ICONES_NAV[b.dataset.vue];
   if (ic) b.insertAdjacentHTML('afterbegin', icono(ic, 19));
 });
@@ -6069,11 +6197,6 @@ function annoncerTarot() {
   setTimeout(retirer, 5600);
 }
 
-/* Sorti de #nav (icône seule, en haut à droite) : pas capté par la
-   délégation de clic du menu, il rejoue donc le même changement de vue. */
-$('#bouton-regles').onclick = () => montrerVue('regles');
-$('#bouton-feedback').insertAdjacentHTML('afterbegin', icono(ICONES_NAV.feedback, 18));
-$('#bouton-feedback').onclick = ouvrirFeedback;
 
 /* ═══════════════════════════════════════════════════════════
    COMMENTAIRE POUR MARTIN — discret, réutilise le panneau générique
@@ -6141,7 +6264,6 @@ function fermerFeedback() {
      2026-09-23 : le message doit pouvoir être scrollé sans disparaître).
      Rempli par chargerJour(), montré par montrerAccueilJour(). -->
 <div id="accueil-jour" class="accueil-jour" aria-hidden="true" role="dialog" aria-label="Ton message du jour">
-  <button class="angle-plein-fermer" id="accueil-fermer" aria-label="Fermer">✕</button>
   <div class="accueil-carte"></div>
 </div>
 <div id="carte-plein" class="accueil-jour" aria-hidden="true" role="dialog" aria-label="La carte en grand">

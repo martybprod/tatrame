@@ -315,10 +315,13 @@ def appuis(noms):
     """
     lettres = "".join(normaliser_noms(noms))
     compte = {v: 0 for v in range(1, 10)}
+    voyelles = {v: 0 for v in range(1, 10)}   # la part de la Source (le signet tissé)
     for c in lettres:
         compte[valeur_lettre(c)] += 1
+        voyelles[valeur_lettre(c)] += c in VOYELLES
     return {
         "compte": compte,
+        "voyelles": voyelles,
         "appuis": sorted(v for v, n in compte.items() if n > 0),
         "chantiers": sorted(v for v, n in compte.items() if n == 0),
     }

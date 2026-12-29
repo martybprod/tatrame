@@ -119,14 +119,13 @@ function feuilleDuJour() {
   const neuve = pages.annee && (aVenir('annee') || (!anneeEnChemin() && local(pages.date).getDate() <= 7));
   const annee = ma === 'bilan' ? `Relire ton année ${an(pages.annee.a_relire.objectif.periode)}`
     : ma === 'ecrire' && neuve ? `Ouvrir ton année ${an(pages.annee.du)}` : '';
-  zone.innerHTML = `<button type="button" class="carnet-feuille carnet-petite" id="carnet-ouvrir">
-    <span class="carnet-ctx">${annonce}</span>
+  const lien = (id, mots) => mots ? `<button type="button" class="lien-page" id="${id}">${mots}</button><br>` : '';
+  zone.innerHTML = `<div class="jour-partie">${signe('<path d="M12 20c-2-1.5-5-2-8-1.6V5.4C7 5 10 5.5 12 7c2-1.5 5-2 8-1.6v13C17 18 14 18.5 12 20zM12 7v13"/>')}
+    <h2 class="titre-page">${annonce}</h2>
     ${m === 'ecrire'
-      ? `<span class="carnet-q">Qu'est-ce qui te ferait envie${avance ? '' : ' cette semaine'}\u00a0?</span>`
-      : `<span class="carnet-main carnet-extrait">${T(e.texte)}</span>`}
-    <span class="chev-plein" aria-hidden="true">⌄</span></button>
-    ${mois ? `<button type="button" class="carnet-discret carnet-lien-mois" id="carnet-mois">${mois}</button>` : ''}
-    ${annee ? `<button type="button" class="carnet-discret carnet-lien-mois" id="carnet-annee">${annee}</button>` : ''}`;
+      ? `<button type="button" class="entree" id="carnet-ouvrir"><span class="rang"><b>Qu'est-ce qui te ferait envie${avance ? '' : ' cette semaine'}\u00a0?</b></span></button>`
+      : `<button type="button" class="carnet-main reglure jour-mots" id="carnet-ouvrir">${T(e.texte)}</button>`}
+    ${lien('carnet-mois', mois)}${lien('carnet-annee', annee)}</div>`;
   $('#carnet-ouvrir').onclick = () => ouvrir('semaine');
   if (mois) $('#carnet-mois').onclick = () => ouvrir('mois');
   if (annee) $('#carnet-annee').onclick = () => ouvrir('annee');
@@ -242,7 +241,7 @@ const PAGES = {
     const replier = tome === 'semaine' && but && ordre.length > 1;
     return feuille(nomPeriode(tome, p.du), `
       ${p.carte ? `<img class="carnet-carte" src="${miniUrl(urlCarte(p.carte.numero))}" alt="${T(p.carte.nom)}, ta carte de l'année" width="104" onerror="this.remove()">` : ''}
-      <h2 class="carnet-main carnet-titre">${mots.titre(prenom ? `, ${T(prenom)}` : '')}</h2>
+      <h2 class="carnet-titre">${mots.titre(prenom ? `, ${T(prenom)}` : '')}</h2>
       ${but}<p class="carnet-invite">${mots.accueil()}<br>Prends ce qui te parle.</p>
       <ul class="carnet-insp">${ordre.map((i, n) => `<li${replier && n ? ' hidden' : ''}>
         <span class="carnet-signe">${icono(signes[i.source] || '', 20)}</span>
@@ -279,7 +278,7 @@ const PAGES = {
   bilan() {
     const e = page().a_relire, mots = MOTS[tome];
     return feuille(nomPeriode(tome, e.objectif.periode), `
-      <h2 class="carnet-main carnet-titre">${mots.finit()}</h2>
+      <h2 class="carnet-titre">${mots.finit()}</h2>
       <p class="carnet-invite">Tu avais écrit</p>${butHTML(e)}${pasHTML(e, null, true)}
       <div id="carnet-regard"><p class="carnet-appel">${mots.regard}</p></div>
       ${champ('carnet-bilan', mots.surLa, mots.exemples)}
@@ -291,7 +290,7 @@ const PAGES = {
   depose() {
     const e = page().a_relire, mots = MOTS[tome], ouverte = page().entree;
     return feuille(nomPeriode(tome, e.objectif.periode), `
-      <h2 class="carnet-main carnet-titre">C'est dans ton journal</h2>
+      <h2 class="carnet-titre">C'est dans ton journal</h2>
       ${butHTML(e)}${pasHTML(e, null, true)}<p class="carnet-main carnet-lu">${T(e.objectif.bilan.texte)}</p>
       <div class="carnet-pied">
         ${ouverte ? '' : `<button type="button" class="carnet-discret" id="carnet-suivre">${mots.suivre()}</button>`}

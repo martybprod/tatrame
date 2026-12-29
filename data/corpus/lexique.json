@@ -87,17 +87,17 @@
   },
   "resonance": {
    "nom": "Ton ciel appuie",
-   "quoi": "Ce que cet endroit met en avant, ta carte ou ton nombre, est fort dans ton ciel de naissance. Les deux vont dans le même sens, ça se renforce.",
+   "quoi": "Ton ciel de naissance va dans le même sens que ce que tu lis ici. Ce côté de toi vient plus facilement, et tu peux compter dessus.",
    "court": "ton ciel appuie"
   },
   "tension": {
-   "nom": "Ton ciel te bouscule",
-   "quoi": "Ce que cet endroit met en avant est en difficulté dans ton ciel. Ce n'est pas un mauvais présage. C'est simplement là qu'il y a du travail, donc là que c'est intéressant.",
-   "court": "ton ciel te bouscule"
+   "nom": "Ton ciel te met au défi",
+   "quoi": "Ton ciel de naissance rend un peu plus difficile ce que tu lis ici. Ce côté de toi demande plus d'effort, et c'est souvent là qu'on grandit le plus.",
+   "court": "ton ciel te met au défi"
   },
   "neutre": {
    "nom": "Ton ciel est neutre",
-   "quoi": "Ton ciel n'appuie pas particulièrement, et ne te bouscule pas non plus. Ni renfort marqué, ni bousculade.",
+   "quoi": "Ton ciel de naissance ne renforce pas ce que tu lis ici, et ne le complique pas non plus. Ce côté de toi avance à son propre rythme.",
    "court": "ton ciel est neutre"
   }
  },
@@ -284,7 +284,7 @@
    "quoi": "les deux se mélangent, impossible de les séparer"
   },
   "carre-opposition": {
-   "nom": "bouscule",
+   "nom": "met au défi",
    "quoi": "les deux tirent dans des sens différents — ça demande un arbitrage, ce n'est pas un malheur"
   },
   "sextile-trigone": {
