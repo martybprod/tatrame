@@ -996,7 +996,7 @@ ORIGINE_VERS = ("avec_toi", "avec_les_autres")
 
 
 def _origine_valide(brut):
-    """{astre, signe, vers} ou {accord, signes} si la question existe au corpus, sinon None."""
+    """{astre, signe, vers}, {accord, signes} ou {outils: [trois signes]} si la question existe au corpus, sinon None."""
     if not isinstance(brut, dict):
         return None
     if "relation" in brut:                 # {relation: "contact:<id>", page}
@@ -1012,6 +1012,12 @@ def _origine_valide(brut):
                 and len(signes) == 2 and all(isinstance(s, str) and s in A.SIGNES for s in signes)):
             return None
         return {"accord": lien, "signes": signes}
+    if "outils" in brut:                   # « Tes trois outils » : les signes de Mercure, Vénus, Mars
+        signes = brut["outils"]
+        if not (isinstance(signes, list) and len(signes) == 3
+                and all(isinstance(s, str) and s in A.SIGNES for s in signes)):
+            return None
+        return {"outils": signes}
     astre, signe, vers = (brut.get(c) for c in ("astre", "signe", "vers"))
     if vers not in ORIGINE_VERS or not (isinstance(astre, str) and isinstance(signe, str)):
         return None

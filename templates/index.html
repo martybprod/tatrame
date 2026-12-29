@@ -1666,10 +1666,14 @@ button.jour-lune{cursor:pointer} button.jour-lune:hover{color:var(--accent-doux)
 .leg{margin:12px 16px 0 10px;min-height:76px} .leg b{display:block;font-weight:400;font-size:18px;line-height:26px} .leg .petit{display:block}
 .deux>svg .li{stroke-width:1} .deux .uni{stroke:var(--accent)} .deux .a{stroke:var(--accent);color:var(--accent);stroke-width:1.8} .deux .b{stroke:#ece0bd;color:#ece0bd;stroke-width:1.7}
 .elts{width:100%;border-collapse:collapse;font-size:17px;line-height:26px} .elts th{font-weight:400;font-style:italic;text-align:left;color:var(--encre2);padding:9px 0} .elts tr+tr{border-top:1px solid rgba(179,166,138,.16)}
-.lecture label,.lab{display:block;font:17px/26px var(--serif);font-style:normal;color:var(--encre);margin:26px 0 0}
-.lecture input.main{width:100%;min-height:52px;background:none;border:0;border-bottom:1px solid rgba(179,166,138,.4);border-radius:0;padding:4px 0;outline-offset:4px;color:var(--encre);font-family:'Homemade Apple',var(--serif);font-size:18px} .lecture input.main::placeholder{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--encre2);opacity:1}
+.lecture label,.depart label,.lab{display:block;font:17px/26px var(--serif);font-style:normal;color:var(--encre);margin:26px 0 0}
+.lecture input.main,.depart input.main{width:100%;min-height:52px;background:none;border:0;border-bottom:1px solid rgba(179,166,138,.4);border-radius:0;padding:4px 0;outline-offset:4px;color:var(--encre);font-family:'Homemade Apple',var(--serif);font-size:18px} .lecture input.main::placeholder,.depart input.main::placeholder{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--encre2);opacity:1}
 .genres{display:flex;flex-wrap:wrap;gap:4px 22px;margin:6px 0 24px} .genres button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0;background:none;border:0;border-bottom:1px solid transparent;font:18px var(--serif);color:var(--encre2);cursor:pointer} .genres [aria-pressed=true]{color:var(--accent-doux);border-color:var(--accent)}
-.role[hidden]{display:none} .role .lab{margin-top:0} .lecture .suggestions button{display:block;width:100%;min-height:48px;padding:8px 12px;background:none;border:0;border-bottom:1px solid rgba(179,166,138,.16);font:17px/24px var(--serif);color:var(--encre);text-align:left;cursor:pointer} .suggestions button small{font-size:14px;line-height:20px;color:var(--encre2)}
+.role[hidden]{display:none} .role .lab{margin-top:0} .lecture .suggestions button,.depart .suggestions button{display:block;width:100%;min-height:48px;padding:8px 12px;background:none;border:0;border-bottom:1px solid rgba(179,166,138,.16);font:17px/24px var(--serif);color:var(--encre);text-align:left;cursor:pointer} .suggestions button small{font-size:14px;line-height:20px;color:var(--encre2)}
+.table .avec-atout{padding-top:14px;padding-bottom:16px} .avec-atout .petit.ital{display:block} .avec-atout .atout{display:block;margin-top:4px;font-size:17px;line-height:26px;color:var(--encre);text-wrap:pretty}
+.depart{padding:4px 2px 8px 10px} .depart h2{font-weight:400;font-size:30px;line-height:38px;margin-top:2px;text-wrap:balance} .depart h2:focus{outline:0}
+.depart .chapeau{font-size:21px;line-height:32px;margin-top:28px;text-wrap:pretty} .depart .suite{font-size:19px;line-height:30px;margin-top:16px;text-wrap:pretty}
+.depart .debut{margin-top:32px} .depart .garde:not(:empty){margin-top:12px} #pp-compte{display:flex;margin-top:14px} #pp-naissance>.lien-page{margin:-16px 0 14px}
 .debut:focus-visible,.genres button:focus-visible,.tisse button:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px;border-radius:3px}
 @media (max-width:350px){.tisse{padding-left:66px}}
 
@@ -2331,15 +2335,12 @@ function nomCompteActif() {
 }
 
 function ouvrirFormulaire(profil = null) {
+  if (!profil && !profils.length) { premierePage(); return; }
   const n = profil?.naissance || {};
   const deuxChiffres = v => v === undefined || v === null ? '' : String(v).padStart(2,'0');
   $('#vue-accueil').innerHTML = `<div class="carte">
-    <div class="chapo">${profil ? 'Modifier le profil' : 'Pour commencer'}</div>
-    ${profil ? '' : `<p style="font-family:var(--serif);font-size:18px;margin-bottom:6px">
-        Ta date de naissance est un point de départ.</p>
-      <p style="font-size:14px;color:var(--encre2)">
-        Ce que tu vas lire t'aide à mieux te connaître, à ton rythme.</p>`}
-    ${!profil && profils.length ? `<p class="quoi" style="margin-bottom:12px">
+    <div class="chapo">${profil ? 'Modifier le profil' : 'Ajouter un thème'}</div>
+    ${!profil ? `<p class="quoi" style="margin-bottom:12px">
       Tu es connecté à « ${T(nomCompteActif())} » : le profil créé ici deviendra un
       <b>thème de ce compte</b>, pas un nouveau compte (pas de mot de passe propre).
       Pour créer ton propre compte, déconnecte-toi d'abord.</p>` : ''}
@@ -2382,15 +2383,8 @@ function ouvrirFormulaire(profil = null) {
     <input id="f-lieu" placeholder="Trois-Pistoles" autocomplete="off" value="${T(n.lieu || '')}">
     <div id="f-suggestions" class="suggestions cacher"></div>
 
-    ${!profil && !profils.length ? `
-    <label>Code d'invitation</label>
-    <input id="f-code" placeholder="Le code reçu avec ton invitation" autocomplete="off">
-    <p class="quoi">Ta Trame est en bêta fermée : ce code, transmis avec ton invitation,
-      débloque la création de ton compte.</p>` : ''}
-
     <button class="bouton" id="f-valider">${profil ? 'Enregistrer' : 'Calculer'}</button>
-    ${profil || profils.length ? '<button class="bouton discret" id="f-annuler">Annuler</button>' : ''}
-    ${!profil && !profils.length ? '<button class="bouton discret" id="f-connexion">J\'ai déjà un compte</button>' : ''}
+    <button class="bouton discret" id="f-annuler">Annuler</button>
     <div id="f-erreur" class="avis cacher" style="margin-top:14px"></div>
   </div>`;
   montrer('accueil');
@@ -2401,7 +2395,6 @@ function ouvrirFormulaire(profil = null) {
      choix — plutôt que d'échouer sur un message incompréhensible. */
   lieuChoisi = profil && n.lieu_id ? {id: n.lieu_id, nom: n.lieu} : null;
   câblerFormulaire(profil);
-  if ($('#f-connexion')) $('#f-connexion').onclick = vueConnexion;
   if (profil && !n.lieu_id) {
     $('#f-erreur').innerHTML = `<b>Le lieu est à confirmer</b> — ce profil a été créé
       avec une version antérieure. Retape et rechoisis « ${T(n.lieu || '')} » dans la liste.`;
@@ -2453,6 +2446,10 @@ function câblerFormulaire(profil) {
       return err('Choisis un lieu dans la liste — les homonymes sont fréquents. Ou vide le champ pour continuer sans.');
     }
     const nb = s => parseInt($(s).value, 10);
+    // Un lieu sans heure était calculé à minuit, en silence (2026-12-29).
+    if (!!lieuChoisi !== !isNaN(nb('#f-heure'))) {
+      return err("L'heure et le lieu vont ensemble : écris les deux, ou laisse les deux vides.");
+    }
     const corps = {
       prenoms_nom: noms, nom_affiche: noms.join(' '),
       genre: $('#f-genre').dataset.genre || 'x',
@@ -2482,11 +2479,6 @@ function câblerFormulaire(profil) {
       $('#f-erreur').classList.remove('cacher');
       return;
     }
-
-    // Bêta fermée : le champ code n'existe que pour la création d'un PREMIER compte
-    // (voir ouvrirFormulaire). S'il est là, on le joint — le serveur tranche (403 si faux).
-    const codeEl = $('#f-code');
-    if (codeEl) corps.code_invitation = codeEl.value.trim();
 
     const url = editionDe ? `/api/profil/${editionDe}` : '/api/profil';
     if (!editionDe) corps.id = noms.join('-').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
@@ -5129,6 +5121,7 @@ const astreCourt = k => nomPlanete(k).replace(/^(le |la |l')/i, '');
 /* Le Ciel suit sa maquette (maquettes/ciel_carnet.html) : la planche d'abord,
    puis quatre chapitres, et une page de lecture par ligne. Les icônes sont
    celles de Ta Trame (ICONES_ZODIAQUE) : devant un astre, le signe où il est. */
+const OUTILS = [['mercure', 'Ta façon de penser et de parler'], ['venus', "Ta façon d'aimer"], ['mars', "Ta façon d'agir"]];
 async function chargerCiel(donnees) {
   const d = donnees || await (await fetch(`/api/ciel/${profilId}`)).json();
   const vue = $('#vue-ciel');
@@ -5218,8 +5211,14 @@ async function chargerCiel(donnees) {
   const chapitres = [['trio', "L'essentiel, en trois traits", lignes(astres.slice(0, 3)) + (g.trio ? aideLivre('Pourquoi ces trois-là ?', g.trio.texte) : '')]];
   if (accord.length) chapitres.push(['accord', "L'accord de tes trois voix", '<p class="petit intro">Ces trois côtés de toi vivent ensemble. Voici comment ils s’entendent, deux par deux.</p>'
     + table(accord.map(l => rang('accord-' + l.lien, NOM_ACCORD[l.lien], l.en_bref)))]);
+  /* « Tes trois outils » (maquettes/ciel_outils.html) : Mercure, Vénus et Mars, chacun avec sa force. */
+  const outils = OUTILS.filter(([k]) => A[k]?.textes.travailler), estOutil = k => outils.some(([o]) => o === k);
+  const qOutils = 'Parmi ces trois forces, laquelle pourrait t’aider en ce moment ?';
+  if (outils.length) chapitres.push(['outils', 'Tes trois outils', '<p class="petit intro">Mercure, Vénus et Mars t’aident à avancer vers ce qui compte pour toi.</p>'
+    + table(outils.map(([k, facon]) => `<li><button type="button" class="entree avec-atout" data-lire="${k}"><span class="signe">${iconoSigne(A[k].signe)}</span><span class="rang"><b>${TY(facon)}</b></span><span class="petit ital">${TY(titre(k))}</span><span class="atout">${TY(A[k].textes.travailler.force)}</span></button></li>`))
+    + question(qOutils, 'Une question pour ton carnet', 'outils') + trace]);
   if (faits.length) chapitres.push(['ressort', 'Ce qui ressort de ton ciel', table(faits.map(x => rang(x.id, x.titre, x.fait)))]);
-  chapitres.push(['astres', 'Tes autres astres', lignes(astres.slice(3))
+  chapitres.push(['astres', 'Tes autres astres', lignes(astres.slice(3).filter(k => !estOutil(k)))
     + aideLivre('Comment lire cette liste ?', "Chaque ligne dit d'abord l'astre, puis son signe : la façon dont cet astre s'exprime chez toi. Le dessin dans la marge est celui du signe.", 'Sa page dit aussi dans quel domaine de ta vie il se joue.')]);
 
   const nom = profils.find(x => x.id === profilId)?.nom_affiche || '';
@@ -5238,6 +5237,8 @@ async function chargerCiel(donnees) {
 
   vue.querySelectorAll('[data-lire]').forEach(el => { el.onclick = () => ouvrirPageCiel(el.dataset.lire); });
   plancheInstaller(vue.querySelector('.planche'), k => [titre(k), quoi(k), A[k].textes.maison ? `Où ça se joue : ${nomMaison(A[k].maison)}` : ''], ouvrirPageCiel);
+  if (outils.length) questionsVersCarnet(vue.querySelector('[data-lu="outils"]'), () => ({ origine: { outils: OUTILS.map(([k]) => A[k].signe) }, cle: 'outils',
+    question: qOutils, nom: 'Tes trois outils', de: 'tes trois outils' }), o => !!o.outils, true);
   filInstaller('ciel');
 }
 const ouvrirPageCiel = (id, retour = 'Le Ciel') => { if (pagesCiel[id]) ouvrirLecture(pagesCiel, id, retour); };
@@ -5275,7 +5276,7 @@ function plancheInstaller(fig, info, ouvrir) {
 
 /* Une question touchée s'emporte dans le carnet (static/carnet.js) ; la page de
    lecture attend dessous, et les mots de la personne y reviennent. */
-function questionsVersCarnet(page, emporter, deLa) {
+function questionsVersCarnet(page, emporter, deLa, quandVu) {
   const boutons = [...page.querySelectorAll('.question')], msg = page.querySelector('.carnet-msg'), zone = page.querySelector('.trace');
   boutons.forEach(b => { b.onclick = async () => {
     boutons.forEach(x => { x.disabled = true; });
@@ -5284,7 +5285,10 @@ function questionsVersCarnet(page, emporter, deLa) {
     boutons.forEach(x => { x.disabled = false; });
     if (msg.isConnected) msg.textContent = raison || '';
   }; });
-  motsTrace(zone, deLa);
+  // Sur une page dessinée d'avance (Le Ciel), les mots se relisent quand la question apparaît :
+  // au démarrage, le carnet (différé) n'est pas encore là.
+  if (quandVu) new IntersectionObserver(l => { if (l.at(-1).isIntersecting) motsTrace(zone, deLa); }).observe(boutons[0]);
+  else motsTrace(zone, deLa);
 }
 
 /* Les mots de la personne, nés d'une question de cette page. `deLa` reconnaît leur origine. */
@@ -5294,9 +5298,9 @@ async function motsTrace(zone, deLa, montrer) {
     const r = await fetch(`/api/journal/${pid}`);
     if (!r.ok) return;
     const html = carnetTrace(await r.json(), deLa);
-    if (!html || !zone.isConnected || pid !== profilId) return;
+    if (!zone.isConnected || pid !== profilId) return;
     zone.innerHTML = html;
-    if (montrer) zone.scrollIntoView({ block: 'center' });
+    if (html && montrer) zone.scrollIntoView({ block: 'center' });
   } catch (e) { /* hors connexion : le portrait se lit sans eux */ }
 }
 
@@ -5450,6 +5454,62 @@ function lireHeure(x) {
   return m && +m[1] < 24 && +(m[2] || 0) < 60 ? { heure: +m[1], minute: +(m[2] || 0) } : null;
 }
 const dateEcrite = d => `${d.jour === 1 ? '1er' : d.jour} ${MOIS_ECRITS[d.mois - 1]} ${d.annee}`;
+
+/* ── La première page (maquettes/premiere_page.html, 2026-12-29) ──
+   Une personne qui arrive : le terrain d'abord, puis sa naissance. Mêmes
+   champs que « Ajouter une personne ». */
+function premierePage() {
+  const e = $('#vue-accueil'), v = { genre: 'x' };
+  const champ = (id, nom, invite) => `<label for="${id}">${nom}</label><input class="main" id="${id}" type="text" placeholder="${invite}" autocomplete="off">`;
+  e.innerHTML = `<div class="depart">
+    <div id="pp-accueil"><p class="petit ital">Pour commencer</p><h2 tabindex="-1">Bienvenue dans Ta Trame</h2>
+      <p class="chapeau">Ton ciel de naissance ressemble à un terrain. Il a ses coins de soleil, ses coins d’ombre et ses sources.</p>
+      <p class="suite">Ta Trame t’aide à le connaître. C’est toi qui choisis ce que tu y fais pousser.</p>
+      <button type="button" class="debut" data-va="pp-naissance">Découvrir mon terrain</button>
+      <button type="button" class="lien-page ital" id="pp-compte">J’ai déjà un compte</button></div>
+    <div id="pp-naissance" class="cacher"><button type="button" class="lien-page" data-va="pp-accueil">‹\u00a0 Retour</button>
+      <p class="petit ital">Pour commencer</p><h2 tabindex="-1">Ta naissance</h2>
+      <p class="petit garde">Ta date et ton nom suffisent pour lire tes nombres et tes cartes.</p>
+      ${champ('pp-nom', 'Tes prénoms et ton nom de naissance', 'comme sur ton acte de naissance')}
+      ${champ('pp-date', 'Ta date de naissance', 'jour, mois, année')}<p class="petit garde" id="pp-date-lue" aria-live="polite"></p>
+      <p class="petit garde">Avec l’heure et le lieu, tu verras aussi ton ciel.</p>
+      ${champ('pp-heure', 'Ton heure de naissance', 'si tu la connais')}
+      ${champ('rc-lieu', 'Ton lieu de naissance', 'la ville')}<div id="rc-suggestions" class="suggestions cacher"></div>
+      <p class="lab">Pour te parler</p><div class="genres" data-choix="genre">${[['f', 'au féminin'], ['m', 'au masculin'], ['x', 'je ne précise pas']].map(([k, n]) => `<button type="button" data-v="${k}" aria-pressed="${k === v.genre}">${n}</button>`).join('')}</div>
+      ${champ('pp-code', 'Ton code d’invitation', 'reçu avec ton invitation')}
+      <button type="button" class="debut" id="pp-ouvrir">Ouvrir Ta Trame</button><p class="carnet-msg" role="status"></p></div></div>`;
+  montrer('accueil');
+  e.querySelectorAll('[data-va]').forEach(b => { b.onclick = () => {
+    ['pp-accueil', 'pp-naissance'].forEach(id => $('#' + id).classList.toggle('cacher', id !== b.dataset.va));
+    window.scrollTo(0, 0); $(`#${b.dataset.va} h2`).focus({ preventScroll: true });
+  }; });
+  $('#pp-compte').onclick = vueConnexion;
+  const lieu = lieuInstaller(e), val = id => $('#' + id).value.trim(), msg = e.querySelector('.carnet-msg'), b = $('#pp-ouvrir');
+  choixInstaller(e, v);
+  $('#pp-date').oninput = () => { const d = lireDate(val('pp-date')); $('#pp-date-lue').textContent = d && /\d\D+\d+\D+\d/.test(val('pp-date')) ? dateEcrite(d) : ''; };
+  b.onclick = async () => {
+    const noms = val('pp-nom').split(/[\s-]+/).filter(Boolean), d = lireDate(val('pp-date')), h = lireHeure(val('pp-heure'));
+    const manque = noms.length < 2 ? ['pp-nom', 'Écris au moins un prénom et ton nom de naissance.']
+      : !d ? ['pp-date', 'Écris ta date avec le jour, le mois et l’année, comme « 9 mars 1983 ».']
+      : val('pp-heure') && !h ? ['pp-heure', 'Écris l’heure comme « 14 h 30 ».']
+      : val('rc-lieu') && !lieu() ? ['rc-lieu', 'Choisis la ville dans la liste.']
+      : !!h !== !!lieu() ? [h ? 'rc-lieu' : 'pp-heure', 'L’heure et le lieu vont ensemble : écris les deux, ou laisse les deux vides.'] : null;
+    if (manque) { msg.textContent = manque[1]; $('#' + manque[0]).focus(); return; }
+    b.disabled = true; msg.textContent = '';
+    try {
+      const r = await fetch('/api/profil', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ prenoms_nom: noms, nom_affiche: noms.join(' '), ...v, ...d, ...(h ? { ...h, lieu_id: lieu().id } : {}), code_invitation: val('pp-code') }) });
+      const rep = await r.json();
+      if (!r.ok) { if (r.status === 403) $('#pp-code').focus(); throw rep.erreur; }
+      profilId = rep.profil.id;
+      localStorage.setItem('align.profil', profilId);
+      // Un compte tout neuf choisit son mot de passe tout de suite ; un thème rattaché n'en a pas.
+      if (rep.profil.proprietaire) { await demarrer(); return; }
+      localStorage.setItem('align.nomAffiche', rep.profil.nom_affiche || '');
+      await vueChoisirMotDePasse();
+    } catch (x) { b.disabled = false; msg.textContent = typeof x === 'string' ? x : "Ta Trame n'a pas pu s'ouvrir. Réessaie dans un instant."; }
+  };
+}
 
 function pagePersonne(g = null) {
   const v = { lien: g?.lien || 'amour', role: g?.role || 'parent', genre: g?.genre || 'x' };

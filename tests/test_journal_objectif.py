@@ -303,7 +303,13 @@ def test_une_note_garde_aussi_sa_question(espace, client):
     assert r.get_json()["origine"] == GARDEE and _sur_disque(espace)[:2] == ANCIENNES
 
 
+def test_les_trois_outils_gardent_leur_question(espace, client):
+    outils = {"outils": ["Cancer", "Vierge", "Taureau"]}
+    assert _ecrire(client, origine=outils).get_json()["origine"] == outils
+
+
 @pytest.mark.parametrize("origine", [
+    {"outils": "Cancer"}, {"outils": ["Cancer"]}, {"outils": ["Cancer", "Vierge", 3]}, {"outils": ["Cancer", "Vierge", "Ailleurs"]},
     "mars", [], {}, {**ORIGINE, "vers": "ailleurs"}, {**ORIGINE, "vers": []}, {**ORIGINE, "astre": "pluton"},
     {**ORIGINE, "signe": 4}, {**ORIGINE, "astre": None},
 ])
