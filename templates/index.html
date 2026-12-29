@@ -5744,6 +5744,7 @@ function pagesDuLien(d, g) {
       <button type="button" class="debut"><span></span></button>
       ${h2('Six questions', `<ul class="table six">${pos.map((p, i) => rangLien(p.libelle, p.resume, p.cle, `<span class="chiffre num${vues.has(p.cle) ? ' vue' : ''}">${i + 1}</span>`)).join('')}</ul>`)}
       ${fils}
+      ${parentHtml}
       ${maison}
       ${pl ? h2('Aujourd’hui entre vous', `<p style="margin-top:6px">${TY(`Aujourd'hui, ${nomPlanete(pl.astre)} touche ${pl.point}.`)}</p>${aideLivre("Qu'est-ce que ça veut dire ?", propre(pl.climat), propre(pl.pied))}`) : ''}
       ${h2('Pour aller plus loin', `<ul class="table">${plusLoin.join('')}</ul>${manque}`)}
@@ -5755,6 +5756,18 @@ function pagesDuLien(d, g) {
       e.querySelector('#lien-genre').onclick = () => pageGenre(g);
       const c = e.querySelector('#lien-completer'); if (c) c.onclick = () => pagePersonne(g);
     } });
+
+  /* Comprendre son parent : trois pages pour repenser à son enfance (réservées à l'enfant devenu adulte). */
+  const Q = d.parent, comprendre = `Comprendre ${B}`, ASTRE = { lune: 'La Lune', venus: 'Vénus', mars: 'Mars' };
+  const parentHtml = Q ? h2(comprendre, `<p class="petit intro">${TY(Q.intro)}</p>
+    <ul class="table">${Q.pages.map(p => rangLien(p.titre, p.fonctionnement.split(/(?<=\.)\s/)[0], 'parent-' + p.astre)).join('')}</ul>`) : '';
+  (Q?.pages || []).forEach((p, i) => { const id = 'parent-' + p.astre, apres = Q.pages[i + 1]; pages[id] = () => ({ sur: comprendre, titre: p.titre, sous: comprendre, parent,
+    corps: `<div class="texte aere"><p>${TY(p.fonctionnement)}</p></div>
+      <h3>Avec tes yeux d’enfant</h3><div class="texte"><p>${TY(p.vu_par_l_enfant)}</p></div>
+      <p class="petit ital invite">Si la question te parle, touche-la pour l’emporter dans ton carnet.</p>${question(p.question, 'Une question pour toi')}
+      <div class="plis">${pli("D'où ça vient", `<p>${TY(`${ASTRE[p.astre]} ${deB} est en ${p.signe}. ${p.sens}`)}</p>`)}</div>`,
+    suite: apres ? 'parent-' + apres.astre : 'portrait', ensuite: apres ? '' : 'Pour aller plus loin',
+    pret: versCarnet(id, p.question) }); });
 
   /* À la maison : ce qui apaise chaque personne. Une Lune incertaine n'a pas de page. */
   const M = d.maison, chez = M ? ['b', 'a'].filter(c => M[c]) : [], NOM = { a: A, b: B }, DE = { a: deA, b: deB };

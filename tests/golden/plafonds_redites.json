@@ -245,6 +245,12 @@
   "negatives": 0,
   "echos": 0
  },
+ "rel_parent": {
+  "formules": 0,
+  "mots": 7,
+  "negatives": 0,
+  "echos": 0
+ },
  "rel_pouls": {
   "formules": 0,
   "mots": 0,

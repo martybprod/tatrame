@@ -319,7 +319,9 @@ def composer(choix, corpus, prenom_a, prenom_b):
         h = entete(cle, moi=moi, autre=autre)
         c = choix[cle]
         if c is None:
-            h["texte"] = _remplir(lect["coeur_sans_donnee"], {"moi": moi, "autre": autre})
+            h["texte"] = _remplir(
+                lect["coeur_sans_donnee"].replace("{manque}", "les heures de naissance"),
+                {"moi": moi, "autre": autre})
             h["resume"] = h["texte"].split(". ")[0] + "."
             h["repli"] = True
         else:

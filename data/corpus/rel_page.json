@@ -41,5 +41,18 @@
   "qui_a": "Une question pour toi",
   "question_a": "De quoi aurais-tu besoin, les soirs où tu n'en peux plus ?",
   "lune": "Dans une carte du ciel, la Lune parle de ce qui rassure et de la façon de se reposer."
+ },
+ "parent": {
+  "intro": "Quelques pages pour repenser à ton enfance avec ton regard d'adulte. Ce que tu as vécu y garde toute sa place.",
+  "titre": {
+   "lune": "Ce qui rassurait {parent}",
+   "venus": "Comment {parent} montrait son affection",
+   "mars": "Comment {parent} agissait et se fâchait"
+  },
+  "sens": {
+   "lune": "Dans une carte du ciel, la Lune parle de ce qui rassure.",
+   "venus": "Dans une carte du ciel, Vénus parle de la façon d'aimer et de le montrer.",
+   "mars": "Dans une carte du ciel, Mars parle de l'action, des limites et de la colère."
+  }
  }
 }

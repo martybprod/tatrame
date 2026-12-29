@@ -1002,7 +1002,8 @@ def _origine_valide(brut):
     if "relation" in brut:                 # {relation: "contact:<id>", page}
         ou, page = brut["relation"], brut.get("page")
         genre, _, id_ = ou.partition(":") if isinstance(ou, str) else ("", "", "")
-        if genre not in ("profil", "contact") or page not in ("essayer", "portrait", "maison-a", "maison-b") \
+        if genre not in ("profil", "contact") or page not in ("essayer", "portrait", "maison-a", "maison-b",
+                                                               "parent-lune", "parent-venus", "parent-mars") \
                 or not id_.replace("-", "").replace("_", "").isalnum() or not _charger_entite(genre, id_):
             return None
         return {"relation": ou, "page": page}
@@ -1874,16 +1875,17 @@ def _personne_relations(entite):
     return personne, complet
 
 
-def _signe_lune(entite):
-    """Le signe de la Lune, ou None tant que la naissance laisse un doute.
+def _signe_sur(entite, astre):
+    """Le signe d'un astre, ou None tant que la naissance laisse un doute.
 
-    Sans l'heure (ou sans le lieu, donc sans fuseau), on regarde la Lune au
-    début et à la fin de tout le temps possible : elle n'est nommée que si
-    elle n'a pas changé de signe entre les deux.
+    Sans l'heure (ou sans le lieu, donc sans fuseau), on regarde l'astre au
+    début et à la fin de tout le temps possible : il n'est nommé que s'il n'a
+    pas changé de signe entre les deux. La Lune change tous les deux jours et
+    demi ; Vénus et Mars, beaucoup plus rarement.
     """
     n = entite["naissance"]
     if all(k in n for k in ("heure", "minute", "lat", "lon", "fuseau")):
-        return _theme_pour(entite)["corps"]["lune"]["signe"]
+        return _theme_pour(entite)["corps"][astre]["signe"]
     if "heure" in n:
         debut = fin = dt.datetime(n["annee"], n["mois"], n["jour"], n["heure"], n.get("minute", 0))
     else:
@@ -1894,9 +1896,35 @@ def _signe_lune(entite):
         debut, fin = (x.replace(tzinfo=zone).astimezone(dt.timezone.utc) for x in (debut, fin))
     else:                                  # partout sur Terre : de UTC+14 à UTC-12
         debut, fin = debut - dt.timedelta(hours=14), fin + dt.timedelta(hours=12)
-    signes = {A.SIGNES[int(moteur.eph.position("lune", moteur.eph.instant(
+    signes = {A.SIGNES[int(moteur.eph.position(astre, moteur.eph.instant(
         x.year, x.month, x.day, x.hour, x.minute))["lon"] // 30)] for x in (debut, fin)}
     return signes.pop() if len(signes) == 1 else None
+
+
+def _dire_prenom(texte, jeton, prenom):
+    """Pose un prénom à la place de son jeton : « que {p} » devient « qu'Élise »."""
+    return re.sub(r"(\b(?:que|de) )?\{" + jeton + r"\}",
+                  lambda m: _elider(m.group(0).replace("{" + jeton + "}", prenom)), texte)
+
+
+def _parent_relations(profil, parent, prenom, aujourd_hui):
+    """« Comprendre … » : comment son parent fonctionnait (rel_parent.json).
+
+    Écrit pour une personne adulte qui repense à son enfance : rien avant 18
+    ans. Un signe incertain n'a pas de page.
+    """
+    n = profil["naissance"]
+    if (aujourd_hui.year - n["annee"] - ((aujourd_hui.month, aujourd_hui.day) < (n["mois"], n["jour"]))) < 18:
+        return None
+    cadre, pages = corpus.lire("rel_page", "parent"), []
+    for astre in ("lune", "venus", "mars"):
+        signe = _signe_sur(parent, astre)
+        textes = signe and corpus.lire("rel_parent", astre, _plier_signe(signe))
+        if textes:
+            pages.append({"astre": astre, "signe": signe, "sens": cadre["sens"][astre],
+                          "titre": _dire_prenom(cadre["titre"][astre], "parent", prenom),
+                          **{k: _dire_prenom(v, "parent", prenom) for k, v in textes.items()}})
+    return {"intro": cadre["intro"], "pages": pages} if pages else None
 
 
 def _maison_relations(type_, entites, prenoms):
@@ -1907,11 +1935,10 @@ def _maison_relations(type_, entites, prenoms):
     """
     if type_ == "travail":
         return None
-    def dire(texte, p):
-        return re.sub(r"(\b(?:que|de) )?\{p\}", lambda m: _elider(m.group(0).replace("{p}", p)), texte)
+    dire = lambda texte, prenom: _dire_prenom(texte, "p", prenom)
     cadre, rendu = corpus.lire("rel_page", "maison"), {}
     for c in ("b", "a"):
-        signe = _signe_lune(entites[c])
+        signe = _signe_sur(entites[c], "lune")
         textes = signe and corpus.lire("rel_maison", _plier_signe(signe))
         rendu[c] = textes and {
             "signe": signe, **{k: dire(v, prenoms[c]) for k, v in textes.items()},
@@ -2253,7 +2280,7 @@ def _sans_tiret(x):
     return x.replace(" — ", " : ")
 
 
-def _lecture_relations(resultat, textes, nom_a, nom_b):
+def _lecture_relations(resultat, textes, nom_a, nom_b, manque="les heures de naissance"):
     """La lecture en six questions (moteur/lecture_relations.py), prête pour la page.
 
     Le corpus a été écrit pour un couple : hors de l'amour, rel_page.json dit
@@ -2292,6 +2319,7 @@ def _lecture_relations(resultat, textes, nom_a, nom_b):
     # Le corpus de la lecture : les tables, puis les remplacements de rel_page.
     muettes = set(page["sans_fiches"].get(type_, []))
     lect = dict(corpus.lire("rel_lecture"))
+    lect["coeur_sans_donnee"] = lect["coeur_sans_donnee"].replace("{manque}", manque)
     lect["positions"] = {k: {**v, "garde_fou": page["garde_fou"].get(k, v["garde_fou"])}
                          for k, v in lect["positions"].items()}
     ech = dict(corpus.lire("rel_echos"))
@@ -2396,7 +2424,12 @@ def api_relations(profil_id, b_genre, b_id):
         pouls = REL.pouls_composite(resultat["composite"], positions, vitesses)
 
     textes = _textes_relations(resultat, nom_a, nom_b, pouls, parent, genre_a, genre_b)
-    lecture = _lecture_relations(resultat, textes, nom_a, nom_b)
+    # Les deux cœurs se lisent dans le ciel des DEUX personnes : dire ce qu'il
+    # manque, et à qui, plutôt que de l'imputer à la mauvaise.
+    manque = ("vos heures et vos lieux de naissance" if not (complet_a or complet_b)
+              else "ton heure et ton lieu de naissance" if complet_b
+              else _dire_prenom("l'heure et le lieu de naissance de {p}", "p", _prenom(nom_b)))
+    lecture = _lecture_relations(resultat, textes, nom_a, nom_b, manque)
     return jsonify({
         "nom_a": nom_a, "nom_b": nom_b,
         "complet_a": complet_a, "complet_b": complet_b,
@@ -2405,6 +2438,7 @@ def api_relations(profil_id, b_genre, b_id):
         "lecture": lecture,
         "maison": _maison_relations(type_relation, {"a": profil_a, "b": entite_b},
                                     {"a": _prenom(nom_a), "b": _prenom(nom_b)}),
+        "parent": _parent_relations(profil_a, entite_b, _prenom(nom_b), _date_demandee()) if parent == "b" else None,
         "prenom_a": _prenom(nom_a), "prenom_b": _prenom(nom_b),
         "personnes": {c: {"cap": p["cap"], "elements": p["elements"], "positions": p["positions"]}
                       for c, p in (("a", pers_a), ("b", pers_b))},

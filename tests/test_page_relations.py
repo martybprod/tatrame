@@ -1,4 +1,5 @@
 """La page Relations : la lecture en six questions, accordée au type de lien."""
+import datetime as dt
 import json
 import re
 
@@ -54,6 +55,7 @@ def test_pas_de_vocabulaire_amoureux_hors_de_l_amour(type_):
 def test_date_seule_la_lecture_tient():
     _, lec = _lire(_personne(1983, 3, 9, None), _personne(1973, 10, 10, None), "ami")
     assert len(lec["positions"]) == 6
+    assert not any(JETONS.search(p["texte"] + p["resume"]) for p in lec["positions"])
 
 
 def test_le_lien_d_un_contact_est_valide():
@@ -122,19 +124,19 @@ def test_la_lune_sans_heure_n_est_dite_que_si_elle_est_sure():
     dites = 0
     for mois in range(1, 13):
         for jour in range(1, 28, 3):
-            sans = app._signe_lune(_entite(1983, mois, jour, **LIEU))
-            vues = {app._signe_lune(_entite(1983, mois, jour, heure=h, minute=m, **LIEU))
+            sans = app._signe_sur(_entite(1983, mois, jour, **LIEU), "lune")
+            vues = {app._signe_sur(_entite(1983, mois, jour, heure=h, minute=m, **LIEU), "lune")
                     for h, m in ((0, 0), (12, 0), (23, 59))}
             assert sans is None or vues == {sans}
             # Sans lieu non plus, on n'en dit jamais plus qu'avec le lieu.
-            assert app._signe_lune(_entite(1983, mois, jour)) in (None, sans)
+            assert app._signe_sur(_entite(1983, mois, jour), "lune") in (None, sans)
             dites += sans is not None
     assert 40 < dites < 108
 
 
 def test_chaque_lune_a_ses_textes_et_les_noms_s_elident(monkeypatch):
     for signe in app.A.SIGNES:
-        monkeypatch.setattr(app, "_signe_lune", lambda e, s=signe: s)
+        monkeypatch.setattr(app, "_signe_sur", lambda e, astre, s=signe: s)
         m = app._maison_relations("ami", {"a": {}, "b": {}}, {"a": "Camille", "b": "Élise"})
         for c in "ab":
             for cle in ("apaise", "quand_ca_deborde", "ce_qui_aide", "question", "qui"):
@@ -145,7 +147,7 @@ def test_chaque_lune_a_ses_textes_et_les_noms_s_elident(monkeypatch):
 
 def test_a_la_maison_absente_au_travail_et_muette_dans_le_doute(monkeypatch):
     noms = {"a": "Camille", "b": "Élise"}
-    monkeypatch.setattr(app, "_signe_lune", lambda e: e.get("lune"))
+    monkeypatch.setattr(app, "_signe_sur", lambda e, astre: e.get(astre))
     gens = {"a": {"lune": "Lion"}, "b": {}}
     assert app._maison_relations("travail", gens, noms) is None
     m = app._maison_relations("amour", gens, noms)
@@ -157,3 +159,47 @@ def test_la_question_de_la_maison_va_au_carnet(monkeypatch):
     for page in ("maison-a", "maison-b"):
         assert app._origine_valide({"relation": "contact:c-1", "page": page}) == {"relation": "contact:c-1", "page": page}
     assert app._origine_valide({"relation": "contact:c-1", "page": "maison-z"}) is None
+
+
+# ---------------------------------------------- comprendre son parent
+
+SIGNES_CLES = ["belier", "taureau", "gemeaux", "cancer", "lion", "vierge",
+               "balance", "scorpion", "sagittaire", "capricorne", "verseau", "poissons"]
+
+
+def _brut(annee, mois, jour, **plus):
+    return {"naissance": dict(annee=annee, mois=mois, jour=jour, **plus)}
+
+
+@pytest.mark.parametrize("signe", app.A.SIGNES)
+def test_chaque_signe_du_parent_a_ses_trois_pages(monkeypatch, signe):
+    assert app._plier_signe(signe) in SIGNES_CLES
+    monkeypatch.setattr(app, "_signe_sur", lambda e, astre: signe)
+    p = app._parent_relations(_brut(1983, 3, 9), _brut(1952, 5, 14), "Élise", dt.date(2026, 12, 29))
+    assert [x["astre"] for x in p["pages"]] == ["lune", "venus", "mars"]
+    for x in p["pages"]:
+        for k in ("titre", "fonctionnement", "vu_par_l_enfant", "question", "sens"):
+            assert x[k] and not JETONS.search(x[k])
+            assert not re.search(r"\b(que|de) Élise", x[k]), x[k]
+
+
+def test_les_pages_sur_le_parent_attendent_l_age_adulte():
+    parent = _brut(1952, 5, 14)
+    lire = lambda jour: app._parent_relations(_brut(2008, 12, 30), parent, "Paul", jour)
+    assert lire(dt.date(2026, 12, 29)) is None
+    assert lire(dt.date(2026, 12, 30))
+
+
+def test_un_signe_incertain_du_parent_n_a_pas_de_page(monkeypatch):
+    monkeypatch.setattr(app, "_signe_sur", lambda e, astre: None if astre == "lune" else "Lion")
+    p = app._parent_relations(_brut(1983, 3, 9), _brut(1952, 5, 14), "Paul", dt.date(2026, 12, 29))
+    assert [x["astre"] for x in p["pages"]] == ["venus", "mars"]
+    monkeypatch.setattr(app, "_signe_sur", lambda e, astre: None)
+    assert app._parent_relations(_brut(1983, 3, 9), _brut(1952, 5, 14), "Paul", dt.date(2026, 12, 29)) is None
+
+
+def test_la_question_sur_le_parent_va_au_carnet(monkeypatch):
+    monkeypatch.setattr(app, "_charger_entite", lambda g, i: {"id": i})
+    for page in ("parent-lune", "parent-venus", "parent-mars"):
+        assert app._origine_valide({"relation": "contact:c-1", "page": page}) == {"relation": "contact:c-1", "page": page}
+    assert app._origine_valide({"relation": "contact:c-1", "page": "parent-soleil"}) is None

@@ -123,7 +123,7 @@ def test_sans_heure_de_naissance_la_lecture_tient(corpus):
     lec = _lire(a, b, corpus)
     assert len(lec["positions"]) == 6
     pos = {p["cle"]: p for p in lec["positions"]}
-    assert "heure de naissance" in pos["coeur_a"]["texte"]
+    assert "heures de naissance" in pos["coeur_a"]["texte"]
 
 
 def test_le_type_ne_change_pas_les_constats(corpus):

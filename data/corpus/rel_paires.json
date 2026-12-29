@@ -142,5 +142,361 @@
    "Quel petit geste de ma part te fait le plus de bien ?"
   ],
   "micro_geste": "Cette semaine, {p1} nomme un geste qui lui fait plaisir, et {p2} le fait sans attendre une occasion spéciale."
+ },
+ "soleil-lune": {
+  "domaines": [
+   "identite",
+   "securite"
+  ],
+  "en_bref": "Ce qui fait briller {p1} rencontre ce qui rassure {p2}.",
+  "tension": {
+   "pousse": "briller",
+   "retient": "rassurer"
+  },
+  "positions": {
+   "rapproche": "{p1} met de l'élan et de la chaleur dans votre lien. {p2} sait créer une atmosphère calme où chacun respire mieux. L'énergie de {p1} rassure {p2} quand le doute s'installe. En retour, {p2} offre une présence posée qui permet à {p1} de souffler. Pour se détendre, {p2} a besoin de calme, d'une présence ou d'une habitude, comme un appel à heure fixe. {p1} apprécie ces moments simples, et votre lien en profite.",
+   "noeud": "{p1} aime qu'on remarque ses efforts et qu'on accueille son élan. {p2} a besoin de calme et de repères pour se sentir bien. Quand {p1} prend toute la place, {p2} peut se retirer sans rien dire. Ce retrait surprend {p1}, qui peut y voir un manque d'intérêt. De son côté, {p2} peut trouver l'enthousiasme de {p1} un peu envahissant.",
+   "essayer": "{p1} apporte de la chaleur à votre lien, et {p2} y apporte du calme. Si un autre sujet accroche, repartez de cette base. {p1} peut demander à {p2} ce qui lui ferait du bien sur le moment. {p2} peut dire en une phrase ce qui lui plaît dans vos moments partagés. Un petit rituel, comme un appel ou une marche, aide souvent à vous retrouver."
+  },
+  "ombre_issue": "Quand le lien se tend, {p1} demande simplement ce qui apporterait du calme à {p2}. De son côté, {p2} nomme une chose que {p1} a faite et qui a compté.",
+  "vu_de_p1": "{p1} apporte son élan et le goût de donner le meilleur de soi. Avec {p2}, {p1} a besoin de voir ses efforts remarqués et de pouvoir souffler sans avoir à briller.",
+  "vu_de_p2": "{p2} apporte le calme et la constance des petites habitudes. Avec {p1}, {p2} a besoin de moments tranquilles et de sentir que sa discrétion est vue comme une force.",
+  "questions": [
+   "Qu'est-ce qui t'aide à souffler quand la journée a été longue ?",
+   "Qu'est-ce que tu aimes le plus dans nos moments calmes ?"
+  ],
+  "micro_geste": "Une fois cette semaine, {p1} et {p2} se réservent un moment calme, en marchant ou au téléphone."
+ },
+ "soleil-mercure": {
+  "domaines": [
+   "identite",
+   "parole"
+  ],
+  "en_bref": "Ce qui compte pour {p1} rencontre la façon dont {p2} pense et parle.",
+  "tension": {
+   "pousse": "expliquer",
+   "retient": "s'affirmer"
+  },
+  "positions": {
+   "rapproche": "{p2} aime comprendre et mettre des mots sur les choses. {p1} sait ce qui compte et le dit simplement quand on l'écoute. Ensemble, vous posez des questions utiles et trouvez des explications claires. {p2} aide {p1} à préciser ses idées, et {p1} rappelle à {p2} l'essentiel. Une conversation franche vous fait souvent du bien.",
+   "noeud": "{p1} tient à ses valeurs et veut qu'on les respecte. {p2} aime analyser, commenter et trouver une explication à tout. Quand {p1} se confie, les remarques de {p2} peuvent viser juste et faire mal. {p1} peut recevoir ces remarques comme un jugement. De son côté, {p2} cherche à aider et peut s'étonner de la réaction de {p1}.",
+   "essayer": "Vous savez parler de ce qui compte, et c'est une force. Le reste se débloque souvent par les mots. Avant de donner une explication, {p2} peut demander à {p1} ce qui compte le plus dans la situation. {p1} peut le dire en une phrase, sans détour. Ça évite souvent de partir chacun dans une direction différente."
+  },
+  "ombre_issue": "Si une remarque blesse, {p1} dit simplement ce qui a été entendu comme un jugement. De son côté, {p2} reformule ce que {p1} vient de dire avant d'ajouter son idée.",
+  "vu_de_p1": "{p1} apporte ses convictions et une direction claire. Avec {p2}, {p1} a besoin que ses valeurs soient prises au sérieux, même quand elles se discutent.",
+  "vu_de_p2": "{p2} apporte sa curiosité et son art de mettre les idées au clair. Avec {p1}, {p2} a besoin de sentir que ses questions sont accueillies comme une aide.",
+  "questions": [
+   "Qu'est-ce qui te fait sentir que je respecte ce qui compte pour toi ?",
+   "Quand tu me parles d'un souci, préfères-tu que je te donne mon avis ou que je t'écoute d'abord ?"
+  ],
+  "micro_geste": "Cette semaine, avant de commenter une idée de {p1}, {p2} reformule en une phrase ce qui semble important."
+ },
+ "soleil-venus": {
+  "domaines": [
+   "identite",
+   "tendresse"
+  ],
+  "en_bref": "Ce que {p1} veut être rencontre la façon dont {p2} montre son affection.",
+  "tension": {
+   "pousse": "offrir",
+   "retient": "s'affirmer"
+  },
+  "positions": {
+   "rapproche": "{p2} montre son affection par des gestes simples et des attentions concrètes. {p1} apporte son élan et son goût de vivre. Dans votre lien, les réussites de chacun trouvent quelqu'un pour les célébrer. Cette chaleur vous fait du bien et vous aide à traverser les jours plus gris. Vous savez aussi vous encourager et vous dire les choses avec douceur.",
+   "noeud": "{p2} exprime son attachement en offrant son temps ou en rendant service. {p1} a surtout besoin qu'on reconnaisse sa personnalité et ses projets. {p2} peut croire que ses gestes ne servent à rien quand {p1} y réagit peu. {p1} apprécie ces attentions et aimerait aussi entendre qu'on croit en ses projets. Chacun donne beaucoup, sans toujours viser ce dont la personne en face a besoin.",
+   "essayer": "Les attentions de {p2} comptent pour {p1}, et c'est un bon point de départ. Si autre chose accroche, parlez d'abord de ce qui vous fait du bien. {p2} peut demander à {p1} ce qui lui ferait plaisir cette semaine. {p1} peut parler d'un projet qui lui tient à cœur et dire quel encouragement l'aiderait. Vos gestes tombent alors plus juste."
+  },
+  "ombre_issue": "Si quelque chose manque, {p2} demande à {p1} ce qui lui ferait vraiment plaisir. De son côté, {p1} remercie {p2} pour un geste précis et dit ce que ce geste lui a apporté.",
+  "vu_de_p1": "{p1} apporte son élan et ses projets. Avec {p2}, {p1} a besoin que ses choix et sa personnalité soient reconnus.",
+  "vu_de_p2": "{p2} apporte la tendresse et le goût des gestes qui font du bien. Avec {p1}, {p2} a besoin de voir que ses attentions sont remarquées et qu'elles comptent.",
+  "questions": [
+   "Quel geste de ma part te fait sentir que je vois qui tu es ?",
+   "Y a-t-il un projet où tu aimerais sentir mon appui ?"
+  ],
+  "micro_geste": "D'ici la fin de la semaine, {p2} prend un moment pour célébrer avec {p1} une réussite qui lui tient à cœur."
+ },
+ "soleil-mars": {
+  "domaines": [
+   "identite",
+   "initiative"
+  ],
+  "en_bref": "Ce qui compte pour {p1} rencontre la façon dont {p2} agit.",
+  "tension": {
+   "pousse": "agir",
+   "retient": "s'affirmer"
+  },
+  "positions": {
+   "rapproche": "{p1} donne une direction à votre lien et sait ce qui importe vraiment. {p2} a l'énergie de faire le premier pas. Quand un projet vous trotte dans la tête, {p2} le lance et {p1} rappelle pourquoi il compte. Vous formez une équipe qui avance sans se perdre de vue. Les jours où l'élan retombe, la conviction de {p1} redonne du courage.",
+   "noeud": "{p2} préfère agir vite et voir ce que ça donne. {p1} a besoin de temps pour savoir ce qui compte et le dire. Quand {p2} fonce, {p1} peut sentir que son avis n'a pas été pris en compte. Quand {p1} hésite, {p2} peut croire qu'on freine son élan. La dispute éclate souvent sur un détail, alors que le vrai sujet est la place de chacun dans la décision.",
+   "essayer": "{p1} donne la direction, et {p2} donne l'élan. Si le reste se complique, revenez à cette entente. {p1} peut dire ce qui compte le plus dans le projet, en une phrase. {p2} peut proposer un premier pas précis et vérifier qu'il convient. Vous décidez alors ensemble, et chacun sait pourquoi vous avancez."
+  },
+  "ombre_issue": "Pour débloquer une décision, {p1} précise sa priorité et {p2} attend deux minutes avant d'agir. Vous dites ensuite, à tour de rôle, ce que vous avez compris.",
+  "vu_de_p1": "{p1} apporte le sens et la direction. Avec {p2}, {p1} a besoin que sa voix soit entendue avant que la décision soit prise.",
+  "vu_de_p2": "{p2} apporte l'élan et le goût de passer à l'action. Avec {p1}, {p2} a besoin de sentir que son énergie est utile et bien reçue.",
+  "questions": [
+   "Qu'est-ce qui te permet de sentir que ta voix compte quand on décide ensemble ?",
+   "Quand tu as envie de foncer, comment veux-tu que je te dise ce qui m'inquiète ?"
+  ],
+  "micro_geste": "Avant la prochaine décision commune, {p1} dit sa priorité en une phrase, puis {p2} propose un premier pas concret."
+ },
+ "soleil-asc": {
+  "domaines": [
+   "identite",
+   "contact"
+  ],
+  "en_bref": "Ce qui anime {p1} rencontre la façon dont {p2} aborde les gens.",
+  "tension": {
+   "pousse": "aborder",
+   "retient": "s'affirmer"
+  },
+  "positions": {
+   "rapproche": "{p1} sait ce qui lui tient à cœur, et {p2} a sa propre manière d'aborder les gens. Vous vous aidez dans les situations nouvelles. {p2} montre une façon d'entrer en contact, avec entrain ou avec prudence. {p1} rappelle ce qui compte une fois la conversation commencée. Chacun trouve ainsi sa place et se sent reconnu. Vous pouvez aussi prendre plaisir à rencontrer du monde ensemble.",
+   "noeud": "{p1} a besoin qu'on voie ce qui l'anime. {p2} aborde les gens à sa manière, parfois avec entrain, parfois avec réserve. Si {p2} garde ses distances ou passe vite à autre chose, {p1} peut y voir un manque d'intérêt. Si {p1} prend beaucoup de place, {p2} peut avoir du mal à trouver la sienne. Chacun se fie à ce qui paraît, alors que l'intention est souvent bonne.",
+   "essayer": "{p1} porte des idées, et {p2} a sa façon de les présenter. Si autre chose accroche, appuyez-vous sur cette entente. Avant une rencontre, {p1} peut dire ce qui compte le plus. {p2} peut expliquer comment commencer et ce qui aide à se sentir à l'aise. Vous arrivez alors avec la même idée en tête."
+  },
+  "ombre_issue": "Quand une attitude crée un malaise, {p1} demande à {p2} ce qui se passe de son côté. {p2} demande à {p1} ce qui lui tient à cœur dans cette situation.",
+  "vu_de_p1": "{p1} apporte sa conviction et ce qui l'anime au fond. Avec {p2}, {p1} a besoin qu'on regarde au-delà de la première impression.",
+  "vu_de_p2": "{p2} apporte sa façon d'entrer en contact avec le monde. Avec {p1}, {p2} a besoin de pouvoir arriver à sa manière, sans devoir suivre le même élan.",
+  "questions": [
+   "Qu'est-ce que tu aimerais que je remarque derrière ta façon d'aborder les gens ?",
+   "Quand on rencontre des gens ensemble, qu'est-ce qui te met à l'aise ?"
+  ],
+  "micro_geste": "Cette semaine, avant une rencontre ou un appel, {p1} et {p2} se disent en une phrase ce qui compte pour chacun."
+ },
+ "lune-lune": {
+  "domaines": [
+   "securite"
+  ],
+  "en_bref": "Deux façons de se rassurer et de créer un refuge.",
+  "tension": {
+   "pousse": "se rassurer",
+   "retient": "se protéger"
+  },
+  "positions": {
+   "rapproche": "{p1} et {p2} sentent vite quand quelque chose ne va pas. Vous savez offrir une présence, baisser le ton ou laisser un peu de silence. Un repas partagé, un message ou une habitude qui revient suffit souvent à vous apaiser. Les émotions trouvent leur place entre vous, même quand les mots manquent. Cette confiance aide chacun à retrouver son calme après une journée chargée.",
+   "noeud": "Quand une émotion est forte, certaines personnes ont besoin d'en parler tout de suite. D'autres préfèrent garder le silence ou prendre un peu de temps. {p1} et {p2} ne cherchent pas toujours la même chose au même moment. Une question peut alors sembler envahissante, et un silence peut paraître froid. Pourtant, chacun veut sentir que le lien reste solide.",
+   "essayer": "Vous savez prendre soin du calme entre vous. Si autre chose accroche, commencez par vous dire ce qui aiderait sur le moment. {p1} aura peut-être envie de parler, tandis que {p2} préférera marcher un peu, ou le contraire. Les deux façons se valent. Une phrase simple, comme « on en reparle ce soir », rassure souvent."
+  },
+  "ombre_issue": "La tension s'apaise quand {p1} dit son besoin du moment, parler ou garder le silence, et que {p2} fait de même. Vous choisissez ensuite un moment pour en reparler.",
+  "vu_de_p1": "{p1} apporte sa sensibilité et sa façon de créer du calme. Avec {p2}, {p1} a besoin de sentir que le lien tient, même quand les mots tardent.",
+  "vu_de_p2": "{p2} apporte son attention aux humeurs et les petites habitudes qui rassurent. Avec {p1}, {p2} a besoin que ses émotions soient accueillies à leur rythme.",
+  "questions": [
+   "Qu'est-ce qui t'aide à retrouver ton calme quand quelque chose te travaille ?",
+   "De quoi as-tu besoin pour te sentir en sécurité avec moi, même les jours chargés ?"
+  ],
+  "micro_geste": "Cette semaine, chacun dit à la personne en face une chose précise qui l'apaise. Vous en choisissez ensuite une à essayer."
+ },
+ "lune-venus": {
+  "domaines": [
+   "securite",
+   "tendresse"
+  ],
+  "en_bref": "Ce qui rassure {p1} rencontre la façon dont {p2} montre son affection.",
+  "tension": {
+   "pousse": "offrir",
+   "retient": "se rassurer"
+  },
+  "positions": {
+   "rapproche": "{p2} aime faire du bien par des attentions concrètes. {p1} accueille ces gestes avec émotion et y trouve un sentiment de sécurité. Après une grosse journée, {p1} retrouve son calme avec un moment tranquille, une présence ou un message gentil. {p2} repère vite le petit rituel qui apaise {p1} et le propose spontanément. Vous créez ainsi un lien où la tendresse devient un refuge.",
+   "noeud": "{p2} montre son affection par des services, des cadeaux ou du temps partagé. {p1} a plutôt besoin de repères discrets, comme une habitude stable ou une parole rassurante. Quand {p2} multiplie les attentions sans répondre à ce besoin, {p1} peut rester sur ses gardes. {p2} peut alors croire que ses gestes dérangent. Pourtant, chacun met du cœur dans ce lien.",
+   "essayer": "Les gestes de {p2} apportent beaucoup à votre lien. Quand un autre sujet bloque, commencez par ce qui rassure {p1}. {p1} peut donner des exemples concrets de ce qui l'apaise. {p2} peut choisir un geste qui répond à ce besoin et le faire simplement. Votre lien retrouve souvent un climat plus doux."
+  },
+  "ombre_issue": "Si une tension apparaît, {p1} dit ce qui serait rassurant sur le moment, et {p2} choisit comment y répondre. Chacun remercie ensuite la personne en face pour un geste ou une parole précise.",
+  "vu_de_p1": "{p1} apporte sa sensibilité et son besoin de repères tranquilles. Avec {p2}, {p1} a besoin de gestes qui correspondent à ce qui l'apaise vraiment.",
+  "vu_de_p2": "{p2} apporte sa tendresse et son envie de prendre soin. Avec {p1}, {p2} a besoin de savoir que ses attentions sont reçues, même quand {p1} le montre discrètement.",
+  "questions": [
+   "Qu'est-ce qui te rassure le plus quand je te montre mon affection ?",
+   "Comment puis-je te montrer que tu comptes pour moi, sans en faire trop ?"
+  ],
+  "micro_geste": "Cette semaine, {p2} demande à {p1} quel geste l'apaise, puis le fait une fois, tout simplement."
+ },
+ "lune-asc": {
+  "domaines": [
+   "securite",
+   "contact"
+  ],
+  "en_bref": "Ce que {p1} ressent rencontre la façon dont {p2} aborde les gens.",
+  "tension": {
+   "pousse": "aborder",
+   "retient": "se protéger"
+  },
+  "positions": {
+   "rapproche": "{p1} perçoit vite l'humeur des gens, et la manière d'être de {p2} a quelque chose de rassurant. {p2} n'a pas besoin de tout expliquer, car {p1} devine souvent ce qui se passe. Après une grosse journée, {p1} s'apaise avec un accueil chaleureux, un moment de calme ou une parole douce. {p2} trouve facilement comment créer ces moments.",
+   "noeud": "{p1} remarque tout de suite la façon dont on l'accueille. Un visage fermé, une réponse rapide ou un ton léger peuvent suffire à l'inquiéter. {p2} arrive parfois avec réserve, parfois avec entrain, sans toujours dire ce qui se passe intérieurement. {p1} cherche alors à deviner et pose des questions. {p2} peut avoir l'impression qu'on l'interroge, et {p1} qu'on lui cache quelque chose.",
+   "essayer": "{p1} perçoit les choses, et {p2} sait ouvrir une conversation à sa façon. Si une difficulté apparaît ailleurs, commencez par là. {p2} peut dire quelques mots sur son humeur en arrivant. {p1} peut expliquer ce qui l'aiderait, comme un moment de calme ou un repas partagé. Vous avez alors moins à deviner, et la suite devient plus simple."
+  },
+  "ombre_issue": "Pour dénouer une tension, {p2} dit quelques mots sincères sur son humeur, et {p1} accueille cette réponse. Chacun peut ensuite demander un moment de calme.",
+  "vu_de_p1": "{p1} apporte sa sensibilité et sa lecture fine des humeurs. Avec {p2}, {p1} a besoin que les choses soient dites clairement, sans avoir à les deviner.",
+  "vu_de_p2": "{p2} apporte sa manière d'accueillir les gens et les imprévus. Avec {p1}, {p2} a besoin qu'on lui laisse le temps de dire ce qui se passe.",
+  "questions": [
+   "Quand tu arrives quelque part, qu'est-ce que les gens ne voient pas toujours ?",
+   "Comment puis-je te rassurer sans avoir l'air de t'interroger ?"
+  ],
+  "micro_geste": "Cette semaine, {p2} prend un moment calme avec {p1} et dit une chose vraie sur sa journée, même toute simple."
+ },
+ "mercure-mercure": {
+  "domaines": [
+   "parole"
+  ],
+  "en_bref": "Deux façons de penser et de se parler.",
+  "tension": {
+   "pousse": "parler",
+   "retient": "penser"
+  },
+  "positions": {
+   "rapproche": "{p1} et {p2} aiment échanger des idées. Une question en amène une autre, et la conversation va souvent plus loin que prévu. Vous trouvez facilement les mots pour vous expliquer. Un malentendu se règle vite, parce que chacun comprend comment la personne en face raisonne. Même les silences sont confortables entre vous.",
+   "noeud": "{p1} et {p2} ne suivent pas toujours le même chemin pour réfléchir. Certaines personnes pensent tout haut, tandis que d'autres préfèrent réfléchir avant de répondre. On peut vouloir les détails ou l'idée générale d'abord. Quand ces façons se croisent, chacun peut avoir l'impression de parler dans le vide. Le ton monte parfois sur un mot, alors que vous êtes presque d'accord sur le fond.",
+   "essayer": "Vous savez vous parler, et cette facilité peut servir ailleurs. Si un sujet fâche, dites d'abord comment vous aimeriez en discuter. {p1} peut demander un temps de réflexion. {p2} peut préciser qu'une idée est encore un brouillon. Les rôles peuvent changer selon les jours. Vous vous comprenez mieux quand chacun sait où en est la réflexion de la personne en face."
+  },
+  "ombre_issue": "Si le dialogue se tend, {p1} reformule ce que {p2} vient d'expliquer, puis {p2} fait la même chose. Chacun répond ensuite à son rythme.",
+  "vu_de_p1": "{p1} apporte ses idées et sa façon de raisonner. Avec {p2}, {p1} a besoin de pouvoir aller au bout de sa pensée.",
+  "vu_de_p2": "{p2} apporte sa curiosité et son propre regard sur les choses. Avec {p1}, {p2} a besoin que ses idées trouvent un écho, même quand elles surprennent.",
+  "questions": [
+   "Quand on discute, qu'est-ce qui t'aide à bien réfléchir ?",
+   "Quand tu penses tout haut, veux-tu que je t'écoute sans répondre ou que je te pose des questions ?"
+  ],
+  "micro_geste": "Cette semaine, {p1} et {p2} prennent dix minutes pour parler d'une idée, en laissant à chacun le temps de finir sa phrase."
+ },
+ "mercure-venus": {
+  "domaines": [
+   "parole",
+   "tendresse"
+  ],
+  "en_bref": "Les mots de {p1} rencontrent les attentions de {p2}.",
+  "tension": {
+   "pousse": "offrir",
+   "retient": "penser"
+  },
+  "positions": {
+   "rapproche": "{p1} sait dire les choses avec précision, et {p2} aime les gestes qui font du bien. Quand {p1} explique une situation, {p2} perçoit parfois ce qui n'a pas été dit. Quand {p2} a une attention délicate, {p1} trouve les mots pour dire merci. Vous associez la clarté et la douceur, ce qui rend votre lien simple et chaleureux.",
+   "noeud": "{p1} cherche le mot exact, sans intention de blesser. {p2} entend parfois le ton de la phrase avant son sens, et une remarque juste peut faire mal. {p2} s'exprime aussi par des attentions, alors que {p1} attend parfois des mots. {p2} peut avoir l'impression que ses gestes ne comptent pas, et {p1} peut sentir qu'il manque quelque chose dans les échanges.",
+   "essayer": "Vous savez associer la clarté et la douceur. Quand un désaccord survient, commencez par vous parler calmement. {p1} peut choisir ses mots et ajouter une phrase qui montre que {p2} compte. {p2} peut demander directement à {p1} ce que sa remarque voulait dire. Une remarque juste passe souvent mieux quand le ton reste doux."
+  },
+  "ombre_issue": "Dès qu'une phrase blesse, {p1} demande ce qui a été entendu, et {p2} l'explique franchement. Chacun ajoute ensuite un geste ou un mot pour retrouver un bon échange.",
+  "vu_de_p1": "{p1} apporte sa clarté et son goût de comprendre les choses. Avec {p2}, {p1} a besoin que ses mots soient écoutés sans qu'on y cherche un reproche.",
+  "vu_de_p2": "{p2} apporte sa tendresse et son attention aux détails. Avec {p1}, {p2} a besoin de voir ses gestes reconnus et d'entendre qu'ils comptent.",
+  "questions": [
+   "Comment reçois-tu mes remarques quand je veux simplement clarifier ?",
+   "Quand j'apprécie ce que tu fais, préfères-tu que je le dise ou que je le montre ?"
+  ],
+  "micro_geste": "Cette semaine, {p1} commence une conversation délicate par une phrase qui montre que {p2} compte."
+ },
+ "mercure-mars": {
+  "domaines": [
+   "parole",
+   "initiative"
+  ],
+  "en_bref": "La réflexion de {p1} rencontre l'élan de {p2}.",
+  "tension": {
+   "pousse": "agir",
+   "retient": "comprendre"
+  },
+  "positions": {
+   "rapproche": "{p1} réfléchit vite à ce qui pourrait arriver et pose les bonnes questions. {p2} transforme une idée en action sans attendre. Quand un projet prend forme, {p1} le structure et {p2} le lance. Vous avancez avec méthode et énergie, et chacun y trouve sa place. Si quelque chose bloque, vous trouvez souvent une solution ensemble.",
+   "noeud": "{p2} fonce et veut régler le problème tout de suite. {p1} a besoin de comprendre avant de se décider et pose des questions. Ses questions peuvent ralentir {p2}, qui peut les voir comme des obstacles. La rapidité de {p2} peut sembler imprudente à {p1}. Quand les mots deviennent secs, la discussion tourne parfois à la bataille d'arguments.",
+   "essayer": "La réflexion de {p1} et l'élan de {p2} se complètent bien. Quand ça bloque ailleurs, prenez un court moment avant de continuer. {p1} peut résumer son souci principal en une phrase. {p2} peut attendre deux minutes et reformuler ce qui a été compris. Ensuite, {p2} agit en connaissance de cause, et {p1} avance avec plus de confiance."
+  },
+  "ombre_issue": "Quand la discussion s'échauffe, {p1} nomme une seule inquiétude, et {p2} la reformule avant de répondre. Vous choisissez ensuite ensemble le premier pas.",
+  "vu_de_p1": "{p1} apporte sa réflexion et sa capacité à voir venir les choses. Avec {p2}, {p1} a besoin que ses questions soient prises au sérieux avant la décision.",
+  "vu_de_p2": "{p2} apporte son énergie et son goût de passer à l'action. Avec {p1}, {p2} a besoin de sentir que son élan est accueilli comme une aide.",
+  "questions": [
+   "Qu'est-ce qui t'aide à me faire confiance quand je pose beaucoup de questions ?",
+   "Quel délai te convient pour que je réfléchisse sans que tu aies l'impression que je bloque ?"
+  ],
+  "micro_geste": "Cette semaine, avant d'agir sur un sujet sensible, {p2} prend deux minutes pour écouter ce qui préoccupe {p1}."
+ },
+ "venus-asc": {
+  "domaines": [
+   "tendresse",
+   "contact"
+  ],
+  "en_bref": "L'affection de {p1} rencontre la façon dont {p2} aborde les gens.",
+  "tension": {
+   "pousse": "aborder",
+   "retient": "offrir"
+  },
+  "positions": {
+   "rapproche": "{p1} apprécie la manière dont {p2} aborde les gens et sait le montrer. En présence de {p1}, {p2} peut arriver à sa façon, sans se forcer. Vous accueillez les gens avec soin. {p1} pense aux petites attentions, et {p2} donne le ton à la rencontre. Dans votre lien, un simple bonjour peut déjà faire du bien.",
+   "noeud": "{p1} montre son affection par des attentions et espère un signe en retour. {p2} aborde les gens à sa manière, avec chaleur ou avec réserve. {p1} peut alors se demander quelle est sa place. {p2} peut avoir l'impression qu'on attend beaucoup de ses premières réactions. L'affection est présente, mais les signes demandent parfois à être expliqués.",
+   "essayer": "Vous savez vous accueillir, et c'est un bon appui. Si le reste vous paraît plus lourd, revenez à un moment simple. {p2} peut accorder toute son attention à {p1}, même pour dix minutes. {p1} peut dire quel geste lui fait du bien, même tout petit. La conversation reprend alors sur un ton plus doux."
+  },
+  "ombre_issue": "Dès qu'un doute s'installe, {p1} dit quel signe lui ferait plaisir, et {p2} explique comment son affection se manifeste.",
+  "vu_de_p1": "{p1} apporte sa chaleur et ses attentions. Avec {p2}, {p1} a besoin de sentir que sa place est claire.",
+  "vu_de_p2": "{p2} apporte sa façon d'accueillir les gens et de donner le ton. Avec {p1}, {p2} a besoin que sa manière d'être soit reçue telle qu'elle est.",
+  "questions": [
+   "Dans quels moments sens-tu que tu comptes pour moi ?",
+   "Quel accueil te fait du bien quand on se retrouve ?"
+  ],
+  "micro_geste": "Cette semaine, {p2} réserve un moment à {p1}, et {p1} dit ce qui lui a fait plaisir."
+ },
+ "mars-mars": {
+  "domaines": [
+   "initiative"
+  ],
+  "en_bref": "Deux façons d'agir et de se fâcher.",
+  "tension": {
+   "pousse": "agir",
+   "retient": "tenir"
+  },
+  "positions": {
+   "rapproche": "{p1} et {p2} ont de l'énergie à mettre en commun. Quand un projet compte, vous passez vite de l'idée au premier geste. Chacun peut lancer le mouvement ou le relancer quand il ralentit. Vous appréciez le courage de la personne en face. Les désaccords se disent assez franchement, et vous repartez souvent sans rancune.",
+   "noeud": "{p1} et {p2} n'ont pas toujours la même façon d'agir ni de se fâcher. La colère peut sortir tout de suite et avec force. Elle peut aussi rester silencieuse, puis revenir quelques jours plus tard. Quand ces façons se rencontrent, chacun peut mal comprendre ce que vit la personne en face. Le désaccord porte parfois sur la manière de faire, alors que le but est le même.",
+   "essayer": "Vous avez de l'énergie, et elle peut servir votre lien. Quand la tension revient sur un autre sujet, vous pouvez vous partager la tâche. {p1} s'occupe d'une partie à son rythme, et {p2} d'une autre. Vous pouvez aussi convenir d'un signe pour faire une pause quand le ton monte. La discussion reprend ensuite plus facilement."
+  },
+  "ombre_issue": "Si la colère monte, {p1} explique ce qui l'a provoquée, et {p2} écoute avant de répondre. Vous inversez ensuite les rôles, après une pause si elle vous aide.",
+  "vu_de_p1": "{p1} apporte son énergie et sa façon de défendre ce qui compte. Avec {p2}, {p1} a besoin de pouvoir exprimer sa colère en sachant que le lien tient.",
+  "vu_de_p2": "{p2} apporte son élan et sa propre façon de régler les choses. Avec {p1}, {p2} a besoin qu'on respecte son rythme.",
+  "questions": [
+   "Quand tu te fâches, qu'est-ce que tu aimerais que je fasse ?",
+   "Qu'est-ce qui te permet de revenir au calme après une dispute ?"
+  ],
+  "micro_geste": "Cette semaine, chacun raconte à la personne en face ce qui l'aide à se calmer après une colère."
+ },
+ "mars-asc": {
+  "domaines": [
+   "initiative",
+   "contact"
+  ],
+  "en_bref": "L'élan de {p1} rencontre la façon dont {p2} aborde les gens.",
+  "tension": {
+   "pousse": "agir",
+   "retient": "aborder"
+  },
+  "positions": {
+   "rapproche": "{p1} donne de l'élan, et {p2} a sa façon d'aborder les situations nouvelles. Quand vous portez un projet, {p1} lance le mouvement et {p2} trouve comment le présenter. Vous vous donnez du courage pour les démarches qui intimident un peu. Vous réagissez bien aux imprévus, et chacun sait comment aider.",
+   "noeud": "{p1} va droit au but, et {p2} a sa propre manière d'aborder une situation. Quand {p1} presse le pas ou hausse le ton, {p2} peut avoir l'impression qu'on lui force la main. Quand {p2} prend son temps ou réagit vivement, {p1} peut y voir un obstacle. Les frictions naissent souvent dès le début, dans la façon de commencer.",
+   "essayer": "L'élan de {p1} et la manière de faire de {p2} vont bien ensemble. Quand le reste bloque, mettez-vous d'accord sur la façon de commencer. {p1} peut dire ce qui presse vraiment. {p2} peut expliquer comment aborder la situation pour que chacun s'y sente à l'aise. Un départ choisi ensemble évite souvent bien des frictions."
+  },
+  "ombre_issue": "Si la tension monte, {p1} ralentit un peu, et {p2} explique ce qui gêne. Vous choisissez ensuite ensemble comment continuer.",
+  "vu_de_p1": "{p1} apporte son élan et sa capacité à faire bouger les choses. Avec {p2}, {p1} a besoin de sentir que son énergie est la bienvenue.",
+  "vu_de_p2": "{p2} apporte sa manière d'entrer en relation avec les gens. Avec {p1}, {p2} a besoin de pouvoir avancer à son rythme.",
+  "questions": [
+   "Comment puis-je t'aider quand tu as l'impression que je vais trop vite ?",
+   "Qu'est-ce qui te fait sentir que tu peux être toi-même quand nous sommes avec d'autres ?"
+  ],
+  "micro_geste": "Pour une démarche à faire ensemble cette semaine, {p1} propose un but et {p2} choisit comment commencer."
+ },
+ "asc-asc": {
+  "domaines": [
+   "contact"
+  ],
+  "en_bref": "Deux façons d'aller vers les autres.",
+  "tension": {
+   "pousse": "rencontrer",
+   "retient": "se présenter"
+  },
+  "positions": {
+   "rapproche": "Le premier contact est simple entre {p1} et {p2}. Vous abordez les situations nouvelles de façon semblable et vous vous comprenez souvent d'un regard. Vous savez quand il est temps de parler et quand il vaut mieux observer. À deux, il est plus facile d'entrer dans un groupe ou de commencer quelque chose. Chacun peut garder sa façon de faire.",
+   "noeud": "{p1} et {p2} n'abordent pas toujours les gens de la même façon. Devant une situation nouvelle, on peut se lancer tout de suite ou préférer observer d'abord. La réserve peut alors passer pour de la froideur, et l'aisance pour un manque de sérieux. Chacun se fie à la première impression. Le malentendu peut durer longtemps, simplement parce que personne n'en parle.",
+   "essayer": "Vous savez vous faire bon accueil. Quand un malentendu s'installe, parlez de vos premières impressions. {p1} peut raconter ce qui se passe de son côté en arrivant quelque part, et {p2} peut faire de même. Vous découvrez parfois une timidité, une prudence ou une envie de bien faire. La suite de la discussion devient alors plus simple."
+  },
+  "ombre_issue": "Quand une attitude surprend, {p1} pose une question au lieu de deviner, et {p2} répond simplement. Vous pouvez ensuite inverser les rôles.",
+  "vu_de_p1": "{p1} apporte sa présence et sa manière d'entrer en contact. Avec {p2}, {p1} a besoin qu'on prenne le temps de faire connaissance au-delà des apparences.",
+  "vu_de_p2": "{p2} apporte son propre style dans les rencontres. Avec {p1}, {p2} a besoin qu'on accueille sa façon d'arriver, vive ou réservée.",
+  "questions": [
+   "Quelle première impression est-ce que je t'ai faite ?",
+   "Qu'est-ce que les gens comprennent de toi seulement après un certain temps ?"
+  ],
+  "micro_geste": "Cette semaine, chacun raconte à la personne en face sa première impression d'elle, et ce qui a changé depuis."
  }
 }
