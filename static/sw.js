@@ -89,7 +89,8 @@ self.addEventListener("activate", (event) => {
 // v22 → v23 (pages) le 2026-12-29 : la question du jour change chaque jour (static/guide.js).
 // v23 → v24 (pages) le 2026-12-29 : le thème du carnet (page, static/guide.js, static/carnet.js).
 // v24 → v25 (pages) le 2026-12-29 : Relations en vieux carnet, le calcul entier du Cap.
-const CACHE_PAGES = "tatrame-pages-v25";     // la page elle-même (SWR)
+// v25 → v26 (pages) le 2026-12-29 : un seul conseil par jour ; « Ta semaine » toujours là au démarrage (static/carnet.js).
+const CACHE_PAGES = "tatrame-pages-v26";     // la page elle-même (SWR)
 const CACHE_STATIQUE = "tatrame-statique-v4"; // ?v= — immuable, cache-d'abord
 const CACHE_JOUR = "tatrame-jour-v5";       // le bundle du jour (repli hors-ligne)
 

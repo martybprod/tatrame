@@ -88,9 +88,12 @@ const butDeLAnnee = () => ecritPour('annee', `${an(pages.mois.du)}-01-01`);
 
 async function charger() {
   const pid = profilId, date = aujourdhui();
-  const [s, m, a] = await Promise.all(['semaine', 'mois', 'annee'].map(d => fetch(`/api/journal/${pid}/objectif/${d}?date=${date}`)));
+  // La semaine suffit pour ouvrir le carnet : un mois ou une année en panne ne la cache pas.
+  const [s, m, a] = await Promise.all(['semaine', 'mois', 'annee'].map(d =>
+    fetch(`/api/journal/${pid}/objectif/${d}?date=${date}`).catch(e => { if (d === 'semaine') throw e; return { ok: false }; })));
   if (pid !== profilId) return false;             // changé de profil entre-temps
-  if (!s.ok) { pages = null; return false; }
+  if (s.status === 429 || s.status >= 500) throw new Error('serveur');   // passager : on réessaiera
+  if (!s.ok) { pages = null; return false; }      // carnet fermé à clé
   const neuves = { semaine: await s.json(), mois: m.ok ? await m.json() : null,
     annee: a.ok ? await a.json() : null, profil: pid, date };
   if (pid !== profilId) return false;
@@ -131,17 +134,31 @@ function feuilleDuJour() {
   if (annee) $('#carnet-annee').onclick = () => ouvrir('annee');
 }
 
+/* Au démarrage, une réponse peut manquer (connexion qui se réveille, serveur occupé).
+   On réessaie deux fois, puis on laisse un bouton : la semaine ne disparaît jamais en silence. */
+let essai = 0;
 window.carnetRafraichir = async function () {
-  const zone = $('#carnet-jour');
-  if (!zone) return;
+  const moi = ++essai;
+  if (!$('#carnet-jour')) return;
   if (pages && pages.profil === profilId && pages.date === aujourdhui()) feuilleDuJour();
-  try {
-    if (await charger()) feuilleDuJour(); else zone.innerHTML = '';
-  } catch (e) {
-    if (!pages || pages.profil !== profilId)
-      zone.innerHTML = `<p class="quoi">Ta page de la semaine s'ouvrira dès que la connexion reviendra.</p>`;
+  for (const pause of [0, 1500, 4000]) {
+    if (pause) await new Promise(r => setTimeout(r, pause));
+    if (moi !== essai) return;                    // un appel plus récent a pris le relais
+    try {
+      const ouvert = await charger();
+      if (moi !== essai) return;
+      if (ouvert) feuilleDuJour(); else if ($('#carnet-jour')) $('#carnet-jour').innerHTML = '';
+      return;
+    } catch (e) { /* on réessaie */ }
   }
+  const zone = $('#carnet-jour');
+  if (moi !== essai || !zone || (pages && pages.profil === profilId)) return;
+  zone.innerHTML = `<div class="jour-partie"><h2 class="titre-page">Ta semaine</h2>
+    <p class="quoi">Ta page de la semaine s'ouvrira dès que la connexion reviendra.</p>
+    <button type="button" class="lien-page" id="carnet-reessayer">Réessayer</button></div>`;
+  $('#carnet-reessayer').onclick = () => window.carnetRafraichir();
 };
+window.addEventListener('online', () => { if ($('#carnet-reessayer')) window.carnetRafraichir(); });
 
 /* ─── La page ─── */
 const champ = (id, libelle, amorce) => `<div class="carnet-lignes">
@@ -502,4 +519,8 @@ window.carnetRelire = function (e, entrees) {
   $('.angle-plein-corps').scrollTop = 0;
   $('#carnet-retour').onclick = () => ouvrirJournal();
 };
+
+/* Ce fichier peut arriver APRÈS la page du jour (bundle déjà en mémoire, fichier neuf
+   après une mise à jour) : l'appel de chargerJour() est alors tombé dans le vide. */
+window.carnetRafraichir();
 })();
