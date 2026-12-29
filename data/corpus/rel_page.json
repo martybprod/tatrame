@@ -22,7 +22,7 @@
   "cadrage_composite": "Un lien, c'est un peu un trio : toi, l'autre, et ce que vous formez ensemble. Voici le portrait de cette troisième présence. Pas toi, pas l'autre, mais votre lien lui-même, avec ses besoins propres."
  },
  "sans_fiches": {
-  "travail": ["venus-mars", "venus-venus"],
+  "travail": ["venus-mars", "venus-venus", "soleil-venus", "lune-venus", "mercure-venus", "venus-asc"],
   "ami": ["venus-mars", "venus-venus"],
   "famille": ["venus-mars"],
   "parent_enfant": ["venus-mars"]
@@ -31,6 +31,7 @@
   "types": ["travail", "ami"],
   "coeur_intro": "Chez {moi}, ce lien passe surtout par l'attention qu'on porte aux gens.",
   "domaine": "Se porter attention",
+  "venus": "gestes d'attention",
   "lumiere": "Ça ressort de plusieurs côtés. Vous savez vous montrer que l'autre compte, presque sans effort.",
   "ombre": "Le même sujet revient plusieurs fois. Vous ne montrez pas votre attention de la même façon, et ça mérite qu'on s'y arrête."
  },

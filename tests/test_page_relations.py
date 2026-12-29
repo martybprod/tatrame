@@ -203,3 +203,16 @@ def test_la_question_sur_le_parent_va_au_carnet(monkeypatch):
     for page in ("parent-lune", "parent-venus", "parent-mars"):
         assert app._origine_valide({"relation": "contact:c-1", "page": page}) == {"relation": "contact:c-1", "page": page}
     assert app._origine_valide({"relation": "contact:c-1", "page": "parent-soleil"}) is None
+
+
+def test_au_travail_les_fiches_d_affection_se_taisent():
+    """Entre collègues, ni tendresse ni affection ; les autres liens les gardent."""
+    muettes = set(app.corpus.lire("rel_page", "sans_fiches", "travail"))
+    assert {k for k in app.corpus.lire("rel_paires") if "venus" in k} <= muettes
+    for i, a in enumerate(PERSONNES):
+        for b in PERSONNES[i + 1:]:
+            tx, lec = _lire(a, b, "travail")
+            assert "élans du cœur" not in json.dumps(tx["synastrie"], ensure_ascii=False)
+            for p in lec["positions"]:
+                vu = " ".join([p["texte"], p["resume"]] + [x["texte"] for x in p.get("perspectives", [])])
+                assert not re.search(r"affection|tendresse|élans du cœur", vu), vu

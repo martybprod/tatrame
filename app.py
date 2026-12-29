@@ -2328,12 +2328,16 @@ def _lecture_relations(resultat, textes, nom_a, nom_b, manque="les heures de nai
         lect["coeur_intro"] = {**lect["coeur_intro"], "venus": attention["coeur_intro"]}
         ech["tendresse"] = {"lumiere": attention["lumiere"], "ombre": attention["ombre"]}
         domaines["tendresse"] = attention["domaine"]
+        for s in textes["synastrie"] or []:       # la page « Vos deux ciels »
+            s["texte"] = s["texte"].replace("élans du cœur", attention["venus"])
     par_point = {x["point"]: x["texte"] for x in textes["elements"] or []}
 
     def repli(c):
         if c["source"] == "elements":
             return par_point.get(c["points"]["a"], "")
         texte = _texte_synastrie([c["detail"]], nom_a, nom_b)[0]["texte"]
+        if attention:                      # « les élans du cœur » : pas entre collègues ni amis
+            texte = texte.replace("élans du cœur", attention["venus"])
         return re.sub(r" \([^)]*\)", "", texte)
 
     tables = {n: corpus.lire(n) for n in
