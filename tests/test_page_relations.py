@@ -107,3 +107,53 @@ def test_changer_puis_completer(client):
     assert (vu["lien"], vu["role"]) == ("parent_enfant", "enfant")
     assert client.post("/api/contact/c-essai/lien", json={"lien": "zzz"}).status_code == 400
     assert client.post("/api/contact/c-inconnu/lien", json={"lien": "ami"}).status_code == 404
+
+
+# ---------------------------------------------- « À la maison » : ce qui apaise chaque personne
+
+LIEU = dict(lat=46.8, lon=-71.2, lieu="x", fuseau="America/Toronto")
+
+
+def _entite(annee, mois, jour, **reste):
+    return {"naissance": dict(annee=annee, mois=mois, jour=jour, **reste), "genre": "x"}
+
+
+def test_la_lune_sans_heure_n_est_dite_que_si_elle_est_sure():
+    dites = 0
+    for mois in range(1, 13):
+        for jour in range(1, 28, 3):
+            sans = app._signe_lune(_entite(1983, mois, jour, **LIEU))
+            vues = {app._signe_lune(_entite(1983, mois, jour, heure=h, minute=m, **LIEU))
+                    for h, m in ((0, 0), (12, 0), (23, 59))}
+            assert sans is None or vues == {sans}
+            # Sans lieu non plus, on n'en dit jamais plus qu'avec le lieu.
+            assert app._signe_lune(_entite(1983, mois, jour)) in (None, sans)
+            dites += sans is not None
+    assert 40 < dites < 108
+
+
+def test_chaque_lune_a_ses_textes_et_les_noms_s_elident(monkeypatch):
+    for signe in app.A.SIGNES:
+        monkeypatch.setattr(app, "_signe_lune", lambda e, s=signe: s)
+        m = app._maison_relations("ami", {"a": {}, "b": {}}, {"a": "Camille", "b": "Élise"})
+        for c in "ab":
+            for cle in ("apaise", "quand_ca_deborde", "ce_qui_aide", "question", "qui"):
+                assert m[c][cle] and not JETONS.search(m[c][cle]), (signe, cle)
+            assert not re.search(r"\b(que|de) Élise", " ".join(m[c].values()))
+        assert m["b"]["signe"] == signe and "Élise" in m["b"]["apaise"] and "Camille" in m["a"]["apaise"]
+
+
+def test_a_la_maison_absente_au_travail_et_muette_dans_le_doute(monkeypatch):
+    noms = {"a": "Camille", "b": "Élise"}
+    monkeypatch.setattr(app, "_signe_lune", lambda e: e.get("lune"))
+    gens = {"a": {"lune": "Lion"}, "b": {}}
+    assert app._maison_relations("travail", gens, noms) is None
+    m = app._maison_relations("amour", gens, noms)
+    assert m["b"] is None and m["a"]["signe"] == "Lion"
+
+
+def test_la_question_de_la_maison_va_au_carnet(monkeypatch):
+    monkeypatch.setattr(app, "_charger_entite", lambda g, i: {"id": i})
+    for page in ("maison-a", "maison-b"):
+        assert app._origine_valide({"relation": "contact:c-1", "page": page}) == {"relation": "contact:c-1", "page": page}
+    assert app._origine_valide({"relation": "contact:c-1", "page": "maison-z"}) is None

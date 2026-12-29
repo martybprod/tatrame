@@ -1002,7 +1002,7 @@ def _origine_valide(brut):
     if "relation" in brut:                 # {relation: "contact:<id>", page}
         ou, page = brut["relation"], brut.get("page")
         genre, _, id_ = ou.partition(":") if isinstance(ou, str) else ("", "", "")
-        if genre not in ("profil", "contact") or page not in ("essayer", "portrait") \
+        if genre not in ("profil", "contact") or page not in ("essayer", "portrait", "maison-a", "maison-b") \
                 or not id_.replace("-", "").replace("_", "").isalnum() or not _charger_entite(genre, id_):
             return None
         return {"relation": ou, "page": page}
@@ -1874,6 +1874,51 @@ def _personne_relations(entite):
     return personne, complet
 
 
+def _signe_lune(entite):
+    """Le signe de la Lune, ou None tant que la naissance laisse un doute.
+
+    Sans l'heure (ou sans le lieu, donc sans fuseau), on regarde la Lune au
+    début et à la fin de tout le temps possible : elle n'est nommée que si
+    elle n'a pas changé de signe entre les deux.
+    """
+    n = entite["naissance"]
+    if all(k in n for k in ("heure", "minute", "lat", "lon", "fuseau")):
+        return _theme_pour(entite)["corps"]["lune"]["signe"]
+    if "heure" in n:
+        debut = fin = dt.datetime(n["annee"], n["mois"], n["jour"], n["heure"], n.get("minute", 0))
+    else:
+        debut = dt.datetime(n["annee"], n["mois"], n["jour"])
+        fin = debut + dt.timedelta(days=1)
+    if n.get("fuseau"):
+        zone = TEMPS.fuseau(n["fuseau"])
+        debut, fin = (x.replace(tzinfo=zone).astimezone(dt.timezone.utc) for x in (debut, fin))
+    else:                                  # partout sur Terre : de UTC+14 à UTC-12
+        debut, fin = debut - dt.timedelta(hours=14), fin + dt.timedelta(hours=12)
+    signes = {A.SIGNES[int(moteur.eph.position("lune", moteur.eph.instant(
+        x.year, x.month, x.day, x.hour, x.minute))["lon"] // 30)] for x in (debut, fin)}
+    return signes.pop() if len(signes) == 1 else None
+
+
+def _maison_relations(type_, entites, prenoms):
+    """« À la maison » : ce qui apaise chaque personne, par sa Lune (rel_maison.json).
+
+    B d'abord, puis A. Une Lune incertaine rend None à sa place. Un lien de
+    travail n'a pas cette section.
+    """
+    if type_ == "travail":
+        return None
+    def dire(texte, p):
+        return re.sub(r"(\b(?:que|de) )?\{p\}", lambda m: _elider(m.group(0).replace("{p}", p)), texte)
+    cadre, rendu = corpus.lire("rel_page", "maison"), {}
+    for c in ("b", "a"):
+        signe = _signe_lune(entites[c])
+        textes = signe and corpus.lire("rel_maison", _plier_signe(signe))
+        rendu[c] = textes and {
+            "signe": signe, **{k: dire(v, prenoms[c]) for k, v in textes.items()},
+            "question": cadre["question_" + c], "qui": dire(cadre["qui_" + c], prenoms[c])}
+    return {**rendu, "intro": cadre["intro"], "lune": cadre["lune"]}
+
+
 _CLIMAT_CLE = {"resonance": "resonance_forte", "tension": "tension_forte",
               "mixte": "mixte", "neutre": "neutre"}
 
@@ -2358,6 +2403,8 @@ def api_relations(profil_id, b_genre, b_id):
         "resultat": resultat,
         "textes": textes,
         "lecture": lecture,
+        "maison": _maison_relations(type_relation, {"a": profil_a, "b": entite_b},
+                                    {"a": _prenom(nom_a), "b": _prenom(nom_b)}),
         "prenom_a": _prenom(nom_a), "prenom_b": _prenom(nom_b),
         "personnes": {c: {"cap": p["cap"], "elements": p["elements"], "positions": p["positions"]}
                       for c, p in (("a", pers_a), ("b", pers_b))},

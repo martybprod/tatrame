@@ -5634,6 +5634,7 @@ function pagesDuLien(d, g) {
       <button type="button" class="debut"><span></span></button>
       ${h2('Six questions', `<ul class="table six">${pos.map((p, i) => rangLien(p.libelle, p.resume, p.cle, `<span class="chiffre num${vues.has(p.cle) ? ' vue' : ''}">${i + 1}</span>`)).join('')}</ul>`)}
       ${fils}
+      ${maison}
       ${pl ? h2('Aujourd’hui entre vous', `<p style="margin-top:6px">${TY(`Aujourd'hui, ${nomPlanete(pl.astre)} touche ${pl.point}.`)}</p>${aideLivre("Qu'est-ce que ça veut dire ?", propre(pl.climat), propre(pl.pied))}`) : ''}
       ${h2('Pour aller plus loin', `<ul class="table">${plusLoin.join('')}</ul>${manque}`)}
       <button type="button" class="lien-page ital" id="lien-genre" style="margin-top:20px">Changer le genre de lien</button>`,
@@ -5644,6 +5645,20 @@ function pagesDuLien(d, g) {
       e.querySelector('#lien-genre').onclick = () => pageGenre(g);
       const c = e.querySelector('#lien-completer'); if (c) c.onclick = () => pagePersonne(g);
     } });
+
+  /* À la maison : ce qui apaise chaque personne. Une Lune incertaine n'a pas de page. */
+  const M = d.maison, chez = M ? ['b', 'a'].filter(c => M[c]) : [], NOM = { a: A, b: B }, DE = { a: deA, b: deB };
+  const maison = chez.length ? h2('À la maison', `<p class="petit intro">${TY(M.intro)}</p>
+    <ul class="table">${chez.map(c => rangLien(`Ce qui apaise ${NOM[c]}`, M[c].apaise.split(/(?<=\.)\s/)[0], 'maison-' + c)).join('')}</ul>
+    ${chez.length < 2 ? `<p class="petit garde">${M.b ? 'Avec ton heure et ton lieu de naissance, tu liras aussi ce qui t’apaise.' : `Avec l’heure et le lieu de naissance ${TY(deB)}, tu liras aussi ce qui l’apaise.`}</p>` : ''}`) : '';
+  chez.forEach((c, i) => { const m = M[c], id = 'maison-' + c; pages[id] = () => ({ sur: 'À la maison', titre: `Ce qui apaise ${NOM[c]}`, sous: 'À la maison', parent,
+    corps: `<div class="texte aere"><p>${TY(m.apaise)}</p></div>
+      <h3>Quand ça déborde</h3><div class="texte"><p>${TY(m.quand_ca_deborde)}</p></div>
+      <h3>Ce que ses proches peuvent faire</h3><div class="texte"><p>${TY(m.ce_qui_aide)}</p></div>
+      <p class="petit ital invite">Si la question te parle, touche-la pour l’emporter dans ton carnet.</p>${question(m.question, m.qui)}
+      <div class="plis">${pli("D'où ça vient", `<p>${TY(`La Lune ${DE[c]} est en ${m.signe}. ${M.lune}`)}</p>`)}</div>`,
+    suite: chez[i + 1] ? 'maison-' + chez[i + 1] : 'portrait', ensuite: chez[i + 1] ? '' : 'Pour aller plus loin',
+    pret: versCarnet(id, m.question) }); });
 
   /* Les six questions, une page chacune. */
   pos.forEach((p, i) => { pages[p.cle] = () => ({ sur: `${i + 1} sur 6`, titre: p.libelle, sous: p.question, parent,

@@ -1,0 +1,64 @@
+{
+ "_charte": "data/corpus/CHARTE.md",
+ "_note": "Ce qui apaise chaque personne à la maison, par signe de la Lune (Relations, lot B). Jeton {p} = prénom de la personne. Une même Lune se vit de plusieurs façons : chaque entrée donne plusieurs besoins.",
+ "belier": {
+  "apaise": "Bouger aide {p} à retrouver son calme. Une marche rapide, un sport ou une corvée physique font souvent baisser la tension. {p} a aussi besoin d'un espace à soi, sans avoir à rendre de comptes. Une fois l'émotion exprimée, {p} retrouve souvent sa bonne humeur.",
+  "quand_ca_deborde": "À bout, {p} parle plus fort et plus vite, et son corps ne tient plus en place. {p} peut claquer une porte ou partir marcher sans prévenir.",
+  "ce_qui_aide": "Vous pouvez proposer une marche, sans parler tout de suite, ou aider {p} à régler un point précis. Laissez ensuite passer un peu de temps avant de reprendre la conversation."
+ },
+ "taureau": {
+  "apaise": "Chez {p}, le corps se calme avant les mots. Une boisson chaude, un plat mijoté, une couverture ou une odeur familière font vite du bien. {p} a aussi besoin d'un rythme stable et de temps sans rien de prévu. Réécouter un album ou refaire la même promenade aide à se détendre.",
+  "quand_ca_deborde": "Quand {p} n'en peut plus, le silence s'installe et les réponses se font rares. {p} tient bon longtemps, puis tout ressort d'un coup après une petite phrase de travers.",
+  "ce_qui_aide": "Vous pouvez offrir un geste simple, comme un repas chaud ou une main sur l'épaule, sans lancer de discussion. Vous pouvez aussi prévenir {p} avant un changement, même petit."
+ },
+ "gemeaux": {
+  "apaise": "Les mots soulagent {p} avant tout le reste. Une conversation avec une personne de confiance, un message ou quelques pages dans un carnet font baisser la pression. {p} a aussi besoin de nouveauté, comme une lecture ou une sortie qui change les idées. Une activité légère repose son esprit.",
+  "quand_ca_deborde": "Sous pression, {p} parle vite, passe d'un sujet à un autre et plaisante quand le moment est sérieux. {p} peut aussi se disperser, oublier une étape ou mal dormir.",
+  "ce_qui_aide": "Une vraie conversation, sans téléphone ni conseil trop rapide, fait beaucoup de bien à {p}. Vous pouvez l'aider à mettre des mots sur ce qui pèse, puis terminer sur une note légère."
+ },
+ "cancer": {
+  "apaise": "Un lieu familier et des gens de confiance aident {p} à se détendre. Fermer la porte sur la journée, boire une tisane ou cuisiner pour quelqu'un lui fait du bien. {p} a aussi besoin de souvenirs, comme un objet ou une photo de ses proches. Une soirée sans obligation l'apaise beaucoup.",
+  "quand_ca_deborde": "Quand {p} n'en peut plus, {p} se replie, garde le silence ou s'occupe des autres sans rien demander. Un message resté sans réponse peut alors nourrir beaucoup d'inquiétude.",
+  "ce_qui_aide": "Vous pouvez proposer une présence calme et un moment à la maison, sans chercher à tout régler. Dites simplement que vous êtes là, et prenez soin de {p} à votre tour."
+ },
+ "lion": {
+  "apaise": "Un regard chaleureux et un peu de jeu remettent {p} d'aplomb. Un mot sincère, un rire partagé ou un compliment précis font remonter l'humeur. {p} a aussi besoin de sentir que sa place compte et de partager des moments de joie. Une petite fête peut suffire à lui redonner de l'élan.",
+  "quand_ca_deborde": "Quand {p} n'en peut plus, {p} parle plus fort ou perd soudain son entrain. L'attention lui manque parfois, sans que {p} arrive à le dire.",
+  "ce_qui_aide": "Vous pouvez dire à {p} ce que vous appréciez, avec un exemple précis. Proposez ensuite un jeu, une sortie ou un moment joyeux. La discussion peut attendre un peu."
+ },
+ "vierge": {
+  "apaise": "L'ordre et un rythme régulier aident {p} à se poser. Ranger un tiroir, faire une liste ou préparer ses affaires remet les idées en place. {p} a aussi besoin de repas à heures fixes, de sommeil et d'un cadre calme. Une petite tâche utile suffit souvent à calmer l'inquiétude.",
+  "quand_ca_deborde": "Quand l'inquiétude monte, {p} vérifie tout plusieurs fois et fait des listes sans fin. Le corps réagit aussi, avec le ventre serré, la nuque raide ou un sommeil léger.",
+  "ce_qui_aide": "Vous pouvez aider {p} à régler une chose concrète, puis proposer un repas ou une pause. Vous pouvez aussi lui dire ce qui vous semble déjà réussi."
+ },
+ "balance": {
+  "apaise": "Une ambiance paisible et une présence tranquille aident {p} à souffler. Une pièce rangée, une belle musique ou un joli endroit suffisent à détendre l'esprit. {p} a aussi besoin de compagnie légère, d'une conversation sans dispute et de moments sans décision à prendre.",
+  "quand_ca_deborde": "Quand c'est trop, {p} dit oui à tout, sourit plus que d'habitude, puis s'efface. Un désaccord gardé pour soi revient plus tard, parfois pour un petit détail.",
+  "ce_qui_aide": "Vous pouvez proposer un moment agréable et calme, sans débat. Demandez à {p} sa préférence sur un seul point, puis respectez son choix."
+ },
+ "scorpion": {
+  "apaise": "Une vérité dite simplement et un espace à l'abri des regards aident {p} à se poser. Une conversation franche avec une personne de confiance vaut mieux qu'un long bavardage. {p} a aussi besoin de silence, de moments sans explication et d'une porte qu'on respecte quand {p} la ferme.",
+  "quand_ca_deborde": "Quand {p} n'en peut plus, {p} observe en silence, répond brièvement ou coupe le contact d'un coup. Une phrase peut lui rester longtemps en tête, sans que personne le sache.",
+  "ce_qui_aide": "Vous pouvez dire ce qui s'est passé avec des mots simples et vrais. Laissez à {p} le temps de répondre, et préférez une question claire à un reproche."
+ },
+ "sagittaire": {
+  "apaise": "Le grand air et un horizon ouvert remettent {p} en mouvement. Une sortie, une marche sans destination ou un projet à préparer font remonter l'humeur. {p} a aussi besoin d'apprendre, de trouver un sens à ce qui arrive et de sentir que la situation peut évoluer.",
+  "quand_ca_deborde": "L'agitation apparaît avant le découragement. {p} plaisante plus fort, se lance dans un projet et évite le sujet qui pèse. Une journée sans sortir peut alors lui sembler très longue.",
+  "ce_qui_aide": "Vous pouvez proposer à {p} une sortie ou une marche, sans forcer la discussion. Dites simplement que vous voyez que c'est difficile et que vous pourrez en parler plus tard."
+ },
+ "capricorne": {
+  "apaise": "Un cadre clair et des choses à leur place calment {p}. Un espace rangé, une journée bien organisée ou une promesse tenue apaisent autant qu'un compliment. {p} a aussi besoin de repos sans objectif et de temps pour sentir ce qui monte après coup. Une présence qui n'attend rien lui fait du bien.",
+  "quand_ca_deborde": "Rien ne se voit sur le moment. {p} tient bon, s'occupe de tout et répond que ça va. Le contrecoup arrive après, une fois la porte fermée, avec de la fatigue ou une humeur sèche.",
+  "ce_qui_aide": "Vous pouvez donner un coup de main sur une tâche concrète, puis laisser {p} se reposer sans commentaire. Revenez plus tard avec une phrase simple, sans demander d'explications."
+ },
+ "verseau": {
+  "apaise": "Prendre du recul et comprendre ce qui se passe aide {p} à retrouver son calme. Lire, observer ou parler d'une idée permet à {p} d'accueillir ses émotions plus facilement. {p} a aussi besoin d'air, d'un espace à soi et d'un groupe où chacun garde sa liberté, sans questions envahissantes.",
+  "quand_ca_deborde": "Tout semble sous contrôle. {p} explique ce qui se passe avec calme et recule d'un pas. Son corps se raidit, ses réponses deviennent courtes et un sentiment de solitude peut suivre.",
+  "ce_qui_aide": "Vous pouvez laisser un peu d'espace à {p}, en disant clairement que vous restez disponible. Proposez plus tard une activité calme ou une rencontre avec des gens qui lui font du bien."
+ },
+ "poissons": {
+  "apaise": "Un calme sans objectif et de l'espace pour rêver aident {p} à se ressourcer. De la musique, un bain, une longue marche ou du sommeil lui permettent de prendre du recul face à l'humeur des autres. {p} a aussi besoin de moments de retrait et d'une activité douce, comme dessiner ou écrire.",
+  "quand_ca_deborde": "Quand {p} n'en peut plus, {p} se tait, dit oui sans y penser, puis s'éclipse. Ses idées deviennent floues et la fatigue arrive sans raison claire.",
+  "ce_qui_aide": "Vous pouvez baisser le bruit et proposer à {p} un moment sans conversation ni décision. Une musique douce ou une présence silencieuse fait souvent plus de bien qu'une longue discussion."
+ }
+}

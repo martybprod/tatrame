@@ -93,7 +93,8 @@ self.addEventListener("activate", (event) => {
 // v26 → v27 (pages) le 2026-12-29 : la première page, « Tes trois outils » dans Le Ciel.
 // v27 → v28 (pages) le 2026-12-29 : l'invitation de janvier (static/carnet.js).
 // v28 → v29 (pages) le 2026-12-29 : les pages du mot de passe et de connexion.
-const CACHE_PAGES = "tatrame-pages-v29";     // la page elle-même (SWR)
+// v29 → v30 (pages) le 2026-12-29 : « À la maison » dans Relations.
+const CACHE_PAGES = "tatrame-pages-v30";     // la page elle-même (SWR)
 const CACHE_STATIQUE = "tatrame-statique-v4"; // ?v= — immuable, cache-d'abord
 const CACHE_JOUR = "tatrame-jour-v5";       // le bundle du jour (repli hors-ligne)
 

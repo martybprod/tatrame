@@ -33,5 +33,13 @@
   "domaine": "Se porter attention",
   "lumiere": "Ça ressort de plusieurs côtés. Vous savez vous montrer que l'autre compte, presque sans effort.",
   "ombre": "Le même sujet revient plusieurs fois. Vous ne montrez pas votre attention de la même façon, et ça mérite qu'on s'y arrête."
+ },
+ "maison": {
+  "intro": "Ce qui aide chacun à se détendre, et ce que ses proches peuvent faire les jours difficiles.",
+  "qui_b": "Une question à poser à {p}",
+  "question_b": "Quand tu rentres d'une grosse journée, qu'est-ce qui te fait du bien ?",
+  "qui_a": "Une question pour toi",
+  "question_a": "De quoi aurais-tu besoin, les soirs où tu n'en peux plus ?",
+  "lune": "Dans une carte du ciel, la Lune parle de ce qui rassure et de la façon de se reposer."
  }
 }
