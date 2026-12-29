@@ -1681,6 +1681,11 @@ button.jour-lune{cursor:pointer} button.jour-lune:hover{color:var(--accent-doux)
 .depart{padding:4px 2px 8px 10px} .depart h2{font-weight:400;font-size:30px;line-height:38px;margin-top:2px;text-wrap:balance} .depart h2:focus{outline:0}
 .depart .chapeau{font-size:21px;line-height:32px;margin-top:28px;text-wrap:pretty} .depart .suite{font-size:19px;line-height:30px;margin-top:16px;text-wrap:pretty}
 .depart .debut{margin-top:32px} .depart .garde:not(:empty){margin-top:12px} #pp-compte{display:flex;margin-top:14px} #pp-naissance>.lien-page{margin:-16px 0 14px}
+.mdp{display:flex;align-items:flex-end;border-bottom:1px solid rgba(179,166,138,.4)} .mdp:focus-within{border-color:var(--accent)}
+.depart .mdp input{flex:1;min-width:0;min-height:52px;padding:4px 0;margin:0;background:none;border:0;border-radius:0;outline:0;box-shadow:none;font:19px var(--serif);color:var(--encre)} .depart .mdp input::placeholder{font-style:italic;font-size:17px;color:var(--encre2);opacity:1}
+.mdp button{flex:none;min-height:52px;padding:0 2px 0 14px;background:none;border:0;font:italic 15px var(--serif);color:var(--accent-doux);cursor:pointer}
+.depart .erreur{margin-top:18px;padding-left:14px;border-left:1px solid #dfa277;font-size:17px;line-height:26px;text-wrap:pretty}
+.depart .bas{margin-top:26px;border-top:1px solid rgba(179,166,138,.16);padding-top:10px} .depart .bas .lien-page{min-height:44px} .depart .retour-profils{margin:-16px 0 14px;display:flex}
 .debut:focus-visible,.genres button:focus-visible,.tisse button:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px;border-radius:3px}
 @media (max-width:350px){.tisse{padding-left:66px}}
 
@@ -2298,33 +2303,22 @@ function vueProfils() {
 async function demanderMotDePasseCompte(racine, cible) {
   const entree = profils.find(x => x.id === racine)
               || profils.find(x => (x.proprietaire || x.id) === racine);
-  const nom = entree ? entree.nom_affiche : racine;
-  const aMdp = entree ? entree.a_mdp : true;
-  $('#vue-profils').innerHTML = `<div class="carte">
-    <div class="chapo">Compte « ${T(nom)} »</div>
-    <p class="quoi" style="margin:-2px 0 12px">${aMdp
-      ? 'Ce compte a son propre mot de passe. Entre-le pour le voir sur cet appareil.'
-      : 'Ce compte n\'a pas encore de mot de passe. Le premier que tu entres deviendra le sien.'}</p>
-    <label>Mot de passe</label>
-    <input id="dc-mdp" type="password" autocomplete="current-password">
-    <button class="bouton" id="dc-valider">Déverrouiller ce compte</button>
-    <button class="bouton discret" id="dc-annuler">Annuler</button>
-    <div id="dc-erreur" class="avis cacher" style="margin-top:14px"></div>
-  </div>`;
-  const err = m => { $('#dc-erreur').innerHTML = m; $('#dc-erreur').classList.remove('cacher'); };
+  const e = $('#vue-profils'), aMdp = entree ? entree.a_mdp : true;
+  e.innerHTML = `<form class="depart"><button type="button" class="lien-page retour-profils" id="dc-annuler">‹\u00a0 Tes profils</button>
+    <p class="petit ital">Changer de profil</p><h2 tabindex="-1">Le profil ${T(deNom(entree ? entree.nom_affiche : racine))}</h2>
+    <p class="suite">${aMdp ? 'Écris le mot de passe de ce profil pour l’ouvrir sur cet appareil.'
+      : 'Ce profil attend son premier mot de passe. Celui que tu écris ici deviendra le sien.'}</p>
+    ${champMdp('dc-mdp', 'Mot de passe', aMdp ? 'current-password' : 'new-password')}
+    <button class="debut">Ouvrir ce profil</button></form>`;
+  window.scrollTo(0, 0);
   return new Promise(resolve => {
-    const valider = async () => {
-      const mdp = $('#dc-mdp').value;
-      if (!mdp) return err('Le mot de passe est requis.');
-      const r = await (await fetch('/api/connexion', {
-        method: 'POST', headers: {'Content-Type': 'application/json'},
-        body: JSON.stringify({nom, mot_de_passe: mdp}),
-      })).json();
-      if (r.erreur) return err(T(r.erreur));
+    // Le compte se cherche par son identifiant : le nom affiché, lui, a pu changer.
+    formulaireMdp(e, async () => {
+      const { statut, r } = await connecter(racine, $('#dc-mdp').value);
+      if (statut === 401 || (r.profil && r.profil !== racine)) return 'Ce mot de passe n’ouvre pas ce profil. Tu peux réessayer.';
+      if (r.erreur) return r.erreur;
       resolve(true);
-    };
-    $('#dc-valider').onclick = valider;
-    $('#dc-mdp').addEventListener('keydown', e => { if (e.key === 'Enter') valider(); });
+    });
     $('#dc-annuler').onclick = () => { vueProfils(); resolve(false); };
   });
 }
@@ -2502,7 +2496,7 @@ function câblerFormulaire(profil) {
     const nouveauCompte = !editionDe && !r.profil.proprietaire;
     profilId = r.profil.id;
     localStorage.setItem('align.profil', profilId);
-    if (nouveauCompte) localStorage.setItem('align.nomAffiche', r.profil.nom_affiche || '');
+    if (nouveauCompte) localStorage.setItem('align.nomAffiche', (r.profil.prenoms_nom || []).join(' '));
     editionDe = null;
     // Un tout nouveau COMPTE n'a pas encore de mot de passe — l'inviter à en
     // choisir un tout de suite plutôt que de le laisser ouvert en silence.
@@ -5518,7 +5512,7 @@ function premierePage() {
       localStorage.setItem('align.profil', profilId);
       // Un compte tout neuf choisit son mot de passe tout de suite ; un thème rattaché n'en a pas.
       if (rep.profil.proprietaire) { await demarrer(); return; }
-      localStorage.setItem('align.nomAffiche', rep.profil.nom_affiche || '');
+      localStorage.setItem('align.nomAffiche', (rep.profil.prenoms_nom || []).join(' '));
       await vueChoisirMotDePasse();
     } catch (x) { b.disabled = false; msg.textContent = typeof x === 'string' ? x : "Ta Trame n'a pas pu s'ouvrir. Réessaie dans un instant."; }
   };
@@ -5930,40 +5924,62 @@ function preparerFondu(el, imgSurveillee) {
    (nouveau navigateur, cookies effacés…). Voir /api/connexion.
    ═══════════════════════════════════════════════════════════ */
 function vueConnexion() {
-  const dernierNom = localStorage.getItem('align.nomAffiche') || '';
-  $('#vue-connexion').innerHTML = `<div class="carte">
-    <div class="chapo">Content de te revoir</div>
-    <p class="quoi" style="margin:-2px 0 12px">Ton profil existe déjà, mais cet
-      appareil ne le reconnaît plus (nouveau navigateur, ou données effacées).
-      Entre ton nom et ton mot de passe pour le retrouver.</p>
-    <label>Prénoms et nom</label>
-    <input id="cx-nom" placeholder="Marie Claire Tremblay" autocomplete="username" value="${T(dernierNom)}">
-    <label>Mot de passe</label>
-    <input id="cx-mdp" type="password" placeholder="Ton mot de passe" autocomplete="current-password">
-    <button class="bouton" id="cx-valider">Se connecter</button>
-    <button class="bouton discret" id="cx-creer">Créer un nouveau profil à la place</button>
-    <div id="cx-erreur" class="avis cacher" style="margin-top:14px"></div>
-  </div>`;
+  const e = $('#vue-connexion');
+  e.innerHTML = `<form class="depart"><p class="petit ital">Bon retour</p><h2 tabindex="-1">Retrouve ta trame</h2>
+    <p class="suite">Écris ton nom et ton mot de passe. Tes lectures et ton carnet t’attendent.</p>
+    <label for="cx-nom">Tes prénoms et ton nom</label><input class="main" id="cx-nom" type="text" autocomplete="username" placeholder="ton nom de naissance" value="${T(localStorage.getItem('align.nomAffiche') || '')}">
+    ${champMdp('cx-mdp', 'Ton mot de passe', 'current-password')}
+    <button class="debut">Ouvrir Ta Trame</button>
+    <div class="bas"><details class="aide"><summary>Mot de passe oublié\u00a0?</summary><p>Écris à Martin. Il effacera l’ancien, et tu en choisiras un nouveau en revenant ici.</p></details>
+      <button type="button" class="lien-page petit ital" id="cx-creer">Créer un profil</button></div></form>`;
   montrer('connexion');
-
-  const err = m => { $('#cx-erreur').innerHTML = m; $('#cx-erreur').classList.remove('cacher'); };
   $('#cx-creer').onclick = () => { editionDe = null; ouvrirFormulaire(); };
-  const valider = async () => {
+  formulaireMdp(e, async () => {
     const nom = $('#cx-nom').value.trim();
-    const mdp = $('#cx-mdp').value;
-    if (!nom || !mdp) return err('Nom et mot de passe requis.');
-    const r = await (await fetch('/api/connexion', {
-      method: 'POST', headers: {'Content-Type': 'application/json'},
-      body: JSON.stringify({nom, mot_de_passe: mdp}),
-    })).json();
-    if (r.erreur) return err(T(r.erreur));
+    if (!nom) { $('#cx-nom').focus(); return 'Écris ton nom et ton mot de passe pour continuer.'; }
+    const { statut, r } = await connecter(nom, $('#cx-mdp').value);
+    if (statut === 401) return 'Ce nom et ce mot de passe ne vont pas ensemble. Le nom est celui que tu as écrit à la création de ton profil.';
+    if (r.erreur) return r.erreur;
     profilId = r.profil;
     localStorage.setItem('align.profil', profilId);
     localStorage.setItem('align.nomAffiche', nom);
     await demarrer();
+  });
+}
+
+/* ─── Ce que les trois pages du mot de passe partagent ───
+   Maquette approuvée : maquettes/connexion.html (2026-12-29). Le mot de passe reste en
+   lettres d'imprimerie : montré, il doit pouvoir se relire lettre à lettre. */
+const champMdp = (id, nom, auto, invite = '') => `<label for="${id}">${nom}</label>
+  <div class="mdp"><input id="${id}" type="password" autocomplete="${auto}" placeholder="${invite}" autocapitalize="none" spellcheck="false"><button type="button" aria-label="Voir le mot de passe">Voir</button></div>
+  <p class="erreur" role="alert" hidden></p>`;
+/* `envoyer()` rend le message à montrer, ou rien quand la page suivante s'ouvre. */
+function formulaireMdp(e, envoyer) {
+  const f = e.querySelector('form'), c = f.querySelector('.mdp input'), voir = f.querySelector('.mdp button');
+  const msg = f.querySelector('.erreur'), b = f.querySelector('.debut');
+  const dire = m => { msg.textContent = m || ''; msg.hidden = !m; };
+  voir.onclick = () => {
+    const montre = c.type === 'password';
+    c.type = montre ? 'text' : 'password';
+    voir.textContent = montre ? 'Cacher' : 'Voir';
+    voir.setAttribute('aria-label', montre ? 'Cacher le mot de passe' : 'Voir le mot de passe');
   };
-  $('#cx-valider').onclick = valider;
-  $('#cx-mdp').addEventListener('keydown', e => { if (e.key === 'Enter') valider(); });
+  f.onsubmit = async ev => {
+    ev.preventDefault();
+    if (b.disabled) return;
+    if (!c.value) {
+      dire($('#cx-nom') && f.contains($('#cx-nom')) ? 'Écris ton nom et ton mot de passe pour continuer.' : 'Écris un mot de passe pour continuer.');
+      c.focus(); return;
+    }
+    b.disabled = true; dire('');
+    try { dire(await envoyer()); } catch (x) { dire('La connexion ne répond pas. Réessaie dans un moment.'); }
+    b.disabled = false;
+  };
+  f.querySelector('h2').focus({ preventScroll: true });
+}
+async function connecter(nom, mot_de_passe) {
+  const rep = await fetch('/api/connexion', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ nom, mot_de_passe }) });
+  return { statut: rep.status, r: await rep.json() };
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -5973,28 +5989,21 @@ function vueConnexion() {
    données après quelques jours d'inactivité).
    ═══════════════════════════════════════════════════════════ */
 function vueChoisirMotDePasse() {
-  $('#vue-accueil').innerHTML = `<div class="carte">
-    <div class="chapo">Protège ton profil</div>
-    <p class="quoi" style="margin:-2px 0 12px">Choisis un mot de passe — libre,
-      celui que tu veux — pour retrouver ton profil sur cet appareil ou un autre.</p>
-    <label>Mot de passe</label>
-    <input id="mdp-nouveau" type="password" placeholder="Ton mot de passe" autocomplete="new-password">
-    <button class="bouton" id="mdp-valider">Continuer</button>
-    <div id="mdp-erreur" class="avis cacher" style="margin-top:14px"></div>
-  </div>`;
+  const e = $('#vue-accueil'), nom = localStorage.getItem('align.nomAffiche') || '';
+  e.innerHTML = `<form class="depart"><p class="petit ital">Pour commencer</p><h2 tabindex="-1">Protège ton profil</h2>
+    <p class="suite">Avec un mot de passe, tes lectures et ton carnet restent à toi. Tu les retrouveras sur tous tes appareils.</p>
+    <input type="text" autocomplete="username" value="${T(nom)}" readonly hidden>
+    ${champMdp('mdp-nouveau', 'Ton mot de passe', 'new-password', 'celui que tu veux')}
+    <p class="petit garde">Pour revenir, tu écriras ce mot de passe et ton nom${nom ? `, ${T(nom)}` : ''}.</p>
+    <button class="debut">Continuer</button></form>`;
   montrer('accueil');
-  const err = m => { $('#mdp-erreur').innerHTML = m; $('#mdp-erreur').classList.remove('cacher'); };
-  $('#mdp-valider').onclick = async () => {
-    const mdp = $('#mdp-nouveau').value;
-    if (!mdp) return err('Le mot de passe ne peut pas être vide.');
-    const r = await (await fetch(`/api/profil/${profilId}/mot-de-passe`, {
-      method: 'POST', headers: {'Content-Type': 'application/json'},
-      body: JSON.stringify({mot_de_passe: mdp}),
-    })).json();
-    if (r.erreur) return err(T(r.erreur));
+  formulaireMdp(e, async () => {
+    const rep = await fetch(`/api/profil/${profilId}/mot-de-passe`, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ mot_de_passe: $('#mdp-nouveau').value }) });
+    if (!rep.ok) return 'Ton mot de passe n’a pas pu être gardé. Réessaie dans un moment.';
     if ('storage' in navigator && navigator.storage.persist) navigator.storage.persist();
     await suiteApresProfil();
-  };
+  });
 }
 
 /* Invite d'installation PWA : Safari iOS exige le geste manuel (partage →

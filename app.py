@@ -844,7 +844,7 @@ def api_connexion():
     base = auth.slug(nom)
     if auth.bloque(base):
         mn = max(1, auth.seconde_restante(base) // 60)
-        return jsonify({"erreur": f"Trop de tentatives. Réessaie dans {mn} minute(s)."}), 429
+        return jsonify({"erreur": f"Trop d'essais pour le moment. Réessaie dans {mn} minute{'s' * (mn > 1)}."}), 429
     # Seuls les comptes RACINES (sans « proprietaire ») sont connectables par nom —
     # un thème secondaire créé par quelqu'un d'autre ne doit jamais se connecter lui-même.
     candidats = [pid for pid in [base] + [p.stem for p in PROFILS.glob(f"{base}-*.json")]
