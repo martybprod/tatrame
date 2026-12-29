@@ -295,6 +295,10 @@ header{margin-bottom:26px; position:relative}
   transform:translateY(1.04em);             /* ligne de base des lettres = haut du losange */              /* barre AU-DESSUS des capitales, navette sous la base */
   filter:drop-shadow(0 1px 6px rgba(0,0,0,.5));
 }
+/* La lumière qui écrit le logo : un calque posé dessus, qui ne touche pas à la mise en page. */
+.marque{position:relative}
+.marque-lumiere{position:absolute;left:0;top:0;width:1px;height:1px;overflow:visible;pointer-events:none;fill:none;will-change:opacity}
+@media (prefers-reduced-motion:reduce){.marque-lumiere{display:none}}
 /* La barre d'onglets — BANDE OPAQUE plein écran (Martin, 2026-08-26).
    L'image du bandeau (hauteur FIXE, 230/260px) et le fond de page en tuile
    (voile semi-transparent partout, jamais 100% opaque) ne couvrent, à eux
@@ -1774,6 +1778,151 @@ input:not([type=checkbox]),select{padding-left:10px;padding-right:10px} label{ma
       <button data-vue="relations"><span>Relations</span></button>
     </nav>
   </header>
+  <script>
+  /* ═══ La lumière qui écrit le logo (2026-12-29, maquettes/logo_lumiere.html) ═══
+     Un point lumineux suit les traits de TA TRAME en 30 s, puis 20 s de repos, en boucle
+     (rythme choisi par Martin). Ici, juste après l'en-tête, pour que le premier affichage du
+     logo soit déjà en pénombre. Le calque est ajouté puis retiré : le logo ne change pas. */
+  (() => {
+/* La vraie forme des capitales d'Iowan Old Style (unités de la police, 2048 par em).
+   Chaque trait : la ligne que suit la main (d), une largeur qui déborde de la lettre (l)
+   et la zone du trait (z). La lettre elle-même découpe le tout : pleins, déliés et
+   empattements sont donc exacts. « seul » : la barre pousse d'elle-même quand la lumière
+   passe à cette hauteur (part du trait précédent), ce qui évite des allers-retours. */
+const L = {
+T:{a:1292,g:"M334 70H369Q440 70 470 88Q500 105 512 152Q521 183 524 377Q528 571 528 981V1300H326Q179 1300 128 1260Q76 1221 51 1094L-14 1108Q5 1195 15 1279Q25 1363 25 1444Q55 1425 146 1417Q238 1409 467 1409H711Q1015 1409 1102 1416Q1190 1424 1225 1444Q1225 1434 1224 1412Q1223 1391 1223 1380Q1223 1317 1228 1250Q1234 1183 1245 1112L1182 1100Q1170 1213 1120 1254Q1071 1295 912 1300H723Q722 1243 721 1139Q719 866 719 772Q719 417 724 291Q728 165 739 134Q752 98 782 84Q812 70 874 70H909V0Q826 4 752 6Q679 8 621 8Q570 8 496 6Q421 4 334 0Z",t:[
+ {d:"M-20 1366H1250",l:580,z:"-40,1088 1270,1088 1270,1460 -40,1460"},
+ {d:"M621 1366V-10",l:640,z:"300,-20 940,-20 940,1312 300,1312"}]},
+A:{a:1479,g:"M698 1239 469 641Q488 641 524 640Q637 637 678 637Q728 637 859 640Q888 641 903 641ZM653 1427H825Q955 1030 1072 702Q1188 374 1255 209Q1295 114 1324 92Q1353 70 1407 70H1427V0Q1349 4 1284 6Q1220 8 1176 8Q1120 8 1053 6Q986 4 911 0V70H930Q1001 70 1027 86Q1053 103 1053 147Q1053 163 1049 182Q1045 202 1036 229L938 535Q900 535 834 536Q714 539 680 539Q612 539 552 538Q491 538 426 536Q355 357 329 275Q303 193 303 158Q303 109 329 90Q355 70 422 70H449V0Q376 4 312 6Q249 8 199 8Q159 8 99 6Q39 4 -31 0V69Q40 71 82 98Q123 124 154 186Q210 303 352 654Q495 1006 653 1427Z",t:[
+ {d:"M205 -10V80Q300 350 408 640L732 1430",l:520,z:"-60,-20 500,-20 500,105 345,190 340,280 436,536 480,641 706,1239 745,1440 -60,1440"},
+ {d:"M732 1430L985 690Q1130 290 1190 80V-10",l:560,z:"688,1239 893,641 926,535 1028,229 1040,120 880,90 880,-20 1450,-20 1450,1440 732,1440"},
+ {d:"M965 588H415",l:130,seul:.55}]},
+R:{a:1440,g:"M432 705Q480 700 522 698Q565 696 598 696Q626 696 662 698Q698 699 740 703Q836 761 881 838Q926 914 926 1020Q926 1159 836 1243Q746 1327 594 1327Q553 1327 514 1324Q475 1320 437 1313Q434 1189 433 1058Q432 927 432 705ZM76 65Q83 64 90 64Q96 63 109 63Q242 63 244 437Q245 531 246 584L250 857Q251 945 252 1028Q252 1111 252 1208Q252 1294 220 1327Q188 1360 106 1360H98V1430Q165 1425 230 1423Q296 1421 358 1421Q425 1421 524 1426Q624 1430 657 1430Q862 1430 993 1322Q1124 1214 1124 1051Q1124 930 1058 836Q993 741 862 674L1049 391Q1059 375 1079 345Q1273 49 1397 49H1407V-8Q1393 -9 1365 -12Q1300 -18 1270 -18Q1164 -18 1102 10Q1041 39 981 121Q971 134 870 299Q770 464 668 610Q630 606 587 604Q544 602 492 602H432V295Q432 145 463 106Q494 66 586 66Q589 66 594 67Q599 68 602 68Q606 68 608 67Q611 66 612 66V0Q541 4 471 6Q401 8 332 8Q295 8 228 6Q161 4 76 0Z",t:[
+ {d:"M342 -10V1435",l:570,z:"60,-20 625,-20 625,112 472,118 440,300 440,1440 60,1440"},
+ {d:"M342 1385C800 1400 1025 1290 1025 1040C1025 850 930 700 765 652",l:310,z:"425,595 1150,595 1150,1440 425,1440"},
+ {d:"M775 650H425",l:130,seul:.92},
+ {d:"M765 652L960 345C1080 160 1190 18 1412 18",l:290,z:"630,600 690,712 1450,712 1450,-40 640,-40"}]},
+M:{a:1864,g:"M932 350 1221 1006 1233 1033Q1376 1356 1376 1415Q1376 1417 1375 1421Q1374 1425 1374 1427Q1433 1424 1480 1422Q1528 1421 1565 1421Q1600 1421 1646 1422Q1692 1424 1747 1427V1358H1735Q1648 1358 1616 1328Q1583 1298 1583 1221Q1583 1191 1587 1087Q1591 983 1597 862L1614 581L1615 554Q1637 180 1649 131Q1655 102 1686 86Q1717 70 1767 70H1792V0Q1713 4 1645 6Q1577 8 1532 8Q1479 8 1413 6Q1347 4 1272 0V72Q1281 72 1295 71Q1309 70 1315 70Q1391 70 1420 97Q1450 124 1450 195Q1450 228 1449 260Q1448 292 1446 326L1407 1186L997 243Q996 241 993 234Q945 135 922 23H856Q842 85 786 213L782 222L379 1135Q373 1028 362 841Q334 377 334 260V250Q334 123 362 96Q391 70 479 70H500V0Q435 4 376 6Q316 8 260 8Q220 8 160 6Q101 4 33 0V70H61Q118 70 146 84Q174 98 190 133Q209 174 229 465Q234 545 238 592L256 834V837Q283 1196 283 1245Q283 1308 252 1333Q222 1358 137 1358H121V1427Q129 1427 147 1426Q263 1419 309 1419Q344 1419 442 1425Q473 1427 489 1427V1421Q489 1332 828 581Z",t:[
+ {d:"M262 -10L300 550L330 1430",l:540,z:"20,-20 512,-20 512,112 345,190 370,841 388,1130 440,1440 20,1440"},
+ {d:"M365 1435L490 1135L726 581L888 10",l:320,z:"290,1440 505,1440 940,350 940,10 835,10 370,1120 355,1300"},
+ {d:"M888 10L968 290L1314 1096L1420 1435",l:240,z:"850,10 925,10 1004,243 1416,1190 1440,1440 1365,1440 920,350 850,200"},
+ {d:"M1470 1435L1500 1000L1540 400L1555 -10",l:580,z:"1365,1440 1820,1440 1820,-20 1255,-20 1255,112 1430,180 1400,1186"}]},
+E:{a:1298,g:"M98 1427Q273 1421 411 1418Q549 1415 649 1415Q760 1415 874 1418Q987 1421 1104 1427Q1105 1352 1110 1274Q1115 1195 1122 1116L1055 1110Q1047 1230 981 1272Q915 1315 696 1315Q640 1315 491 1312Q461 1311 447 1311Q445 1191 441 1017Q437 843 436 791H467Q526 791 614 790Q703 788 733 788Q878 788 924 815Q971 842 975 915L1038 909Q1031 847 1028 794Q1024 741 1024 696Q1024 670 1029 584Q1031 553 1032 537L967 535V543Q967 628 918 658Q868 688 686 688H508H436Q436 639 435 552Q434 466 434 428Q434 362 435 290Q436 219 439 123Q489 117 552 114Q616 111 692 111Q943 111 1022 160Q1102 208 1149 346L1221 322Q1191 239 1168 159Q1145 79 1128 0Q971 6 836 9Q701 12 592 12Q443 12 112 1L76 0V65Q83 64 90 64Q96 63 109 63Q242 63 244 437Q245 531 246 584L250 857Q251 945 252 1028Q252 1111 252 1208Q252 1294 220 1327Q188 1360 106 1360H98Z",t:[
+ {d:"M345 -10V1435",l:560,z:"60,-20 442,-20 442,1440 60,1440"},
+ {d:"M430 60H900Q1130 60 1200 370",l:460,seul:.06,z:"434,-20 1240,-20 1240,360 434,360"},
+ {d:"M430 725H1045",l:420,seul:.5,z:"430,525 1045,525 1045,925 430,925"},
+ {d:"M345 1372H985Q1085 1372 1090 1105",l:330,z:"434,1300 850,1300 850,1090 1140,1090 1140,1440 434,1440"}]}};
+/* Le T de TRAME : les tracés mêmes du logo. La navette va, revient au cœur, et descend. */
+const LOGO = [
+ {d:"M4 4.5h16"},{d:"M12 5.6V14"},{d:"M12 14l2.1 2.6L12 21"},{d:"M12 14l-2.1 2.6L12 21",avec:true}];
+
+const NS='http://www.w3.org/2000/svg', ENCRE='#f1e6c6', OR='#e9d494', VIF='#fffaf0', VIFOR='#fff4d2';
+const marque=document.querySelector('.marque'), mots=[...marque.children], logo=marque.querySelector('.marque-t');
+const calme=matchMedia('(prefers-reduced-motion:reduce)');
+const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(p)p.append(e);return e};
+const borne=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), doux=x=>x*x*(3-2*x);
+let scene=null, image=0;
+
+/* Pose le calque sur les lettres réellement affichées. Renvoie null si l'appareil
+   n'a pas Iowan Old Style : le logo reste alors simplement immobile. */
+function monter(){
+  const o=marque.getBoundingClientRect(), em=parseFloat(getComputedStyle(marque).fontSize), k=em/2048;
+  const esp=parseFloat(getComputedStyle(marque).letterSpacing);
+  const rl=logo.getBoundingClientRect(), ra=document.createRange(); ra.selectNodeContents(mots[0]);
+  const base=ra.getBoundingClientRect().top-o.top+Math.round(2122*k);   // ligne de base = haut du texte + ascendante de la police
+  const svg=el('svg',{class:'marque-lumiere','aria-hidden':'true'}), defs=el('defs',{},svg), traits=[]; let bon=true, n=0;
+  const lettre=(noeud,i,c)=>{
+    const r=document.createRange();r.setStart(noeud,i);r.setEnd(noeud,i+1);const b=r.getBoundingClientRect();
+    const m=L[c]; if(Math.abs(b.width-esp-m.a*k)>.1*em) bon=false;
+    const x=b.left-o.left, id='lum-'+(n++);
+    el('path',{d:m.g},el('clipPath',{id},defs));
+    const g=el('g',{transform:`translate(${x} ${base}) scale(${k} ${-k})`,'clip-path':`url(#${id})`},svg);
+    m.t.forEach((t,j)=>{ let h=g;
+      if(t.z){el('polygon',{points:t.z},el('clipPath',{id:id+'-'+j},defs));h=el('g',{'clip-path':`url(#${id}-${j})`},g)}
+      const s={'stroke-width':t.l,d:t.d};
+      traits.push({...t,froid:el('path',{...s,stroke:ENCRE},h),vif:el('path',{...s,stroke:VIF},h),px:k,vers:p=>[x+p.x*k,base-p.y*k]})});
+  };
+  const ta=mots[0].firstChild, rame=logo.nextSibling;
+  lettre(ta,0,'T');lettre(ta,1,'A');
+  const e=Math.min(rl.width/16.8,rl.height/18.3), lx=rl.left-o.left+(rl.width-16.8*e)/2-3.6*e, ly=rl.top-o.top+(rl.height-18.3*e)/2-3.3*e;
+  const g=el('g',{transform:`translate(${lx} ${ly}) scale(${e})`,'stroke-width':.54,'stroke-linecap':'round','stroke-linejoin':'round'},svg);
+  LOGO.forEach((t,i)=>traits.push({...t,fil:true,froid:el('path',{d:t.d,stroke:OR},g),vif:el('path',{d:t.d,stroke:VIFOR},g),px:e,vers:p=>[lx+p.x*e,ly+p.y*e],coeur:i===1}));
+  const disque=el('circle',{cx:12,cy:4.5,r:1.1,fill:OR},g), disqueVif=el('circle',{cx:12,cy:4.5,r:1.1,fill:VIFOR},g);
+  [...'RAME'].forEach((c,i)=>lettre(rame,i,c));
+  if(!bon) return null;
+  const dg=el('radialGradient',{id:'lum-halo'},defs);
+  [[0,.55],[.25,.24],[.6,.06],[1,0]].forEach(([q,a])=>el('stop',{offset:q,'stop-color':'#ffe9b0','stop-opacity':a},dg));
+  const point=el('g',{},svg);
+  el('circle',{r:.3*em,fill:'url(#lum-halo)'},point); el('circle',{r:.038*em,fill:'#fffdf6'},point);
+
+  /* La partition : la lumière va d'un pas égal, et passe plus vite d'un trait à l'autre. */
+  let t=0, fin=null; const vols=[];
+  traits.forEach((s,i)=>{ s.long=s.froid.getTotalLength(); s.pas=s.long*s.px/em;
+    if(s.seul!==undefined){const p=traits.slice(0,i).reverse().find(q=>q.seul===undefined);s.de=p.de+s.seul*(p.a-p.de);s.a=s.de+Math.max(.7,s.pas);return}
+    if(s.avec){s.de=traits[i-1].de;s.a=traits[i-1].a;return}
+    const deb=s.vers(s.froid.getPointAtLength(0));
+    if(fin){const d=Math.hypot(deb[0]-fin[0],deb[1]-fin[1])/em; if(d>.05){const v={de:t,a:t+d*.55+.06,p:fin,q:deb};vols.push(v);t=v.a}}
+    s.de=t; s.a=t+=s.pas*(s.coeur?1.25:s.fil?.85:1); fin=s.vers(s.froid.getPointAtLength(s.long)); });
+  traits.forEach(s=>{for(const x of [s.froid,s.vif]) x.setAttribute('stroke-dasharray',`${s.long} ${s.long+9}`)});
+  return {svg,traits,vols,point,disque,disqueVif,total:t,fin};
+}
+
+const TRACE=30000, ENTREE=1200, SORTIE=2400;   // durée du tracé, en ms
+/* Une image de la scène, à l'instant ms. Tout vient de la même horloge. */
+function peindre(s,ms){
+  const T=TRACE, u=borne((ms-ENTREE)/T), t=s.total*(u+ .06*Math.sin(Math.PI*2*u)*-1), refroidi=s.total*.17;
+  const apres=borne((ms-ENTREE-T)/SORTIE), nuit=.68;
+  for(const q of s.traits){
+    const p=borne((t-q.de)/(q.a-q.de)), f=.72*p+.28*doux(p), off=q.long*(1-f);
+    const vu=p>0?1:0, age=borne((t-q.a)/refroidi+(apres*1.4));
+    q.froid.setAttribute('stroke-dashoffset',off); q.froid.style.opacity=vu;
+    q.vif.setAttribute('stroke-dashoffset',off); q.vif.style.opacity=vu*(1-doux(age))*.95;
+  }
+  const c=s.traits.find(q=>q.coeur), arr=borne((t-c.de+.25)/.25), ref=borne((t-c.de)/(s.total*.3)+apres);
+  s.disque.style.opacity=arr; s.disqueVif.style.opacity=arr*(1-doux(ref));
+  /* où est la lumière */
+  let xy=s.fin, a=1; const v=s.vols.find(v=>t>=v.de&&t<v.a);
+  if(v){const p=(t-v.de)/(v.a-v.de), e=doux(p);xy=[v.p[0]+(v.q[0]-v.p[0])*e,v.p[1]+(v.q[1]-v.p[1])*e];a=1-.6*Math.sin(Math.PI*p)}
+  else{const q=s.traits.find(q=>q.seul===undefined&&!q.avec&&t>=q.de&&t<q.a);
+    if(q){const p=(t-q.de)/(q.a-q.de);xy=q.vers(q.froid.getPointAtLength(q.long*(.72*p+.28*doux(p))))}else if(t<=0){const q=s.traits[0];xy=q.vers(q.froid.getPointAtLength(0))}}
+  s.point.setAttribute('transform',`translate(${xy[0]} ${xy[1]})`);
+  s.point.style.opacity=a*doux(borne(ms/ENTREE))*(1-doux(borne(apres*2)));
+  /* le vrai logo revient sous le calque, puis le calque s'efface */
+  const lueur=s.ouverture?1:borne(ms/ENTREE), retour=doux(borne(apres*1.6));
+  const o=1-(1-nuit)*doux(lueur)*(1-retour); mots.forEach(m=>m.style.opacity=o);
+  s.svg.style.opacity=1-doux(borne((apres-.65)/.35));
+}
+/* La boucle : entre deux passages, le logo reste immobile, tel qu'il est. La lumière attend
+   aussi quand le logo est caché (message d'accueil, page de lecture, défilement, app en
+   arrière-plan) : personne ne la verrait, et elle ne doit rien consommer pour rien. */
+const PAUSE=20000; let attente=0, largeur=innerWidth;
+function cache(){
+  if(document.hidden) return true;
+  const b=marque.getBoundingClientRect(), dessus=b.width&&document.elementFromPoint(b.left+b.width/2,b.top+b.height/2);
+  return !dessus||!marque.contains(dessus);
+}
+function programmer(delai=PAUSE){clearTimeout(attente);attente=setTimeout(()=>cache()?programmer(1000):jouer(),delai)}
+function finir(){clearTimeout(attente);cancelAnimationFrame(image);if(scene){scene.svg.remove();scene=null}mots.forEach(m=>m.style.opacity='')}
+function jouer(ouverture=false){
+  finir(); if(calme.matches) return;
+  if(!marque.getBoundingClientRect().width) return programmer(1000);
+  scene=monter(); if(!scene) return;
+  scene.ouverture=ouverture; marque.append(scene.svg); let d0=null, vu=0, cachee=0; const s=scene;
+  const pas=h=>{ if(scene!==s) return; d0??=h; const ms=h-d0;
+    if(ms>=ENTREE+TRACE+SORTIE){finir();return programmer()}
+    if(ms-vu>500){vu=ms;cachee=cache()?cachee+1:0;if(cachee>1){finir();return programmer(1000)}}   // deux fois de suite : un clignement ne coupe rien
+    peindre(s,ms); image=requestAnimationFrame(pas)};
+  peindre(s,0); image=requestAnimationFrame(pas);
+}
+/* Toucher le logo (ce qui ouvre aussi sa bulle) arrête la lumière jusqu'à la prochaine ouverture.
+   Seul un changement de LARGEUR interrompt un passage : sur iPhone, la barre d'adresse qui se
+   replie change la hauteur à chaque défilement. */
+marque.addEventListener('click',finir);
+addEventListener('resize',()=>{if(innerWidth===largeur) return; largeur=innerWidth; if(scene){finir();programmer(1000)}});
+calme.addEventListener('change',finir);
+jouer(true);
+})();
+  </script>
 
   <section id="vue-accueil" class="feuille cacher"></section>
   <section id="vue-jour" class="feuille cacher"></section>
