@@ -202,20 +202,22 @@ d'énergie) reste intacte ; seule la façon de la présenter passe de la privati
 | **B. Instruire par l'interdit** (dire quoi NE PAS faire) | « **Tu n'as pas à** suivre un rythme… », « écoutée, **pas dépassée** » | « **Écoute** ton rythme, **avance** à ta mesure » |
 | **C. Le qualificatif à revers** (sous-entend que la norme est mauvaise) | « …aujourd'hui, **pour une fois** » | *(on le supprime — il vole la bonne nouvelle qu'il annonce)* |
 | **D. Cadrer autour d'un manque** plutôt qu'une ouverture | « mérite d'être écoutée, **pas dépassée par principe** » | « **mérite toute ton attention** » |
-| **E. Le négatif amené pour être nié** (2026-12-29) | « … a trouvé où se poser, **sans drame** », « **ce n'est pas** une faiblesse, c'est… », « **n'a rien d'**anormal » | « … a trouvé **sa place** », « c'est… », « est **normal** » |
+| **E. Le négatif gratuit** (2026-12-29) | « … a trouvé où se poser, **sans drame** », « les mots viennent **sans effort** » | « … a trouvé **sa place** », « les mots viennent **facilement** » |
 
-**Pourquoi E** : « À quoi ça sert de dire "sans drame" ? » (Martin). La négation fait entrer une idée à
-laquelle la personne ne pensait pas. On retire le bout nié, ou on dit ce qui est là. « Sans effort » suit
-la même règle, et on évite de le remplacer partout par « facilement ».
+**La question pour E** : la personne pense-t-elle déjà à cette idée, à cause de ce qu'elle vit ou de ce que
+le message vient de dire ? **Non** : on retire le négatif. **Oui** : on garde la négation, car elle porte le
+contraste ou la permission (« C'est un moment inconfortable à traverser, pas un échec », « Tu n'as pas à tout
+prendre ni à tout laisser »). Une réécriture doit être au moins aussi forte que l'original ; sinon, on garde
+l'original. (Un premier tri trop large avait affaibli 151 messages, remis le jour même.)
 
 ### Le garde-fou — pas de positivisme toxique
 
 - **On ne nie JAMAIS une vraie tension.** Pour un transit dur (carré/opposition), le positif =
   « voici l'ouverture, voici ce sur quoi tu as prise » (règle 3 : *la tension est l'endroit
   intéressant*), **jamais** « tout va bien ».
-- **On garde la négation seulement quand elle apprend quelque chose de vrai et d'utile** : « La
-  personne à qui tu parles ne lit pas dans tes pensées. » Rassurer en niant (« rien de grave »,
-  « sans forcer ») n'en fait plus partie. Filet : `tests/test_negatifs.py` (messages du jour).
+- **On garde les négations honnêtes et utiles** : celles qui répondent à une crainte, déculpabilisent, donnent
+  une permission ou une consigne précise. Ce n'est **pas** un chercher-remplacer de tous les « ne… pas ».
+  Filet pour les gratuites : `tests/test_negatifs.py`.
 
 ### Pense à Ginette
 

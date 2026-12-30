@@ -1,7 +1,8 @@
-"""Les messages du jour n'amènent pas un négatif pour le nier (« sans drame »).
+"""Pas de négatif gratuit (« sans drame ») dans les messages du jour et les transits lents.
 
-Martin, 2026-12-29 : la négation fait entrer une idée à laquelle la personne ne
-pensait pas. On dit ce qui est là. Voir CHARTE.md, « Le ton positif », tic E.
+Martin, 2026-12-29 : à quoi ça sert, si personne n'y pensait ? Une négation qui répond
+à une pensée déjà là (« pas un échec », « tu n'as pas à… ») est au contraire souvent le
+cœur du message : elle se garde, et ce filet la laisse passer. Voir CHARTE.md, tic E.
 """
 import json
 import re
@@ -11,23 +12,7 @@ import pytest
 
 CORPUS = Path(__file__).parent.parent / "data/corpus"
 
-TICS = re.compile(
-    r"\bsans (?:\w+ )?(?:drame|honte|culpabilité|peur|crainte|jugement|reproche|regret|casse|heurt|"
-    r"violence|lutte|combat|conflit|effort|forcer|lutter|t'excuser|te juger|te justifier|te presser|"
-    r"te forcer|craindre|brusquer|avoir à)\b"
-    r"|\bce (?:n'est|n'était|ne sont) (?:pas|ni)\b"
-    r"|\b(?:pas besoin d|n'as pas à|n'as pas besoin|n'as rien à|rien ne t'oblige)"
-    r"|\bn'a rien d"
-    r"|, pas (?:de |d'|un |une |le |la |les |l'|ta |ton |par |pour |contre )",
-    re.I)
-
-# Relues et gardées : la négation y dit quelque chose de vrai et d'utile.
-GARDEES = (
-    "en te disant que ce n'est pas le moment",
-    "ce n'est pas à elle de deviner",
-    "pas par « je suis »",      # des consignes d'écriture précises
-    "pas par « tu »",
-)
+TICS = re.compile(r"\bsans (?:aucun |grand |cet |presque )?(?:drame|casse|heurts?|effort|lutte|conflit)\b", re.I)
 
 
 def _textes(o, cle=()):
@@ -41,12 +26,12 @@ def _textes(o, cle=()):
         yield "/".join(cle), o.replace("’", "'")
 
 
-@pytest.mark.parametrize("nom", ["transits", "fil"])
-def test_aucun_negatif_pose_pour_etre_nie(nom):
+@pytest.mark.parametrize("nom", ["transits", "fil", "transits_lents"])
+def test_aucun_negatif_gratuit(nom):
     corpus = json.loads((CORPUS / f"{nom}.json").read_text(encoding="utf-8"))
     fautes = []
     for cle, texte in _textes(corpus):
         for phrase in re.split(r"(?<=[.!?…])\s+", texte):
-            if TICS.search(phrase) and not any(g in phrase for g in GARDEES):
+            if TICS.search(phrase):
                 fautes.append(f"{cle} : {phrase}")
     assert not fautes, "\n".join(fautes[:20])
