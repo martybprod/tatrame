@@ -299,6 +299,13 @@ header{margin-bottom:26px; position:relative}
 .marque{position:relative}
 .marque-lumiere{position:absolute;left:0;top:0;width:1px;height:1px;overflow:visible;pointer-events:none;fill:none;will-change:opacity}
 @media (prefers-reduced-motion:reduce){.marque-lumiere{display:none}}
+/* ═══ LA LUMIÈRE DE LA MARGE ═══ La couture et les icônes d'origine ne changent pas : tout est posé dessus. */
+.couture-lumiere{position:absolute;left:7px;top:0;bottom:0;width:2px;overflow:hidden;pointer-events:none;
+ -webkit-mask-image:repeating-linear-gradient(transparent 0 5px,#000 5px 11px);mask-image:repeating-linear-gradient(transparent 0 5px,#000 5px 11px)}
+.couture-lumiere i{position:absolute;left:0;top:-84px;width:2px;height:90px;opacity:0;will-change:transform,opacity;
+ background:linear-gradient(transparent,rgba(233,212,148,.22) 45%,rgba(240,221,164,.6) 82%,#fff6dc 94%,transparent)}
+.icone-lumiere{position:absolute;overflow:visible;pointer-events:none;fill:none;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){.couture-lumiere,.icone-lumiere{display:none}}
 /* La barre d'onglets — BANDE OPAQUE plein écran (Martin, 2026-08-26).
    L'image du bandeau (hauteur FIXE, 230/260px) et le fond de page en tuile
    (voile semi-transparent partout, jamais 100% opaque) ne couvrent, à eux
@@ -1912,6 +1919,113 @@ addEventListener('resize',()=>{clearTimeout(mesure);mesure=setTimeout(()=>{
   if(innerWidth===largeur) return; largeur=innerWidth; if(scene){finir();programmer(1000)}},250)});
 calme.addEventListener('change',finir);
 jouer(true);
+})();
+  </script>
+  <script>
+/* ═══ La lumière de la marge (2026-12-29, maquettes/logo_lumiere_marge.html) ═══ */
+(()=>{
+/* Une seule petite lumière dans la marge. Elle descend la couture, point par point ; à la
+   hauteur d'une icône, elle s'éteint sur le fil, trace l'icône, puis reprend sa route.
+   Elle ne vit que dans la partie visible de la page. */
+const NS='http://www.w3.org/2000/svg', borne=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), doux=x=>x*x*(3-2*x);
+const calme=matchMedia('(prefers-reduced-motion:reduce)');
+const REPOS=25, FONDU=2.5;                  // secondes
+let vitesse=2.4;                            // pixels par seconde (le titre : environ 12)
+let F=null, fil=null, lueur=null, y=0, etat='repos', attente=5, voile=0, trace=null, faites=new Set(), der=0;
+
+/* Les traits d'une icône, un par un : chaque morceau devient une ligne que la lumière suit. */
+function morceaux(svg){
+  const out=[];
+  for(const e of svg.querySelectorAll('path,circle,rect,line,ellipse,polyline,polygon')){
+    const st=getComputedStyle(e); if(st.stroke==='none') continue;
+    const L=e.getTotalLength(), n=Math.max(8,Math.ceil(L/.2)), pas=L/n; let cur=[];
+    for(let i=0;i<=n;i++){const p=e.getPointAtLength(L*i/n), a=cur.at(-1);
+      if(a&&Math.hypot(p.x-a[0],p.y-a[1])>pas*2.5){out.push({pts:cur,e:st.strokeWidth});cur=[]}
+      cur.push([p.x,p.y])}
+    if(cur.length>1) out.push({pts:cur,e:st.strokeWidth});
+  }
+  return out;
+}
+const icones=()=>[...F.querySelectorAll('.signe svg,.chapo>.ico,.chapo-ico svg')].filter(s=>s.getClientRects().length);
+const milieu=s=>{const b=s.getBoundingClientRect();return b.top+b.height/2-F.getBoundingClientRect().top};
+const fenetre=()=>{const r=F.getBoundingClientRect();return [Math.max(0,-r.top),Math.min(r.height,innerHeight-r.top)]};
+
+/* La page de papier qui est à l'écran, et que rien ne recouvre. */
+function page(){
+  return [...document.querySelectorAll('.feuille')].filter(f=>{const r=f.getBoundingClientRect(); if(!r.width||r.bottom<80||r.top>innerHeight-80) return false;
+    const e=document.elementFromPoint(r.left+20,(Math.max(0,r.top)+Math.min(innerHeight,r.bottom))/2); return e&&f.contains(e)}).at(-1);
+}
+function choisir(){
+  const f=page(); if(f===F&&fil?.isConnected) return !!f;
+  fil?.remove(); F=f||null; if(!F) return false;
+  fil=document.createElement('span'); fil.className='couture-lumiere'; fil.setAttribute('aria-hidden','true');
+  lueur=document.createElement('i'); fil.append(lueur); F.prepend(fil); return true;
+}
+function partir(){                           // un peu au-dessus de la première icône visible
+  const [h,b]=fenetre(), s=icones().map(milieu).find(m=>m>h+30&&m<b-40);
+  y=s?Math.max(h+4,s-46):h+(b-h)*.15; faites=new Set(); voile=0; etat='fil';
+}
+function commencerIcone(svg){
+  const b=svg.getBoundingClientRect(), vb=svg.viewBox.baseVal, k=b.width/vb.width;
+  const o=document.createElementNS(NS,'svg'); o.setAttribute('class','icone-lumiere'); o.setAttribute('aria-hidden','true');
+  o.setAttribute('viewBox',`${vb.x} ${vb.y} ${vb.width} ${vb.height}`);
+  let t=0; const m=morceaux(svg).map(q=>{ let L=0; for(let i=1;i<q.pts.length;i++) L+=Math.hypot(q.pts[i][0]-q.pts[i-1][0],q.pts[i][1]-q.pts[i-1][1]);
+    const p=document.createElementNS(NS,'path'); p.setAttribute('d','M'+q.pts.map(a=>a[0].toFixed(2)+' '+a[1].toFixed(2)).join('L'));
+    p.setAttribute('stroke','#fff4d2'); p.setAttribute('stroke-width',q.e); p.setAttribute('stroke-dasharray',`${L} ${L+9}`); p.setAttribute('stroke-dashoffset',L); p.style.opacity=0; o.append(p);
+    const r={...q,p,L,de:t,a:t+L*k}; t=r.a+3; return r});      // un souffle entre deux traits
+  const g=document.createElementNS(NS,'g');
+  g.innerHTML=`<circle r="${5/k}" fill="url(#marge-halo)"/><circle r="${.75/k}" fill="#fffdf6"/>`; g.style.opacity=0;
+  o.insertAdjacentHTML('afterbegin','<defs><radialGradient id="marge-halo"><stop offset="0" stop-color="#ffe9b0" stop-opacity=".5"/><stop offset=".35" stop-color="#ffe9b0" stop-opacity=".16"/><stop offset="1" stop-color="#ffe9b0" stop-opacity="0"/></radialGradient></defs>');
+  o.append(g); fil.after(o); trace={o,g,m,t:0,fin:t-3,svg}; poser();
+}
+/* Le tracé reste sur son icône, même si la page s'ouvre ou se replie au-dessus. */
+function poser(){
+  const b=trace.svg.getBoundingClientRect(), f=F.getBoundingClientRect();
+  Object.assign(trace.o.style,{left:b.left-f.left+'px',top:b.top-f.top+'px',width:b.width+'px',height:b.height+'px'});
+}
+/* La lumière a parcouru t pixels de l'icône. Chaque trait refroidit derrière elle. */
+function peindreIcone(){
+  const {m,g,t,fin}=trace, froid=Math.max(30,fin*.45); let vu=0;
+  for(const q of m){
+    const p=borne((t-q.de)/(q.a-q.de)); q.p.setAttribute('stroke-dashoffset',q.L*(1-p));
+    q.p.style.opacity=p>0?.95*(1-doux(borne((t-q.a)/froid))):0;
+    if(p>0&&p<1){const [x,z]=q.pts[Math.min(q.pts.length-1,Math.round(p*(q.pts.length-1)))];
+      g.setAttribute('transform',`translate(${x} ${z})`); vu=doux(borne(Math.min(t-q.de,q.a-t)/3))}
+  }
+  g.style.opacity=vu; return t>fin+froid;
+}
+function finIcone(){trace?.o.remove();trace=null}
+function reposer(s){finIcone();etat='repos';attente=s;voile=0;if(lueur)lueur.style.opacity=0}
+
+function avancer(dt){
+  if(etat==='repos'){attente-=dt;if(attente<=0){if(choisir())partir();else attente=2}return}
+  if(!fil.isConnected||!F.isConnected||!F.getClientRects().length) return reposer(2);
+  if((veille+=dt)>1){veille=0;if(page()!==F) return reposer(2)}
+  const [h,b]=fenetre(), sorti=y<h-20||y>b+20;
+  if(trace){                                 // l'icône : le fil se repose
+    if(!trace.svg.isConnected||!trace.svg.getClientRects().length) return reposer(2);
+    trace.t+=vitesse*dt; poser(); const fini=peindreIcone();
+    if(trace.t>trace.fin) etat='fil';
+    if(fini) finIcone();
+  }
+  if(etat==='fil'){
+    const s=!sorti&&!trace&&icones().find(q=>!faites.has(q)&&Math.abs(milieu(q)-y)<3);
+    if(s){faites.add(s);etat='vers';prochaine=s}
+    y+=vitesse*dt; voile=Math.min(1,voile+dt/FONDU);
+    if(sorti||y>b-6) etat='adieu';
+  }else voile=Math.max(0,voile-dt/FONDU);
+  if(etat==='vers'&&!voile){commencerIcone(prochaine);etat='icone'}
+  if(etat==='adieu'&&!voile&&!trace) return reposer(sorti?4:REPOS);
+  lueur.style.transform=`translateY(${y}px)`; lueur.style.opacity=.9*doux(voile);
+}
+let prochaine=null, veille=0;
+/* Si lente qu'une vingtaine d'images par seconde suffisent : la batterie n'en sait rien. */
+function boucle(){
+  const h=performance.now(), dt=Math.min(.2,(h-der)/1000); der=h;
+  if(!document.hidden){if(!calme.matches) avancer(dt); else if(etat!=='repos') reposer(5)}
+  setTimeout(boucle,48);
+}
+boucle();
 })();
   </script>
 
