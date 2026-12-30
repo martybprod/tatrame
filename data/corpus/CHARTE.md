@@ -194,7 +194,7 @@ pas comme quelqu'un qui écrit.**
 **On retourne la FORME, jamais le fond.** La substance (le constat juste, la boussole, la clarté
 d'énergie) reste intacte ; seule la façon de la présenter passe de la privation à la ressource.
 
-### Les quatre mouvements
+### Les cinq mouvements
 
 | # | Le tic | ❌ | ✅ |
 |---|---|---|---|
@@ -202,14 +202,20 @@ d'énergie) reste intacte ; seule la façon de la présenter passe de la privati
 | **B. Instruire par l'interdit** (dire quoi NE PAS faire) | « **Tu n'as pas à** suivre un rythme… », « écoutée, **pas dépassée** » | « **Écoute** ton rythme, **avance** à ta mesure » |
 | **C. Le qualificatif à revers** (sous-entend que la norme est mauvaise) | « …aujourd'hui, **pour une fois** » | *(on le supprime — il vole la bonne nouvelle qu'il annonce)* |
 | **D. Cadrer autour d'un manque** plutôt qu'une ouverture | « mérite d'être écoutée, **pas dépassée par principe** » | « **mérite toute ton attention** » |
+| **E. Le négatif amené pour être nié** (2026-12-29) | « … a trouvé où se poser, **sans drame** », « **ce n'est pas** une faiblesse, c'est… », « **n'a rien d'**anormal » | « … a trouvé **sa place** », « c'est… », « est **normal** » |
+
+**Pourquoi E** : « À quoi ça sert de dire "sans drame" ? » (Martin). La négation fait entrer une idée à
+laquelle la personne ne pensait pas. On retire le bout nié, ou on dit ce qui est là. « Sans effort » suit
+la même règle, et on évite de le remplacer partout par « facilement ».
 
 ### Le garde-fou — pas de positivisme toxique
 
 - **On ne nie JAMAIS une vraie tension.** Pour un transit dur (carré/opposition), le positif =
   « voici l'ouverture, voici ce sur quoi tu as prise » (règle 3 : *la tension est l'endroit
   intéressant*), **jamais** « tout va bien ».
-- **On garde les négations honnêtes et utiles** : « Rien de grave », « sans forcer »,
-  « celui qui te laisse tranquille ». Ce n'est **pas** un chercher-remplacer de tous les « ne… pas ».
+- **On garde la négation seulement quand elle apprend quelque chose de vrai et d'utile** : « La
+  personne à qui tu parles ne lit pas dans tes pensées. » Rassurer en niant (« rien de grave »,
+  « sans forcer ») n'en fait plus partie. Filet : `tests/test_negatifs.py` (messages du jour).
 
 ### Pense à Ginette
 
