@@ -97,7 +97,8 @@ self.addEventListener("activate", (event) => {
 // v30 → v31 (pages) le 2026-12-29 : l'écran d'accueil et les rappels en vieux carnet.
 // v31 → v32 (pages) le 2026-12-29 : « Comprendre » son parent, dans Relations.
 // v32 → v33 (pages) le 2026-12-29 : le signet dit le calcul du Cap et l'origine d'un héritage.
-const CACHE_PAGES = "tatrame-pages-v33";     // la page elle-même (SWR)
+// v33 → v34 (pages) le 2026-12-29 : les signes centrés dans la marge.
+const CACHE_PAGES = "tatrame-pages-v34";     // la page elle-même (SWR)
 const CACHE_STATIQUE = "tatrame-statique-v4"; // ?v= — immuable, cache-d'abord
 const CACHE_JOUR = "tatrame-jour-v5";       // le bundle du jour (repli hors-ligne)
 

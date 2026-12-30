@@ -1458,10 +1458,11 @@ nav button.actif::after{height:1px}
 .titre-page,.feuille .chapo,.accueil-carte .chapo,.panneau .chapo,.feuille .jour-section{
   position:relative;font-family:var(--serif);font-weight:400;font-size:20px;line-height:28px;
   letter-spacing:0;text-transform:none;color:var(--encre);margin:0 0 8px}
-.signe,.feuille .chapo-ico{position:absolute;left:-41px;top:4px;margin:0;color:var(--accent-doux);opacity:.75;line-height:0}
+/* un signe en marge se centre entre la couture (9px) et la ligne, quelle que soit la largeur */
+.signe,.feuille .chapo-ico{position:absolute;left:calc((var(--marge) + 8px)/2 - var(--corps));transform:translateX(-50%);top:4px;margin:0;color:var(--accent-doux);opacity:.75;line-height:0}
 .feuille .carte[data-lu]>.chapo{padding-left:0} .feuille .carte[data-lu]>.chapo .chapo-ico{display:none}
 .feuille .point{left:-53px;width:44px;height:44px}
-@media (max-width:350px){.signe,.feuille .chapo-ico{left:-36px}.feuille .point{left:-48px}}
+@media (max-width:350px){.feuille .point{left:-48px}}
 .petit{font-size:15px;line-height:22px;color:var(--encre2)} .ital{font-style:italic}
 .lien-page{background:none;border:0;font:inherit;color:var(--accent-doux);min-height:48px;padding:0;display:inline-flex;align-items:center;text-align:left;cursor:pointer}
 .lien-page.petit{font-size:15px;line-height:22px} .lien-page.ital{font-style:italic}
@@ -1513,7 +1514,7 @@ details.tiroir:not([open])>summary .tiroir-resume{display:-webkit-box;-webkit-bo
 .jour-lune{display:block;position:relative;margin-top:4px;min-height:44px;padding:0 0 12px;background:none;border:0;font-family:var(--serif);text-align:left}
 button.jour-lune{cursor:pointer} button.jour-lune:hover{color:var(--accent-doux)}
 .jour-lune-ico{width:17px;height:17px;display:block}
-.jour-lune .signe{top:3px;left:-40px}
+.jour-lune .signe{top:3px}
 .jour-message{font-family:var(--serif);font-size:23px;line-height:35px;text-wrap:pretty}
 #vue-jour .jour-message{margin-top:20px} .jour-message+.petit{margin-top:8px}
 @media (max-width:350px){.jour-message{font-size:21px;line-height:32px}}
@@ -1620,7 +1621,7 @@ button.jour-lune{cursor:pointer} button.jour-lune:hover{color:var(--accent-doux)
 .planche figcaption{margin:8px 16px 0 10px;min-height:102px} .planche .aide{margin:0 16px 0 10px} .planche .entree[disabled]{cursor:default} .planche .entree[disabled] .rang::after{content:none}
 .planche figcaption .petit{display:inline} .planche figcaption .ou:not(:empty){display:block}
 .planche+.reprise-fil{padding:0;margin-top:8px} .planche+.reprise-fil .ou{text-decoration:none}
-#vue-ciel .table{margin-top:8px} .table .signe{top:17px;left:-46px}
+#vue-ciel .table{margin-top:8px} .table .signe{top:17px}
 .mention{margin-top:48px;border-top:1px solid rgba(179,166,138,.16);padding-top:16px}
 /* ses pages de lecture : des plis, puis une question à emporter */
 .plis{margin-top:32px;border-bottom:1px solid rgba(179,166,138,.16)} .pli{border-top:1px solid rgba(179,166,138,.16)} .pli summary{list-style:none;cursor:pointer;min-height:48px;padding:12px 0} .pli summary::-webkit-details-marker{display:none}
@@ -1631,7 +1632,6 @@ button.jour-lune{cursor:pointer} button.jour-lune:hover{color:var(--accent-doux)
 .question span{display:block} .question .q{font-size:20px;line-height:30px;color:var(--accent-doux);text-wrap:pretty} .question:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px;border-radius:3px}
 .degre{margin-top:32px}
 .trace{border-top:1px solid rgba(179,166,138,.16);padding-top:14px} .trace:empty{display:none} .trace .carnet-but{margin:4px 0 14px}
-@media (max-width:350px){.table .signe{left:-41px}}
 
 /* ═══ Relations : un répertoire, puis une page par lien (maquettes/relations_carnet.html) ═══ */
 .main{font-family:'Homemade Apple',var(--serif)}
