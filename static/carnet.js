@@ -28,6 +28,7 @@ const JUPITER = '<circle cx="12" cy="12" r="7.5"/><path d="M5.2 9.2H18.8M4.7 13.
 /* Une ligne à écrire (2026-12-30, maquettes/crayon_semaine.html) : il disparaît dès que les mots sont là. */
 const CRAYON = `<svg class="crayon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <path d="M3 21l1.3-5.1L16.6 3.6a1.7 1.7 0 0 1 2.4 0l1.4 1.4a1.7 1.7 0 0 1 0 2.4L8.1 19.7z"/><path d="M14.4 5.8l3.8 3.8"/></svg>`;
+window.CRAYON = CRAYON;                         // le même crayon invite à écrire dans Le Ciel
 /* Jamais un « ? » seul au début d'une ligne, ni un guillemet ouvert à la fin. */
 const dire = t => T(t).replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 
@@ -785,6 +786,26 @@ async function tourAnnee({ annee, reponse, neuf } = {}) {
   document.querySelectorAll('[data-an]').forEach(b => { b.onclick = () => tourAnnee({ annee: +b.dataset.an }); });
   montrer();
 }
+
+/* ─── « Et toi, comment le dirais-tu ? » (2026-12-30) ───
+   Maquette approuvée : maquettes/ca_me_ressemble.html. Les mots de la personne sur un
+   astre de son ciel ; la page de lecture attend dessous. `garde(page)` les y rapporte. */
+window.carnetRessemble = function (q) {
+  const cle = `ressemble-${q.pid}-${q.cle}`;
+  if (q.mots && !brouillons[cle]) brouillons[cle] = q.mots;
+  const envoi = async mots => {
+    const p = await envoyer('PUT', 'ressemble', { cle: q.cle, mots }, cle, q.pid);
+    if (!p || q.pid !== profilId) return;
+    q.garde(p);
+    if ($('#ressemble-mots')) fermerAnglePlein();
+  };
+  poser(feuille(T(q.de), `<p class="carnet-appel">Et toi, comment le <span style="white-space:nowrap">dirais-tu\u00a0?</span><span class="carnet-ctx carnet-permis">Quelques mots suffisent. Tu pourras les changer.</span></p>
+    ${champ('ressemble-mots', 'Dans tes mots', q.exemple)}${message}${piedHTML('ressemble-tard', 'Une autre fois', 'Garder ces mots')}
+    ${q.mots ? '<button type="button" class="carnet-discret" id="ressemble-retirer">Retirer mes mots</button>' : ''}`));
+  lier('ressemble-mots', cle, envoi);
+  clic('ressemble-tard', () => { if (q.mots) delete brouillons[cle]; fermerAnglePlein(); });
+  clic('ressemble-retirer', () => envoi(''));
+};
 
 /* ─── T'y exercer un peu (2026-12-30) ───
    Maquette approuvée : maquettes/sexercer.html. Sous une question du portrait à laquelle

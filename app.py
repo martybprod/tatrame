@@ -49,6 +49,7 @@ from moteur import numerologie as NUM
 from moteur import objectifs as OBJ
 from moteur import relecture as RELECTURE
 from moteur import exercices as EX
+from moteur import ressemblance as RES
 from moteur import tarot as TAR
 from moteur import mineurs as MIN
 from moteur import synthese
@@ -1179,6 +1180,44 @@ def api_exercice_suite(profil_id, entree_id):
                             "reponse_a": entree_id, "retour": True})
         _ecrire(_chemin_journal(profil_id), entrees)
     return jsonify(_page_exercice(entree, maintenant.date()))
+
+
+# « EST-CE QUE ÇA TE RESSEMBLE ? » (2026-12-30, moteur/ressemblance.py) : à part du
+# journal, parce qu'un « oui » n'est pas une page écrite. Le fichier vit dans un
+# sous-dossier de data/journal : c'est ce dossier qui est monté en volume persistant.
+def _chemin_ressemble(profil_id):
+    return JOURNAL / "ressemble" / _chemin_journal(profil_id).name
+
+
+def _lire_ressemble(profil_id):
+    chemin = _chemin_ressemble(profil_id)
+    return json.loads(chemin.read_text(encoding="utf-8")) if chemin.exists() else {}
+
+
+@app.get("/api/journal/<profil_id>/ressemble")
+def api_ressemble(profil_id):
+    """{"soleil_poissons": {reponse, phrases, mots}} : seulement ce que la personne a gardé."""
+    return jsonify(_lire_ressemble(profil_id))
+
+
+@app.put("/api/journal/<profil_id>/ressemble")
+def api_ressemble_garder(profil_id):
+    """{cle, et au moins un de : reponse, phrases, mots} : seuls les champs envoyés changent."""
+    corps = _corps_json()
+    cle = corps.get("cle")
+    if not isinstance(cle, str) or not corpus.lire("astre_signe", cle):
+        return jsonify({"erreur": "Cette page n'existe pas."}), 400
+    try:
+        champs = RES.changements(corps)
+    except ValueError as e:
+        return jsonify({"erreur": str(e)}), 400
+    with _VERROU_JOURNAL:
+        tout = _lire_ressemble(profil_id)
+        page = RES.garder(tout, cle, champs)
+        chemin = _chemin_ressemble(profil_id)
+        chemin.parent.mkdir(exist_ok=True)
+        _ecrire(chemin, tout)
+    return jsonify(page)
 
 
 # L'OBJECTIF que la personne s'écrit (2026-12-28) : une entrée du journal comme
@@ -3511,6 +3550,7 @@ def api_ciel(profil_id):
             aspects.append({**a, "corpus": texte})
         travailler = corpus.lire("a_travailler", "a_travailler", cle_signe)
         return {
+            "cle": cle_signe,
             # Soleil, Lune, Ascendant, Mercure, Vénus et Mars seulement. Les
             # sources du corpus restent internes : on ne sert que les textes.
             "travailler": travailler and {
