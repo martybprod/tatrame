@@ -25,7 +25,7 @@
   "texte": "Côté émotions, {a} et {b} captent tout, même ce qui n'est pas dit. Une contrariété chez l'un se sent presque aussitôt chez l'autre. L'avantage, c'est un réconfort qui vient sans qu'on ait à le demander. Le risque, c'est de se noyer à deux dans la même émotion, sans personne pour respirer plus large. Ça tient bien quand l'un des deux prend un moment seul pour retrouver son calme."
  },
  "venus_eau-eau": {
-  "texte": "En amour, {a} et {b} ont besoin de sentir une vraie profondeur avant de s'ouvrir. Un lien de surface ne suffit à aucun des deux. L'avantage, c'est une intimité qui va loin, presque sans effort. Le risque, c'est de devenir possessifs ou de trop dépendre l'un de l'autre pour se sentir bien. Ça reste sain quand l'un des deux garde un espace à soi, même en étant proches."
+  "texte": "En amour, {a} et {b} ont besoin de sentir une vraie profondeur avant de s'ouvrir. Un lien de surface ne suffit à aucun des deux. L'avantage, c'est une intimité qui va loin. Le risque, c'est de devenir possessifs ou de trop dépendre l'un de l'autre pour se sentir bien. Ça reste sain quand l'un des deux garde un espace à soi, même en étant proches."
  },
  "mars_eau-eau": {
   "texte": "Quand vient le temps d'agir, {a} et {b} avancent au ressenti plus qu'au plan : on sent le bon moment plutôt qu'on le calcule. Ça donne une belle complicité dans le mouvement. L'avantage, c'est que personne ne force jamais la main de l'autre. Le risque, c'est d'attendre le moment parfait et de ne jamais bouger. Ça marche quand l'un des deux ose lancer les choses, même sans être certain à cent pour cent."
@@ -57,7 +57,7 @@
   "texte": "Quand vient le temps d'agir, {a} et {b} avancent pas à pas, sans se presser, en s'assurant que ça tient. Personne ne pousse l'autre à foncer trop vite. L'avantage, c'est un rythme qui convient aux deux, sans accrochage sur la vitesse. Le risque, c'est de rester si prudents que rien ne bouge vraiment. Ça marche quand l'un des deux ose lancer les choses un peu plus tôt que prévu."
  },
  "asc_terre-terre": {
-  "texte": "{a} et {b} donnent tous les deux une image posée, fiable, sur qui on peut compter. Les gens vous font confiance rapidement. L'avantage, c'est une crédibilité qui s'installe sans effort. Le risque, c'est de sembler un peu prévisibles, sans surprise. Ça reste intéressant quand l'un des deux ose, de temps en temps, sortir du cadre habituel."
+  "texte": "{a} et {b} donnent tous les deux une image posée, fiable, sur qui on peut compter. Les gens vous font confiance rapidement. L'avantage, c'est une crédibilité naturelle. Le risque, c'est de sembler un peu prévisibles, sans surprise. Ça reste intéressant quand l'un des deux ose, de temps en temps, sortir du cadre habituel."
  },
 
  "soleil_feu-feu": {
