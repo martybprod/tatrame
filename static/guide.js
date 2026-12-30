@@ -297,7 +297,28 @@ function marquer(v, i, valeur) {
     v.bouchees.forEach((b, k) => { if (k !== i) ETAT.lus[`${v.id}#${k}`] = b.emp; });
   }
   if (valeur) ETAT.lus[`${v.id}#${i}`] = v.bouchees[i].emp; else delete ETAT.lus[`${v.id}#${i}`];
+  noterJour(`${v.id}#${i}`, valeur);
   sauver();
+}
+
+/* Ce qui a été lu AUJOURD'HUI (2026-12-29, maquettes/lu_aujourdhui.html) :
+   un nœud se pose dans la marge du Jour, à côté de la question, et la
+   première lecture du jour trace son fil dans la rosace (une fois par jour). */
+let NOEUD_NEUF = false;
+const dateJour = () => window.TRAME_BUNDLE?.jour?.date || '';
+const lusCeJour = () => ETAT.lusJour?.date === dateJour() ? ETAT.lusJour.parties : [];
+const luCeJour = (v, i) => lusCeJour().includes(`${v.id}#${i}`);
+const questionLueCeJour = q => q.voix.some(v => v.bouchees.some((_, i) => luCeJour(v, i)));
+function noterJour(cle, valeur) {
+  const reste = lusCeJour().filter(x => x !== cle);
+  if (valeur) NOEUD_NEUF = true;
+  ETAT.lusJour = { date: dateJour(), parties: valeur ? [...reste, cle] : reste };
+}
+/* Vrai une seule fois par jour : c'est elle qui fait bouger le fil. */
+function premierFil() {
+  if (ETAT.filJour === dateJour()) return false;
+  ETAT.filJour = dateJour(); sauver();
+  return true;
 }
 
 /* Le modèle : les questions avec leurs voix résolues sur le bundle. */
@@ -355,6 +376,7 @@ function questionDuJour(B) {
   }
   const { q } = choix;
   if (MODELE.every(finie)) return { q, fini: true, pourquoi: 'Toutes tes questions sont lues. Ta rosace est complète : relis celle que tu veux.' };
+  if (questionLueCeJour(q)) return { q, fini: finie(q), pourquoi: "C'est lu pour aujourd'hui." + (finie(q) ? '' : " La suite t'attend quand tu veux.") };
   if (finie(q)) return { q, fini: true, pourquoi: "Tu l'as déjà lue. Relis-la quand tu veux, ou choisis-en une autre." };
   return { q, pourquoi: choix.pourquoi + (entamee(q) ? " Tu avais commencé à la lire : la suite t'attend." : '') };
 }
@@ -407,7 +429,7 @@ function rosace(B, opts = {}) {
   const maxV = Math.max(...MODELE.map(q => q.voix.length)), pas = Math.min(24, 76 / Math.max(1, maxV - 1));
   MODELE.forEach((q, i) => {
     const a = rot + i * 2 * Math.PI / n;
-    let px = cx, py = cy, tout = `M${cx},${cy}`, lu = `M${cx},${cy}`, continu = true;
+    let px = cx, py = cy, tout = `M${cx},${cy}`, lus = '';
     q.voix.forEach((v, k) => {
       const r = 52 + k * pas, b = a + courbe * k * .18;
       const x = cx + r * Math.cos(b), y = cy + r * Math.sin(b);
@@ -415,24 +437,21 @@ function rosace(B, opts = {}) {
       const seg = ` Q${mx.toFixed(1)},${my.toFixed(1)} ${x.toFixed(1)},${y.toFixed(1)}`;
       tout += seg;
       const ok = estLue(v);
-      if (ok && continu) lu += seg; else continu = false;
-      // Les passages partiels (2026-12-10) : une voix entamée mais coupée
-      // par le ciel allume SON segment au prorata des bouchées lues — la
-      // lecture en pause reste visible sur la rosace, elle n'attend plus.
-      if (enCours(v)) {
-        const frac = Math.min(1, nbBLues(v) / Math.max(1, v.bouchees.length));
-        fils += `<path d="M${px.toFixed(1)},${py.toFixed(1)}${seg}" pathLength="1" fill="none" stroke="${COUL[v.sys]}" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="${frac.toFixed(2)} 1" stroke-opacity=".5"/>`;
-      }
+      // Chaque voix lue a son fil ; une voix entamée l'arrête en chemin, au
+      // prorata des parties lues. Le fil du jour (opts.neuve) se trace.
+      const part = ok ? 1 : enCours(v) ? Math.min(1, nbBLues(v) / v.bouchees.length) : 0, neuf = opts.neuve === v.id;
+      if (part) lus += `<path d="M${px.toFixed(1)},${py.toFixed(1)}${seg}" pathLength="${(1 / part).toFixed(3)}" fill="none" stroke="${COUL.ciel}" stroke-width="${neuf ? 1.8 : 1.4}" stroke-linecap="round" stroke-dasharray="1 9"${neuf ? ' class="gd-neuf"' : ''}/>`;
+      if (neuf) points += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.6" fill="none" stroke="var(--encre3)" stroke-opacity=".7" stroke-width="1"/><g class="gd-neuf-point">`;
       points += enCours(v)
         ? `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.6" fill="${COUL[v.sys]}" fill-opacity=".4" stroke="${COUL[v.sys]}" stroke-width="1"/>`
         : ok
         ? `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="8" fill="${COUL[v.sys]}" opacity=".14"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.2" fill="${COUL[v.sys]}"/>`
         : `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.6" fill="none" stroke="var(--encre3)" stroke-opacity=".7" stroke-width="1"/>`;
+      if (neuf) points += '</g>';
       px = x; py = y;
     });
     fils += `<path d="${tout}" fill="none" stroke="${opts.classe === 'gd-medaillon' ? 'var(--encre3)' : 'var(--bord)'}" stroke-width="${opts.classe === 'gd-medaillon' ? 1.6 : .9}" stroke-dasharray="2 4"/>`;
-    if (lu.length > 12) fils += `<path d="${lu}" fill="none" stroke="${COUL.ciel}" stroke-width="1.4" stroke-linecap="round"`
-      + `${opts.neuve === q.id && !MOUVEMENT_REDUIT.matches ? ' class="gd-neuf" pathLength="1"' : ''}/>`;
+    fils += lus;
   });
   const total = MODELE.reduce((a, q) => a + q.voix.length, 0), nbLus = MODELE.reduce((a, q) => a + lusDe(q), 0);
   const enCoursTotal = MODELE.reduce((a, q) => a + q.voix.filter(enCours).length, 0);
@@ -496,9 +515,13 @@ function styles() {
 .gd-pt{width:8px;height:8px;border-radius:50%;flex:none}
 .gd-surtitre{font:15px var(--sans);color:var(--encre2);letter-spacing:.02em;margin-bottom:-12px}
 .gd-fin .gd-lien{font-size:15px}
-.gd-neuf{stroke-dasharray:1;stroke-dashoffset:1;animation:gd-trace 1.6s cubic-bezier(.2,0,0,1) .3s forwards}
-@keyframes gd-trace{to{stroke-dashoffset:0}}
-@media (prefers-reduced-motion:reduce){.gd-voix.depot{animation:none}.gd-prog{transition:none}}`;
+.gd-neuf{stroke-dashoffset:1} .gd-neuf-point{opacity:0}
+.gd-vue .gd-neuf{animation:gd-trace 1.8s cubic-bezier(.3,0,.2,1) .5s forwards} .gd-vue .gd-neuf-point{animation:gd-allume .8s ease 2.1s forwards}
+@keyframes gd-trace{to{stroke-dashoffset:0}} @keyframes gd-allume{to{opacity:1}}
+#guide-jour .gd-ligne{position:relative}
+.gd-noeud{position:absolute;left:-17px;top:27px;width:9px;height:9px;margin:-4.5px;border-radius:50%;background:var(--accent)}
+.gd-noeud.pose{animation:gd-pose .7s ease .25s both} @keyframes gd-pose{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.gd-noeud.pose{animation:none}.gd-neuf{stroke-dashoffset:0}.gd-neuf-point{opacity:1}.gd-vue .gd-neuf,.gd-vue .gd-neuf-point{animation:none}.gd-voix.depot{animation:none}.gd-prog{transition:none}}`;
   const st = document.createElement('style');
   st.id = 'gd-styles'; st.textContent = css;
   document.head.appendChild(st);
@@ -518,11 +541,12 @@ function carteJour() {
   MODELE = construire(B);
   if (!MODELE.length) { hote.innerHTML = ''; return; }
   const { q, pourquoi, fini } = questionDuJour(B), nom = prenom(B);
-  const p = prochaine(q);
-  hote.innerHTML = `<div class="gd-ligne"><button class="entree" type="button" data-gd="lire">
-      <span class="rang"><b class="gd-q">${esc(typo(q.q))}</b><i>${fini ? 'relire' : minutes(p.v.bouchees[p.i].mots) + ' min'}</i></span>
+  const p = prochaine(q), lu = questionLueCeJour(q);
+  hote.innerHTML = `<div class="gd-ligne">${lu ? `<span class="gd-noeud${NOEUD_NEUF ? ' pose' : ''}" aria-hidden="true"></span>` : ''}<button class="entree" type="button" data-gd="lire">
+      <span class="rang"><b class="gd-q">${esc(typo(q.q))}</b><i>${lu ? 'lu' : fini ? 'relire' : minutes(p.v.bouchees[p.i].mots) + ' min'}</i></span>
       <span class="petit gd-pourquoi">${esc(typo(pourquoi))}</span></button>
     <button class="lien-page petit ital" type="button" data-gd="trame">${nom ? 'En apprendre plus sur ' + esc(nom) : 'Toutes tes questions'}</button></div>`;
+  if (lu) NOEUD_NEUF = false;
   hote.querySelector('[data-gd="lire"]').onclick = () => ouvrir({ question: q.id });
   hote.querySelector('[data-gd="trame"]').onclick = () => ouvrir({});
 }
@@ -556,7 +580,7 @@ function fermer() {
   carteJour();
 }
 
-function pageTrame(neuve) {
+function pageTrame() {
   const B = window.TRAME_BUNDLE, g = racine();
   QUESTION_OUVERTE = null; OBS?.disconnect();
   const total = MODELE.reduce((a, q) => a + q.voix.length, 0), nbLus = MODELE.reduce((a, q) => a + lusDe(q), 0);
@@ -578,7 +602,7 @@ function pageTrame(neuve) {
       <h2>${nom ? 'La trame de ' + esc(nom) : 'Ta trame'}</h2>
       <p class="gd-sous">${qLues} question${qLues > 1 ? 's' : ''} lue${qLues > 1 ? 's' : ''} sur ${MODELE.length}${nbLus < total ? ` · il reste ≈ ${resteMin} min, par petites parties de 2 minutes` : ' · toutes tes voix sont lues'}.
         Chaque question réunit ce que ton ciel, tes nombres, tes cartes et ton animal en disent ; chaque voix lue allume un point de ta rosace.</p>
-      <div class="gd-cadre">${rosace(B, { neuve })}</div>
+      <div class="gd-cadre">${rosace(B)}</div>
       <div class="gd-legende">${Object.keys(COUL).map(k => `<span><i style="background:${COUL[k]}"></i>${{ ciel: 'ton ciel', nombre: 'tes nombres', animal: 'ton animal', carte: 'tes cartes' }[k]}</span>`).join('')}</div>
       <div class="gd-groupe">La question du jour</div>
       ${ligne(duJour)}
@@ -631,7 +655,7 @@ function pageBouchee(q, v, i) {
     </div>`;
   g.querySelector('[data-gd="compte"]').textContent = `partie ${rang} sur ${nbB}`;
   cablerBarre(g);
-  g.querySelector('.gd-lu').onclick = () => basculer(q, v, i, !bLue(v, i));
+  g.querySelector('.gd-lu').onclick = () => basculer(q, v, i, !bLue(v, i), true);
   finBouchee(q, v, i);
   g.scrollTop = 0;
   observer(q);
@@ -650,15 +674,17 @@ function finBouchee(q, v, i, neuve) {
   const autreQ = !suite && MODELE.find(x => x.id !== q.id && !finie(x));
   const voixFinie = estLue(v), questionFinie = finie(q);
   const titre = questionFinie ? (q.voix.length > 1 ? 'Toutes les voix de cette question sont lues.' : 'Cette question est lue.')
-    : voixFinie ? 'Cette voix est lue : un point de plus dans ta rosace.' : '';
+        : voixFinie ? 'Cette voix est lue : un point de plus dans ta rosace.'
+    : luCeJour(v, i) ? (nbBLues(v) > 1 ? 'Ton fil avance dans ta trame.' : 'Un nouveau fil dans ta trame.') : '';
   fin.innerHTML = `${titre ? `<p>${titre}</p>` : ''}
-    ${voixFinie ? rosace(B, { neuve }) : ''}
+    ${voixFinie || luCeJour(v, i) ? rosace(B, { neuve }) : ''}
     <div class="gd-rangee">
       ${suite ? `<button type="button" class="gd-bouton" data-gd="suite">Continuer · ${esc(court(suite.v))} · ${minutes(suite.v.bouchees[suite.i].mots)} min</button>`
         : autreQ ? `<button type="button" class="gd-bouton" data-gd="autre">${esc(typo(autreQ.q))}</button>` : ''}
       <button type="button" class="gd-bouton discret" data-gd="demain">C'est assez pour aujourd'hui</button>
     </div>
     <p class="gd-min" style="margin-top:14px"><button type="button" class="gd-lien" data-gd="tout">Lire toute la question</button> · <button type="button" class="gd-lien" data-gd="trame2">Voir ta rosace</button></p>`;
+  animerFil(fin);
   // « Continuer » vaut lecture : on a atteint la fin de la bouchée.
   const lire = () => { if (!bLue(v, i)) marquer(v, i, true); };
   fin.querySelector('[data-gd="suite"]')?.addEventListener('click', () => { lire(); pageBouchee(q, suite.v, suite.i); });
@@ -689,7 +715,7 @@ function pageEntiere(q) {
   cablerBarre(g);
   g.querySelectorAll('.gd-voix').forEach(s => {
     const v = q.voix.find(x => x.id === s.dataset.v);
-    s.querySelector('.gd-lu').onclick = () => basculer(q, v, 'tout', !estLue(v));
+    s.querySelector('.gd-lu').onclick = () => basculer(q, v, 'tout', !estLue(v), true);
   });
   finEntiere(q);
   const pos = ETAT.pos?.q === q.id ? ETAT.pos : null;
@@ -719,6 +745,7 @@ function finEntiere(q, neuve) {
          <button type="button" class="gd-bouton discret" data-gd="trame2">Voir ta rosace</button>
          ${suivante ? `<button type="button" class="gd-bouton" data-gd="suite">${esc(typo(suivante.q))}</button>` : ''}
        </div>`;
+  animerFil(fin);
   fin.querySelector('[data-gd="suite"]')?.addEventListener('click', () => pageQuestion(suivante.id));
   fin.querySelector('[data-gd="trame2"]').onclick = () => pageTrame();
 }
@@ -752,14 +779,24 @@ function observer(q) {
   g.querySelectorAll('.gd-voix, .gd-sentinelle').forEach(el => OBS.observe(el));
 }
 
+/* Le fil attend d'être sous les yeux pour se tracer. */
+function animerFil(fin) {
+  const r = fin.querySelector('.gd-rosace');
+  if (!r?.querySelector('.gd-neuf')) return;
+  const o = new IntersectionObserver(([e]) => { if (e.isIntersecting) { r.classList.add('gd-vue'); o.disconnect(); } }, { root: racine(), threshold: .6 });
+  o.observe(r);
+}
+
 /* Marquer une bouchée (i) ou toute la voix ('tout'), puis remettre la fin à jour. */
-function basculer(q, v, i, valeur) {
+function basculer(q, v, i, valeur, touche) {
   if (i === 'tout') v.bouchees.forEach((_, k) => marquer(v, k, valeur)); else marquer(v, i, valeur);
   if (!valeur) [...TEMPS.keys()].filter(k => k.startsWith(v.id + '#')).forEach(k => { TEMPS.delete(k); ENTREE.delete(k); });
   const s = racine().querySelector(`[data-v="${v.id}"]`), b = s?.querySelector('.gd-lu');
   const ok = i === 'tout' ? estLue(v) : bLue(v, i);
   if (b) { b.setAttribute('aria-pressed', String(ok)); b.textContent = ok ? 'Lue ✓' : 'Marquer comme lue'; }
-  if (i === 'tout') finEntiere(q, valeur ? q.id : null); else finBouchee(q, v, i, valeur && estLue(v) ? q.id : null);
+  const montre = valeur && (i !== 'tout' || finie(q)), neuve = montre && premierFil() ? v.id : null;
+  if (i === 'tout') finEntiere(q, neuve); else finBouchee(q, v, i, neuve);
+  if (touche && neuve) racine().querySelector('[data-gd="fin"] .gd-rosace')?.scrollIntoView({ block: 'center', behavior: MOUVEMENT_REDUIT.matches ? 'auto' : 'smooth' });
   suivreDefilement(racine());
 }
 

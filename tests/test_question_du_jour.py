@@ -6,6 +6,7 @@ thème d'un profil fictif : l'app est « rouverte » chaque matin.
 import datetime as dt
 import json
 import pathlib
+import re
 import shutil
 import subprocess
 
@@ -35,13 +36,13 @@ def bundle(tmp_path_factory):
     return r.get_json()
 
 
-def _jouer(bundle, n, lire=0, saut=1, memoire=None):
+def _jouer(bundle, n, lire=0, saut=1, memoire=None, effacer=False):
     jours = []
     for k in range(0, n * saut, saut):
         d = dt.date(2026, 12, 29) + dt.timedelta(days=k)
         # La Lune reste deux à trois jours dans une maison ; le mois personnel suit le calendrier.
         jours.append({"date": d.isoformat(), "mois": (d.month + d.year) % 9 + 1, "annee": d.year % 9 + 1,
-                      "maison": int(k * 12 / 27.3) % 12 + 1, "lire": lire})
+                      "maison": int(k * 12 / 27.3) % 12 + 1, "lire": lire, "effacer": effacer})
     r = subprocess.run(["node", "tests/guide_question.js"], cwd=RACINE, capture_output=True, text=True, timeout=60,
                        input=json.dumps({"bundle": bundle, "jours": jours, "memoire": memoire or {}}))
     assert r.returncode == 0, r.stderr[-800:]
@@ -89,3 +90,26 @@ new Function('require','console',s)(require,console)"""], cwd=RACINE, capture_ou
     assert r.returncode == 0, r.stderr[-800:]
     m = json.loads(r.stdout)
     assert _jouer(bundle, 1, 0, memoire=m)[0]["matin"]["q"] != premier["matin"]["q"]
+
+
+def test_une_fois_lue_un_noeud_se_pose_dans_la_marge_jusqu_au_soir(bundle):
+    """maquettes/lu_aujourdhui.html : rien avant la lecture, le nœud et « lu » après, plus rien le lendemain."""
+    for j in _jouer(bundle, 20, 1):
+        assert not j["matin"]["noeud"] and j["matin"]["marge"] != "lu"
+        assert j["apres"]["noeud"] and j["apres"]["marge"] == "lu"
+        assert j["apres"]["pourquoi"].startswith("C'est lu pour aujourd'hui.")
+    assert not any(j["apres"]["noeud"] for j in _jouer(bundle, 5))
+
+
+def test_marquer_non_lu_retire_le_noeud(bundle):
+    assert not any(j["efface"]["noeud"] for j in _jouer(bundle, 5, 1, effacer=True))
+
+
+def test_le_fil_ne_se_trace_qu_une_fois_par_jour(bundle):
+    jours = _jouer(bundle, 12, 1)
+    assert all(j["fil"]["trace"] == [True, False] for j in jours)
+    for j in jours:
+        fils = re.findall(r'<path[^>]*pathLength="([\d.]+)"[^>]*class="gd-neuf"', j["fil"]["dessin"])
+        # une voix entière touche son point ; une partie s'arrête en chemin
+        assert len(fils) == 1 and (float(fils[0]) == 1) == j["fil"]["complet"]
+    assert {j["fil"]["complet"] for j in jours} == {True, False}
