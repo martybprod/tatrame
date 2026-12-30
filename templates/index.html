@@ -652,6 +652,31 @@ details.geste-plie .geste{margin-top:10px}
 .carnet-petite .chev-plein{position:absolute;right:18px;top:50%}
 .carnet-extrait{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-size:17px;line-height:32px;color:var(--accent-doux);margin-top:4px}
 
+/* ═══ RELIRE SON CHEMIN (2026-12-30, maquettes/relecture_temps.html, static/carnet.js) :
+   une page ancienne revient, un fil la relie à la réponse, l'année se lit en cercle ═══ */
+#echo-jour:empty{display:none}
+.echo{display:block;width:100%;background:none;border:0;border-top:1px solid rgba(179,166,138,.16);margin-top:14px;padding:18px 0 6px;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.echo .carnet-extrait{-webkit-line-clamp:2;margin-top:6px}
+.echo .carnet-ctx{padding-right:20px;position:relative} .echo .carnet-ctx::after{content:'›';position:absolute;right:0;top:0;color:var(--accent-doux);font-style:normal;font-size:20px}
+.echo:focus-visible,.temps .lien-page:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px}
+.temps{position:relative} .temps .carnet-but{margin:4px 0 0} .temps.avant{padding-bottom:40px}
+.temps>i{position:absolute;left:-12px;top:11px;width:11px;height:11px;margin:-5.5px;border-radius:50%;background:var(--accent);z-index:2}
+.temps>i.vide{background:#211c16;border:1px solid var(--accent-doux)}
+.temps.avant::before{content:'';position:absolute;left:-12px;top:11px;bottom:-11px;width:1px;background:var(--accent);transform:scaleY(0);transform-origin:top;opacity:.85}
+.reliees .temps.avant::before{transform:none} .reliees .temps>i.vide{background:var(--accent)}
+.reliees.neuves .temps.avant::before{transition:transform 1.6s cubic-bezier(.3,0,.2,1) .3s} .reliees.neuves .temps>i.vide{transition:background .6s ease 1.8s}
+.temps h3{font-family:var(--serif);font-weight:400;font-size:20px;line-height:28px;margin:10px 0 8px;color:var(--encre)}
+.temps .carnet-but + .lien-page{margin-top:14px}
+.anneau{display:block;width:calc(100% + 16px);max-width:360px;height:auto;margin:0 auto 10px -8px;overflow:visible}
+.anneau text{font-family:var(--serif);font-size:15px;fill:var(--encre2);text-anchor:middle;dominant-baseline:central}
+.anneau .m{cursor:pointer;outline:none} .anneau .m .fond{fill:transparent} .anneau .m[aria-pressed=true] text{fill:var(--accent-doux)} .anneau .m[aria-pressed=true] .fond{fill:rgba(217,185,92,.09)}
+.anneau .m:focus-visible .fond{stroke:var(--accent-doux)}
+.anneau .fil-neuf{stroke-dasharray:1;stroke-dashoffset:1;animation:fil-annee 2s cubic-bezier(.3,0,.2,1) .5s forwards} @keyframes fil-annee{to{stroke-dashoffset:0}}
+.annee-mot{border-top:1px solid var(--bord);padding:14px 0 6px} .annee-mot .carnet-main{color:var(--accent-doux);margin:2px 0 6px} .annee-mot .carnet-lu{color:var(--encre)}
+.annee-mot .plie{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
+.annees-voisines{display:flex;justify-content:space-between;min-height:0}
+@media (prefers-reduced-motion:reduce){.reliees.neuves .temps.avant::before,.reliees.neuves .temps>i.vide{transition:none}.anneau .fil-neuf{animation:none;stroke-dashoffset:0}}
+
 /* ═══ JOURNAL — « un carnet du soir » (Martin, 2026-08-30). Ouvert dans
    #angle-plein, même carte papier2, mais rhabillé pour la douceur : titre
    serif, zone d'écriture « page » à filet doré (pas de bordure dure), bouton
@@ -3537,7 +3562,8 @@ async function chargerEntreesJournal() {
   entrees.forEach(e => {
     const bouton = document.getElementById(`journal-suppr-${e.id}`);
     if (bouton) bouton.onclick = (ev) => { ev.stopPropagation(); supprimerEntreeJournal(e.id); };
-    const ouvrir = () => e.objectif ? carnetRelire(e, entrees) : ouvrirNoteJournal(e);
+    const ancienne = e.reponse_a && entrees.find(x => x.id === e.reponse_a);
+    const ouvrir = () => e.objectif ? carnetRelire(e, entrees) : ancienne ? carnetReliees(ancienne, e) : ouvrirNoteJournal(e);
     // La carte entière (et la pilule, qui en fait partie) rouvre la note :
     // date + message d'origine + note, dans le même plein écran (2026-11-25).
     const carte = document.getElementById(`journal-entree-${e.id}`);
@@ -3601,6 +3627,7 @@ async function supprimerEntreeJournal(id) {
   await fetch(`/api/journal/${profilId}/${id}`, {method: 'DELETE'});
   await chargerEntreesJournal();
   if (id.startsWith('objectif-')) window.carnetRafraichir?.();
+  window.carnetEcho?.();
 }
 
 // Le message d'où vient le crayon cliqué, pour toute la session d'écriture en
@@ -4017,6 +4044,7 @@ function brancherMotsJour(brouillon) {
       if (!rep.ok || r.erreur) throw new Error(r.erreur || '');
       if (c.value.trim() === texte) c.value = '';
       etat.textContent = "C'est dans ton journal.";
+      window.carnetEcho?.();
     } catch (e) {
       etat.textContent = e.message === 'verrouille' ? 'Reconnecte-toi à ton compte pour garder ces mots.'
         : "Tes mots sont encore sur la page : ils n'ont pas pu être gardés. Réessaie dans un instant.";
@@ -4458,7 +4486,7 @@ async function chargerJour(donnees) {
       placeholder="Ce que la journée t'inspire…"></textarea></div>
     <div class="jour-garder"><button type="button" class="lien-page petit ital" id="bouton-journal">Relire ton journal</button>
       <button type="button" class="lien-page" id="jour-garder" disabled>Garder ces mots</button></div>
-    <p class="petit" id="jour-mots-etat" role="status"></p></div>`;
+    <p class="petit" id="jour-mots-etat" role="status"></p><div id="echo-jour"></div></div>`;
   html += piedJour(true);
 
   if (j.manque && j.manque.length) {
@@ -4473,6 +4501,7 @@ async function chargerJour(donnees) {
   vueJour.dataset.profil = profilId;
   brancherMotsJour(brouillon);
   $('#bouton-journal').onclick = () => ouvrirJournal();
+  window.carnetEcho?.();
 
   /* Le contenu de l'écran d'accueil : l'essentiel seulement (date, chapô,
      miroir, éventuellement En action) — les dépliants secondaires restent

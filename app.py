@@ -47,6 +47,7 @@ from moteur import familles as FAMILLES
 from moteur import jour as J
 from moteur import numerologie as NUM
 from moteur import objectifs as OBJ
+from moteur import relecture as RELECTURE
 from moteur import tarot as TAR
 from moteur import mineurs as MIN
 from moteur import synthese
@@ -1075,6 +1076,9 @@ def api_journal_ajouter(profil_id):
         entree["origine"] = origine
     with _VERROU_JOURNAL:
         entrees = _lire_journal(profil_id)
+        # La réponse à une page plus ancienne (moteur/relecture.py) garde son fil.
+        if body.get("reponse_a") in [e["id"] for e in entrees]:
+            entree["reponse_a"] = body["reponse_a"]
         entrees.append(entree)
         _ecrire(_chemin_journal(profil_id), entrees)
     return jsonify(entree)
@@ -1089,6 +1093,25 @@ def api_journal_supprimer(profil_id, entree_id):
             return jsonify({"erreur": "introuvable"}), 404
         _ecrire(_chemin_journal(profil_id), restantes)
     return jsonify({"ok": True})
+
+
+@app.get("/api/journal/<profil_id>/chemin")
+def api_journal_chemin(profil_id):
+    """La page ancienne qui revient ce mois-ci, s'il y en a une, et les nombres de chaque
+    année écrite. `?date=` : le jour de l'appareil. Sous /api/journal/ : même verrou."""
+    profil = _charger(profil_id)
+    if not profil:
+        return jsonify({"erreur": "profil inconnu"}), 404
+    try:
+        date = _date_demandee()
+    except ValueError:
+        return jsonify({"erreur": "Date invalide."}), 400
+    n = profil.get("naissance") or {}
+    naissance = (n["jour"], n["mois"]) if n.get("jour") and n.get("mois") else None
+    entrees = _lire_journal(profil_id)
+    return jsonify({"date": date.isoformat(), "pages": len(entrees),
+                    "echo": RELECTURE.page_a_relire(entrees, date, naissance),
+                    "annees": RELECTURE.annees(entrees, date, naissance)})
 
 
 # L'OBJECTIF que la personne s'écrit (2026-12-28) : une entrée du journal comme
@@ -1223,6 +1246,15 @@ def api_objectif_completer(profil_id, entree_id):
     et les tirages ne se modifient pas : ils sont l'instantané d'un moment.
     """
     corps = _corps_json()
+    if corps.get("dort") is True:          # « Laisser dormir cette page » : toute page, jamais ses mots
+        with _VERROU_JOURNAL:
+            entrees = _lire_journal(profil_id)
+            entree = next((e for e in entrees if e["id"] == entree_id), None)
+            if entree is None:
+                return jsonify({"erreur": "introuvable"}), 404
+            entree.setdefault("dort", dt.datetime.now(TEMPS.fuseau(FUSEAU_APP)).isoformat())
+            _ecrire(_chemin_journal(profil_id), entrees)
+        return jsonify(entree)
     presents = [c for c in ("pas", "bilan") if c in corps]
     if len(presents) != 1:
         return jsonify({"erreur": "Rien à garder."}), 400

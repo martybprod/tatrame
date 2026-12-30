@@ -467,12 +467,12 @@ function reprendre(texte) {
 }
 
 /* ─── Garder ─── Les mots ne quittent le champ qu'une fois reçus par le serveur. */
-async function envoyer(methode, chemin, corps, cle) {
+async function envoyer(methode, route, corps, cle, pid = pages.profil) {
   const bouton = $('#carnet-garder'), avertir = t => { const m = $('#carnet-msg'); if (m) m.textContent = t; };
-  bouton.disabled = true;
+  if (bouton) bouton.disabled = true;
   avertir('');
   try {
-    const r = await fetch(`/api/journal/${pages.profil}${chemin && '/' + chemin}`, {
+    const r = await fetch(`/api/journal/${pid}${route && '/' + route}`, {
       method: methode, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corps) });
     const d = await r.json().catch(() => ({}));
     if (r.ok) { delete brouillons[cle]; return d; }
@@ -481,7 +481,7 @@ async function envoyer(methode, chemin, corps, cle) {
   } catch (e) {
     avertir('Pas de connexion pour le moment. Tes mots restent ici, tu pourras les garder dès son retour.');
   }
-  bouton.disabled = false;
+  if (bouton) bouton.disabled = !!$('#echo-mots') && !$('#echo-mots').value.trim();
   return null;
 }
 
@@ -588,7 +588,192 @@ window.carnetRelire = function (e, entrees) {
   $('#carnet-retour').onclick = () => ouvrirJournal();
 };
 
+/* ─── Relire son chemin (2026-12-30) ───
+   Maquette approuvée : maquettes/relecture_temps.html. Une fois par mois au plus, une page
+   ancienne revient sous « Ton journal » ; le serveur la choisit (moteur/relecture.py).
+   La personne y répond si elle veut : un fil relie alors les deux pages, ici et dans
+   « Le tour de ton année ». L'app rapporte ses mots, sans les compter ni les interpréter. */
+let chemin = null;                              // { date, pages, echo, annees, profil }
+const jourPage = e => local((e.objectif?.periode || e.cree_le).slice(0, 10));
+const enTexte = d => `${jourMois(d)} ${d.getFullYear()}`;
+const nombreDu = d => chemin?.annees[d.getFullYear()]?.mois[d.getMonth()];
+const deLaPage = d => (/^[aeiouâéè]/.test(MOIS[d.getMonth()]) ? "d'" : 'de ') + MOIS[d.getMonth()];
+
+window.carnetEcho = async function () {
+  const pid = profilId, zone = $('#echo-jour');
+  if (!zone) return;
+  try {
+    const r = await fetch(`/api/journal/${pid}/chemin?date=${aujourdhui()}`);
+    if (pid !== profilId) return;
+    if (!r.ok) { $('#echo-jour')?.replaceChildren(); return; }
+    chemin = { ...await r.json(), profil: pid };
+  } catch (e) { return; }                       // hors connexion : ce qui est déjà là reste
+  if (pid === profilId) dessinerEcho();
+};
+function dessinerEcho() {
+  const zone = $('#echo-jour');
+  if (!zone || chemin?.profil !== profilId) return;
+  const { echo, pages: combien } = chemin;
+  let bloc = '';
+  if (echo) {
+    const d = jourPage(echo.page), ici = local(chemin.date), memeAn = d.getFullYear() === ici.getFullYear();
+    const mois = MOIS[d.getMonth()] + (memeAn ? '' : ` ${d.getFullYear()}`);
+    const ctx = echo.reponse ? `Aujourd'hui, tu as répondu à ta page ${echo.raison === 'mois' ? deLaPage(d) : `du ${jourMois(d)}`}`
+      : echo.raison === 'mois' ? `En ${mois}, tu vivais aussi un mois ${nombreDu(d)}. Tu écrivais` : 'Il y a trois mois, tu écrivais';
+    bloc = `<button type="button" class="echo" id="echo-ouvrir"><span class="carnet-ctx">${ctx}</span>
+      <span class="carnet-main carnet-extrait">${T((echo.reponse || echo.page).texte)}</span></button>`;
+  }
+  zone.innerHTML = bloc + (combien ? '<button type="button" class="lien-page petit ital" id="annee-tour">Voir ton année</button>' : '');
+  if (bloc) $('#echo-ouvrir').onclick = pageEcho;
+  if (combien) $('#annee-tour').onclick = () => tourAnnee();
+}
+
+/* Les deux moments, l'un sous l'autre. */
+function deuxPages(page, titres, suite, liees) {
+  return `<div class="deux-pages${liees ? ' reliees' : ''}"><div class="temps avant"><i></i><span class="carnet-ctx">${titres[0]}</span>
+      <p class="carnet-main carnet-but">${T(page.texte)}</p></div>
+    <div class="temps"><i class="${liees ? '' : 'vide'}"></i><span class="carnet-ctx">${titres[1]}</span><div id="echo-suite">${suite}</div></div></div>`;
+}
+const reponseHTML = r => `<p class="carnet-main carnet-but">${T(r.texte)}</p>
+  <button type="button" class="lien-page" id="echo-annee">Voir ces deux pages dans ton année</button>`;
+function titresEcho({ page, raison }) {
+  const d = jourPage(page), ici = local(chemin.date), nom = x => `${majuscule(MOIS[x.getMonth()])} ${x.getFullYear()}`;
+  return raison === 'mois' ? [`${nom(d)}, un mois ${nombreDu(d)}`, `${nom(ici)}, de nouveau un mois ${nombreDu(ici)}`]
+    : [`Le ${enTexte(d)}`, `Aujourd'hui, le ${jourMois(ici)}`];
+}
+function pageEcho() {
+  const e = chemin.echo, d = jourPage(e.page), ici = local(chemin.date);
+  const pourquoi = e.raison === 'mois'
+    ? `Tes mois personnels suivent un cycle de 1 à 9. ${majuscule(MOIS[ici.getMonth()])} est pour toi un mois ${nombreDu(ici)}, comme ${MOIS[d.getMonth()]}${
+      d.getFullYear() === ici.getFullYear() ? '' : ' ' + d.getFullYear()}. Le même climat revient, et tu peux voir comment tu le vis cette fois-ci.`
+    : "Tu as écrit ces mots il y a trois mois. Ta Trame te les rapporte pour que tu les relises avec tes yeux d'aujourd'hui.";
+  ouvrirAnglePlein('', feuille('Une page de ton carnet', `${deuxPages(e.page, titresEcho(e), e.reponse ? reponseHTML(e.reponse)
+    : `<h3>En relisant ces mots, qu'est-ce qui te vient\u00a0?</h3>
+      ${champ('echo-mots', 'Répondre à ta page', "Quelques mots, si le cœur t'en dit…")}${message}
+      <div class="carnet-pied"><button type="button" class="carnet-discret" id="echo-dormir">Laisser dormir cette page</button>
+        <button type="button" class="carnet-garder" id="carnet-garder">Garder ces mots</button></div>`, !!e.reponse)}
+    <button type="button" class="carnet-discret" id="echo-pourquoi" aria-expanded="false">Pourquoi cette page\u00a0?</button>
+    <div class="carnet-source" id="echo-source" hidden><p>${pourquoi}</p></div>`), 'carnet');
+  $('.angle-plein-corps').scrollTop = 0;
+  clic('echo-pourquoi', ev => { const s = $('#echo-source'); s.hidden = !s.hidden; ev.currentTarget.setAttribute('aria-expanded', !s.hidden); });
+  clic('echo-annee', () => tourAnnee({ reponse: e.reponse }));
+  clic('echo-dormir', dormir);
+  if (!e.reponse) lier('echo-mots', 'echo' + e.page.id, garderReponse);
+}
+async function garderReponse(texte, cle) {
+  const pid = chemin.profil, page = chemin.echo.page;
+  const r = await envoyer('POST', '', { texte, reponse_a: page.id }, cle, pid);
+  if (!r || pid !== profilId) return;
+  chemin.echo.reponse = r;
+  dessinerEcho();
+  const deux = $('#angle-plein.ouvert .deux-pages');
+  if (!deux || !$('#echo-suite')) return;
+  $('#echo-suite').innerHTML = reponseHTML(r);
+  clic('echo-annee', () => tourAnnee({ reponse: r, neuf: true }));
+  void deux.offsetHeight;                       // la page d'abord sans fil, puis le fil descend
+  deux.classList.add('reliees', 'neuves');
+}
+async function dormir() {
+  const pid = chemin.profil;
+  if (!await envoyer('PATCH', chemin.echo.page.id, { dort: true }, '', pid) || pid !== profilId) return;
+  chemin.echo = null;
+  dessinerEcho();
+  fermerAnglePlein();
+}
+/* Depuis le journal : une réponse se relit avec la page qui l'a inspirée. */
+window.carnetReliees = function (page, reponse) {
+  ouvrirAnglePlein('', feuille('Deux pages de ton carnet', `${deuxPages(page, [page, reponse].map(e => `Le ${enTexte(jourPage(e))}`),
+    `<p class="carnet-main carnet-but">${T(reponse.texte)}</p>`, true)}
+    <div class="carnet-pied"><button type="button" class="carnet-discret" id="carnet-retour">Revenir au journal</button></div>`), 'carnet');
+  $('.angle-plein-corps').scrollTop = 0;
+  $('#carnet-retour').onclick = () => ouvrirJournal();
+};
+
+/* ─── Le tour de ton année ─── un point par page, un nœud par objectif du mois ou de
+   l'année, un fil entre une page et sa réponse. `neuf` : ce fil-là se trace. */
+const ABREGES = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
+const angleDu = d => -Math.PI / 2 + (d.getMonth() + (d.getDate() - 1) / 31) * Math.PI / 6;
+const surCercle = (a, r) => [160 + r * Math.cos(a), 160 + r * Math.sin(a)].map(x => +x.toFixed(1));
+async function tourAnnee({ annee, reponse, neuf } = {}) {
+  const pid = profilId;
+  let entrees;
+  try {
+    const r = await fetch(`/api/journal/${pid}`);
+    if (!r.ok) throw new Error();
+    entrees = await r.json();
+    if (pid !== profilId) return;
+  } catch (e) {
+    if (pid === profilId) ouvrirAnglePlein('', feuille('Le tour de ton année', "<p class=\"carnet-invite\">Ton année s'ouvrira dès que la connexion reviendra.</p>"), 'carnet');
+    return;
+  }
+  const ici = local(chemin.date), par = new Map(entrees.map(e => [e.id, e]));
+  const ans = [...new Set([ici.getFullYear(), ...entrees.map(e => jourPage(e).getFullYear())])].sort();
+  annee = annee || ici.getFullYear();
+  const lesPages = entrees.filter(e => jourPage(e).getFullYear() === annee).sort((a, b) => jourPage(a) - jourPage(b) || (a.cree_le < b.cree_le ? -1 : 1));
+  const nombres = chemin.annees[annee];
+  const occupes = lesPages.map(e => jourPage(e).getMonth());
+  let choisi = annee === ici.getFullYear() ? ici.getMonth() : occupes[occupes.length - 1] ?? 0;
+  const noeud = e => ['mois', 'annee'].includes(e.objectif?.duree);
+  const secteurs = ABREGES.map((nom, i) => {
+    const a = -Math.PI / 2 + i * Math.PI / 6, b = a + Math.PI / 6;
+    const [p, q, r, s, t, u, v] = [[a, 142], [b, 142], [b, 92], [a, 92], [(a + b) / 2, 125], [a, 100], [a, 108]].map(x => surCercle(...x));
+    return `<g class="m" data-m="${i}" role="button" tabindex="0" aria-pressed="${i === choisi}" aria-label="${majuscule(MOIS[i])}">
+      <path class="fond" d="M${p}A142,142 0 0 1 ${q}L${r}A92,92 0 0 0 ${s}Z"/><path d="M${u}L${v}" stroke="var(--encre3)" stroke-width=".8"/><text x="${t[0]}" y="${t[1]}">${nom}</text></g>`;
+  }).join('');
+  const fils = lesPages.filter(e => par.has(e.reponse_a) && jourPage(par.get(e.reponse_a)).getFullYear() === annee).map(e => {
+    const trace = neuf && reponse?.id === e.id;
+    return `<path d="M${surCercle(angleDu(jourPage(par.get(e.reponse_a))), 104)} Q160,160 ${surCercle(angleDu(jourPage(e)), 104)}" pathLength="1"${trace ? ' class="fil-neuf"' : ''} fill="none" stroke="var(--accent)" stroke-width="1.3" stroke-linecap="round" opacity=".85"/>`;
+  }).join('');
+  const points = lesPages.map(e => {
+    const [x, y] = surCercle(angleDu(jourPage(e)), 104);
+    return noeud(e) ? `<circle cx="${x}" cy="${y}" r="5" fill="var(--accent)"/>`
+      : `<circle cx="${x}" cy="${y}" r="3.6" fill="#211c16" stroke="var(--accent-doux)" stroke-width="1.2"/>`;
+  }).join('');
+  const voisine = (n, avant) => ans.includes(n) ? `<button type="button" class="lien-page petit ital" data-an="${n}">${avant ? `‹ ${n}` : `${n} ›`}</button>` : '<span></span>';
+  const voisines = ans.includes(annee - 1) || ans.includes(annee + 1) ? `<div class="annees-voisines">${voisine(annee - 1, true)}${voisine(annee + 1)}</div>` : '';
+  ouvrirAnglePlein('', feuille('Le tour de ton année', `<svg class="anneau" viewBox="0 0 320 320" role="group" aria-label="Ton année ${annee}">
+      <circle cx="160" cy="160" r="104" fill="none" stroke="var(--bord)"/>${secteurs}${fils}<g pointer-events="none">${points}</g>
+      <circle cx="160" cy="160" r="33" fill="#241f19"/><text x="160" y="${nombres ? 153 : 160}" style="font-size:22px;fill:var(--encre)">${annee}</text>
+      ${nombres ? `<text x="160" y="175">année ${nombres.annee}</text>` : ''}</svg>${voisines}<div id="annee-mois" aria-live="polite"></div>
+    <p class="carnet-source"><span style="color:var(--accent)">●</span> un objectif du mois ou de l'année · ○ une page de ton journal<br>Un fil relie deux pages quand tu as répondu à l'une d'elles.</p>`), 'carnet');
+  $('.angle-plein-corps').scrollTop = 0;
+
+  const titre = e => ({ annee: "Ton objectif de l'année", mois: 'Ton objectif du mois', semaine: `Ton objectif, semaine du ${e.objectif && joursSemaine(e.objectif.periode)}` })[e.objectif?.duree]
+    || `Le ${jourMois(jourPage(e))}`;
+  const lien = e => {
+    const autres = [par.get(e.reponse_a), ...entrees.filter(x => x.reponse_a === e.id)].filter(Boolean).map(jourPage)
+      .map(d => d.getFullYear() === annee ? jourMois(d) : enTexte(d));
+    return autres.length ? `<span class="carnet-ctx">Un fil la relie au ${autres.join(' et au ')}.</span>` : '';
+  };
+  const montrer = () => {
+    const n = nombres?.mois[choisi], du = lesPages.filter(e => jourPage(e).getMonth() === choisi);
+    du.sort((a, b) => noeud(b) - noeud(a));
+    $('#annee-mois').innerHTML = `<h2 class="carnet-titre">${majuscule(MOIS[choisi])}${n ? `, un mois ${n}` : ''}</h2>${du.map(e => `<div class="annee-mot">
+      <span class="carnet-ctx">${titre(e)}</span><p class="carnet-main plie">${T(e.texte)}</p>${e.objectif?.bilan
+      ? `<span class="carnet-ctx">À la fin, tu as ajouté</span><p class="carnet-main carnet-lu plie">${T(e.objectif.bilan.texte)}</p>` : ''}${lien(e)}</div>`).join('')
+      || '<p class="carnet-invite">Une page blanche.</p>'}`;
+    // Une longue page se déplie sur place.
+    document.querySelectorAll('#annee-mois .plie').forEach(p => {
+      if (p.scrollHeight <= p.clientHeight + 4) return;
+      p.insertAdjacentHTML('afterend', '<button type="button" class="carnet-discret">Lire la suite</button>');
+      p.nextElementSibling.onclick = ev => { p.classList.remove('plie'); ev.currentTarget.remove(); };
+    });
+  };
+  document.querySelectorAll('.anneau .m').forEach(g => {
+    const choisir = () => {
+      choisi = +g.dataset.m;
+      document.querySelectorAll('.anneau .m').forEach(x => x.setAttribute('aria-pressed', x === g));
+      montrer();
+    };
+    g.onclick = choisir;
+    g.onkeydown = ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); choisir(); } };
+  });
+  document.querySelectorAll('[data-an]').forEach(b => { b.onclick = () => tourAnnee({ annee: +b.dataset.an }); });
+  montrer();
+}
+
 /* Ce fichier peut arriver APRÈS la page du jour (bundle déjà en mémoire, fichier neuf
    après une mise à jour) : l'appel de chargerJour() est alors tombé dans le vide. */
+window.carnetEcho();
 window.carnetRafraichir();
 })();
