@@ -121,7 +121,7 @@ def mesures(phrases):
     return {
         "phrases": len(phrases),
         "tirets": sum(len(re.findall(r"—", p)) for p in phrases) / n * 100,
-        "deux_points": sum(len(re.findall(r"\w\s*:", p)) for p in phrases) / n * 100,
+        "deux_points": sum(len(re.findall(r"\w\s*:(?!\s*«)", p)) for p in phrases) / n * 100,   # « : » avant une parole citée n'est pas une chute
         "abstrait": sum(1 for p in phrases if ABSTRAIT_EN_SUJET.match(p)) / n * 100,
         "verdict_nie": sum(1 for p in phrases if p.startswith("Ce n'est ")) / n * 100,
         # « langage clair » : une phrase de plus de 22 mots se lit mal (Cutts,

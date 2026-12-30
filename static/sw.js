@@ -99,7 +99,8 @@ self.addEventListener("activate", (event) => {
 // v32 → v33 (pages) le 2026-12-29 : le signet dit le calcul du Cap et l'origine d'un héritage.
 // v33 → v34 (pages) le 2026-12-29 : les signes centrés dans la marge.
 // v34 → v35 (pages) le 2026-12-30 : relire son chemin, et le tour de l'année.
-const CACHE_PAGES = "tatrame-pages-v35";     // la page elle-même (SWR)
+// v35 → v36 (pages) le 2026-12-30 : T'y exercer un peu, et le crayon de la semaine.
+const CACHE_PAGES = "tatrame-pages-v36";     // la page elle-même (SWR)
 const CACHE_STATIQUE = "tatrame-statique-v4"; // ?v= — immuable, cache-d'abord
 const CACHE_JOUR = "tatrame-jour-v5";       // le bundle du jour (repli hors-ligne)
 

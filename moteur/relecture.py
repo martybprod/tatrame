@@ -35,6 +35,8 @@ def raison(page, date, naissance):
 
 def page_a_relire(entrees, date, naissance):
     """{page, reponse, raison} ou None. `naissance` : (jour, mois), ou None."""
+    # Un moment choisi pour s'exercer et ses suites (moteur/exercices.py) ne disent rien, seuls.
+    entrees = [e for e in entrees if not e.get("exercice") and not e.get("retour")]
     ici = _mois(date)
     par_id = {e["id"]: e for e in entrees}
     du_mois = [e for e in entrees if e.get("reponse_a") and _mois(jour_de(e)) == ici]

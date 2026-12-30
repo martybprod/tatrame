@@ -1,0 +1,877 @@
+{
+ "_charte": "data/corpus/CHARTE.md",
+ "_note": "« T'y exercer un peu » : un geste par question de a_travailler.json. Maquette : maquettes/sexercer.html. Écrits et reformulés le 2026-12-30. Sans source_idee, le geste met en pratique la même idée que sa question.",
+ "sexercer_final": {
+  "texte": "Et un geste vient plus facilement quand on a choisi son moment d'avance.",
+  "source_livre": "d'après James Clear",
+  "source_idee": "§1.18"
+ },
+ "sexercer": {
+  "soleil_belier": {
+   "avec_toi": {
+    "geste": "Tu peux choisir un seul de tes projets commencés et le mettre bien en vue. Chaque fois que tu passes devant, tu lui consacres cinq minutes, ou tu regardes simplement si l'envie est toujours là.",
+    "pourquoi": "L'envie qui revient te montre quel projet compte encore pour toi. Les autres projets peuvent attendre, ou laisser leur place.",
+    "source_livre": "d'après Elizabeth Gilbert"
+   },
+   "avec_les_autres": {
+    "geste": "Quand une idée te vient, tu peux la raconter à quelqu'un avant de te lancer, et lui demander ce qui lui plairait dans ce projet. Cette personne aura peut-être envie d'y prendre part.",
+    "pourquoi": "Avec quelqu'un à tes côtés, l'élan dure plus longtemps, même quand la nouveauté est passée.",
+    "source_livre": "d'après Brené Brown"
+   }
+  },
+  "soleil_taureau": {
+   "avec_toi": {
+    "geste": "Tu peux changer un détail d'une habitude que tu aimes : un autre chemin, une autre tasse, une autre musique. Le reste de ta journée garde sa forme.",
+    "pourquoi": "Un petit changement réveille le plaisir d'une habitude. Tu la redécouvres, au lieu de la faire sans y penser.",
+    "source_livre": "d'après Sonja Lyubomirsky"
+   },
+   "avec_les_autres": {
+    "geste": "Tu peux demander à quelqu'un que tu aimes de te faire découvrir un de ses plaisirs : une chanson, un plat ou un coin de promenade. Essaie, puis raconte-lui ce que tu as aimé.",
+    "pourquoi": "Une découverte se savoure deux fois : quand tu la vis, puis quand tu partages ton plaisir avec la personne qui te l'a fait connaître.",
+    "source_livre": "d'après Robert A. Emmons"
+   }
+  },
+  "soleil_gemeaux": {
+   "avec_toi": {
+    "geste": "Tu peux consacrer quinze minutes à un seul de tes intérêts, toujours le même. Note sur une feuille les autres idées qui te passent par la tête. Elles t'attendront.",
+    "pourquoi": "La curiosité grandit quand on lui fait un peu de place. En revenant au même sujet, tu découvres ce qui te plaît vraiment.",
+    "source_livre": "d'après Elizabeth Gilbert"
+   },
+   "avec_les_autres": {
+    "geste": "Dans une conversation qui te plaît, tu peux rester un peu plus longtemps sur le même sujet. Une petite phrase suffit : « Raconte-moi la suite. »",
+    "pourquoi": "Quand une personne a toute ton attention, elle va plus loin dans ce qu'elle raconte. Et toi, tu découvres ce qu'une conversation rapide laisse passer.",
+    "source_livre": "d'après Gary Chapman",
+    "source_idee": "§18.24"
+   }
+  },
+  "soleil_cancer": {
+   "avec_toi": {
+    "geste": "Après une parole qui t'a fait mal, tu peux poser une main sur ton cœur et te dire simplement : « Ça m'a fait de la peine. » Puis demande-toi ce qui te ferait du bien dans l'heure qui vient.",
+    "pourquoi": "Reconnaître ta peine telle qu'elle est t'aide à comprendre ce dont tu as besoin. C'est une première façon de prendre soin de toi.",
+    "source_livre": "d'après Kristin Neff"
+   },
+   "avec_les_autres": {
+    "geste": "Quand quelque chose te fait de la peine, tu peux le dire en partant de ce que tu ressens : « Ça m'a fait de la peine quand… » Une petite chose récente, avec quelqu'un en qui tu as confiance, est un bon début.",
+    "pourquoi": "Quand tu parles de ta peine, la personne peut enfin y répondre. Une fois cette peine entendue, la confiance revient plus facilement.",
+    "source_livre": "d'après Dr. Sue Johnson"
+   }
+  },
+  "soleil_lion": {
+   "avec_toi": {
+    "geste": "Tu peux faire une chose que tu aimes, sans la montrer à personne : chanter, dessiner ou préparer un plat pour toi. Prends un instant pour remarquer ce que tu ressens en la faisant.",
+    "pourquoi": "Le plaisir de faire t'appartient. Il est là, que quelqu'un te félicite ou non.",
+    "source_livre": "d'après Kristin Neff"
+   },
+   "avec_les_autres": {
+    "geste": "Quand quelqu'un fait une chose qui te touche, tu peux lui dire précisément ce que tu as vu : « J'ai remarqué que tu as pris le temps de m'attendre. »",
+    "pourquoi": "Un compliment qui décrit un geste précis fait plus de bien qu'un simple bravo. La personne comprend ce que son geste t'a apporté.",
+    "source_livre": "d'après Faber & Mazlish",
+    "source_idee": "§17.33"
+   }
+  },
+  "soleil_vierge": {
+   "avec_toi": {
+    "geste": "Le soir, tu peux noter une chose que tu as bien faite, même toute petite. Écris simplement ce que tu as fait, comme tu le raconterais à un ami.",
+    "pourquoi": "Ton attention va vite vers ce qui reste à améliorer. En notant une réussite, tu prends aussi le temps de voir ce qui va bien.",
+    "source_livre": "d'après Brené Brown"
+   },
+   "avec_les_autres": {
+    "geste": "Tu peux confier une petite tâche en expliquant simplement le résultat que tu souhaites, puis laisser la personne choisir comment s'y prendre. À la fin, remarque une chose qu'elle a faite autrement que toi et qui fonctionne bien.",
+    "pourquoi": "Une personne qui choisit sa façon de faire y met du sien. Et toi, tu retrouves de l'énergie pour le reste.",
+    "source_livre": "d'après Stephen R. Covey"
+   }
+  },
+  "soleil_balance": {
+   "avec_toi": {
+    "geste": "Avant de répondre « comme tu veux », tu peux te demander ce qui te tente, toi. Le choix d'un film ou d'un repas est un bon point de départ.",
+    "pourquoi": "Tes envies se font entendre quand tu prends le temps de les écouter. En leur faisant une place dans les petites choses, tu les reconnais plus facilement dans les grandes.",
+    "source_livre": "d'après Sonja Lyubomirsky"
+   },
+   "avec_les_autres": {
+    "geste": "À la prochaine petite demande qui ne te tente pas, tu peux répondre avec chaleur : « Merci d'avoir pensé à moi. Cette fois, je passe mon tour. »",
+    "pourquoi": "Tu refuses une demande, et la personne garde toute sa place auprès de toi. Après un petit refus, les plus grands deviennent plus faciles à dire.",
+    "source_livre": "d'après Patrice Ras"
+   }
+  },
+  "soleil_scorpion": {
+   "avec_toi": {
+    "geste": "Tu peux confier une petite chose à une personne avec qui tu aimerais retrouver un lien, puis observer comment elle en prend soin. Si cela se passe bien, tu pourras lui confier autre chose.",
+    "pourquoi": "La confiance revient peu à peu, dans de petits moments où une personne est là pour toi. Tu avances à ton rythme, une chose à la fois.",
+    "source_livre": "d'après Dr. Sue Johnson"
+   },
+   "avec_les_autres": {
+    "geste": "Quand tu as besoin de t'éloigner, tu peux le dire en quelques mots avant de partir : « J'ai besoin d'un moment. On s'en reparle ce soir. »",
+    "pourquoi": "Prendre tes distances te protège quand une chose te touche. Avec ces quelques mots, la personne sait que tu vas revenir.",
+    "source_livre": "d'après Dr. Sue Johnson"
+   }
+  },
+  "soleil_sagittaire": {
+   "avec_toi": {
+    "geste": "Pour ton grand projet, tu peux choisir une étape de dix minutes et lui fixer un jour, une heure et un lieu. Une fois cette étape terminée, tu choisis la suivante.",
+    "pourquoi": "Une étape qui a sa place dans la journée se fait bien plus souvent qu'une bonne intention. Et ton grand projet est commencé.",
+    "source_livre": "d'après Carol Dweck"
+   },
+   "avec_les_autres": {
+    "geste": "Avant de dire « je m'en occupe », tu peux ouvrir ton calendrier et chercher le moment où tu le feras. Si tu le trouves, tu le notes. Sinon, tu proposes quelque chose de plus petit, ou une date plus lointaine.",
+    "pourquoi": "Chaque promesse tenue, même petite, te donne confiance en toi. Et les autres savent qu'ils peuvent compter sur toi.",
+    "source_livre": "d'après Stephen R. Covey"
+   }
+  },
+  "soleil_capricorne": {
+   "avec_toi": {
+    "geste": "Tu peux choisir une heure où tes tâches s'arrêtent, et marquer ce moment par un geste : fermer l'ordinateur, changer de vêtements ou sortir prendre l'air. Le reste attendra demain.",
+    "pourquoi": "Le repos d'aujourd'hui prépare l'énergie dont tu auras besoin demain. Un geste répété aide ton esprit à comprendre que la journée est terminée.",
+    "source_livre": "d'après Stephen R. Covey"
+   },
+   "avec_les_autres": {
+    "geste": "Tu peux inviter quelqu'un avec qui tu te sens bien à passer un moment sans but précis : un café, un banc au soleil, une soirée sans programme. Vous verrez bien où il vous mène.",
+    "pourquoi": "On se repose vraiment auprès de quelqu'un avec qui on se sent en sécurité. On en revient avec plus de curiosité et de souplesse.",
+    "source_livre": "d'après Dr. Sue Johnson"
+   }
+  },
+  "soleil_verseau": {
+   "avec_toi": {
+    "geste": "Dans un groupe, tu peux chercher un point commun avec quelqu'un qui te semble très différent : un goût, un souvenir, une inquiétude. Puis tu lui en parles.",
+    "pourquoi": "Un point commun suffit pour se sentir du même monde. Et ce qui te rend unique garde toute sa place.",
+    "source_livre": "d'après Kristin Neff"
+   },
+   "avec_les_autres": {
+    "geste": "Quand une idée étonnante te vient, tu peux la raconter tout de suite à une personne curieuse, même si l'idée est encore floue. Tu peux commencer par : « J'ai pensé à quelque chose d'étrange. »",
+    "pourquoi": "Tu as ta place auprès des personnes avec qui tu peux être toi-même. Partager une idée encore fragile t'aide à les reconnaître.",
+    "source_livre": "d'après Brené Brown"
+   }
+  },
+  "soleil_poissons": {
+   "avec_toi": {
+    "geste": "Avant de retrouver du monde, tu peux t'arrêter une minute et mettre un mot sur ton humeur. Au retour, tu regardes si ce mot est encore le tien.",
+    "pourquoi": "Mettre un mot sur ce que tu ressens t'aide à reconnaître ce qui vient de toi et ce qui vient des autres.",
+    "source_livre": "d'après Christophe André"
+   },
+   "avec_les_autres": {
+    "geste": "Quand on te demande quelque chose, tu peux dire « laisse-moi y penser ». Tu gagnes un moment pour sentir ce que tu veux vraiment, puis tu donnes ta réponse.",
+    "pourquoi": "Un petit temps entre la demande et ta réponse laisse de la place à tes propres envies. Plus tu le prends, plus il devient naturel.",
+    "source_livre": "d'après Christophe André"
+   }
+  },
+  "lune_belier": {
+   "avec_toi": {
+    "geste": "Quand la colère monte, tu peux compter trois respirations, puis te demander : « Qu'est-ce qui me fait de la peine, là-dedans ? » Un seul mot suffit comme réponse.",
+    "pourquoi": "Sous la colère, il y a souvent une émotion plus douce. Quand tu la trouves, tu sais mieux quoi dire et quoi demander.",
+    "source_livre": "d'après Dr. Sue Johnson"
+   },
+   "avec_les_autres": {
+    "geste": "Une fois le calme revenu, tu peux retourner voir la personne et commencer par reconnaître ta part : « Tout à l'heure, j'ai parlé fort. » Ensuite, tu lui demandes comment elle a vécu ce moment.",
+    "pourquoi": "On se comprend mieux quand la tension est retombée. Quand tu parles d'abord de ta part, la personne peut plus facilement parler de la sienne.",
+    "source_livre": "d'après Dr. Sue Johnson"
+   }
+  },
+  "lune_taureau": {
+   "avec_toi": {
+    "geste": "Tu peux choisir une odeur, une musique ou un goût qui t'apaise, et le garder à portée de main. Au premier signe de tension, prends une minute pour en profiter pleinement.",
+    "pourquoi": "Les sens ramènent vite au moment présent. Le calme revient plus facilement quand tu connais déjà ce qui t'apaise.",
+    "source_livre": "d'après Sonja Lyubomirsky"
+   },
+   "avec_les_autres": {
+    "geste": "Tu peux dire une chose que tu aimerais voir changer, en parlant de ce que tu souhaites : « J'aimerais qu'on mange plus tôt. » Un petit sujet du quotidien est parfait pour commencer.",
+    "pourquoi": "Une demande claire donne aux gens la chance de te répondre. Et en parler tôt évite que ça devienne lourd.",
+    "source_livre": "d'après Dr. Sue Johnson"
+   }
+  },
+  "lune_gemeaux": {
+   "avec_toi": {
+    "geste": "Quand une émotion arrive, tu peux chercher où elle se trouve dans ton corps : la gorge, le ventre, les épaules. Reste avec elle le temps de deux ou trois respirations, puis cherche ton mot.",
+    "pourquoi": "Une émotion a une forme dans le corps : une chaleur, un poids, un creux. En remarquant ces sensations, tu comprends mieux ce que tu ressens.",
+    "source_livre": "d'après Kristin Neff"
+   },
+   "avec_les_autres": {
+    "geste": "Avec une personne proche, tu peux laisser un silence durer un peu plus longtemps que d'habitude. Un regard ou un petit « je vois » lui montre que tu es là.",
+    "pourquoi": "Un silence attentif laisse à cette personne le temps de trouver ses mots. Et toi, tu découvres que ta présence suffit.",
+    "source_livre": "d'après Faber & Mazlish"
+   }
+  },
+  "lune_cancer": {
+   "avec_toi": {
+    "geste": "Quand une réponse tarde, tu peux écrire deux raisons toutes simples qui l'expliqueraient. Puis tu fais une chose agréable avant de regarder ton téléphone de nouveau.",
+    "pourquoi": "Tu captes les petits changements chez les autres, et c'est une force. Un peu d'attente t'aide à lire le signal avec justesse.",
+    "source_livre": "d'après Amir Levine & Rachel Heller"
+   },
+   "avec_les_autres": {
+    "geste": "Quand un doute revient au sujet d'une personne, tu peux lui poser la question directement : « Est-ce que tout va bien entre nous ? » Tu peux le faire par message ou autour d'un café.",
+    "pourquoi": "La seule façon de savoir ce qu'une personne pense, c'est de le lui demander. Sa vraie réponse remplace toutes celles que tu imaginais.",
+    "source_livre": "d'après Patrice Ras"
+   }
+  },
+  "lune_lion": {
+   "avec_toi": {
+    "geste": "Le matin ou le soir, tu peux te faire un compliment précis, comme à quelqu'un que tu aimes : « J'ai pris le temps de bien l'écouter. » Dis-le à voix haute, si tu en as envie.",
+    "pourquoi": "La confiance en ta valeur se nourrit un peu chaque jour. Un compliment précis est plus facile à croire qu'un grand mot.",
+    "source_livre": "d'après Brené Brown"
+   },
+   "avec_les_autres": {
+    "geste": "Tu peux raconter une petite fierté à quelqu'un qui t'aime, et lui dire pourquoi ce moment compte pour toi. Ensuite, demande-lui de te raconter une fierté à son tour.",
+    "pourquoi": "Les bonnes nouvelles rapprochent autant que les moments difficiles. En parlant de ta joie, tu donnes à cette personne l'occasion de la fêter avec toi.",
+    "source_livre": "d'après Sonja Lyubomirsky"
+   }
+  },
+  "lune_vierge": {
+   "avec_toi": {
+    "geste": "Quand tes pensées s'emballent, tu peux occuper tes mains : couper des légumes, plier du linge ou planter une graine. Porte ton attention sur chacun de tes gestes.",
+    "pourquoi": "Une activité qui t'occupe vraiment coupe le fil des inquiétudes. Ta tête se repose pendant que tes mains travaillent.",
+    "source_livre": "d'après Sonja Lyubomirsky"
+   },
+   "avec_les_autres": {
+    "geste": "Tu peux partager une petite inquiétude dès qu'elle arrive, et dire ce qui t'aiderait : « J'ai seulement besoin que tu m'écoutes. »",
+    "pourquoi": "Une inquiétude partagée prend moins de place dans la tête. Et la personne qui t'écoute sait comment être là pour toi.",
+    "source_livre": "d'après Dr. Sue Johnson"
+   }
+  },
+  "lune_balance": {
+   "avec_toi": {
+    "geste": "Avant d'entrer dans une pièce ou de répondre au téléphone, tu peux dire en un mot comment tu vas. Un mot approximatif fera l'affaire.",
+    "pourquoi": "Nommer ton humeur t'aide à la garder en vue, même quand celle des autres prend beaucoup de place.",
+    "source_livre": "d'après Faber & Mazlish"
+   },
+   "avec_les_autres": {
+    "geste": "Quand un petit agacement apparaît, tu peux en parler le jour même, avec une phrase qui commence par « je » : « J'ai du mal à suivre quand l'heure change souvent. »",
+    "pourquoi": "Une phrase qui parle de toi dit l'émotion sans blesser. Et un petit agacement se règle plus facilement quand on en parle tôt.",
+    "source_livre": "d'après Faber & Mazlish"
+   }
+  },
+  "lune_scorpion": {
+   "avec_toi": {
+    "geste": "Quand une phrase ou un souvenir revient, tu peux te dire : « Tiens, cette pensée est de retour. » Observe-la un instant, puis reviens tranquillement à ce que tu faisais.",
+    "pourquoi": "Tu peux observer une pensée sans la suivre. Chaque fois que tu la reconnais, tu prends un peu de distance avec elle.",
+    "source_livre": "d'après Eckhart Tolle"
+   },
+   "avec_les_autres": {
+    "geste": "Avant de te confier, tu peux dire ce dont tu as besoin : « J'aimerais juste que tu m'écoutes, sans me donner de conseil. » Commence par une chose qui te préoccupe depuis peu.",
+    "pourquoi": "Les gens qui t'aiment veulent aider, sans toujours savoir comment. En leur disant ce qu'il te faut, tu leur permets d'être là pour toi.",
+    "source_livre": "d'après Stephen R. Covey"
+   }
+  },
+  "lune_sagittaire": {
+   "avec_toi": {
+    "geste": "Quand une déception se montre, tu peux lui donner cinq minutes avant de chercher le bon côté. Dis-toi simplement : « J'aurais aimé que ça se passe autrement. »",
+    "pourquoi": "Le réconfort fait plus de bien quand la peine a été reconnue. Ton espoir revient ensuite, et il est plus solide.",
+    "source_livre": "d'après Christophe André"
+   },
+   "avec_les_autres": {
+    "geste": "Quand quelqu'un te demande comment tu vas, tu peux répondre un peu plus franchement que d'habitude : « Journée difficile, mais ça me fait du bien de te voir. »",
+    "pourquoi": "Une réponse vraie laisse les gens s'approcher. Tu peux avoir une mauvaise journée et rester une personne lumineuse.",
+    "source_livre": "d'après Faber & Mazlish"
+   }
+  },
+  "lune_capricorne": {
+   "avec_toi": {
+    "geste": "Tu peux réserver dix minutes à une émotion qui attend, comme un vrai rendez-vous. Assieds-toi, laisse-la venir, et écris ce qu'elle te dit.",
+    "pourquoi": "Une émotion qu'on repousse insiste. Quand tu lui donnes un moment, tu peux l'observer calmement.",
+    "source_livre": "d'après Christophe André"
+   },
+   "avec_les_autres": {
+    "geste": "Tu peux demander un tout petit service à quelqu'un : une course, un avis, un coup de main de cinq minutes. Puis tu dis merci, simplement.",
+    "pourquoi": "Demander de l'aide crée un lien dans les deux sens. Quelqu'un a le plaisir d'aider, et toi, celui de recevoir.",
+    "source_livre": "d'après Brené Brown"
+   }
+  },
+  "lune_verseau": {
+   "avec_toi": {
+    "geste": "Tu peux écouter une chanson qui te touche en ne faisant rien d'autre. Laisse venir ce qui vient, un sourire, une larme ou une envie de danser, avant de chercher à l'expliquer.",
+    "pourquoi": "La musique va droit à l'émotion. Tu lui laisses un moment pour vivre, et les explications viendront après.",
+    "source_livre": "d'après Brené Brown"
+   },
+   "avec_les_autres": {
+    "geste": "Avec quelqu'un que tu aimes bien, tu peux ajouter une phrase personnelle à la conversation : « Moi, ça me touche », ou « J'ai pensé à toi hier. »",
+    "pourquoi": "Ton besoin de lien est aussi grand que celui des autres, même quand il se voit peu. Une phrase suffit pour laisser quelqu'un s'approcher.",
+    "source_livre": "d'après Amir Levine & Rachel Heller"
+   }
+  },
+  "lune_poissons": {
+   "avec_toi": {
+    "geste": "Après avoir beaucoup écouté, tu peux prendre dix minutes rien que pour toi : marcher, te taire, prendre un bain. Imagine que tu laisses à la porte les soucis qui appartiennent aux autres.",
+    "pourquoi": "Ta douceur a besoin de se refaire des forces. Quand tu te reposes, tu donnes de meilleur cœur.",
+    "source_livre": "d'après Kristin Neff"
+   },
+   "avec_les_autres": {
+    "geste": "Quand quelqu'un te raconte sa peine, tu peux lui demander : « Tu veux qu'on cherche une solution, ou tu préfères que je t'écoute ? » Puis tu suis sa réponse.",
+    "pourquoi": "Souvent, la personne a surtout besoin qu'on l'écoute. Tu peux être là pour elle et lui laisser ce qui lui appartient.",
+    "source_livre": "d'après Gary Chapman"
+   }
+  },
+  "asc_belier": {
+   "avec_toi": {
+    "geste": "Quand une hésitation arrive, tu peux l'écrire en une phrase : « J'hésite entre partir et rester. » Laisse la phrase reposer une nuit, puis relis-la.",
+    "pourquoi": "Le doute fait partie de toute décision qui compte. Une fois écrit, il prend moins de place, et tu vois mieux ce qu'il te dit.",
+    "source_livre": "d'après Rick Rubin"
+   },
+   "avec_les_autres": {
+    "geste": "Quand quelqu'un te parle d'une hésitation, tu peux répondre : « Moi aussi, je doute. » Puis raconte un doute à toi, en deux phrases.",
+    "pourquoi": "Ces quelques mots créent un lien entre deux personnes. On découvre ce qui se passe derrière ton élan.",
+    "source_livre": "d'après Brené Brown"
+   }
+  },
+  "asc_taureau": {
+   "avec_toi": {
+    "geste": "Deux ou trois fois par jour, tu peux te demander : « Comment ça va, derrière ce calme ? » Réponds avec la météo de ton humeur : grand soleil, brouillard ou orage au loin.",
+    "pourquoi": "Tu peux observer ce que tu ressens comme on regarde le ciel. Tu sais alors ce qui se passe en toi, et ton calme reste.",
+    "source_livre": "d'après Stephen R. Covey"
+   },
+   "avec_les_autres": {
+    "geste": "À une personne qui te connaît bien, tu peux donner un indice de plus : « Aujourd'hui, c'est moins facile. » Une seule phrase, au moment où tu le ressens.",
+    "pourquoi": "Ton calme cache bien ce que tu vis. Un indice aide les gens qui t'aiment à savoir quand s'approcher.",
+    "source_livre": "d'après Amir Levine & Rachel Heller"
+   }
+  },
+  "asc_gemeaux": {
+   "avec_toi": {
+    "geste": "Après une blague, tu peux te demander si elle cachait quelque chose. Un seul mot dans ton carnet suffit : fatigue, gêne ou tristesse.",
+    "pourquoi": "Il faut un peu de courage pour regarder ce qu'on ressent vraiment. Ton humour garde sa place, et tu comprends mieux ce qu'il accompagne.",
+    "source_livre": "d'après Brené Brown"
+   },
+   "avec_les_autres": {
+    "geste": "Avec une personne de confiance, tu peux ouvrir un sujet qui compte par un simple constat : « Je pense beaucoup à mon travail, ces temps-ci. » Laisse-lui le temps de répondre.",
+    "pourquoi": "Un constat ouvre la conversation en douceur. La personne comprend que, cette fois, tu as envie de parler vraiment.",
+    "source_livre": "d'après Faber & Mazlish"
+   }
+  },
+  "asc_cancer": {
+   "avec_toi": {
+    "geste": "Tu peux choisir une demi-heure par jour où le téléphone reste dans une autre pièce. Préviens tes proches, et fais ce qui te repose.",
+    "pourquoi": "Un peu de silence permet à ton esprit de souffler. Tu reviens ensuite vers les autres avec une vraie disponibilité.",
+    "source_livre": "d'après Christophe André"
+   },
+   "avec_les_autres": {
+    "geste": "Quand quelqu'un se confie à un mauvais moment, tu peux répondre : « Je veux vraiment t'écouter. On s'appelle ce soir, à huit heures ? » Choisis une heure qui te convient.",
+    "pourquoi": "Tu écoutes mieux quand tu as du temps devant toi. La personne sent qu'elle compte, et toi, tu respectes ton énergie.",
+    "source_livre": "d'après Sonja Lyubomirsky"
+   }
+  },
+  "asc_lion": {
+   "avec_toi": {
+    "geste": "Tu peux passer un moment dans un lieu où personne n'attend rien de toi : un parc, un café, ton lit avec un livre. Reste-y sans rien préparer pour les autres.",
+    "pourquoi": "Ta valeur est là, même quand tu ne fais rien pour personne. Ces moments te permettent de le sentir.",
+    "source_livre": "d'après Brené Brown"
+   },
+   "avec_les_autres": {
+    "geste": "Avec une personne qui t'apprécie comme tu es, tu peux arriver sans te préparer : vêtements confortables, peu de mots, petite énergie. Observe comment elle t'accueille.",
+    "pourquoi": "Les gens qui t'aiment vraiment t'accueillent aussi les jours de petite énergie. Tu peux te reposer auprès d'eux.",
+    "source_livre": "d'après Amir Levine & Rachel Heller"
+   }
+  },
+  "asc_vierge": {
+   "avec_toi": {
+    "geste": "Quand une petite maladresse t'arrive, tu peux la raconter comme une histoire amusante, à quelqu'un ou dans ton carnet. Tu peux même lui donner un titre.",
+    "pourquoi": "Rire de soi avec tendresse allège la journée. La maladresse devient un souvenir qu'on aime raconter.",
+    "source_livre": "d'après Patrice Ras"
+   },
+   "avec_les_autres": {
+    "geste": "Tu peux proposer à quelqu'un une petite folie sans aucune utilité : un pique-nique dans le salon, une danse dans la cuisine, un dessert avant le repas.",
+    "pourquoi": "Le jeu rapproche les gens et détend tout le monde. Tu fais découvrir un côté de toi qu'on voit moins souvent.",
+    "source_livre": "d'après Faber & Mazlish"
+   }
+  },
+  "asc_balance": {
+   "avec_toi": {
+    "geste": "Sur un sujet qui te tient à cœur, tu peux écrire ton avis en une phrase, comme si personne n'allait la lire. Relis-la, et garde les mots qui te ressemblent.",
+    "pourquoi": "On peut dire ce qu'on pense avec courage et avec délicatesse. En écrivant ton avis d'abord, tu trouves les mots qui te conviennent.",
+    "source_livre": "d'après Stephen R. Covey"
+   },
+   "avec_les_autres": {
+    "geste": "Dans une conversation détendue, tu peux essayer cette phrase : « Je vois ça autrement. » Ajoute une raison, puis demande : « Et toi, qu'en penses-tu ? »",
+    "pourquoi": "Un désaccord dit avec le sourire est encore de la gentillesse. Les gens savent mieux qui tu es, et ton oui prend de la valeur.",
+    "source_livre": "d'après Brené Brown"
+   }
+  },
+  "asc_scorpion": {
+   "avec_toi": {
+    "geste": "Avec une personne que tu connais peu, tu peux partager une petite chose vraie : un goût, une musique, un endroit que tu aimes. Remarque comment tu te sens après.",
+    "pourquoi": "S'ouvrir se fait par petites touches. Tu choisis ce que tu montres, et à qui.",
+    "source_livre": "d'après Brené Brown"
+   },
+   "avec_les_autres": {
+    "geste": "Quand tu apprécies quelqu'un, tu peux le lui montrer par un signe simple et clair : un sourire, un message, un « ça me fait plaisir de te voir ».",
+    "pourquoi": "L'affection fait du bien quand on peut la voir. Un petit signe suffit pour que le message passe.",
+    "source_livre": "d'après Gary Chapman"
+   }
+  },
+  "asc_sagittaire": {
+   "avec_toi": {
+    "geste": "Le soir, tu peux nommer une chose qui a pesé dans ta journée, puis une chose qui t'a fait du bien. Les deux ont leur place sur la même page.",
+    "pourquoi": "Une émotion difficile fait partie de toi, comme les autres. En la reconnaissant, tu apprends à vivre avec elle, et ta joie reste vraie.",
+    "source_livre": "d'après Christophe André"
+   },
+   "avec_les_autres": {
+    "geste": "Quand une personne proche te demande comment tu vas, tu peux répondre : « Pas très bien, aujourd'hui. » Tu choisis ensuite si tu veux en dire plus.",
+    "pourquoi": "Une réponse sincère aide les gens à savoir comment tu vas. Ceux qui aiment ta bonne humeur tiennent aussi à toi les autres jours.",
+    "source_livre": "d'après Faber & Mazlish"
+   }
+  },
+  "asc_capricorne": {
+   "avec_toi": {
+    "geste": "Tu peux donner vingt minutes à ce qui t'amuse, à une heure précise, comme tu le ferais pour un rendez-vous important.",
+    "pourquoi": "Jouer repose l'esprit et aide à penser plus clairement. Une heure choisie d'avance protège ce plaisir.",
+    "source_livre": "d'après Greg McKeown"
+   },
+   "avec_les_autres": {
+    "geste": "Quand la fatigue est là, tu peux le dire à quelqu'un, tout simplement : « Je suis à plat, aujourd'hui. » La phrase suffit, sans explication.",
+    "pourquoi": "Dire ce qu'on ressent demande une vraie force. Les autres peuvent alors prendre soin de toi, à leur tour.",
+    "source_livre": "d'après Brené Brown"
+   }
+  },
+  "asc_verseau": {
+   "avec_toi": {
+    "geste": "Quand tu montres ta tendresse à ta façon, tu peux y ajouter quelques mots : « Je t'envoie cet article parce que j'ai pensé à toi. »",
+    "pourquoi": "Chacun montre son affection à sa manière. Quelques mots aident les gens à reconnaître la tienne.",
+    "source_livre": "d'après Gary Chapman"
+   },
+   "avec_les_autres": {
+    "geste": "Tu peux écrire à une personne une seule phrase sur votre lien : « Nos conversations me font du bien. » Un message court, un jour ordinaire, est parfait.",
+    "pourquoi": "Une parole comme celle-là résonne longtemps après avoir été dite. Et elle donne envie de s'approcher de toi.",
+    "source_livre": "d'après Gary Chapman"
+   }
+  },
+  "asc_poissons": {
+   "avec_toi": {
+    "geste": "Chaque soir, tu peux noter un mot qui te décrit bien ce jour-là : tendre, tenace, calme, drôle. Après quelques jours, relis ta liste.",
+    "pourquoi": "Une seule étiquette est toujours trop petite pour une personne. Ta liste te montre plusieurs côtés de toi.",
+    "source_livre": "d'après Carol Dweck"
+   },
+   "avec_les_autres": {
+    "geste": "Quand on te demande ce que tu préfères, tu peux répondre par un vrai choix : « J'aimerais mieux le restaurant du coin. » La personne reste libre de proposer autre chose.",
+    "pourquoi": "Une préférence claire est une aide pour les autres. Ils savent ce qui te fait plaisir, et vous choisissez ensemble.",
+    "source_livre": "d'après Gary Chapman"
+   }
+  },
+  "mercure_belier": {
+   "avec_toi": {
+    "geste": "Quand une décision te brûle les lèvres, tu peux écrire ta réponse, puis la garder jusqu'au lendemain. Relis-la au réveil, et change ce que tu veux avant de l'envoyer.",
+    "pourquoi": "La nuit laisse un espace entre ton premier élan et ta réponse. Tu gardes ta franchise, et tu choisis mieux tes mots.",
+    "source_livre": "d'après Christophe André"
+   },
+   "avec_les_autres": {
+    "geste": "Dans une conversation, tu peux attendre deux secondes après que la personne a fini sa phrase. Puis commence par ce que tu as compris : « Si je te suis bien… »",
+    "pourquoi": "Une personne qui se sent comprise écoute mieux à son tour. Tes deux secondes lui donnent aussi le temps d'ajouter l'essentiel.",
+    "source_livre": "d'après Stephen R. Covey"
+   }
+  },
+  "mercure_taureau": {
+   "avec_toi": {
+    "geste": "Tu peux essayer une nouvelle façon de faire pendant trois jours, sur une petite chose. Garde ton opinion pour la fin, et écris-la à ce moment-là.",
+    "pourquoi": "L'essai t'apprend plus que l'idée. Après trois jours, ton avis repose sur ce que tu as vécu.",
+    "source_livre": "d'après Rick Rubin"
+   },
+   "avec_les_autres": {
+    "geste": "Quand quelqu'un propose une idée qui te surprend, tu peux lui demander : « Qu'est-ce qui te plaît là-dedans ? » Donne ta réponse un peu plus tard.",
+    "pourquoi": "T'intéresser d'abord à son idée ouvre la conversation. La personne devient aussi plus curieuse de la tienne.",
+    "source_livre": "d'après Stephen R. Covey"
+   }
+  },
+  "mercure_gemeaux": {
+   "avec_toi": {
+    "geste": "Avant de dormir, tu peux écrire l'idée qui tourne, avec l'heure où tu y reviendras demain. Ferme ensuite le carnet, et dépose-le loin du lit.",
+    "pourquoi": "Une idée qui a son rendez-vous te laisse tranquille. Ta tête sait qu'elle la retrouvera.",
+    "source_livre": "d'après Sonja Lyubomirsky"
+   },
+   "avec_les_autres": {
+    "geste": "Quand quelqu'un te raconte quelque chose, tu peux poser une question de plus sur le même sujet, puis te taire. Attends sa réponse avec curiosité.",
+    "pourquoi": "Une bonne question montre que tu écoutes vraiment. La réponse qui vient ensuite est souvent la plus intéressante.",
+    "source_livre": "d'après Gary Chapman"
+   }
+  },
+  "mercure_cancer": {
+   "avec_toi": {
+    "geste": "Quand une phrase te reste en tête, tu peux en écrire les mots exacts, puis trois explications possibles. Cherches-en au moins une qui soit bienveillante.",
+    "pourquoi": "Entre une phrase et la peine qu'elle te fait, il y a une interprétation. En chercher d'autres te permet de choisir la plus juste.",
+    "source_livre": "d'après Patrice Ras"
+   },
+   "avec_les_autres": {
+    "geste": "Quand une parole te semble froide, tu peux demander avec douceur : « Qu'est-ce que tu voulais dire ? » Pose la question le jour même, si tu peux.",
+    "pourquoi": "Une parole froide vient souvent de la journée que la personne a eue. Sa réponse t'éclaire tout de suite, et tu as l'esprit tranquille.",
+    "source_livre": "d'après Patrice Ras"
+   }
+  },
+  "mercure_lion": {
+   "avec_toi": {
+    "geste": "Quand ton idée a changé, tu peux le dire tout haut : « J'y ai repensé, et je vois les choses autrement. » Commence avec un petit sujet, devant une seule personne.",
+    "pourquoi": "Changer d'idée montre que tu continues d'apprendre. Les gens font confiance à une personne qui sait le reconnaître.",
+    "source_livre": "d'après Carol Dweck"
+   },
+   "avec_les_autres": {
+    "geste": "Quand les faits donnent raison à quelqu'un, tu peux le lui dire en une phrase : « Finalement, tu avais raison. » Ajoute ce que son idée t'a apporté.",
+    "pourquoi": "Reconnaître l'idée de quelqu'un, c'est lui faire un vrai cadeau. Et tes propres idées en sortent plus crédibles.",
+    "source_livre": "d'après Brené Brown"
+   }
+  },
+  "mercure_vierge": {
+   "avec_toi": {
+    "geste": "Avant de corriger un travail, tu peux choisir une heure pour t'arrêter. À ce moment-là, tu le donnes ou tu l'envoies, avec tout ce qu'il a déjà de bon.",
+    "pourquoi": "Faire de ton mieux suffit, et ce mieux change d'un jour à l'autre. Un travail partagé peut enfin servir à quelqu'un.",
+    "source_livre": "d'après Patrice Ras"
+   },
+   "avec_les_autres": {
+    "geste": "Tu peux montrer un brouillon à une personne de confiance, en lui posant une seule question : « Qu'est-ce qui est clair, là-dedans ? »",
+    "pourquoi": "En montrant ton travail, tu le vois avec des yeux neufs. Et un brouillon laisse encore de la place aux bonnes idées.",
+    "source_livre": "d'après Rick Rubin"
+   }
+  },
+  "mercure_balance": {
+   "avec_toi": {
+    "geste": "Tu peux finir ta réflexion par une phrase qui commence par « Moi, je pense que… » Écris-la d'abord, puis dis-la telle quelle à la prochaine occasion.",
+    "pourquoi": "Les gens aiment savoir où tu te situes. Une phrase claire leur donne un point de repère, et ta délicatesse reste dans le ton.",
+    "source_livre": "d'après Brené Brown"
+   },
+   "avec_les_autres": {
+    "geste": "Quand quelqu'un te demande ton avis, tu peux nommer une force, puis une seule chose à améliorer. Choisis des mots simples, comme si vous regardiez le problème côte à côte.",
+    "pourquoi": "Un avis franc et bienveillant aide à avancer. La personne sent que tu es de son côté.",
+    "source_livre": "d'après Brené Brown"
+   }
+  },
+  "mercure_scorpion": {
+   "avec_toi": {
+    "geste": "Quand une histoire se construit dans ta tête, tu peux tracer deux colonnes : « ce que je sais » et « ce que j'imagine ». Choisis ensuite une chose à vérifier.",
+    "pourquoi": "Ton humeur et tes souvenirs colorent ta façon de voir les choses. Tes deux colonnes t'aident à distinguer les faits de tes suppositions.",
+    "source_livre": "d'après Patrice Ras"
+   },
+   "avec_les_autres": {
+    "geste": "Quand tu gardes une question pour toi, tu peux la poser telle quelle, dans un moment tranquille : « Je me demande quelque chose depuis un moment. »",
+    "pourquoi": "Poser la question est le moyen le plus sûr de savoir. Et une question sincère montre à la personne qu'elle compte pour toi.",
+    "source_livre": "d'après Patrice Ras"
+   }
+  },
+  "mercure_sagittaire": {
+   "avec_toi": {
+    "geste": "Pour ta grande idée, tu peux choisir un détail à régler chaque jour : un appel, une mesure, une date. Un seul à la fois, pas plus de dix minutes.",
+    "pourquoi": "Une idée prend forme quand tu en précises les contours, un détail à la fois. Chaque petite étape la rend plus concrète.",
+    "source_livre": "d'après Rick Rubin"
+   },
+   "avec_les_autres": {
+    "geste": "Tu peux raconter ta grande idée à une personne qui aime les détails, puis lui demander : « Par quoi commencerais-tu ? » Note sa réponse comme elle vient.",
+    "pourquoi": "Vos deux regards se complètent. La meilleure idée peut venir de toi ou de cette personne, et le projet y gagne.",
+    "source_livre": "d'après Rick Rubin"
+   }
+  },
+  "mercure_capricorne": {
+   "avec_toi": {
+    "geste": "Tu peux parler d'une idée encore incertaine en commençant par : « Je ne sais pas si ça marcherait, mais elle me plaît. » Laisse-la mûrir quelques jours avant de la juger.",
+    "pourquoi": "Une idée a le droit d'exister avant d'avoir fait ses preuves. Le plaisir qu'elle te donne est une bonne raison de l'explorer un peu.",
+    "source_livre": "d'après Elizabeth Gilbert"
+   },
+   "avec_les_autres": {
+    "geste": "Quand tu penses du bien de quelqu'un, tu peux le lui dire avant la fin de la journée. Une phrase courte et précise te ressemble, et elle suffit.",
+    "pourquoi": "Une parole qui reconnaît la valeur de quelqu'un reste longtemps en mémoire. Venant de toi, elle a beaucoup de poids.",
+    "source_livre": "d'après Gary Chapman"
+   }
+  },
+  "mercure_verseau": {
+   "avec_toi": {
+    "geste": "Tu peux partager une idée toute simple que tu aimes, sans chercher à la rendre plus originale : « J'aime quand on mange tous ensemble. »",
+    "pourquoi": "Une idée devient vivante quand elle est sincère. Dite avec tes mots, elle est déjà à toi.",
+    "source_livre": "d'après Elizabeth Gilbert"
+   },
+   "avec_les_autres": {
+    "geste": "Avant de lancer une idée, tu peux commencer par demander à la personne : « Comment te sens-tu, aujourd'hui ? » Écoute sa réponse jusqu'au bout, puis choisis ton moment.",
+    "pourquoi": "Une personne bien accueillie a envie d'écouter à son tour. Tes idées arrivent alors au bon moment.",
+    "source_livre": "d'après Faber & Mazlish"
+   }
+  },
+  "mercure_poissons": {
+   "avec_toi": {
+    "geste": "Quand une image te vient, tu peux la décrire en trois lignes : où tu es, avec qui, ce que tu fais. Souligne ensuite un détail que tu pourrais vivre cette semaine.",
+    "pourquoi": "Écrire l'avenir que tu souhaites te donne une direction. Un détail souligné devient déjà un premier pas.",
+    "source_livre": "d'après Sonja Lyubomirsky"
+   },
+   "avec_les_autres": {
+    "geste": "Quand quelqu'un attend ta réponse, tu peux choisir entre trois possibilités : oui, non, ou une date. « Je te le dis vendredi » est aussi une réponse claire.",
+    "pourquoi": "Une réponse claire repose tout le monde. La personne peut s'organiser, et toi, tu as l'esprit libre.",
+    "source_livre": "d'après Brené Brown"
+   }
+  },
+  "venus_belier": {
+   "avec_toi": {
+    "geste": "Tu peux revenir vers une chose que tu aimes depuis longtemps, et y chercher un détail que tu avais oublié. Dis-le à voix haute ou écris-le : « J'aime encore la couleur de ce mur. »",
+    "pourquoi": "L'habitude finit par rendre les belles choses invisibles. En les remarquant de nouveau, tu retrouves le plaisir du début.",
+    "source_livre": "d'après Robert A. Emmons"
+   },
+   "avec_les_autres": {
+    "geste": "Avec une personne que tu connais depuis longtemps, tu peux changer un seul élément de vos rencontres : le lieu, l'heure ou l'activité. Demande-lui ce qu'elle a toujours eu envie d'essayer.",
+    "pourquoi": "La nouveauté se trouve aussi dans les liens qui durent. Un petit changement vous donne une nouvelle façon d'être ensemble.",
+    "source_livre": "d'après Sonja Lyubomirsky"
+   }
+  },
+  "venus_taureau": {
+   "avec_toi": {
+    "geste": "Une fois par jour, tu peux ralentir un moment que tu fais d'habitude en vitesse : la première gorgée, la douche ou le chemin du retour. Prends cinq respirations avant de passer à la suite.",
+    "pourquoi": "Un plaisir ralenti change la journée plus qu'un grand événement attendu. Tes sens savent très bien le faire.",
+    "source_livre": "d'après Sonja Lyubomirsky"
+   },
+   "avec_les_autres": {
+    "geste": "Tu peux inviter quelqu'un à un repas où les téléphones restent dans une autre pièce. Un plat simple convient très bien, du moment que vous avez le temps.",
+    "pourquoi": "Un lien se nourrit du temps passé ensemble. Quelques heures tranquilles font plus qu'une grande déclaration.",
+    "source_livre": "d'après Sonja Lyubomirsky"
+   }
+  },
+  "venus_gemeaux": {
+   "avec_toi": {
+    "geste": "Les jours ordinaires, tu peux noter une chose que tu apprécies chez toi, toute petite : ta curiosité, ta voix au téléphone, ta façon de préparer le café.",
+    "pourquoi": "Ta valeur est là, même les jours sans rien de spécial. En la remarquant souvent, tu as moins besoin de la prouver.",
+    "source_livre": "d'après Brené Brown"
+   },
+   "avec_les_autres": {
+    "geste": "À une personne que tu connais bien, tu peux poser une question que tu ne lui as jamais posée : « Quel était ton jeu préféré, à dix ans ? »",
+    "pourquoi": "On croit connaître les gens qu'on voit souvent. Une question neuve te fait redécouvrir quelqu'un que tu aimes déjà.",
+    "source_livre": "d'après Rick Rubin"
+   }
+  },
+  "venus_cancer": {
+   "avec_toi": {
+    "geste": "Quand tu prépares une attention pour quelqu'un, tu peux en garder une part pour toi : une portion du plat, une fleur du bouquet, dix minutes de calme.",
+    "pourquoi": "Tu sais prendre soin des gens que tu aimes. Tu peux te compter parmi eux.",
+    "source_livre": "d'après Kristin Neff"
+   },
+   "avec_les_autres": {
+    "geste": "Tu peux demander une attention précise à quelqu'un : « Ça me ferait du bien que tu m'appelles ce soir. » Choisis une chose facile à donner.",
+    "pourquoi": "Les gens qui t'aiment ont envie de te faire plaisir. Une demande précise leur montre comment.",
+    "source_livre": "d'après Amir Levine & Rachel Heller"
+   }
+  },
+  "venus_lion": {
+   "avec_toi": {
+    "geste": "Quand tu vois quelque chose de beau, tu peux en profiter le temps de quelques respirations, avant de prendre une photo ou d'en parler. Une lumière sur un mur suffit.",
+    "pourquoi": "La beauté se trouve aussi dans les petits détails du quotidien. Ces instants-là t'appartiennent, et ils te font du bien.",
+    "source_livre": "d'après Christophe André"
+   },
+   "avec_les_autres": {
+    "geste": "Tu peux dire un besoin en une phrase toute simple : « J'aurais besoin d'un câlin », ou « Ça me ferait plaisir que tu viennes. »",
+    "pourquoi": "Tout le monde a besoin de réconfort, à tout âge. En le demandant, tu laisses quelqu'un prendre soin de toi.",
+    "source_livre": "d'après Dr. Sue Johnson"
+   }
+  },
+  "venus_vierge": {
+   "avec_toi": {
+    "geste": "Quand ton regard s'arrête sur un de tes défauts, tu peux chercher à quoi il t'a déjà servi. Écris-le comme une qualité un peu maladroite.",
+    "pourquoi": "Un défaut fait souvent partie de ce qui rend quelqu'un attachant. En lui trouvant une place, tu te regardes avec plus de douceur.",
+    "source_livre": "d'après Rick Rubin"
+   },
+   "avec_les_autres": {
+    "geste": "Quand quelqu'un t'offre un geste ou un compliment, tu peux répondre simplement « merci », et le savourer un moment avant de penser à rendre la pareille.",
+    "pourquoi": "Recevoir gêne un peu tout le monde, à un moment ou à un autre. Ton merci suffit déjà à faire plaisir.",
+    "source_livre": "d'après Robert A. Emmons"
+   }
+  },
+  "venus_balance": {
+   "avec_toi": {
+    "geste": "Tu peux passer une heure avec un goût bien à toi : une musique, un film, une couleur que les autres trouvent étrange. Profites-en à ta manière.",
+    "pourquoi": "Tes goûts deviennent plus clairs quand tu leur donnes du temps. Tu les reconnais mieux ensuite, même au milieu des autres.",
+    "source_livre": "d'après Sonja Lyubomirsky"
+   },
+   "avec_les_autres": {
+    "geste": "Quand quelqu'un demande « on fait quoi ? », tu peux proposer en premier : « Moi, j'irais marcher au bord de l'eau. » Les gens pourront dire oui, ou ajouter leur idée.",
+    "pourquoi": "Chaque petit choix t'aide à mieux connaître tes envies. Et les gens ont le plaisir de découvrir ce qui te plaît.",
+    "source_livre": "d'après Faber & Mazlish"
+   }
+  },
+  "venus_scorpion": {
+   "avec_toi": {
+    "geste": "Tu peux noter les petits gestes qui te rassurent : une promesse tenue, un message pour prévenir, une main sur l'épaule. Après quelques jours, regarde lesquels reviennent.",
+    "pourquoi": "Savoir ce qui te rassure t'aide à le reconnaître quand il est là. Tu peux aussi en parler à une personne qui compte pour toi.",
+    "source_livre": "d'après Dr. Sue Johnson"
+   },
+   "avec_les_autres": {
+    "geste": "Quand un doute s'installe, tu peux en parler à une personne de confiance avant de chercher des indices : « J'ai un doute, et j'aimerais y voir plus clair. »",
+    "pourquoi": "Un seul indice en dit peu, et l'ensemble en dit beaucoup. À deux, vous regardez l'ensemble plus calmement.",
+    "source_livre": "d'après Amir Levine & Rachel Heller"
+   }
+  },
+  "venus_sagittaire": {
+   "avec_toi": {
+    "geste": "Tu peux explorer ton quartier comme si tu étais en voyage : une rue que tu n'as jamais prise, une vitrine, un banc. Rapporte un détail que tu n'avais jamais remarqué.",
+    "pourquoi": "Un regard neuf suffit pour partir à l'aventure. Tout près de toi, il reste beaucoup de choses à découvrir.",
+    "source_livre": "d'après Christophe André"
+   },
+   "avec_les_autres": {
+    "geste": "Avec quelqu'un que tu aimes, tu peux parler de ton envie de liberté tout en disant que tu tiens à cette personne : « J'ai envie d'une journée à moi, et j'ai hâte de te retrouver après. »",
+    "pourquoi": "Un lien solide donne envie d'explorer. La personne comprend mieux ton besoin d'air quand elle sait que tu reviens.",
+    "source_livre": "d'après Dr. Sue Johnson"
+   }
+  },
+  "venus_capricorne": {
+   "avec_toi": {
+    "geste": "Tu peux placer un petit plaisir au milieu de ta liste de tâches, plutôt qu'à la fin : un café au soleil, une chanson, un chapitre. Il compte autant que le reste.",
+    "pourquoi": "Le bonheur se glisse entre les tracas, par petits morceaux. En lui gardant une place, tu es là quand il passe.",
+    "source_livre": "d'après Christophe André"
+   },
+   "avec_les_autres": {
+    "geste": "Tu peux montrer ton affection avec des mots, un regard ou une main sur l'épaule. Choisis la façon qui t'est la moins habituelle, et commence par un petit geste.",
+    "pourquoi": "Il y a plusieurs façons de dire qu'on aime. Une nouvelle façon devient naturelle à force de la pratiquer.",
+    "source_livre": "d'après Gary Chapman"
+   }
+  },
+  "venus_verseau": {
+   "avec_toi": {
+    "geste": "Tu peux choisir une forme de tendresse qui te vient facilement, comme un message drôle, une marche côte à côte ou un clin d'œil, et la répéter souvent.",
+    "pourquoi": "Le bon geste est celui que tu fais volontiers. Il te ressemble, alors on sent qu'il est sincère.",
+    "source_livre": "d'après Sonja Lyubomirsky"
+   },
+   "avec_les_autres": {
+    "geste": "Avant de prendre de l'espace, tu peux rassurer la personne qui t'attend : « J'ai besoin d'une soirée pour moi, et je tiens à toi. On se voit demain ? »",
+    "pourquoi": "Une personne qui sait que tu tiens à elle s'inquiète moins de ton besoin d'espace. Chacun respire mieux.",
+    "source_livre": "d'après Amir Levine & Rachel Heller"
+   }
+  },
+  "venus_poissons": {
+   "avec_toi": {
+    "geste": "Quand un geste t'a fait mal, tu peux écrire deux phrases : « Je comprends pourquoi c'est arrivé », puis « Voici ce que j'aimerais pour la suite. »",
+    "pourquoi": "Comprendre quelqu'un et poser ta limite vont très bien ensemble. Tes deux phrases te permettent de garder de la compassion pour cette personne et pour toi.",
+    "source_livre": "d'après Kristin Neff"
+   },
+   "avec_les_autres": {
+    "geste": "Quand quelqu'un prend soin de toi, tu peux remarquer l'attention derrière son geste, et le lui dire : « Tu as pensé à moi, ça me touche. »",
+    "pourquoi": "Un merci complet regarde aussi l'intention. La personne sent que tu as vu ce qu'elle a fait pour toi.",
+    "source_livre": "d'après Robert A. Emmons"
+   }
+  },
+  "mars_belier": {
+   "avec_toi": {
+    "geste": "Tu peux donner vingt minutes à une activité qui te fait bouger pour de bon : courir, danser, nager, monter une côte. Choisis un niveau qui te demande un peu d'effort.",
+    "pourquoi": "Quand le défi est juste à ta taille, tu oublies le reste. Ton corps dépense son énergie, et les contrariétés pèsent moins.",
+    "source_livre": "d'après Sonja Lyubomirsky"
+   },
+   "avec_les_autres": {
+    "geste": "Quand une parole est partie trop vite, tu peux revenir vers la personne et reconnaître l'effet qu'elle a eu : « Quand j'ai dit ça, je t'ai fait de la peine. » Laisse-la te répondre.",
+    "pourquoi": "Une excuse précise touche davantage qu'un simple « désolé ». La personne sent que tu as compris ce qu'elle a vécu.",
+    "source_livre": "d'après Dr. Sue Johnson"
+   }
+  },
+  "mars_taureau": {
+   "avec_toi": {
+    "geste": "Quand tu dis « j'ai toujours fait comme ça », tu peux te demander : « Est-ce que ça m'aide encore ? » Si oui, continue. Sinon, essaie autre chose une seule fois.",
+    "pourquoi": "Une façon de faire est utile tant qu'elle t'aide. En la questionnant, tu la choisis de nouveau, ou tu la laisses partir.",
+    "source_livre": "d'après Rick Rubin"
+   },
+   "avec_les_autres": {
+    "geste": "Quand une chose te dérange, tu peux décrire simplement ce que tu vois : « Il reste de la vaisselle dans l'évier. » Puis dis ce que tu aimerais.",
+    "pourquoi": "Une description laisse à chacun la place d'agir. Vous parlez de la situation, et tout le monde garde sa bonne humeur.",
+    "source_livre": "d'après Faber & Mazlish"
+   }
+  },
+  "mars_gemeaux": {
+   "avec_toi": {
+    "geste": "La prochaine fois que tu as envie de parler d'un projet qui attend, tu peux d'abord lui donner dix minutes. Tu auras ensuite quelque chose de nouveau à raconter.",
+    "pourquoi": "Une idée a besoin qu'on s'occupe d'elle pour avancer. Dix minutes suffisent pour passer des mots aux gestes.",
+    "source_livre": "d'après Elizabeth Gilbert"
+   },
+   "avec_les_autres": {
+    "geste": "Tu peux choisir une personne à qui donner des nouvelles de ton projet, une fois par semaine. Raconte-lui ce que tu as fait, même si c'est tout petit.",
+    "pourquoi": "Quelqu'un qui te demande où tu en es te soutient mieux qu'un plan parfait. Et tu as le don de raconter.",
+    "source_livre": "d'après Sonja Lyubomirsky"
+   }
+  },
+  "mars_cancer": {
+   "avec_toi": {
+    "geste": "Quand tu dis oui pour les autres, tu peux garder dans ta semaine un moment qui est à toi, et le défendre : « Le mardi soir, c'est ma soirée. »",
+    "pourquoi": "Tu as une grande force pour protéger les gens. Ce moment te permet aussi de prendre soin de toi, semaine après semaine.",
+    "source_livre": "d'après Kristin Neff"
+   },
+   "avec_les_autres": {
+    "geste": "Quand quelque chose te fâche, tu peux le dire calmement le jour même : « Ça m'a mis en colère. La prochaine fois, j'aimerais que tu m'en parles avant. »",
+    "pourquoi": "La colère peut se dire avec force et avec respect. Ton souhait aide la personne à savoir comment faire la prochaine fois.",
+    "source_livre": "d'après Faber & Mazlish"
+   }
+  },
+  "mars_lion": {
+   "avec_toi": {
+    "geste": "Quand un effort passe inaperçu, tu peux le noter toi-même : ce que tu as fait, puis ce que tu as appris. Relis ta note quand l'élan baisse.",
+    "pourquoi": "Un effort t'apprend quelque chose, même sans témoin. Ta note garde la trace de ce que tu as gagné.",
+    "source_livre": "d'après Carol Dweck"
+   },
+   "avec_les_autres": {
+    "geste": "Dans un groupe, tu peux inviter quelqu'un à prendre la parole à ta place : « Raconte-leur, toi, c'était ton idée. » Puis tu l'écoutes et tu l'encourages.",
+    "pourquoi": "La réussite de quelqu'un laisse la tienne entière. Tu entraînes les gens, et tu leur donnes aussi l'occasion de briller.",
+    "source_livre": "d'après Stephen R. Covey"
+   }
+  },
+  "mars_vierge": {
+   "avec_toi": {
+    "geste": "Tu peux commencer une chose aujourd'hui avec ce que tu as sous la main, pendant un quart d'heure. Note ensuite ce qui te manque vraiment.",
+    "pourquoi": "On apprend beaucoup en commençant. Après un quart d'heure, tu sais ce qu'il te faut, et c'est souvent moins que prévu.",
+    "source_livre": "d'après Elizabeth Gilbert"
+   },
+   "avec_les_autres": {
+    "geste": "Quand quelqu'un se trompe, tu peux commencer par nommer une chose bien faite, puis lui demander : « Qu'est-ce qui t'aiderait, la prochaine fois ? »",
+    "pourquoi": "Une force reconnue donne envie de recommencer. La personne entend mieux la suite, et elle garde confiance.",
+    "source_livre": "d'après Brené Brown"
+   }
+  },
+  "mars_balance": {
+   "avec_toi": {
+    "geste": "Pour une petite décision, tu peux lancer une pièce et remarquer ce que tu espères pendant qu'elle tourne. Suis cet espoir, quel que soit le côté qui tombe.",
+    "pourquoi": "Ton premier élan en sait souvent long sur ce que tu veux. Les petites décisions t'aident à lui faire confiance.",
+    "source_livre": "d'après Rick Rubin"
+   },
+   "avec_les_autres": {
+    "geste": "Quand quelqu'un pense autrement, tu peux donner ton avis en ouvrant la discussion : « Moi, je ferais l'inverse. Qu'est-ce que tu en dis ? » Écoute sa réponse avec curiosité.",
+    "pourquoi": "Les liens solides traversent très bien les désaccords. C'est la façon d'en parler qui compte, et tu as du talent pour ça.",
+    "source_livre": "d'après Amir Levine & Rachel Heller"
+   }
+  },
+  "mars_scorpion": {
+   "avec_toi": {
+    "geste": "Tu peux écrire en détail une envie que tu gardes pour toi depuis longtemps. Choisis ensuite un petit geste qui lui ferait une place dans ta vie.",
+    "pourquoi": "Une envie gardée longtemps a souvent quelque chose à t'apprendre. L'écrire est une première façon de la suivre.",
+    "source_livre": "d'après Elizabeth Gilbert"
+   },
+   "avec_les_autres": {
+    "geste": "Tu peux parler de ce que tu prépares à une personne de confiance, même si ton projet est encore en chantier : « Je travaille sur quelque chose, et j'aimerais t'en parler. »",
+    "pourquoi": "Montrer un projet en cours demande du courage. En échange, tu gagnes quelqu'un pour marcher à côté de toi.",
+    "source_livre": "d'après Brené Brown"
+   }
+  },
+  "mars_sagittaire": {
+   "avec_toi": {
+    "geste": "Avant de commencer une tâche ennuyeuse, tu peux compléter cette phrase : « Je fais ça pour… » Écris ta réponse à un endroit où tu la verras en travaillant.",
+    "pourquoi": "Savoir pourquoi on fait une tâche change la façon de la vivre. Ton élan revient quand tu vois où elle te mène.",
+    "source_livre": "d'après Sonja Lyubomirsky"
+   },
+   "avec_les_autres": {
+    "geste": "Quand ton enthousiasme baisse, tu peux écrire à la personne qui te redonne envie de continuer : « J'en suis là. Et toi ? » Recommencez la semaine suivante.",
+    "pourquoi": "On tient mieux à deux qu'en solitaire. Une petite nouvelle régulière garde le projet vivant.",
+    "source_livre": "d'après Robert A. Emmons"
+   }
+  },
+  "mars_capricorne": {
+   "avec_toi": {
+    "geste": "Quelques fois par jour, tu peux porter attention à ton corps, des épaules jusqu'aux pieds, et te demander ce dont il a besoin. Accorde-lui une petite chose : de l'eau, une pause, un peu d'air.",
+    "pourquoi": "Ton corps te porte loin, et ses signaux sont parfois discrets. En les écoutant tôt, tu gardes tes forces pour la suite.",
+    "source_livre": "d'après Christophe André"
+   },
+   "avec_les_autres": {
+    "geste": "Tu peux demander à une personne franche : « Si tu me vois en faire trop, dis-le-moi. » Convenez ensemble d'un mot ou d'un signe.",
+    "pourquoi": "Les gens qui t'aiment voient parfois ta fatigue avant toi. Leur regard peut t'apprendre à te parler plus doucement.",
+    "source_livre": "d'après Kristin Neff"
+   }
+  },
+  "mars_verseau": {
+   "avec_toi": {
+    "geste": "Tu peux te donner une petite règle bien à toi, comme écrire le matin ou sortir à midi, et la suivre quelques jours. Ajuste-la dès que tu en as envie.",
+    "pourquoi": "Une règle que tu choisis te rend plus libre : tu as une décision de moins à prendre. Tu gardes ton énergie pour le reste.",
+    "source_livre": "d'après Rick Rubin"
+   },
+   "avec_les_autres": {
+    "geste": "Devant une situation que tu aimerais changer, tu peux chercher une personne qui voit le même problème, et lui demander : « Par où est-ce qu'on commence ? »",
+    "pourquoi": "À deux, les idées se complètent, et vous gardez la meilleure. Un petit début ensemble a déjà de l'effet.",
+    "source_livre": "d'après Rick Rubin"
+   }
+  },
+  "mars_poissons": {
+   "avec_toi": {
+    "geste": "Tu peux préparer la veille ce qui rendra le début plus facile : le livre ouvert, les chaussures près de la porte, la table dégagée. Le lendemain, commence par deux minutes.",
+    "pourquoi": "Le début est plus facile quand tout est déjà prêt. Souvent, l'élan vient une fois que tu as commencé.",
+    "source_livre": "d'après Rick Rubin"
+   },
+   "avec_les_autres": {
+    "geste": "Quand une demande arrive au mauvais moment, tu peux répondre tout de suite : « Je ne pourrai pas, mais merci d'avoir pensé à moi. » La douceur est dans le ton.",
+    "pourquoi": "Une réponse claire rend service à tout le monde. La personne peut s'organiser, et ta parole garde toute sa valeur.",
+    "source_livre": "d'après Patrice Ras"
+   }
+  }
+ }
+}

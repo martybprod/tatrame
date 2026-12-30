@@ -667,6 +667,23 @@ details.geste-plie .geste{margin-top:10px}
 .reliees.neuves .temps.avant::before{transition:transform 1.6s cubic-bezier(.3,0,.2,1) .3s} .reliees.neuves .temps>i.vide{transition:background .6s ease 1.8s}
 .temps h3{font-family:var(--serif);font-weight:400;font-size:20px;line-height:28px;margin:10px 0 8px;color:var(--encre)}
 .temps .carnet-but + .lien-page{margin-top:14px}
+/* ═══ UNE LIGNE À ÉCRIRE (2026-12-30, maquettes/crayon_semaine.html) : le crayon fait le geste d'écrire,
+   une lueur sans bord net glisse lentement sur la ligne ═══ */
+.ligne-vide{display:flex;align-items:flex-end;gap:18px;position:relative;margin-top:6px;padding-bottom:8px;min-height:38px;font:italic 16px/24px var(--serif);color:var(--encre2)}
+.ligne-vide::before,.ligne-vide::after{content:'';position:absolute;left:0;right:0;bottom:0;height:1px;background:rgba(179,166,138,.26)}
+.ligne-vide::after{background:linear-gradient(90deg,transparent,rgba(233,212,148,.55),transparent) no-repeat 0 0/45% 100%;opacity:0;animation:lueur 12s cubic-bezier(.45,.05,.55,.95) infinite}
+.crayon{flex:none;color:var(--accent-doux);margin-bottom:-5px;transform-origin:3px 21px;animation:plume 5s ease-in-out infinite}
+@keyframes lueur{0%{background-position:-30% 0;opacity:0}25%,60%{opacity:.8}85%,100%{background-position:130% 0;opacity:0}}
+@keyframes plume{0%,100%{transform:none}18%{transform:translate(3px,-2px) rotate(9deg)}36%{transform:translate(5px,0) rotate(-5deg)}54%{transform:translate(8px,-2px) rotate(8deg)}72%{transform:translate(10px,0) rotate(-3deg)}}
+@media (prefers-reduced-motion:reduce){.ligne-vide::after,.crayon{animation:none}}
+/* ═══ T'Y EXERCER UN PEU (2026-12-30, maquettes/sexercer.html, static/carnet.js) ═══ */
+.idee{font-size:19px;line-height:29px;margin:6px 0 24px;color:var(--encre)}
+.geste-jour{border-top:0;margin-top:12px;padding-top:0}
+.exercer .carnet-ctx{margin-top:22px} .exercer .carnet-but{margin:4px 0 0}
+.temps .carnet-appel{margin-top:26px}
+.suites{margin-top:14px;border-top:1px solid var(--bord)}
+.suites button{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:52px;padding:8px 0;background:none;border:0;border-bottom:1px solid var(--bord);font:18px/25px var(--serif);color:var(--accent-doux);text-align:left;cursor:pointer}
+.suites button::after{content:'›';font-size:20px} .suites button:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px}
 .anneau{display:block;width:calc(100% + 16px);max-width:360px;height:auto;margin:0 auto 10px -8px;overflow:visible}
 .anneau text{font-family:var(--serif);font-size:15px;fill:var(--encre2);text-anchor:middle;dominant-baseline:central}
 .anneau .m{cursor:pointer;outline:none} .anneau .m .fond{fill:transparent} .anneau .m[aria-pressed=true] text{fill:var(--accent-doux)} .anneau .m[aria-pressed=true] .fond{fill:rgba(217,185,92,.09)}
@@ -3626,7 +3643,7 @@ async function supprimerEntreeJournal(id) {
   if (!confirm('Supprimer cette note ?')) return;
   await fetch(`/api/journal/${profilId}/${id}`, {method: 'DELETE'});
   await chargerEntreesJournal();
-  if (id.startsWith('objectif-')) window.carnetRafraichir?.();
+  window.carnetRafraichir?.();       // un objectif, ou le geste de ces jours-ci
   window.carnetEcho?.();
 }
 

@@ -48,6 +48,7 @@ from moteur import jour as J
 from moteur import numerologie as NUM
 from moteur import objectifs as OBJ
 from moteur import relecture as RELECTURE
+from moteur import exercices as EX
 from moteur import tarot as TAR
 from moteur import mineurs as MIN
 from moteur import synthese
@@ -1112,6 +1113,72 @@ def api_journal_chemin(profil_id):
     return jsonify({"date": date.isoformat(), "pages": len(entrees),
                     "echo": RELECTURE.page_a_relire(entrees, date, naissance),
                     "annees": RELECTURE.annees(entrees, date, naissance)})
+
+
+# S'EXERCER UN PEU (2026-12-30, moteur/exercices.py) : le geste d'une question, et le
+# moment que la personne choisit pour l'essayer. Sous /api/journal/ : même verrou.
+def _page_exercice(entree, date):
+    """Ce que l'écran montre du geste en cours. Le geste gardé avec la page sert de recours."""
+    t = EX.textes(corpus, entree["origine"]) or {"geste": entree["source_texte"], "pourquoi": "", "sources": ""}
+    return {"entree": entree, "raconter": EX.a_raconter(entree, date), **t}
+
+
+@app.get("/api/journal/<profil_id>/exercice")
+def api_exercice(profil_id):
+    """Le geste en cours, s'il y en a un, et celui d'une question (`?astre=&signe=&vers=`)."""
+    try:
+        date = _date_demandee()
+    except ValueError:
+        return jsonify({"erreur": "Date invalide."}), 400
+    actuel = EX.en_cours(_lire_journal(profil_id))
+    origine = _origine_valide({c: request.args.get(c) for c in ("astre", "signe", "vers")})
+    return jsonify({"en_cours": actuel and _page_exercice(actuel, date),
+                    "geste": origine and EX.textes(corpus, origine)})
+
+
+@app.post("/api/journal/<profil_id>/exercice")
+def api_exercice_choisir(profil_id):
+    """Garder le moment choisi : {texte, origine: {astre, signe, vers}}."""
+    corps = _corps_json()
+    texte, erreur = _mots(corps, "texte")
+    if erreur:
+        return jsonify({"erreur": erreur}), 400
+    origine = _origine_valide(corps.get("origine"))
+    t = EX.textes(corpus, origine) if origine and "astre" in origine else None
+    if not t:
+        return jsonify({"erreur": "Ce geste n'existe pas."}), 400
+    nom = (corps.get("source_nom") or "").strip()[:MAX_JOURNAL_SOURCE_NOM] if isinstance(corps.get("source_nom"), str) else ""
+    maintenant = dt.datetime.now(TEMPS.fuseau(FUSEAU_APP))
+    with _VERROU_JOURNAL:
+        entrees = _lire_journal(profil_id)
+        entree = EX.choisir(entrees, secrets.token_hex(6), texte, origine, nom or "T'y exercer un peu",
+                            t["geste"], maintenant.isoformat())
+        _ecrire(_chemin_journal(profil_id), entrees)
+    return jsonify(_page_exercice(entree, maintenant.date()))
+
+
+@app.post("/api/journal/<profil_id>/exercice/<entree_id>")
+def api_exercice_suite(profil_id, entree_id):
+    """Raconter comment c'était ({texte}), puis continuer ou s'arrêter là ({suite})."""
+    corps = _corps_json()
+    suite = corps.get("suite")
+    texte, erreur = (None, None) if suite else _mots(corps, "texte")
+    if suite not in (None, "continuer", "arreter") or erreur:
+        return jsonify({"erreur": erreur or "Rien à garder."}), 400
+    maintenant = dt.datetime.now(TEMPS.fuseau(FUSEAU_APP))
+    with _VERROU_JOURNAL:
+        entrees = _lire_journal(profil_id)
+        entree = next((e for e in entrees if e["id"] == entree_id and e.get("exercice")), None)
+        if entree is None:
+            return jsonify({"erreur": "introuvable"}), 404
+        entree["exercice"]["en_cours"] = suite != "arreter" and entree["exercice"]["en_cours"]
+        entree["exercice"]["depuis"] = maintenant.isoformat()
+        if texte and not any(e.get("reponse_a") == entree_id and e["texte"] == texte for e in entrees):   # double toucher
+            # `retour` : ces mots parlent d'un geste, moteur/relecture.py ne les ramène pas seuls.
+            entrees.append({"id": secrets.token_hex(6), "texte": texte, "cree_le": maintenant.isoformat(),
+                            "reponse_a": entree_id, "retour": True})
+        _ecrire(_chemin_journal(profil_id), entrees)
+    return jsonify(_page_exercice(entree, maintenant.date()))
 
 
 # L'OBJECTIF que la personne s'écrit (2026-12-28) : une entrée du journal comme

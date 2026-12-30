@@ -25,8 +25,11 @@ const SOLEIL = `<circle cx="12" cy="12" r="4.5"/><path d="M8.1 10.4H15.9M8.1 13.
 const TRAME = '<path d="M8 4v16M12 4v16M16 4v16M4 8h16M4 12h16M4 16h16"/>';
 const CARTE = '<rect x="7" y="3.5" width="10" height="17" rx="1.8"/><path d="M12 9l1.6 3-1.6 3-1.6-3z"/>';
 const JUPITER = '<circle cx="12" cy="12" r="7.5"/><path d="M5.2 9.2H18.8M4.7 13.6H19.3"/><path d="M13.4 16.6h2.6"/>';
-/* Jamais un « ? » seul au début d'une ligne. */
-const dire = t => T(t).replace(/ ([?!:;»])/g, '\u00a0$1');
+/* Une ligne à écrire (2026-12-30, maquettes/crayon_semaine.html) : il disparaît dès que les mots sont là. */
+const CRAYON = `<svg class="crayon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M3 21l1.3-5.1L16.6 3.6a1.7 1.7 0 0 1 2.4 0l1.4 1.4a1.7 1.7 0 0 1 0 2.4L8.1 19.7z"/><path d="M14.4 5.8l3.8 3.8"/></svg>`;
+/* Jamais un « ? » seul au début d'une ligne, ni un guillemet ouvert à la fin. */
+const dire = t => T(t).replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 
 let pages = null;       // les réponses du serveur : { semaine, mois, annee }, avec `profil` et `date`
 let tome = 'semaine';   // l'onglet ouvert
@@ -89,16 +92,17 @@ const butDeLAnnee = () => ecritPour('annee', `${an(pages.mois.du)}-01-01`);
 async function charger() {
   const pid = profilId, date = aujourdhui();
   // La semaine suffit pour ouvrir le carnet : un mois ou une année en panne ne la cache pas.
-  const [s, m, a] = await Promise.all(['semaine', 'mois', 'annee'].map(d =>
-    fetch(`/api/journal/${pid}/objectif/${d}?date=${date}`).catch(e => { if (d === 'semaine') throw e; return { ok: false }; })));
+  const [s, m, a, x] = await Promise.all(['objectif/semaine', 'objectif/mois', 'objectif/annee', 'exercice'].map(d =>
+    fetch(`/api/journal/${pid}/${d}?date=${date}`).catch(e => { if (d === 'objectif/semaine') throw e; return { ok: false }; })));
   if (pid !== profilId) return false;             // changé de profil entre-temps
   if (s.status === 429 || s.status >= 500) throw new Error('serveur');   // passager : on réessaiera
   if (!s.ok) { pages = null; return false; }      // carnet fermé à clé
   const neuves = { semaine: await s.json(), mois: m.ok ? await m.json() : null,
-    annee: a.ok ? await a.json() : null, profil: pid, date };
+    annee: a.ok ? await a.json() : null, exercice: x.ok ? (await x.json()).en_cours : null, profil: pid, date };
   if (pid !== profilId) return false;
   if (!pages || pages.profil !== pid) brouillons = {};
   pages = neuves;
+  arrete = '';
   vues = {};
   if (!pages[tome]) tome = 'semaine';
   return true;
@@ -126,10 +130,12 @@ function feuilleDuJour() {
   zone.innerHTML = `<div class="jour-partie">${signe('<path d="M12 20c-2-1.5-5-2-8-1.6V5.4C7 5 10 5.5 12 7c2-1.5 5-2 8-1.6v13C17 18 14 18.5 12 20zM12 7v13"/>')}
     <h2 class="titre-page">${annonce}</h2>
     ${m === 'ecrire'
-      ? `<button type="button" class="entree" id="carnet-ouvrir"><span class="rang"><b>Qu'est-ce qui te ferait envie${avance ? '' : ' cette semaine'}\u00a0?</b></span></button>`
+      ? `<button type="button" class="entree" id="carnet-ouvrir"><span class="rang"><b>Qu'est-ce qui te ferait envie${avance ? '' : ' cette semaine'}\u00a0?</b></span>
+          <span class="ligne-vide">${CRAYON}<span>${avance ? 'La semaine qui vient' : 'Cette semaine'}, j'aimerais…</span></span></button>`
       : `<button type="button" class="carnet-main reglure jour-mots" id="carnet-ouvrir">${T(e.texte)}</button>`}
-    ${lien('carnet-mois', mois)}${lien('carnet-annee', annee)}</div>`;
+    ${exerciceJour()}${lien('carnet-mois', mois)}${lien('carnet-annee', annee)}</div>`;
   $('#carnet-ouvrir').onclick = () => ouvrir('semaine');
+  clic('exercice-ouvrir', () => pages.exercice.raconter ? raconterExercice() : pageExercice());
   if (mois) $('#carnet-mois').onclick = () => ouvrir('mois');
   if (annee) $('#carnet-annee').onclick = () => ouvrir('annee');
 }
@@ -563,7 +569,15 @@ async function garderEmportee(texte, cle) {
 
 /* Les mots nés d'une page du portrait ; `entrees` : tout le journal, du plus récent au plus ancien. */
 window.carnetTrace = function (entrees, deLa) {
-  const mots = entrees.filter(e => e.origine && deLa(e.origine));
+  const mots = entrees.filter(e => e.origine && !e.exercice && deLa(e.origine));
+  // Sous la dernière réponse à chaque question : un geste pour s'y exercer, ou celui qui est en cours.
+  const vues = new Set(), exercer = e => {
+    const { astre, signe, vers } = e.origine, cle = `${astre}|${signe}|${vers}`;
+    if (!vers || vues.has(cle)) return '';
+    vues.add(cle);
+    const x = entrees.find(y => y.exercice?.en_cours && ['astre', 'signe', 'vers'].every(c => y.origine[c] === e.origine[c]));
+    return `<div class="exercer">${x ? momentHTML(x) : `<button type="button" class="lien-page" data-exercer="${cle}" data-nom="${T(e.source_nom || '').replace(/"/g, '&quot;')}">T'y exercer un peu</button>`}</div>`;
+  };
   const quand = e => {
     const o = e.objectif;
     if (!o) return `Dans ton journal, le ${jourMois(new Date(e.cree_le))}`;
@@ -571,7 +585,7 @@ window.carnetTrace = function (entrees, deLa) {
       ? `en ${nomMois(o.periode)} ${an(o.periode)}` : `la semaine du ${jourMois(local(o.periode))}`}`;
   };
   const un = e => `<p class="carnet-ctx">${quand(e)}, tu as écrit</p>${butHTML(e)}${e.objectif?.bilan
-    ? `<p class="carnet-ctx">À la fin, tu as ajouté</p><p class="carnet-main carnet-lu">${T(e.objectif.bilan.texte)}</p>` : ''}`;
+    ? `<p class="carnet-ctx">À la fin, tu as ajouté</p><p class="carnet-main carnet-lu">${T(e.objectif.bilan.texte)}</p>` : ''}${exercer(e)}`;
   return mots.length ? un(mots[0]) + (mots.length > 1
     ? `<details class="carnet-plies"><summary class="carnet-discret">Relire mes autres mots</summary>${mots.slice(1).map(un).join('')}</details>` : '') : '';
 };
@@ -739,7 +753,7 @@ async function tourAnnee({ annee, reponse, neuf } = {}) {
   $('.angle-plein-corps').scrollTop = 0;
 
   const titre = e => ({ annee: "Ton objectif de l'année", mois: 'Ton objectif du mois', semaine: `Ton objectif, semaine du ${e.objectif && joursSemaine(e.objectif.periode)}` })[e.objectif?.duree]
-    || `Le ${jourMois(jourPage(e))}`;
+    || `Le ${jourMois(jourPage(e))}${e.exercice ? ', un moment pour t\'exercer' : ''}`;
   const lien = e => {
     const autres = [par.get(e.reponse_a), ...entrees.filter(x => x.reponse_a === e.id)].filter(Boolean).map(jourPage)
       .map(d => d.getFullYear() === annee ? jourMois(d) : enTexte(d));
@@ -770,6 +784,128 @@ async function tourAnnee({ annee, reponse, neuf } = {}) {
   });
   document.querySelectorAll('[data-an]').forEach(b => { b.onclick = () => tourAnnee({ annee: +b.dataset.an }); });
   montrer();
+}
+
+/* ─── T'y exercer un peu (2026-12-30) ───
+   Maquette approuvée : maquettes/sexercer.html. Sous une question du portrait à laquelle
+   la personne a répondu : un geste, et le moment qu'elle choisit pour l'essayer. Ses mots
+   l'attendent dans « Ta semaine » ; quelques jours plus tard, elle dit comment c'était.
+   Un seul geste à la fois. Rien à cocher, rien de compté (moteur/exercices.py). */
+const momentHTML = e => `<p class="carnet-ctx">Ces jours-ci, tu t'exerces</p><p class="carnet-main carnet-but">${T(e.texte)}</p>`;
+const TITRE_EX = "T'y exercer un peu", COURS_EX = "Ces jours-ci, tu t'exerces";
+let arrete = '';                                // le profil qui vient de s'arrêter là : dit une fois, puis plus rien
+function exerciceJour() {
+  const x = pages.exercice;
+  if (!x) return arrete === pages.profil ? '<p class="petit ital" role="status">C\'est dans ton journal.</p>' : '';
+  arrete = '';
+  return `<button type="button" class="echo geste-jour" id="exercice-ouvrir"><span class="carnet-ctx">${x.raconter ? "Comment c'était, ces jours-ci\u00a0?" : COURS_EX}</span>
+    <span class="carnet-main carnet-extrait">${T(x.entree.texte)}</span></button>`;
+}
+const noterExercice = (pid, x) => { if (pages && pages.profil === pid) pages.exercice = x.entree.exercice.en_cours ? x : null; };
+const piedHTML = (id, gauche, droite) => `<div class="carnet-pied"><button type="button" class="carnet-discret" id="${id}">${gauche}</button>
+  <button type="button" class="carnet-garder" id="carnet-garder">${droite}</button></div>`;
+
+/* Le lien sous les mots de la personne. Écouté ici : la page de lecture se redessine sans nous. */
+document.addEventListener('click', async ev => {
+  const b = ev.target.closest?.('[data-exercer]');
+  if (!b || b.disabled) return;
+  const pid = profilId, [astre, signe, vers] = b.dataset.exercer.split('|'), origine = { astre, signe, vers };
+  let d = null;
+  b.disabled = true;
+  try {
+    const r = await fetch(`/api/journal/${pid}/exercice?${new URLSearchParams({ date: aujourdhui(), ...origine })}`);
+    d = r.ok ? await r.json() : { ferme: true };
+  } catch (e) { /* hors connexion */ }
+  b.disabled = false;
+  if (pid !== profilId) return;
+  if (!d?.geste) {
+    poser(feuille(TITRE_EX, `<p class="carnet-invite">${d ? 'Reconnecte-toi à ton compte pour ouvrir ton carnet.' : "Ce geste s'ouvrira dès que la connexion reviendra."}</p>`));
+    return;
+  }
+  choisirMoment({ pid, origine, nom: b.dataset.nom, ...d.geste, ailleurs: !!d.en_cours, retour: 'Revenir à la lecture',
+    garde: e => { const z = b.closest('.exercer'); if (z) z.innerHTML = momentHTML(e); } });
+});
+
+/* 1. Le geste, et son moment. `moment` : celui qu'on change. */
+function choisirMoment(q) {
+  const cle = 'moment' + Object.values(q.origine).join('-');
+  if (q.moment && !brouillons[cle]) brouillons[cle] = q.moment;
+  poser(feuille(TITRE_EX, `<p class="carnet-ctx">Une façon d'essayer</p><p class="idee">${dire(q.geste)}</p>
+    <p class="carnet-appel">À quel moment aimerais-tu l'essayer\u00a0?<span class="carnet-ctx carnet-permis">Tu peux aussi l'adapter à ta façon.</span></p>
+    ${champ('exercice-moment', 'Le moment choisi', 'La prochaine fois que…')}${message}
+    ${q.ailleurs ? '<p class="carnet-ctx carnet-permis">Ce geste prendra la place de celui de ces jours-ci. Tes mots, eux, restent dans ton journal.</p>' : ''}
+    ${piedHTML('exercice-tard', 'Une autre fois', 'Garder ce moment')}
+    ${q.pourquoi ? `<button type="button" class="carnet-discret" id="exercice-pourquoi" aria-expanded="false" aria-controls="exercice-source">Pourquoi ce geste\u00a0?</button>
+    <div class="carnet-source" id="exercice-source" hidden><p>${dire(q.pourquoi)}</p><p>${T(q.sources)}</p></div>` : ''}`));
+  clic('exercice-tard', () => { delete brouillons[cle]; fermerAnglePlein(); });
+  clic('exercice-pourquoi', ev => { const s = $('#exercice-source'); s.hidden = !s.hidden; ev.currentTarget.setAttribute('aria-expanded', !s.hidden); });
+  lier('exercice-moment', cle, async texte => {
+    const x = await envoyer('POST', 'exercice', { texte, origine: q.origine, source_nom: q.nom }, cle, q.pid);
+    if (!x) return;
+    noterExercice(q.pid, x);
+    if (q.pid !== profilId) return;
+    q.garde?.(x.entree);
+    feuilleDuJour();
+    if (!$('#exercice-moment')) return;         // la page a été fermée pendant l'envoi
+    poser(feuille(TITRE_EX, `<h2 class="carnet-titre">C'est dans ton carnet</h2>${butHTML(x.entree)}
+      <p class="carnet-invite">Tu retrouveras ces mots dans Le Jour. Dans quelques jours, tu pourras noter comment c'était.</p>
+      <div class="carnet-pied"><button type="button" class="carnet-garder" id="exercice-fini">${q.retour}</button></div>`));
+    clic('exercice-fini', fermerAnglePlein);
+  });
+}
+const changerMoment = moment => {
+  const x = pages.exercice;
+  choisirMoment({ pid: pages.profil, origine: x.entree.origine, nom: x.entree.source_nom, geste: x.geste, pourquoi: x.pourquoi,
+    sources: x.sources, moment, retour: 'Revenir au Jour' });
+};
+
+/* 2. En chemin : relire, changer son moment, noter un mot. */
+function pageExercice() {
+  const x = pages.exercice;
+  poser(feuille(COURS_EX, `<p class="idee">${dire(x.geste)}</p><p class="carnet-ctx">Tu as choisi ton moment</p>${butHTML(x.entree)}
+    ${piedHTML('exercice-changer', 'Changer mon moment', 'Noter un mot')}`));
+  clic('exercice-changer', () => changerMoment(x.entree.texte));
+  clic('carnet-garder', raconterExercice);
+}
+
+/* 3. Comment c'était. Un fil relie les deux moments ; la suite reste au choix. */
+function raconterExercice() {
+  const x = pages.exercice, pid = pages.profil, id = x.entree.id, cle = 'retour' + id;
+  poser(feuille(x.raconter ? 'Quelques jours plus tard' : COURS_EX, deuxPages(x.entree, ['Tu avais choisi ce moment', "Aujourd'hui"],
+    `<h3>Comment c'était\u00a0?</h3>${champ('exercice-retour', "Comment c'était", 'Ce que tu as remarqué, même un détail…')}${message}
+     ${piedHTML('exercice-pas-venue', "L'occasion n'est pas venue", 'Garder ces mots')}`)));
+  lier('exercice-retour', cle, async texte => {
+    const r = await envoyer('POST', `exercice/${id}`, { texte }, cle, pid);
+    if (!r) return;
+    noterExercice(pid, r);
+    if (pid !== profilId) return;
+    feuilleDuJour();
+    window.carnetEcho();
+    const deux = $('#angle-plein.ouvert .deux-pages');
+    if (!deux || !$('#exercice-retour')) return;
+    suites(`<p class="carnet-main carnet-but">${T(texte)}</p>`);
+    void deux.offsetHeight;                     // la page d'abord sans fil, puis le fil descend
+    deux.classList.add('reliees', 'neuves');
+  });
+  clic('exercice-pas-venue', () => suites('<p class="carnet-invite">Elle viendra peut-être un autre jour.</p>'));
+
+  function suites(avant) {
+    $('#echo-suite').innerHTML = `${avant}<p class="carnet-appel">Et maintenant\u00a0?</p><div class="suites">
+      <button type="button" id="suite-continuer">Continuer quelques jours</button><button type="button" id="suite-moment">Choisir un autre moment</button>
+      <button type="button" id="suite-arreter">M'arrêter là, pour le moment</button></div>${message}`;
+    const choix = suite => async () => {
+      const r = await envoyer('POST', `exercice/${id}`, { suite }, cle, pid);
+      if (!r) return;
+      noterExercice(pid, r);
+      if (suite === 'arreter') arrete = pid;
+      if (pid !== profilId) return;
+      feuilleDuJour();
+      if ($('.suites')) fermerAnglePlein();
+    };
+    clic('suite-continuer', choix('continuer'));
+    clic('suite-arreter', choix('arreter'));
+    clic('suite-moment', () => changerMoment(''));
+  }
 }
 
 /* Ce fichier peut arriver APRÈS la page du jour (bundle déjà en mémoire, fichier neuf
