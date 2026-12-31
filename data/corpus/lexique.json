@@ -142,7 +142,7 @@
  },
  "maisons": {
   "1": {
-   "nom": "toi-même",
+   "nom": "ta présence",
    "quoi": "ton corps, ton allure, la façon dont tu arrives quelque part"
   },
   "2": {
@@ -166,7 +166,7 @@
    "quoi": "ton travail de tous les jours, ta santé, tes habitudes"
   },
   "7": {
-   "nom": "l'autre",
+   "nom": "tes relations",
    "quoi": "ton couple, tes associés, ceux qui te font face"
   },
   "8": {
