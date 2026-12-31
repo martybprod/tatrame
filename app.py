@@ -2052,7 +2052,7 @@ def _dire_prenom(texte, jeton, prenom):
 
 
 def _parent_relations(profil, parent, prenom, aujourd_hui):
-    """« Comprendre … » : comment son parent fonctionnait (rel_parent.json).
+    """« Comprendre … » : comment son parent fonctionne, au présent (rel_parent.json).
 
     Écrit pour une personne adulte qui repense à son enfance : rien avant 18
     ans. Un signe incertain n'a pas de page.

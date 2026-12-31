@@ -1,188 +1,188 @@
 {
  "_charte": "data/corpus/CHARTE.md",
- "_note": "Comprendre comment son parent fonctionnait, par signe de la Lune, de Vénus et de Mars (Relations, lot C). Adressé à une personne adulte qui repense à son enfance. Jeton {parent} = prénom du parent.",
+ "_note": "Comprendre comment son parent fonctionne (au présent ; seuls les souvenirs de l'enfant et les questions restent au passé), par signe de la Lune, de Vénus et de Mars (Relations, lot C). Adressé à une personne adulte qui repense à son enfance. Jeton {parent} = prénom du parent.",
  "lune": {
   "belier": {
-   "fonctionnement": "Agir vite rassurait {parent}. Quand une émotion montait, {parent} bougeait, parlait fort ou se fâchait brièvement. Pour rassurer les autres, {parent} cherchait aussitôt une solution. Attendre sans rien faire lui était difficile. Le calme revenait souvent une fois le problème réglé.",
+   "fonctionnement": "Agir vite rassure {parent}. Quand une émotion monte, {parent} bouge, parle fort ou se fâche brièvement. Pour rassurer les autres, {parent} cherche aussitôt une solution. Attendre sans rien faire lui est difficile. Le calme revient souvent une fois le problème réglé.",
    "vu_par_l_enfant": "Tu as peut-être connu des réactions vives qui retombaient rapidement. Parfois, ta propre émotion durait plus longtemps. Tu pouvais aussi sentir qu'en cas de problème, {parent} passerait tout de suite à l'action.",
    "question": "Quand le ton montait à la maison, qu'est-ce qui t'aidait à retrouver ton calme ?"
   },
   "taureau": {
-   "fonctionnement": "{parent} trouvait son calme dans ce qui était stable, comme une routine, un repas chaud ou un lieu connu. Pour rassurer les autres, {parent} offrait une présence solide, cuisinait ou gardait les mêmes habitudes. Un changement soudain pouvait troubler cette tranquillité.",
+   "fonctionnement": "{parent} trouve son calme dans ce qui est stable, comme une routine, un repas chaud ou un lieu connu. Pour rassurer les autres, {parent} offre une présence solide, cuisine ou garde les mêmes habitudes. Un changement soudain peut troubler cette tranquillité.",
    "vu_par_l_enfant": "Tu te souviens peut-être d'une maison où les repas et les horaires comptaient. Ces habitudes pouvaient te faire du bien. Parfois, un simple imprévu suffisait à tendre l'ambiance.",
    "question": "Quelles habitudes de ton enfance te donnaient un sentiment de sécurité ?"
   },
   "gemeaux": {
-   "fonctionnement": "Parler faisait du bien à {parent}. Une inquiétude devenait plus légère une fois racontée, parfois à plusieurs personnes. Pour rassurer les autres, {parent} expliquait, posait des questions ou faisait une blague. Son humeur pouvait changer au fil de la conversation.",
+   "fonctionnement": "Parler fait du bien à {parent}. Une inquiétude devient plus légère une fois racontée, parfois à plusieurs personnes. Pour rassurer les autres, {parent} explique, pose des questions ou fait une blague. Son humeur peut changer au fil de la conversation.",
    "vu_par_l_enfant": "Tu as peut-être grandi au milieu des conversations, des histoires et des blagues. Parfois, {parent} parlait beaucoup sans dire ce qui l'inquiétait vraiment. Tu pouvais le sentir sans savoir quoi en penser.",
    "question": "Dans ton enfance, de quoi parlait-on facilement à la maison, et de quoi parlait-on moins ?"
   },
   "cancer": {
-   "fonctionnement": "{parent} se sentait bien dans un lieu familier, avec ses proches autour. La maison, les habitudes et les souvenirs lui servaient de refuge. Pour rassurer les autres, {parent} préparait les repas, consolait et devinait beaucoup de choses. La distance d'un proche pouvait réveiller son inquiétude.",
+   "fonctionnement": "{parent} se sent bien dans un lieu familier, avec ses proches autour. La maison, les habitudes et les souvenirs lui servent de refuge. Pour rassurer les autres, {parent} prépare les repas, console et devine beaucoup de choses. La distance d'un proche peut réveiller son inquiétude.",
    "vu_par_l_enfant": "Tu as peut-être reçu beaucoup d'attention, surtout dans les moments de peine. Parfois, cette attention pouvait aussi te sembler lourde. Tu remarquais peut-être l'inquiétude de {parent} avant même qu'un mot soit dit.",
    "question": "Quel endroit de la maison te faisait du bien, quand tu étais enfant ?"
   },
   "lion": {
-   "fonctionnement": "Un regard chaleureux ou un mot affectueux redonnait de l'élan à {parent}. Sentir que sa présence comptait lui faisait du bien. Pour rassurer les autres, {parent} donnait de l'attention, encourageait et créait des moments joyeux. L'indifférence pouvait lui faire beaucoup de peine.",
+   "fonctionnement": "Un regard chaleureux ou un mot affectueux redonne de l'élan à {parent}. Sentir que sa présence compte lui fait du bien. Pour rassurer les autres, {parent} donne de l'attention, encourage et crée des moments joyeux. L'indifférence peut lui faire beaucoup de peine.",
    "vu_par_l_enfant": "Tu as peut-être connu un parent dont la présence remplissait la pièce. Ses encouragements pouvaient te porter longtemps. Parfois, son besoin d'attention prenait de la place, et le tien devait attendre.",
    "question": "Dans quels moments de ton enfance sentais-tu que tu comptais ?"
   },
   "vierge": {
-   "fonctionnement": "Quand l'inquiétude montait, {parent} rangeait, réparait ou préparait la suite. L'ordre et les choses bien faites ramenaient son calme. Pour rassurer les autres, {parent} rendait service et pensait à tous les détails. Un imprévu pouvait lui occuper l'esprit longtemps.",
+   "fonctionnement": "Quand l'inquiétude monte, {parent} range, répare ou prépare la suite. L'ordre et les choses bien faites ramènent son calme. Pour rassurer les autres, {parent} rend service et pense à tous les détails. Un imprévu peut lui occuper l'esprit longtemps.",
    "vu_par_l_enfant": "Tu as peut-être vu {parent} s'occuper de tout et penser à ce que tout le monde oubliait. Parfois, son inquiétude ressemblait à une critique. Tu pouvais alors te demander si tu avais bien fait.",
    "question": "Quand {parent} s'inquiétait, qu'est-ce qui te permettait de te détendre ?"
   },
   "balance": {
-   "fonctionnement": "Une bonne entente rassurait {parent}. Une ambiance douce, une compagnie agréable ou un bel endroit lui faisaient du bien. Pour rassurer les autres, {parent} adoucissait les mots et cherchait un accord. Une dispute, même petite, pouvait lui peser toute la journée.",
+   "fonctionnement": "Une bonne entente rassure {parent}. Une ambiance douce, une compagnie agréable ou un bel endroit lui font du bien. Pour rassurer les autres, {parent} adoucit les mots et cherche un accord. Une dispute, même petite, peut lui peser toute la journée.",
    "vu_par_l_enfant": "Tu te souviens peut-être d'une maison où l'on évitait les disputes. Ce calme pouvait être agréable. Parfois, tu sentais aussi qu'un sujet restait de côté pour préserver la paix.",
    "question": "Dans ton enfance, que se passait-il quand tu donnais un avis différent ?"
   },
   "scorpion": {
-   "fonctionnement": "{parent} avait besoin de liens sincères et de personnes de confiance. Ses émotions étaient fortes, et {parent} en parlait peu. Pour rassurer les autres, {parent} savait rester là dans les moments graves, même en silence. Une parole blessante pouvait lui rester longtemps en tête.",
+   "fonctionnement": "{parent} a besoin de liens sincères et de personnes de confiance. Ses émotions sont fortes, et {parent} en parle peu. Pour rassurer les autres, {parent} sait rester là dans les moments graves, même en silence. Une parole blessante peut lui rester longtemps en tête.",
    "vu_par_l_enfant": "Tu sentais peut-être qu'il se passait quelque chose, sans savoir quoi. Parfois, {parent} se refermait et tes questions restaient sans réponse. Tu as peut-être aussi connu des moments rares où sa confiance se voyait.",
    "question": "Qu'est-ce que tu aurais aimé comprendre, dans les silences de ton enfance ?"
   },
   "sagittaire": {
-   "fonctionnement": "{parent} retrouvait son équilibre avec de l'air, un projet ou l'idée d'un départ. Pour rassurer les autres, {parent} faisait rire, relativisait et parlait de la suite. Quand une peine durait, {parent} pouvait préférer changer de sujet ou sortir un moment.",
+   "fonctionnement": "{parent} retrouve son équilibre avec de l'air, un projet ou l'idée d'un départ. Pour rassurer les autres, {parent} fait rire, relativise et parle de la suite. Quand une peine dure, {parent} peut préférer changer de sujet ou sortir un moment.",
    "vu_par_l_enfant": "Tu as peut-être connu un parent qui gardait espoir et faisait rire. Parfois, tu aurais peut-être aimé qu'on s'arrête un peu plus longtemps sur ton chagrin, avant de passer à la suite.",
    "question": "Avec qui pouvais-tu parler de tes chagrins, quand tu étais enfant ?"
   },
   "capricorne": {
-   "fonctionnement": "Pour {parent}, tenir bon était rassurant. Un cadre solide et des promesses respectées lui donnaient confiance. Pour rassurer les autres, {parent} prenait les choses en main, souvent sans parler de sa fatigue. Ses émotions attendaient que tout soit réglé.",
+   "fonctionnement": "Pour {parent}, tenir bon est rassurant. Un cadre solide et des promesses respectées lui donnent confiance. Pour rassurer les autres, {parent} prend les choses en main, souvent sans parler de sa fatigue. Ses émotions attendent que tout soit réglé.",
    "vu_par_l_enfant": "Tu as peut-être eu le sentiment de pouvoir compter sur {parent} en cas de problème. Parfois, son calme semblait si solide que tu n'osais pas montrer ta peine ou tes peurs.",
    "question": "Qu'est-ce qui te consolait, dans les moments difficiles de ton enfance ?"
   },
   "verseau": {
-   "fonctionnement": "{parent} se calmait en prenant du recul. Comprendre une situation rendait les émotions plus faciles à vivre. Pour rassurer les autres, {parent} expliquait, proposait une idée ou laissait de l'espace. Les larmes et les grandes émotions pouvaient l'intimider.",
+   "fonctionnement": "{parent} se calme en prenant du recul. Comprendre une situation rend les émotions plus faciles à vivre. Pour rassurer les autres, {parent} explique, propose une idée ou laisse de l'espace. Les larmes et les grandes émotions peuvent l'intimider.",
    "vu_par_l_enfant": "Tu as peut-être vu {parent} garder la tête claire quand tout s'agitait. Parfois, tu espérais un geste tendre et tu recevais une explication. Tu pouvais aussi apprécier l'espace qu'on te laissait.",
    "question": "Quand tu avais de la peine, qu'est-ce qui te faisait le plus de bien ?"
   },
   "poissons": {
-   "fonctionnement": "{parent} ressentait fortement l'humeur des gens autour. La musique, le silence ou un moment de rêverie lui rendaient son calme. Pour rassurer les autres, {parent} écoutait et offrait de la douceur, parfois sans un mot. Porter les peines de tout le monde pouvait lui demander beaucoup d'énergie.",
+   "fonctionnement": "{parent} ressent fortement l'humeur des gens autour. La musique, le silence ou un moment de rêverie lui rendent son calme. Pour rassurer les autres, {parent} écoute et offre de la douceur, parfois sans un mot. Porter les peines de tout le monde peut lui demander beaucoup d'énergie.",
    "vu_par_l_enfant": "Tu as peut-être senti que {parent} comprenait tes peines sans explication. Parfois, son humeur changeait avec celle de la maison. Tu pouvais alors avoir envie de prendre soin de {parent}, avec tes moyens d'enfant.",
    "question": "Quand la maison était triste, de quoi avais-tu besoin ?"
   }
  },
  "venus": {
   "belier": {
-   "fonctionnement": "{parent} montrait son affection dans l'instant, avec un compliment direct, un jeu ou une idée de sortie. Les gestes spontanés lui venaient plus facilement que les longues déclarations. {parent} aimait les attentions pleines de surprises. Répéter les mêmes gestes chaque jour lui demandait plus d'effort.",
+   "fonctionnement": "{parent} montre son affection dans l'instant, avec un compliment direct, un jeu ou une idée de sortie. Les gestes spontanés lui viennent plus facilement que les longues déclarations. {parent} aime les attentions pleines de surprises. Répéter les mêmes gestes chaque jour lui demande plus d'effort.",
    "vu_par_l_enfant": "Tu as peut-être connu de grands élans d'affection, qui arrivaient sans prévenir. Parfois, {parent} passait vite à autre chose, alors que tu aurais peut-être aimé prolonger le moment.",
    "question": "Y a-t-il un moment spontané avec {parent} qui te revient en mémoire ?"
   },
   "taureau": {
-   "fonctionnement": "{parent} montrait son affection par sa présence et des gestes concrets. Un bon plat, un objet bien choisi ou une main sur l'épaule en disaient beaucoup. {parent} préférait les habitudes qui durent aux grandes déclarations. Les mots tendres venaient parfois plus rarement.",
+   "fonctionnement": "{parent} montre son affection par sa présence et des gestes concrets. Un bon plat, un objet bien choisi ou une main sur l'épaule en disent beaucoup. {parent} préfère les habitudes qui durent aux grandes déclarations. Les mots tendres viennent parfois plus rarement.",
    "vu_par_l_enfant": "Tu te souviens peut-être d'un plat, d'une odeur ou d'une main sur l'épaule. Parfois, tu aurais peut-être aimé entendre aussi des mots tendres, en plus des gestes.",
    "question": "Quel goût ou quelle odeur de ton enfance te revient en premier ?"
   },
   "gemeaux": {
-   "fonctionnement": "{parent} montrait son affection en parlant, en racontant et en posant des questions. Une histoire lue, une blague ou une longue conversation faisaient partie de ses attentions. {parent} s'intéressait aux idées de ses proches et aimait rire avec eux. Le silence prolongé lui était moins naturel.",
+   "fonctionnement": "{parent} montre son affection en parlant, en racontant et en posant des questions. Une histoire lue, une blague ou une longue conversation font partie de ses attentions. {parent} s'intéresse aux idées de ses proches et aime rire avec eux. Le silence prolongé lui est moins naturel.",
    "vu_par_l_enfant": "Tu as peut-être partagé avec {parent} des histoires, des jeux de mots ou de longues discussions. Parfois, son attention passait vite d'un sujet à un autre, alors que tu avais encore des choses à dire.",
    "question": "De quoi aimais-tu parler, quand tu étais enfant ?"
   },
   "cancer": {
-   "fonctionnement": "{parent} montrait son affection en prenant soin des gens. Un repas, une date retenue ou une question sur la journée faisaient partie de ses attentions. {parent} gardait précieusement les souvenirs de famille. Parfois, {parent} espérait recevoir la même attention sans oser la demander.",
+   "fonctionnement": "{parent} montre son affection en prenant soin des gens. Un repas, une date retenue ou une question sur la journée font partie de ses attentions. {parent} garde précieusement les souvenirs de famille. Parfois, {parent} espère recevoir la même attention sans oser la demander.",
    "vu_par_l_enfant": "Tu as peut-être reçu des soins attentifs et des plats préparés pour toi. Parfois, tu percevais une déception que {parent} n'exprimait pas. C'était peut-être difficile à comprendre à ton âge.",
    "question": "Quel souvenir de repas ou de fête gardes-tu de ton enfance ?"
   },
   "lion": {
-   "fonctionnement": "{parent} montrait son affection avec générosité. Un compliment devant tout le monde, un beau cadeau ou une fête marquaient les grandes occasions. {parent} aimait voir ses proches rayonner. Un merci comptait beaucoup, et son absence pouvait lui faire de la peine.",
+   "fonctionnement": "{parent} montre son affection avec générosité. Un compliment devant tout le monde, un beau cadeau ou une fête marquent les grandes occasions. {parent} aime voir ses proches rayonner. Un merci compte beaucoup, et son absence peut lui faire de la peine.",
    "vu_par_l_enfant": "Tu te souviens peut-être de fêtes, de cadeaux ou de compliments dits bien haut. Parfois, tu aurais peut-être préféré un moment plus simple. Tu pouvais aussi sentir que ton merci était très attendu.",
    "question": "Y a-t-il une réussite de ton enfance que tu aurais aimé fêter davantage ?"
   },
   "vierge": {
-   "fonctionnement": "{parent} montrait son affection en rendant service. {parent} réparait, préparait et remarquait ce qui manquait avant tout le monde. Ses conseils étaient précis et nombreux. Les grandes déclarations lui venaient moins facilement. {parent} préférait souvent un geste utile.",
+   "fonctionnement": "{parent} montre son affection en rendant service. {parent} répare, prépare et remarque ce qui manque avant tout le monde. Ses conseils sont précis et nombreux. Les grandes déclarations lui viennent moins facilement. {parent} préfère souvent un geste utile.",
    "vu_par_l_enfant": "Tu as peut-être reçu beaucoup d'aide pratique, au bon moment. Parfois, une remarque sur un détail prenait toute la place. Tu pouvais te demander si {parent} voyait aussi ce que tu faisais bien.",
    "question": "Qu'est-ce que tu aurais aimé qu'on remarque chez toi ?"
   },
   "balance": {
-   "fonctionnement": "{parent} montrait son affection en créant une ambiance agréable. {parent} cherchait ce qui plairait à chacun, choisissait ses mots et partageait les décisions. Les beaux moments à plusieurs lui faisaient plaisir. Dire clairement un désaccord ou une déception lui était plus difficile.",
+   "fonctionnement": "{parent} montre son affection en créant une ambiance agréable. {parent} cherche ce qui plaira à chacun, choisit ses mots et partage les décisions. Les beaux moments à plusieurs lui font plaisir. Dire clairement un désaccord ou une déception lui est plus difficile.",
    "vu_par_l_enfant": "Tu as peut-être connu des moments doux, où chacun avait sa place. Parfois, tu gardais une colère pour toi afin de ne pas troubler l'ambiance.",
    "question": "Que faisais-tu de tes colères, quand tu étais enfant ?"
   },
   "scorpion": {
-   "fonctionnement": "{parent} réservait son affection à peu de gens, avec beaucoup de force et de loyauté. Les mots étaient rares, mais sa présence se faisait sentir dans les moments difficiles. {parent} voulait des liens sincères. Un doute pouvait l'amener à observer ou à mettre la confiance de ses proches à l'épreuve.",
+   "fonctionnement": "{parent} réserve son affection à peu de gens, avec beaucoup de force et de loyauté. Les mots sont rares, mais sa présence se fait sentir dans les moments difficiles. {parent} veut des liens sincères. Un doute peut l'amener à observer ou à mettre la confiance de ses proches à l'épreuve.",
    "vu_par_l_enfant": "Tu as peut-être senti un attachement très fort, même sans grandes paroles. Parfois, tu ne savais pas si tout allait bien entre vous, et tu cherchais la réponse sur son visage.",
    "question": "Comment savais-tu qu'une personne tenait à toi, quand tu étais enfant ?"
   },
   "sagittaire": {
-   "fonctionnement": "{parent} montrait son affection en faisant découvrir de nouvelles choses. Une sortie, un voyage ou une grande idée à partager lui donnaient de l'enthousiasme. {parent} encourageait ses proches à voir plus loin. La tendresse de tous les jours pouvait lui sembler moins naturelle que l'aventure.",
+   "fonctionnement": "{parent} montre son affection en faisant découvrir de nouvelles choses. Une sortie, un voyage ou une grande idée à partager lui donnent de l'enthousiasme. {parent} encourage ses proches à voir plus loin. La tendresse de tous les jours peut lui sembler moins naturelle que l'aventure.",
    "vu_par_l_enfant": "Tu te souviens peut-être d'une sortie, d'un fou rire ou d'une découverte. Parfois, tu aurais peut-être aimé un moment calme avec {parent}, sans projet ni départ.",
    "question": "Quelle découverte de ton enfance te fait encore sourire ?"
   },
   "capricorne": {
-   "fonctionnement": "{parent} montrait son affection par sa fiabilité. {parent} tenait ses promesses, travaillait beaucoup et prenait en charge les tâches difficiles. Les mots tendres étaient rares et lui demandaient un effort. Ses gestes restaient discrets, mais duraient dans le temps.",
+   "fonctionnement": "{parent} montre son affection par sa fiabilité. {parent} tient ses promesses, travaille beaucoup et prend en charge les tâches difficiles. Les mots tendres sont rares et lui demandent un effort. Ses gestes restent discrets, mais durent dans le temps.",
    "vu_par_l_enfant": "Tu pouvais peut-être compter sur {parent} pour les choses importantes. Parfois, les mots d'affection manquaient, et tu ne savais pas si {parent} voyait tes efforts.",
    "question": "Quels mots aurais-tu aimé entendre plus souvent ?"
   },
   "verseau": {
-   "fonctionnement": "{parent} montrait son affection en respectant la liberté de chacun. L'amitié, les idées partagées et les différences comptaient beaucoup. {parent} s'intéressait à ce qui rendait ses proches uniques. Quand la tendresse devenait très présente, {parent} pouvait prendre un peu de distance.",
+   "fonctionnement": "{parent} montre son affection en respectant la liberté de chacun. L'amitié, les idées partagées et les différences comptent beaucoup. {parent} s'intéresse à ce qui rend ses proches uniques. Quand la tendresse devient très présente, {parent} peut prendre un peu de distance.",
    "vu_par_l_enfant": "Tu as peut-être eu la liberté de penser et de choisir à ta manière. Parfois, tu aurais peut-être aimé un câlin ou une présence plus proche, sans avoir à le demander.",
    "question": "Dans ton enfance, quelle place avaient les câlins et les gestes tendres ?"
   },
   "poissons": {
-   "fonctionnement": "{parent} montrait son affection avec beaucoup de douceur, souvent sans paroles. {parent} devinait les peines, consolait et donnait beaucoup. Dire non à ses proches lui était difficile. À force de porter les soucis de tout le monde, {parent} pouvait finir par manquer d'énergie.",
+   "fonctionnement": "{parent} montre son affection avec beaucoup de douceur, souvent sans paroles. {parent} devine les peines, console et donne beaucoup. Dire non à ses proches lui est difficile. À force de porter les soucis de tout le monde, {parent} peut finir par manquer d'énergie.",
    "vu_par_l_enfant": "Tu as peut-être reçu une tendresse qui se passait de mots. Parfois, tu sentais la tristesse ou la fatigue de {parent}, et tu essayais peut-être de l'alléger.",
    "question": "Qui prenait soin de tes peines, quand tu étais enfant ?"
   }
  },
  "mars": {
   "belier": {
-   "fonctionnement": "{parent} agissait vite et disait les choses sans détour. Une limite pouvait être posée tout de suite, avant même une explication. La colère montait d'un coup, parfois fort, puis retombait. {parent} passait ensuite à autre chose, souvent sans revenir sur ce qui s'était passé.",
+   "fonctionnement": "{parent} agit vite et dit les choses sans détour. Une limite peut être posée tout de suite, avant même une explication. La colère monte d'un coup, parfois fort, puis retombe. {parent} passe ensuite à autre chose, souvent sans revenir sur ce qui s'est passé.",
    "vu_par_l_enfant": "Tu as peut-être connu des colères soudaines. Pour {parent}, tout était vite terminé, alors que ta peur ou ta peine pouvait durer. Parfois, tu guettais ce qui allait suivre.",
    "question": "Après une dispute, de quoi aurais-tu eu besoin ?"
   },
   "taureau": {
-   "fonctionnement": "{parent} agissait lentement et allait au bout des choses. Ses limites étaient fermes, et un non changeait rarement. {parent} pouvait supporter longtemps une contrariété sans rien dire. Puis la colère sortait d'un coup, parfois pour un détail.",
+   "fonctionnement": "{parent} agit lentement et va au bout des choses. Ses limites sont fermes, et un non change rarement. {parent} peut supporter longtemps une contrariété sans rien dire. Puis la colère sort d'un coup, parfois pour un détail.",
    "vu_par_l_enfant": "Tu savais peut-être à quoi t'en tenir, parce que les règles changeaient peu. Parfois, tu aurais peut-être aimé pouvoir en discuter. Une colère rare pouvait beaucoup te surprendre.",
    "question": "Quand une règle te semblait injuste, que pouvais-tu en dire ?"
   },
   "gemeaux": {
-   "fonctionnement": "{parent} agissait avec les mots. {parent} savait convaincre, argumenter et répondre vite. Ses limites venaient avec des explications, qui pouvaient changer selon les jours. Dans la colère, ses phrases devenaient parfois piquantes, puis la conversation reprenait comme si de rien n'était.",
+   "fonctionnement": "{parent} agit avec les mots. {parent} sait convaincre, argumenter et répondre vite. Ses limites viennent avec des explications, qui peuvent changer selon les jours. Dans la colère, ses phrases deviennent parfois piquantes, puis la conversation reprend comme si de rien n'était.",
    "vu_par_l_enfant": "Tu te souviens peut-être de discussions animées, où il fallait répondre vite. Parfois, un mot blessant te restait en tête, même quand la conversation avait repris.",
    "question": "Quand une discussion s'animait à la maison, quelle place avais-tu ?"
   },
   "cancer": {
-   "fonctionnement": "{parent} agissait selon son humeur et son attachement aux gens. Pour défendre ses proches, {parent} pouvait montrer une grande force. La colère se disait rarement tout haut. Elle passait plutôt par un silence, une bouderie ou le rappel d'une vieille peine.",
+   "fonctionnement": "{parent} agit selon son humeur et son attachement aux gens. Pour défendre ses proches, {parent} peut montrer une grande force. La colère se dit rarement tout haut. Elle passe plutôt par un silence, une bouderie ou le rappel d'une vieille peine.",
    "vu_par_l_enfant": "Tu sentais peut-être que quelque chose n'allait pas, sans savoir pourquoi. Parfois, un long silence pouvait te faire croire que c'était ta faute. Un enfant cherche souvent une explication.",
    "question": "Qu'est-ce que tu te disais, quand un silence durait ?"
   },
   "lion": {
-   "fonctionnement": "{parent} agissait avec énergie et aimait prendre les choses en main. Ses limites étaient dites clairement, parfois d'une voix forte. La colère se voyait et s'entendait, puis passait assez vite. Un manque de respect la réveillait plus que tout le reste.",
+   "fonctionnement": "{parent} agit avec énergie et aime prendre les choses en main. Ses limites sont dites clairement, parfois d'une voix forte. La colère se voit et s'entend, puis passe assez vite. Un manque de respect la réveille plus que tout le reste.",
    "vu_par_l_enfant": "Tu te souviens peut-être d'une voix forte, impressionnante à hauteur d'enfant. Parfois, tu attendais que le calme revienne avant de parler. {parent} pouvait aussi te défendre avec la même énergie.",
    "question": "Dans quels moments pouvais-tu dire ton désaccord ?"
   },
   "vierge": {
-   "fonctionnement": "{parent} agissait avec méthode et aimait le travail bien fait. Ses attentes étaient précises, et ses limites aussi. La colère sortait en remarques, en soupirs ou en longues listes de choses à corriger. {parent} s'imposait souvent la même exigence.",
+   "fonctionnement": "{parent} agit avec méthode et aime le travail bien fait. Ses attentes sont précises, et ses limites aussi. La colère sort en remarques, en soupirs ou en longues listes de choses à corriger. {parent} s'impose souvent la même exigence.",
    "vu_par_l_enfant": "Tu as peut-être entendu beaucoup de remarques sur des détails. Parfois, une petite erreur semblait prendre une grande importance. Tu pouvais aussi découvrir, à ses côtés, l'intérêt de faire les choses avec soin.",
    "question": "Quand tu faisais une erreur, qu'est-ce que tu aurais aimé entendre ?"
   },
   "balance": {
-   "fonctionnement": "{parent} cherchait un accord avant d'agir et pesait longtemps ses décisions. Dire non lui était difficile, alors ses limites restaient parfois floues. La colère se montrait peu. On pouvait la deviner à une politesse plus froide, à un retard ou à un silence.",
+   "fonctionnement": "{parent} cherche un accord avant d'agir et pèse longtemps ses décisions. Dire non lui est difficile, alors ses limites restent parfois floues. La colère se montre peu. On peut la deviner à une politesse plus froide, à un retard ou à un silence.",
    "vu_par_l_enfant": "Tu as peut-être rarement entendu {parent} crier. Parfois, tu sentais quand même une tension, et personne n'en parlait. Tu pouvais te demander si tu avais bien compris.",
    "question": "À la maison, comment savais-tu que quelque chose n'allait pas ?"
   },
   "scorpion": {
-   "fonctionnement": "{parent} agissait avec détermination et parlait peu de ses intentions. Ses limites étaient nettes et laissaient souvent peu de place à la discussion. La colère pouvait rester longtemps à l'intérieur. Elle sortait ensuite par un silence très froid ou par une phrase dure.",
+   "fonctionnement": "{parent} agit avec détermination et parle peu de ses intentions. Ses limites sont nettes et laissent souvent peu de place à la discussion. La colère peut rester longtemps à l'intérieur. Elle sort ensuite par un silence très froid ou par une phrase dure.",
    "vu_par_l_enfant": "Tu reconnaissais peut-être la colère de {parent} à son regard ou à son silence. Parfois, tu attendais une explication qui ne venait pas. Cette attente pouvait te sembler très longue.",
    "question": "Vers qui ou vers quoi allais-tu, quand l'ambiance devenait lourde ?"
   },
   "sagittaire": {
-   "fonctionnement": "{parent} agissait par conviction, avec enthousiasme et franchise. Ses limites suivaient de grands principes plus que de petites règles. Dans la colère, ses mots pouvaient dépasser la situation. Le calme revenait vite, et {parent} s'étonnait parfois que les autres en gardent la trace.",
+   "fonctionnement": "{parent} agit par conviction, avec enthousiasme et franchise. Ses limites suivent de grands principes plus que de petites règles. Dans la colère, ses mots peuvent dépasser la situation. Le calme revient vite, et {parent} s'étonne parfois que les autres en gardent la trace.",
    "vu_par_l_enfant": "Tu as peut-être entendu de grandes vérités, dites sans détour, et certaines te donnaient du courage. Parfois, une phrase trop vive te faisait de la peine et restait longtemps dans ta tête.",
    "question": "Y a-t-il une phrase de ton enfance que tu aurais aimé entendre autrement ?"
   },
   "capricorne": {
-   "fonctionnement": "{parent} agissait par étapes et allait jusqu'au bout, même avec de la fatigue. Ses limites étaient claires et se discutaient peu. La colère s'entendait dans une voix plus basse ou un silence pesant. {parent} reprenait ensuite ses tâches, sans en reparler.",
+   "fonctionnement": "{parent} agit par étapes et va jusqu'au bout, même avec de la fatigue. Ses limites sont claires et se discutent peu. La colère s'entend dans une voix plus basse ou un silence pesant. {parent} reprend ensuite ses tâches, sans en reparler.",
    "vu_par_l_enfant": "Tu as peut-être vu {parent} avancer sans se plaindre, et cela pouvait t'impressionner. Parfois, une règle tombait sans explication, et tu n'osais pas demander pourquoi.",
    "question": "Quelle question aurais-tu aimé pouvoir poser, quand tu étais enfant ?"
   },
   "verseau": {
-   "fonctionnement": "{parent} agissait à partir de ses idées et aimait faire les choses autrement. Une injustice ou un ordre donné sans raison pouvait réveiller sa colère. Ses limites étaient posées comme des principes, parfois sur un ton froid. {parent} pouvait ensuite s'éloigner un moment.",
+   "fonctionnement": "{parent} agit à partir de ses idées et aime faire les choses autrement. Une injustice ou un ordre donné sans raison peut réveiller sa colère. Ses limites sont posées comme des principes, parfois sur un ton froid. {parent} peut ensuite s'éloigner un moment.",
    "vu_par_l_enfant": "Tu as peut-être admiré sa façon de tenir tête à une règle injuste. Parfois, sa froideur soudaine te laissait sans repère, et tu ne savais pas si la colère te concernait.",
    "question": "Quand {parent} prenait ses distances, qu'est-ce que tu ressentais ?"
   },
   "poissons": {
-   "fonctionnement": "{parent} agissait par vagues, avec des jours d'élan et des jours de fatigue. Devant un conflit, {parent} préférait souvent faire un détour. Ses limites pouvaient changer selon son humeur. La colère prenait parfois la forme d'une tristesse ou d'une absence.",
+   "fonctionnement": "{parent} agit par vagues, avec des jours d'élan et des jours de fatigue. Devant un conflit, {parent} préfère souvent faire un détour. Ses limites peuvent changer selon son humeur. La colère prend parfois la forme d'une tristesse ou d'une absence.",
    "vu_par_l_enfant": "Tu as peut-être connu une autorité douce, avec peu de cris. Parfois, tu ne savais plus quelle règle comptait vraiment, ni si une promesse serait tenue.",
    "question": "Qu'est-ce qui te donnait des repères, quand tu étais enfant ?"
   }

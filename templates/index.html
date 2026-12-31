@@ -1730,6 +1730,7 @@ button.jour-lune{cursor:pointer} button.jour-lune:hover{color:var(--accent-doux)
 .elan-lu{margin-top:18px;border-top:1px solid rgba(179,166,138,.16);padding-top:20px} .elan-lu.vient{animation:elanVient .9s ease} @keyframes elanVient{from{opacity:0}} .lecture .elan-lu h3{margin:2px 0 0} .elan-lu .texte p+p{margin-top:12px} .elan-lu .trace:not(:empty)+.ecrire-ici{display:none} .elan-lu>.lien-page{margin-top:14px}
 @media (max-width:350px){.elan button b{font-size:15px;line-height:20px}}
 @media (prefers-reduced-motion:reduce){.elan .elan-vif.la{animation:none;stroke-dashoffset:0} .elan .elan-lueur{display:none} .elan-lu.vient{animation:none} .elan .rond{transition:none}}
+.accord-voix .entree{padding-top:16px;padding-bottom:18px} .accord-voix .paire{display:block;padding-right:28px;font:italic 16px/23px var(--serif);color:var(--encre2);text-wrap:pretty} .accord-voix .rang{margin-top:5px} .accord-voix .rang b{font-size:19px;line-height:29px;text-wrap:pretty} .accord-voix .petit{margin-top:6px}
 .table .avec-atout{padding-top:14px;padding-bottom:16px} .avec-atout .petit.ital{display:block} .avec-atout .atout{display:block;margin-top:4px;font-size:17px;line-height:26px;color:var(--encre);text-wrap:pretty}
 .depart{padding:4px 2px 8px 10px} .depart h2{font-weight:400;font-size:30px;line-height:38px;margin-top:2px;text-wrap:balance} .depart h2:focus{outline:0}
 .depart .chapeau{font-size:21px;line-height:32px;margin-top:28px;text-wrap:pretty} .depart .suite{font-size:19px;line-height:30px;margin-top:16px;text-wrap:pretty}
@@ -4017,8 +4018,7 @@ async function ouvrirDomainePlein(domaine, label) {
     const c = r.texte;
     _cacheDomaines[domaine] = c
       ? `<div class="miroir" style="font-size:16px;margin-bottom:8px">${T(c.miroir)}</div>
-         ${blocGeste(c.geste, label, c.miroir)}
-         ${aide("D'où vient ce conseil ?", "Une strate de coaching distillée de nombreux ouvrages de développement personnel, réécrite dans la voix de Ta Trame. Tu choisis le domaine ; le transit dominant du jour et la phase ou la tonalité choisissent l'entrée à l'intérieur. C'est le ciel qui décide — reviens demain, ce ne sera pas la même.")}`
+         ${blocGeste(c.geste, label, c.miroir)}`
       : `<p class="quoi">Le corpus n'a pas encore d'entrée pour cette configuration du ciel, ${T(label).toLowerCase()}.</p>`;
   }
   ouvrirAnglePlein(label, _cacheDomaines[domaine]);
@@ -4413,8 +4413,7 @@ async function chargerJour(donnees) {
       resume: 'Choisis quel fil tu veux suivre aujourd\'hui.',
       ico: icono(ICONES_JOUR.fil),
       corps: `
-        <div class="domaines">${DOMAINES_JOUR.map(([d, l]) => domaineCarte(d, l)).join('')}</div>
-        ${aide("D'où vient ce fil ?", "Une strate de coaching distillée de nombreux ouvrages de développement personnel, réécrite dans la voix de Ta Trame. Choisis un domaine ; le transit dominant du jour et la phase ou la tonalité choisissent l'entrée à l'intérieur. C'est le ciel qui décide — reviens demain, ce ne sera pas la même.")}`
+        <div class="domaines">${DOMAINES_JOUR.map(([d, l]) => domaineCarte(d, l)).join('')}</div>`
     });
   }
 
@@ -5593,7 +5592,9 @@ async function chargerCiel(donnees) {
   const lignes = l => table(l.map(k => rang(k, titre(k), quoi(k), A[k].signe)));
   const chapitres = [['trio', "L'essentiel, en trois traits", lignes(astres.slice(0, 3)) + (g.trio ? aideLivre('Pourquoi ces trois-là ?', g.trio.texte) : '')]];
   if (accord.length) chapitres.push(['accord', "L'accord de tes trois voix", '<p class="petit intro">Ces trois côtés de toi vivent ensemble. Voici comment ils s’entendent, deux par deux.</p>'
-    + table(accord.map(l => rang('accord-' + l.lien, NOM_ACCORD[l.lien], l.en_bref)))]);
+    /* Ce qui parle de la personne d'abord (maquettes/accord_voix_contenu.html) : la première phrase de chaque côté, puis leur entente. */
+    + `<ul class="table accord-voix">${accord.map(l => `<li><button type="button" class="entree" data-lire="accord-${l.lien}"><span class="paire">${TY(NOM_ACCORD[l.lien])}</span><span class="rang"><b>${
+      TY(l.situations.map(x => enPhrases(x)[0]).join(' '))}</b></span><span class="petit">${TY(l.en_bref)}</span></button></li>`).join('')}</ul>`]);
   /* « Tes trois outils » (maquettes/ciel_outils.html) : Mercure, Vénus et Mars, chacun avec sa force. */
   const outils = OUTILS.filter(([k]) => A[k]?.textes.travailler), estOutil = k => outils.some(([o]) => o === k);
   if (outils.length) chapitres.push(['outils', 'Tes trois outils', '<p class="petit intro">Mercure, Vénus et Mars t’aident à avancer vers ce qui compte pour toi.</p>'

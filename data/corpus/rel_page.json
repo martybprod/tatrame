@@ -36,7 +36,7 @@
   "ombre": "Le même sujet revient plusieurs fois. Vous ne montrez pas votre attention de la même façon, et ça mérite qu'on s'y arrête."
  },
  "maison": {
-  "intro": "Ce qui aide chacun à se détendre, et ce que ses proches peuvent faire les jours difficiles.",
+  "intro": "Après une grosse journée, qu'est-ce qui fait du bien à chaque personne ? Et comment l'aider quand ça ne va pas ?",
   "qui_b": "Une question à poser à {p}",
   "question_b": "Quand tu rentres d'une grosse journée, qu'est-ce qui te fait du bien ?",
   "qui_a": "Une question pour toi",
@@ -46,9 +46,9 @@
  "parent": {
   "intro": "Quelques pages pour repenser à ton enfance avec ton regard d'adulte. Ce que tu as vécu y garde toute sa place.",
   "titre": {
-   "lune": "Ce qui rassurait {parent}",
-   "venus": "Comment {parent} montrait son affection",
-   "mars": "Comment {parent} agissait et se fâchait"
+   "lune": "Ce qui rassure {parent}",
+   "venus": "Comment {parent} montre son affection",
+   "mars": "Comment {parent} agit et se fâche"
   },
   "sens": {
    "lune": "Dans une carte du ciel, la Lune parle de ce qui rassure.",

@@ -103,7 +103,8 @@ self.addEventListener("activate", (event) => {
 // v36 → v37 (pages) le 2026-12-30 : « Est-ce que ça te ressemble ? » dans Le Ciel.
 // v37 → v38 (pages) le 2026-12-30 : « Ce qui t'aide à avancer » dans Le Ciel, et le texte du logo.
 // v38 → v39 (pages) le 2026-12-30 : « Affiner cette lecture » remplace « Est-ce que ça te ressemble ? ».
-const CACHE_PAGES = "tatrame-pages-v39";     // la page elle-même (SWR)
+// v39 → v40 (pages) le 2026-12-31 : l'accord des trois voix parle de la personne ; l'explication du fil du jour retirée.
+const CACHE_PAGES = "tatrame-pages-v40";     // la page elle-même (SWR)
 const CACHE_STATIQUE = "tatrame-statique-v4"; // ?v= — immuable, cache-d'abord
 const CACHE_JOUR = "tatrame-jour-v5";       // le bundle du jour (repli hors-ligne)
 
