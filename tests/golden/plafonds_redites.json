@@ -53,6 +53,12 @@
   "negatives": 0,
   "echos": 0
  },
+ "avancer": {
+  "formules": 0,
+  "mots": 0,
+  "negatives": 0,
+  "echos": 0
+ },
  "chinois_detail": {
   "formules": 0,
   "mots": 0,
@@ -275,6 +281,12 @@
   "negatives": 0,
   "echos": 0
  },
+ "sexercer": {
+  "formules": 0,
+  "mots": 0,
+  "negatives": 0,
+  "echos": 0
+ },
  "titres_voix": {
   "formules": 0,
   "mots": 2,
@@ -296,12 +308,6 @@
  "univers_detail": {
   "formules": 1,
   "mots": 4,
-  "negatives": 0,
-  "echos": 0
- },
- "sexercer": {
-  "formules": 0,
-  "mots": 0,
   "negatives": 0,
   "echos": 0
  }

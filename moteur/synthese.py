@@ -57,6 +57,11 @@ ACCORDS = {"al": (("asc", "vu"), ("soleil", "fond")),
            "vb": (("asc", "visage"), ("lune", "dedans"))}
 
 
+#: « Ce qui t'aide à avancer » : les trois astres qui servent le Soleil, et leur
+#: plus grande distance possible (Mercure et Vénus s'en éloignent peu).
+OUTILS = {"mercure": 1, "venus": 2, "mars": 6}
+
+
 def distance_signes(a, b):
     """De 0 (le même signe) à 6 (deux signes opposés), par le plus court chemin."""
     d = abs(A.SIGNES.index(a) - A.SIGNES.index(b))

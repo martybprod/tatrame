@@ -999,7 +999,7 @@ ORIGINE_VERS = ("avec_toi", "avec_les_autres")
 
 
 def _origine_valide(brut):
-    """{astre, signe, vers}, {accord, signes} ou {outils: [trois signes]} si la question existe au corpus, sinon None."""
+    """{astre, signe, vers}, {accord, signes}, {avancer, signes} ou {outils: [trois signes]} si la question existe au corpus, sinon None."""
     if not isinstance(brut, dict):
         return None
     if "relation" in brut:                 # {relation: "contact:<id>", page}
@@ -1016,6 +1016,12 @@ def _origine_valide(brut):
                 and len(signes) == 2 and all(isinstance(s, str) and s in A.SIGNES for s in signes)):
             return None
         return {"accord": lien, "signes": signes}
+    if "avancer" in brut:                  # « Ce qui t'aide à avancer » : l'astre, puis les signes du Soleil et de cet astre
+        astre, signes = brut["avancer"], brut.get("signes")
+        if not (isinstance(astre, str) and astre in synthese.OUTILS and isinstance(signes, list)
+                and len(signes) == 2 and all(isinstance(s, str) and s in A.SIGNES for s in signes)):
+            return None
+        return {"avancer": astre, "signes": signes}
     if "outils" in brut:                   # « Tes trois outils » : les signes de Mercure, Vénus, Mars
         signes = brut["outils"]
         if not (isinstance(signes, list) and len(signes) == 3
@@ -3514,6 +3520,20 @@ def _accord_voix(trio):
     return liens
 
 
+def _avancer(corps):
+    """« Ce qui t'aide à avancer » : ce qui donne de l'élan au Soleil, puis ce que
+    Mercure, Vénus et Mars font avec lui, selon la distance entre les signes.
+    La force de chaque astre est déjà dans ses propres textes."""
+    soleil = corps["soleil"]["signe"]
+    texte = corpus.lire("avancer", "avancer_soleil", _plier_signe(soleil))
+    outils = []
+    for astre in synthese.OUTILS:
+        d = synthese.distance_signes(soleil, corps[astre]["signe"])
+        if entente := corpus.lire("avancer", "avancer_ententes", f"{astre}_{d}"):
+            outils.append({"astre": astre, "distance": d, "texte": entente["texte"], "question": entente["question"]})
+    return {"soleil": texte, "outils": outils} if texte and len(outils) == 3 else None
+
+
 @app.get("/api/ciel/<profil_id>")
 def api_ciel(profil_id):
     """Le Ciel — l'idée globale d'abord, puis chaque astre en détail.
@@ -3586,6 +3606,7 @@ def api_ciel(profil_id):
         "theme": theme,
         "synthese": s,
         "accord": _accord_voix(s["trio"]),
+        "avancer": _avancer(theme["corps"]),
         "astres": astres,
         "globaux": globaux,
         "manque": [f"{g}.{c}" for g, c in s["cles"]

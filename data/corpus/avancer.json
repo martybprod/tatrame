@@ -1,0 +1,92 @@
+{
+ "_charte": "data/corpus/CHARTE.md",
+ "_note": "« Ce qui t'aide à avancer » (Le Ciel). Le Soleil relié à Mercure, Vénus et Mars : le texte du Soleil dans son signe, la force de chaque astre (a_travailler.json), puis leur entente selon la distance entre les deux signes. Mercure reste à 0 ou 1 signe du Soleil, Vénus à 2 au plus, Mars de 0 à 6. Maquette : maquettes/soleil_outils.html. Écrits et passés à la reformulation le 2026-12-30.",
+ "avancer_soleil": {
+  "belier": "Tu avances quand tu peux commencer, essayer et apprendre en route. Un défi, une idée neuve ou une porte qui s'ouvre te donne envie de te lancer.",
+  "taureau": "Tu avances quand tu peux construire à ton rythme et voir le résultat. Un travail bien fait, un jardin ou une table bien garnie te donne envie de continuer.",
+  "gemeaux": "Tu avances quand tu peux apprendre, échanger et passer d'une idée à une autre. Une conversation, un livre ou une question amusante suffit souvent à te remettre en mouvement.",
+  "cancer": "Tu avances quand tu te sens proche des gens et des lieux que tu aimes. Un souvenir, une photo ou un repas partagé te rappelle ce qui compte et te redonne du courage.",
+  "lion": "Tu avances quand tu peux créer, donner et y mettre ta touche. Un fou rire, un projet à ton image ou un merci sincère ravive ton enthousiasme.",
+  "vierge": "Tu avances quand tu peux rendre une chose plus utile ou mieux faite. Un problème à régler, un détail à améliorer ou un service à rendre te donne envie de t'y mettre.",
+  "balance": "Tu avances quand tu peux partager, créer du beau et rapprocher les gens. Une bonne discussion, un projet à deux ou un lieu agréable te donne de l'élan.",
+  "scorpion": "Tu avances quand tu peux aller au fond des choses et t'engager pour de vrai. Un mystère à éclaircir, une conversation sincère ou un projet qui compte te donne une énergie étonnante.",
+  "sagittaire": "Tu avances quand tu as un horizon devant toi et une bonne raison d'y aller. Un voyage, une découverte ou une grande question te donne envie de voir plus loin.",
+  "capricorne": "Tu avances quand tu as un but et le temps de bien faire. Une étape franchie, une responsabilité que tu as choisie ou un savoir-faire qui grandit te donne envie de poursuivre.",
+  "verseau": "Tu avances quand tu peux penser librement et faire les choses à ta façon. Une idée neuve, un groupe d'amis ou une cause qui te semble juste te donne envie de participer.",
+  "poissons": "Tu avances quand tu peux imaginer, ressentir et faire du bien. Une musique, une histoire ou quelqu'un à aider peut te donner envie de commencer."
+ },
+ "avancer_ententes": {
+  "mercure_0": {
+   "texte": "Ta pensée et ton Soleil vont dans le même sens. Quand tu racontes un projet qui te tient à cœur, il devient plus clair, pour toi aussi. Mais ce qui te semble évident ne l'est pas toujours pour les autres. Leurs questions t'aident à voir ce qui reste à préciser.",
+   "question": "À qui aimerais-tu raconter ce qui te tient à cœur en ce moment ?",
+   "source_livre": "d'après Twyla Tharp",
+   "source_idee": "§7.27"
+  },
+  "mercure_1": {
+   "texte": "Ta pensée et ton Soleil ont chacun leur rythme. Ta réflexion fait surgir des questions auxquelles ton envie n'avait pas songé, et ton projet y gagne. Quand tu hésites entre les deux, écrire quelques lignes t'aide à reconnaître ce que tu veux vraiment.",
+   "question": "Ce que tu veux en ce moment, comment le dirais-tu en trois lignes ?",
+   "source_livre": "d'après Greg McKeown",
+   "source_idee": "§14.20"
+  },
+  "venus_0": {
+   "texte": "Ce que tu aimes et ce que tu veux se ressemblent beaucoup. Quand un projet te plaît, tu y mets du cœur, et le temps passe vite. Les étapes moins agréables peuvent alors rester de côté. Une musique ou une compagnie que tu aimes t'aide à les terminer.",
+   "question": "Quelle étape moins amusante pourrais-tu accompagner d'un petit plaisir ?",
+   "source_livre": "d'après James Clear",
+   "source_idee": "§1.24"
+  },
+  "venus_1": {
+   "texte": "Ce que tu aimes t'emmène un peu plus loin que tes habitudes. Un coup de cœur peut réveiller un projet qui dormait, ou lui donner une direction que tu n'avais pas prévue. Et quand une étape te semble longue, y ajouter un plaisir t'aide à continuer.",
+   "question": "Qu'est-ce qui rendrait la prochaine étape plus agréable ?",
+   "source_livre": "d'après Elizabeth Gilbert",
+   "source_idee": "§2.35"
+  },
+  "venus_2": {
+   "texte": "Ce que tu aimes nourrit facilement ce que tu veux. Les gens et les plaisirs qui te font du bien te redonnent de l'énergie pour tes projets. Tu peux donc leur garder une place, même pendant une semaine chargée.",
+   "question": "Quelle personne ou quel plaisir te redonne de l'énergie ?",
+   "source_livre": "d'après Viktor E. Frankl",
+   "source_idee": "§5.25"
+  },
+  "mars_0": {
+   "texte": "Ton envie et ton action ont la même allure. Quand une chose compte pour toi, tes gestes suivent tout naturellement. Les deux peuvent aussi s'emballer ensemble ou ralentir ensemble. Tu retrouves ton rythme avec une vraie pause ou avec un tout petit premier geste.",
+   "question": "De quoi as-tu besoin en ce moment : d'une pause ou d'un premier geste ?",
+   "source_livre": "d'après Christophe André",
+   "source_idee": "§27.47"
+  },
+  "mars_1": {
+   "texte": "Ton envie et ton action avancent chacune à leur rythme. Quand l'action part la première, une courte pause t'aide à choisir ta direction. Et quand l'envie reste longtemps à l'état de rêve, un tout petit geste suffit pour la mettre en route.",
+   "question": "Quel geste de deux minutes pourrait mettre une de tes envies en route ?",
+   "source_livre": "d'après James Clear",
+   "source_idee": "§29.39"
+  },
+  "mars_2": {
+   "texte": "Ton action soutient facilement ton envie. Quand un projet te tient à cœur, tu trouves souvent une façon simple de le faire avancer. C'est si naturel que tu peux oublier de t'en servir. Un petit geste, même un jour ordinaire, suffit à relancer ton projet.",
+   "question": "Qu'est-ce que tu pourrais faire avancer un peu, même un jour ordinaire ?",
+   "source_livre": "d'après Greg McKeown",
+   "source_idee": "§14.33"
+  },
+  "mars_3": {
+   "texte": "Ton envie et ton action tirent parfois dans deux directions. Tu y gagnes beaucoup d'énergie, mais tu peux aussi la dépenser loin de ce qui compte pour toi. Avant un gros effort, prends un moment pour te rappeler ce que tu veux vraiment.",
+   "question": "Cette semaine, à quoi aimerais-tu garder le meilleur de ton énergie ?",
+   "source_livre": "d'après Greg McKeown",
+   "source_idee": "§14.1"
+  },
+  "mars_4": {
+   "texte": "Ton envie et ton action s'entendent sans effort. Une fois que tu as commencé, la suite vient souvent d'elle-même. Comme tout semble facile, tu peux remettre à plus tard une chose qui te tient pourtant à cœur. Choisir un jour et une heure lui donne un vrai départ.",
+   "question": "Quel moment de la semaine aimerais-tu garder pour ce qui te tient à cœur ?",
+   "source_livre": "d'après Christophe André",
+   "source_idee": "§27.45"
+  },
+  "mars_5": {
+   "texte": "Ton envie et ton action se ressemblent peu. Tu veux une chose, et tes gestes prennent parfois un tout autre chemin. De petits ajustements suffisent souvent. Changer l'ordre des étapes, la durée ou le lieu peut t'aider à trouver une façon de faire qui te convient.",
+   "question": "Quel petit changement rendrait ta façon de faire plus facile ?",
+   "source_livre": "d'après Sonja Lyubomirsky",
+   "source_idee": "§26.11"
+  },
+  "mars_6": {
+   "texte": "Ton envie et ton action peuvent prendre toute la place à tour de rôle. Un jour, tu réfléchis à ce que tu veux. Le lendemain, tu te lances dans tout autre chose. Quand tu gardes un temps pour choisir et un temps pour agir, les deux s'aident.",
+   "question": "Ces jours-ci, as-tu plutôt besoin de choisir ou d'agir ?",
+   "source_livre": "d'après Christophe André",
+   "source_idee": "§27.47"
+  }
+ }
+}

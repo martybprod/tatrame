@@ -1714,6 +1714,21 @@ button.jour-lune{cursor:pointer} button.jour-lune:hover{color:var(--accent-doux)
 .lecture input.main,.depart input.main{width:100%;min-height:52px;background:none;border:0;border-bottom:1px solid rgba(179,166,138,.4);border-radius:0;padding:4px 0;outline-offset:4px;color:var(--encre);font-family:'Homemade Apple',var(--serif);font-size:18px} .lecture input.main::placeholder,.depart input.main::placeholder{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--encre2);opacity:1}
 .genres{display:flex;flex-wrap:wrap;gap:4px 22px;margin:6px 0 24px} .genres button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0;background:none;border:0;border-bottom:1px solid transparent;font:18px var(--serif);color:var(--encre2);cursor:pointer} .genres [aria-pressed=true]{color:var(--accent-doux);border-color:var(--accent)}
 .role[hidden]{display:none} .role .lab{margin-top:0} .lecture .suggestions button,.depart .suggestions button{display:block;width:100%;min-height:48px;padding:8px 12px;background:none;border:0;border-bottom:1px solid rgba(179,166,138,.16);font:17px/24px var(--serif);color:var(--encre);text-align:left;cursor:pointer} .suggestions button small{font-size:14px;line-height:20px;color:var(--encre2)}
+/* « Ce qui t'aide à avancer » (maquettes/soleil_outils.html) : le Soleil relié à ses trois outils. */
+.vers{display:flex;align-items:center;gap:14px;width:100%;min-height:56px;margin:14px 0 4px;padding:12px 18px;border:1px solid rgba(217,185,92,.5);border-radius:28px;background:rgba(217,185,92,.06);font:18px/25px var(--serif);color:var(--accent-doux);text-align:left;cursor:pointer} .vers svg{flex:none;width:24px;height:24px} .vers:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px}
+.elan{position:relative;max-width:320px;height:250px;margin:16px auto 0} .elan .elan-fils{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.elan path{fill:none;stroke-linecap:round} .elan .elan-fil{stroke:rgba(179,166,138,.34);stroke-width:1.2} .elan .elan-vif{stroke:var(--accent);stroke-width:1.8;stroke-dasharray:1;stroke-dashoffset:1} .elan .elan-vif.la{animation:elanTendre 2.6s cubic-bezier(.4,0,.2,1) forwards}
+.elan .elan-lueur{stroke:#fbeec0;stroke-width:2.6;stroke-dasharray:.05 1.4;stroke-dashoffset:.05;opacity:0} .elan .elan-lueur.la{animation:elanCouler 7s ease-in-out 2.4s infinite}
+@keyframes elanTendre{to{stroke-dashoffset:0}} @keyframes elanCouler{0%{stroke-dashoffset:.05;opacity:0}15%{opacity:.75}70%{opacity:.75}85%,100%{stroke-dashoffset:-1;opacity:0}}
+.elan .petit{display:block;height:28px;font-size:15px;line-height:20px} .elan-soleil{position:absolute;left:50%;top:0;width:200px;margin-left:-100px;text-align:center}
+.elan .rond{display:flex;align-items:center;justify-content:center;width:58px;height:58px;margin:0 auto;border-radius:50%;border:1px solid rgba(217,185,92,.55);background:#211b16;color:var(--accent-doux);transition:background .5s,border-color .5s} .elan .rond svg{width:26px;height:26px}
+.elan-soleil .rond{width:68px;height:68px;border-color:var(--accent);background:radial-gradient(circle,#4a3a1c,#2a2118)} .elan-soleil .rond svg{width:32px;height:32px}
+.elan button{position:absolute;top:148px;width:33.33%;padding:0 0 6px;background:none;border:0;font:inherit;color:var(--encre2);text-align:center;cursor:pointer} .elan button:nth-child(2){left:33.33%} .elan button:nth-child(3){left:66.66%}
+.elan button b{display:block;margin-top:8px;font:400 17px/22px var(--serif);color:var(--accent-doux);text-decoration:underline dotted rgba(217,185,92,.55);text-underline-offset:5px} .elan button[aria-selected=true] b{color:var(--encre);text-decoration:none} .elan button[aria-selected=true] .rond{background:#4a3a1c;border-color:var(--accent)}
+.elan button:focus-visible{outline:none} .elan button:focus-visible .rond{outline:1px solid var(--accent-doux);outline-offset:4px}
+.elan-lu{margin-top:18px;border-top:1px solid rgba(179,166,138,.16);padding-top:20px} .elan-lu.vient{animation:elanVient .9s ease} @keyframes elanVient{from{opacity:0}} .lecture .elan-lu h3{margin:2px 0 0} .elan-lu .texte p+p{margin-top:12px} .elan-lu .trace:not(:empty)+.ecrire-ici{display:none} .elan-lu>.lien-page{margin-top:14px}
+@media (max-width:350px){.elan button b{font-size:15px;line-height:20px}}
+@media (prefers-reduced-motion:reduce){.elan .elan-vif.la{animation:none;stroke-dashoffset:0} .elan .elan-lueur{display:none} .elan-lu.vient{animation:none} .elan .rond{transition:none}}
 .table .avec-atout{padding-top:14px;padding-bottom:16px} .avec-atout .petit.ital{display:block} .avec-atout .atout{display:block;margin-top:4px;font-size:17px;line-height:26px;color:var(--encre);text-wrap:pretty}
 .depart{padding:4px 2px 8px 10px} .depart h2{font-weight:400;font-size:30px;line-height:38px;margin-top:2px;text-wrap:balance} .depart h2:focus{outline:0}
 .depart .chapeau{font-size:21px;line-height:32px;margin-top:28px;text-wrap:pretty} .depart .suite{font-size:19px;line-height:30px;margin-top:16px;text-wrap:pretty}
@@ -1813,7 +1828,9 @@ input:not([type=checkbox]),select{padding-left:10px;padding-right:10px} label{ma
         <p>Chaque matin, Ta Trame croise <em>ton</em> thème natal, calculé à la minute
           et au lieu exacts de ta naissance, avec le ciel du jour : transits des planètes,
           phase de la Lune, numérologie, signe chinois. De ces milliers de combinaisons
-          naissent tes conseils du jour, tissés pour toi seul·e.</p>
+          naît un conseil tissé rien que pour toi. La suite, c’est toi qui l’écris : dans ton
+          carnet, tes objectifs prennent forme, et tes mots d’hier reviennent te montrer
+          le chemin parcouru.</p>
       </div>
       <div class="outils-haut">
         <div id="puce-profil" class="outil cacher"></div>
@@ -5503,7 +5520,7 @@ async function chargerCiel(donnees) {
         + sous('Quand ce terrain sature', tm.le_revers) + sous("Pourquoi ceci, c'est vraiment à toi", tm.pourquoi_c_est_personnel)) : '')
       + pli('Ses liens dans ton ciel', (a.textes.aspects || []).map(l => lienDe(k, l)).join(''));
     pages[k] = () => ({
-      sur: quoi(k), titre: titre(k), suite: suivre(astres)(k, i),
+      sur: quoi(k), titre: titre(k), parent: elanDepuis, suite: suivre(astres)(k, i),
       corps: `<div class="lu-astre">${chapeau(ts?.resume)}${plis ? `<div class="plis">${plis}</div>` : ''}</div>`
         + (tt ? `<h3>Ce que tu peux travailler</h3><div class="texte aere"><p>${TY(tt.force)}</p><p>${TY(tt.arrive)}</p></div>
           <p class="petit ital invite">Si une question te parle, touche-la pour l’emporter dans ton carnet.</p>
@@ -5527,6 +5544,31 @@ async function chargerCiel(donnees) {
       pret: e => questionsVersCarnet(e, () => ({ origine: { accord: l.lien, signes: l.signes }, cle: `accord-${l.lien}`,
         question: l.question, nom: signes(l).join(', '), de: "l'accord de tes trois voix" }), o => o.accord === l.lien),
     });
+  });
+  /* « Ce qui t'aide à avancer » : le Soleil et ses trois outils, une lecture à la fois. */
+  const av = d.avancer;
+  if (av) pages.avancer = () => ({
+    sur: 'Ton Soleil et tes trois outils', titre: "Ce qui t'aide à avancer",
+    corps: chapeau(av.soleil) + `<div class="consigne" style="margin-top:20px"><span>Trois forces aident ton Soleil. Touche celle qui t’intéresse.</span></div>
+      <div class="elan"><svg class="elan-fils" aria-hidden="true"></svg>
+        <div class="elan-soleil"><span class="petit">Ton Soleil</span><span class="rond">${iconoSigne(A.soleil.signe)}</span></div>
+        <div role="tablist" aria-label="Ce qui aide ton Soleil">${av.outils.map(({ astre: k }) => `<button type="button" role="tab" id="elan-${k}" data-k="${k}" aria-controls="elan-lu"><span class="rond">${iconoSigne(A[k].signe)}</span><b>${TY(NOM_ELAN[k])}</b></button>`).join('')}</div></div>
+      <div class="elan-lu" id="elan-lu" role="tabpanel"></div>`,
+    pret: e => elanInstaller(e, av.outils, (zone, x) => {
+      const k = x.astre, nom = titre(k);
+      zone.innerHTML = `<p class="petit ital">${TY(nom)}</p><h3>${TY(NOM_ELAN[k])}</h3>
+        <div class="texte aere">${[A[k].textes.travailler?.force, x.texte].filter(Boolean).map(t => `<p>${TY(t)}</p>`).join('')}</div>
+        ${aideLivre("D'où vient cette lecture ?", `À ta naissance, ${astreCourt(k)} se trouvait ${ELAN_LIEU[x.distance][0]}. ${ELAN_LIEU[x.distance][1]}`)}
+        ${question(x.question, 'Une question pour ton carnet', 'avancer')}${trace}
+        <button type="button" class="ecrire-ici">${crayon()}Écrire quelques mots…</button>
+        <button type="button" class="lien-page">Lire ${TY(nom)}</button>`;
+      questionsVersCarnet(zone, () => ({ origine: { avancer: k, signes: [A.soleil.signe, A[k].signe] }, cle: `avancer-${k}`,
+        question: x.question, nom: `Ton Soleil et ${nom}`, de: `${k === 'venus' ? 'ta' : 'ton'} ${nom}` }), o => o.avancer === k);
+      zone.querySelector('.ecrire-ici').onclick = () => zone.querySelector('.question').click();
+      zone.querySelector(':scope>.lien-page').onclick = () => {
+        pages.avancer.haut = e.scrollTop; elanDepuis = { id: 'avancer', nom: "Ce qui t'aide à avancer" }; ouvrirPageCiel(k);
+      };
+    }),
   });
   faits.forEach((x, i) => {
     pages[x.id] = () => ({ sur: x.fait, titre: x.titre, corps: `<div class="texte" style="margin-top:20px">${enParagraphes(x.texte)}</div>`,
@@ -5553,10 +5595,10 @@ async function chargerCiel(donnees) {
     + table(accord.map(l => rang('accord-' + l.lien, NOM_ACCORD[l.lien], l.en_bref)))]);
   /* « Tes trois outils » (maquettes/ciel_outils.html) : Mercure, Vénus et Mars, chacun avec sa force. */
   const outils = OUTILS.filter(([k]) => A[k]?.textes.travailler), estOutil = k => outils.some(([o]) => o === k);
-  const qOutils = 'Parmi ces trois forces, laquelle pourrait t’aider en ce moment ?';
   if (outils.length) chapitres.push(['outils', 'Tes trois outils', '<p class="petit intro">Mercure, Vénus et Mars t’aident à avancer vers ce qui compte pour toi.</p>'
+    + (av ? `<button type="button" class="vers" data-lire="avancer">${iconoSigne(A.soleil.signe)}<span>Voir comment ils aident ton Soleil</span></button>` : '')
     + table(outils.map(([k, facon]) => `<li><button type="button" class="entree avec-atout" data-lire="${k}"><span class="signe">${iconoSigne(A[k].signe)}</span><span class="rang"><b>${TY(facon)}</b></span><span class="petit ital">${TY(titre(k))}</span><span class="atout">${TY(A[k].textes.travailler.force)}</span></button></li>`))
-    + question(qOutils, 'Une question pour ton carnet', 'outils') + trace]);
+    + '<div class="trace"></div>']);
   if (faits.length) chapitres.push(['ressort', 'Ce qui ressort de ton ciel', table(faits.map(x => rang(x.id, x.titre, x.fait)))]);
   chapitres.push(['astres', 'Tes autres astres', lignes(astres.slice(3).filter(k => !estOutil(k)))
     + aideLivre('Comment lire cette liste ?', "Chaque ligne dit d'abord l'astre, puis son signe : la façon dont cet astre s'exprime chez toi. Le dessin dans la marge est celui du signe.", 'Sa page dit aussi dans quel domaine de ta vie il se joue.')]);
@@ -5578,8 +5620,9 @@ async function chargerCiel(donnees) {
 
   vue.querySelectorAll('[data-lire]').forEach(el => { el.onclick = () => ouvrirPageCiel(el.dataset.lire); });
   plancheInstaller(vue.querySelector('.planche'), k => [titre(k), quoi(k), A[k].textes.maison ? `Où ça se joue : ${nomMaison(A[k].maison)}` : ''], ouvrirPageCiel);
-  if (outils.length) questionsVersCarnet(vue.querySelector('[data-lu="outils"]'), () => ({ origine: { outils: OUTILS.map(([k]) => A[k].signe) }, cle: 'outils',
-    question: qOutils, nom: 'Tes trois outils', de: 'tes trois outils' }), o => !!o.outils, true);
+  // La question d'hier (« Parmi ces trois forces… ») a laissé sa place à celles de la page ; ses réponses se relisent ici.
+  const reponses = vue.querySelector('[data-lu="outils"] .trace');
+  if (reponses) new IntersectionObserver((l, o) => { if (l.at(-1).isIntersecting) { o.disconnect(); motsTrace(reponses, x => !!x.outils); } }).observe(vue.querySelector('[data-lu="outils"]'));
   filInstaller('ciel');
   resAuBout();
   resCharger();
@@ -5741,7 +5784,57 @@ function reconnaitre(zone, c) {
     visite = r().reponse ? 'suivante' : 'premiere'; dessiner();
   });
 }
-const ouvrirPageCiel = (id, retour = 'Le Ciel') => { if (pagesCiel[id]) ouvrirLecture(pagesCiel, id, retour); };
+const NOM_ELAN = { mercure: 'En parler', venus: 'Y prendre goût', mars: "Passer à l'action" };
+/* Combien de signes séparent un astre du Soleil, et ce que ça change. */
+const ELAN_LIEU = [
+  ['dans le même signe que ton Soleil', 'Ils avancent de la même façon.'],
+  ['dans le signe voisin de celui de ton Soleil', 'Chacun a son rythme, et ils se complètent.'],
+  ['à deux signes de ton Soleil', "Ils s'aident facilement."],
+  ['à trois signes de ton Soleil', "Ils se mettent au défi, et ce défi donne de l'élan."],
+  ['à quatre signes de ton Soleil', "Ils s'entendent naturellement."],
+  ['à cinq signes de ton Soleil', "Ils s'accordent avec de petits ajustements."],
+  ['dans le signe opposé à celui de ton Soleil', 'Ils se répondent, chacun à son tour.'],
+];
+let elanDepuis = null, elanChoix = '';      // la lecture d'où l'on vient, et la force touchée en dernier
+/* Trois forces sous le Soleil : on en touche une, son fil se tend et sa lecture s'ouvre. */
+function elanInstaller(e, outils, lire) {
+  const elan = e.querySelector('.elan'), svg = elan.querySelector('svg.elan-fils'), zone = e.querySelector('.elan-lu'), onglets = [...elan.querySelectorAll('[role=tab]')];
+  if (!outils.some(x => x.astre === elanChoix)) elanChoix = outils[0].astre;
+  const allumer = () => svg.querySelectorAll('[data-f]').forEach(p => p.classList.toggle('la', p.dataset.f === elanChoix));
+  let large = 0;
+  const tracer = () => {
+    const W = elan.clientWidth, a = W / 6, m = W / 2, b = W - a;
+    if (!W || W === large) return;
+    large = W;
+    const fils = [`M${m - 34} 64 C${a + 14} 66 ${a} 96 ${a} 148`, `M${m} 98 L${m} 148`, `M${m + 34} 64 C${b - 14} 66 ${b} 96 ${b} 148`];
+    svg.innerHTML = outils.map((x, i) => `<path class="elan-fil" d="${fils[i]}"/><path class="elan-vif" data-f="${x.astre}" pathLength="1" d="${fils[i]}"/><path class="elan-lueur" data-f="${x.astre}" pathLength="1" d="${fils[i]}"/>`).join('');
+    allumer();
+  };
+  const montrer = () => {
+    onglets.forEach(b => { const la = b.dataset.k === elanChoix; b.setAttribute('aria-selected', la); b.tabIndex = la ? 0 : -1; });
+    allumer();
+    zone.setAttribute('aria-labelledby', 'elan-' + elanChoix);
+    lire(zone, outils.find(x => x.astre === elanChoix));
+    zone.classList.remove('vient'); void zone.offsetWidth; zone.classList.add('vient');
+  };
+  const choisir = k => { if (k !== elanChoix) { elanChoix = k; montrer(); } };
+  onglets.forEach((b, i) => {
+    b.onclick = () => choisir(b.dataset.k);
+    b.onkeydown = x => {
+      const pas = { ArrowRight: 1, ArrowLeft: -1 }[x.key];
+      if (!pas) return;
+      x.preventDefault();
+      const suivant = onglets[(i + pas + onglets.length) % onglets.length];
+      suivant.focus(); choisir(suivant.dataset.k);
+    };
+  });
+  tracer(); montrer();
+  new ResizeObserver(tracer).observe(elan);
+}
+const ouvrirPageCiel = (id, retour = 'Le Ciel') => {
+  if ($('#lecture')?.hidden !== false) { elanDepuis = null; if (id === 'avancer') elanChoix = ''; }
+  if (pagesCiel[id]) ouvrirLecture(pagesCiel, id, retour);
+};
 
 /* L'Ascendant et le Milieu du Ciel, au bord de la roue. */
 function anglesDuCiel(d) {
