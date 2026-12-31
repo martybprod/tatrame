@@ -1642,14 +1642,17 @@ button.jour-lune{cursor:pointer} button.jour-lune:hover{color:var(--accent-doux)
 .faits{border-top:1px solid rgba(179,166,138,.16)} .faits button{display:flex;justify-content:space-between;align-items:baseline;gap:16px;width:100%;min-height:44px;padding:9px 0!important}
 .faits b{font-weight:400;font-size:18px;line-height:26px;text-align:right}
 .croise{font-size:21px;line-height:32px;text-wrap:pretty}
-.signet{margin:20px -8px 0 -16px}.signet svg{display:block;width:100%;max-width:400px;margin:0 auto;fill:none}.signet svg{cursor:pointer;touch-action:manipulation}
-.signet .chaine{stroke:#a39171;stroke-width:.7;opacity:.42}.signet .toile{stroke:#9c8a66;stroke-width:1.7;stroke-dasharray:3.9 1.1;opacity:.36}.signet .toile.b{stroke-dashoffset:2.5;opacity:.26}
-.signet .lisiere{stroke:#c9b888;stroke-width:2.4;stroke-dasharray:4 1.2;opacity:.75}.signet .barre{stroke:#c9b888;stroke-width:3.2;stroke-linecap:round}
-.signet .avenir path{stroke:#cdbd94;stroke-width:1.2;stroke-dasharray:1.4 2.6;opacity:.75}
-.signet text{font-family:var(--serif);font-variant-numeric:lining-nums}.signet .rep{font-size:14px;fill:#a39679}.signet .cn{font-size:17px}.signet .pn{font-size:14.5px}.signet .hn{font-size:12.5px;fill:#d3b9ab}.signet .en{font-size:22px;fill:#f1e6c6}
-.signet .el{transition:opacity .25s}.signet svg.vise .el{opacity:.24}.signet svg.vise .el.vu{opacity:1}
-.signet figcaption{margin:8px 8px 0 16px;min-height:80px}.signet .aide{margin:0 8px 0 16px}.signet .entree[disabled]{cursor:default}.signet .entree[disabled] .rang::after{content:none}
-.signet+.reprise-fil{padding:0;margin-top:8px} .signet figcaption .petit{display:inline} .signet+.reprise-fil .ou{text-decoration:none}
+.fils-nb{position:relative;margin:44px 0 0 -10px;padding-left:102px} .fils-nb+.petit{margin-top:22px} .fils-nb.huit+*{margin-top:14px}
+.fils-nb svg{position:absolute;left:0;top:-26px;width:88px;fill:none;overflow:visible} .fils-nb .f{stroke-width:1.6;transition:opacity .4s} .fils-nb .maitre{stroke-width:.9;fill:#241d15}
+.fils-nb .passe{stroke:#fbeec0;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:.035 1.5;stroke-dashoffset:.035;opacity:0;animation:fil-passe 12s ease-in-out infinite}
+@keyframes fil-passe{0%{stroke-dashoffset:.035;opacity:0}8%{opacity:.8}62%{opacity:.8}72%,100%{stroke-dashoffset:-1;opacity:0}}
+.fils-nb ul{list-style:none;margin:0;padding:0} .fils-nb button,.fils-nb .pt{display:block;position:relative;width:100%;height:70px;padding:0 14px 0 0;background:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.fils-nb .pt{height:74px;padding:0;cursor:default} .fils-nb button[disabled]{cursor:default}
+.fils-nb b{display:block;white-space:nowrap;font-weight:400;font-size:19px;line-height:26px} .fils-nb b i{font-style:normal;margin-left:7px;font-variant-numeric:lining-nums} .fils-nb .petit{display:block;line-height:21px}
+.fils-nb button:not([disabled])::after{content:'›';position:absolute;right:0;top:14px;color:var(--accent-doux);font-size:19px} .fils-nb button:focus-visible{outline:1px solid var(--accent-doux);outline-offset:1px;border-radius:3px}
+.fils-nb.vise .f{opacity:.22} .fils-nb.vise .f.vu{opacity:1}
+#nb-autres{margin-top:10px;font-size:16px} .trois-fils .pli{margin-top:12px} .trois-fils+.reprise-fil{padding:0;margin-top:8px}
+@media (max-width:350px){.fils-nb{padding-left:88px} .fils-nb b{font-size:17px} .fils-nb b i{margin-left:5px}} @media (prefers-reduced-motion:reduce){.fils-nb .passe{animation:none} .fils-nb .f{transition:none}}
 .etat-ciel{display:table;position:relative;background:none;border:0;padding:0;text-align:left;cursor:pointer;font:italic 15px/22px var(--serif);margin-top:4px;color:var(--encre2)}
 .etat-ciel::after{content:'';position:absolute;inset:-11px -12px} .etat-ciel:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px;border-radius:3px}
 .etat-ciel span{text-decoration:underline dotted 1px var(--accent-doux);text-underline-offset:5px}
@@ -5079,7 +5082,7 @@ function filInstaller(vue) {
   if (!racine) return;
   filCharger();
   racine.querySelector('.reprise-fil')?.remove();
-  const titre = racine.querySelector('.signet, .planche') || racine.querySelector('.page-titre'), ligne = '<p class="reprise-fil"></p>';
+  const titre = racine.querySelector('.trois-fils, .planche') || racine.querySelector('.page-titre'), ligne = '<p class="reprise-fil"></p>';
   if (titre) titre.insertAdjacentHTML('afterend', ligne); else racine.insertAdjacentHTML('afterbegin', ligne);
   const blocs = filBlocsDe(vue);
   blocs.forEach(b => {
@@ -5196,128 +5199,77 @@ function filLigneRafraichir(vue, blocs) {
    ═══════════════════════════════════════════════════════════ */
 /* Le Portrait suit sa maquette (maquettes/portrait_carnet.html) : sept chapitres
    sur une feuille, et une page de lecture pour chaque ligne. */
-/* Le signet tissé : neuf colonnes (1 à 9), un motif brodé par lettre du nom, un dessin par chiffre ;
-   trois fils teints (Cap, Voix, Foyer) traversent le tissu et se nouent : c'est l'Élan. */
-const SIG_COUL={cap:'#dcbc5f',voix:'#cd8259',foyer:'#92ad7b',source:'#cf949c',trace:'#8aa9bf',reflet:'#b4a2cb',geste:'#dccfac'};
-const SIG_PETITS=['source','trace','reflet','geste'];
-/* le dessin de chaque chiffre : pour une hauteur t de -1 à 1, les segments brodés (de -1 à 1) */
-const SIG_DESSIN={1:t=>[[-.34*(1-t*t*.6),.34*(1-t*t*.6)]],2:t=>{const w=.44*(1-Math.abs(t));return[[-.52-w,-.52+w],[.52-w,.52+w]]},3:t=>[[-(t+1)/2,(t+1)/2]],
- 4:t=>Math.abs(t)>.62?[[-.86,.86]]:[[-.86,-.42],[.42,.86]],5:t=>Math.abs(t)<.2?[[-.95,.95]]:[[-Math.abs(t)*.72-.2,-Math.abs(t)*.72+.2],[Math.abs(t)*.72-.2,Math.abs(t)*.72+.2]],
- 6:t=>{const w=Math.min(1,1.45-Math.abs(t));return Math.abs(t)<.3?[[-w,-.32],[.32,w]]:[[-w,w]]},7:t=>{const c=.78*(1-(t+1)/2);return c<.22?[[-.3,.3]]:[[-c-.2,-c+.2],[c-.2,c+.2]]},
- 8:t=>[[-.14-.8*Math.abs(t),.14+.8*Math.abs(t)]],9:t=>{const w=1-Math.abs(t)*.92;return Math.abs(t)<.36?[[-w,-.3],[.3,w]]:[[-w,w]]}};
-function signetTisse(p){
- const n=p.nombres,compte=n.appuis.compte,voy=n.appuis.voyelles||{},X=c=>30+(c-1)*35,pts=[],o=[];
- const f=x=>(+x).toFixed(1),tri=['cap','voix','foyer'],fort=k=>n[k].valeur>9;
- // chaque nombre se pose au-dessus de sa colonne : ceux qui se répètent s'empilent, reliés d'or
- const pile={},ecart=k=>tri.includes(k)?36:29;[...tri,...SIG_PETITS].forEach(k=>{if(n[k]&&n[k].base)(pile[n[k].base]??=[]).push(k)});
- const pos={};for(const c in pile){let d=0;pile[c].forEach((k,i,l)=>{const r=tri.includes(k)?19:15;d+=i?(tri.includes(l[i-1])?19:15)+r+7:r;pos[k]=d})}
- const her=Object.values(pile).flat().some(k=>(n[k].heritages||[]).length);
- const y0=(her?46:14)+Math.max(...Object.entries(pile).map(([c,l])=>pos[l.at(-1)]+(tri.includes(l.at(-1))?20:16))),yT=y0+8,max=Math.max(3,...Object.values(compte)),h=Math.min(32,196/max),yB=yT+max*h+10,yE=yB+84,xE=170;
- const cols=[...Array(9)].map((_,i)=>i+1),nu=c=>!compte[c];let toile=['',''],ch='';
- for(let y=yT,i=0;y<=yB;y+=3,i++)for(let c=1;c<=9;c++)if(!nu(c))toile[i%2]+=`M${f(X(c)-17.5)} ${f(y)}h35`;
- cols.forEach(c=>{for(let j=-3;j<=3;j++)ch+=`M${f(X(c)+j*5)} ${f(y0)}V${f(yB+9+((c*7+j*5+30)%7))}`});
- o.push(`<path class="chaine" d="${ch}"/><path class="toile" d="${toile[0]}"/><path class="toile b" d="${toile[1]}"/><path class="lisiere" d="M12 ${f(yB+2)}H328"/><path class="barre" d="M8 ${f(y0)}H332"/>`);
- const fil=(d,coul,l,cl,a)=>`<g class="${cl}" ${a}><path d="${d}" stroke="#14110e" stroke-width="${l+2}"/><path d="${d}" stroke="${coul}" stroke-width="${l}"/><path d="${d}" stroke="#1a1510" stroke-opacity=".38" stroke-width="${l}" stroke-dasharray="1 2.6"/></g>`;
- const motif=(c,x,y,rx,ry,pas=2.5)=>{let d='';const k=Math.max(2,Math.floor(ry/pas));for(let i=-k;i<=k;i++)for(const[a,b]of SIG_DESSIN[c](i/k))if(b-a>.04)d+=`M${f(x+a*rx)} ${f(y+i*ry/k)}h${f(Math.max(1.6,(b-a)*rx))}`;return d};
- const dep={};for(const c in pile){const g=pile[c].filter(k=>tri.includes(k));pile[c].forEach(k=>{const i=g.indexOf(k);dep[k]={x:X(+c)+(i<0?0:(i-(g.length-1)/2)*9),y:y0-pos[k],c:+c}})}
- const OR='#f7eccb',or=d=>`<path d="${d}" stroke="#14110e" stroke-width="5"/><path d="${d}" stroke="${OR}" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4 4.4"/>`;
- tri.slice().sort((a,b)=>dep[a].x-dep[b].x).forEach((k,i)=>{const{x,y}=dep[k],arr=xE+(1-i)*9;
-  (fort(k)?[-2.6,2.6]:[0]).forEach(e=>o.push(fil(`M${f(x+e)} ${f(y)}V${f(yB+4)}C${f(x+e)} ${f(yB+46)} ${f(arr+e)} ${f(yB+26)} ${f(arr+e)} ${f(yE-23)}`,SIG_COUL[k],fort(k)?3:3.6,'el',`data-k="${k}"`)))});
- cols.forEach(c=>{const ici=pile[c]||[];
-  for(let i=0;i<compte[c];i++){const y=yT+5+h*(i+.5),v=i<voy[c],coul=SIG_COUL[v?'source':'trace'],d=motif(c,X(c),y,14,h/2-3);
-   o.push(`<g class="el lettre" data-k="q${c}" data-l="${v?'source':'trace'}"><path d="${d}" stroke="#17130f" stroke-width="4"/><path d="${d}" stroke="${coul}" stroke-width="${f(Math.min(2.1,h/9))}"/></g>`)}
-  if(nu(c))o.push(`<g class="el avenir" data-k="q${c}">${[0,1,2].map(i=>`<path d="${motif(c,X(c),yT+5+h*(i+.5),13,h/2-4,4.4)}"/>`).join('')}</g>`);
-  if(!ici.length)o.push(`<text class="rep" x="${X(c)}" y="${f(y0-9)}" text-anchor="middle">${c}</text>`)});
- const VX='#a88a7c',noeud=(x,y,v)=>`<g class="el" data-k="h${v}"><circle cx="${f(x)}" cy="${f(y)}" r="11" fill="#211b15" stroke="${VX}" stroke-width="1.2"/><text class="hn" x="${f(x)}" y="${f(y+4.6)}" text-anchor="middle">${v}</text></g>`;
- for(const c in pile){const l=pile[c],hs=[...new Set(l.flatMap(k=>n[k].heritages||[]))],yh=y0-pos[l.at(-1)];
-  hs.forEach((v,i)=>{const x=X(+c)+(i-(hs.length-1)/2)*24,yy=yh-37;o.push(fil(`M${f(x)} 0V${f(yy)}Q${f(x)} ${f(yy+16)} ${X(+c)} ${f(yh)}`,VX,2.4,'el',`data-k="h${v}"`),noeud(x,yy,v));pts.push(['h'+v,x,yy])})}
- // le fil d'or : du tissu jusqu'au plus haut des nombres pareils ; et de l'Élan à sa colonne
- for(const c in pile)if(pile[c].length>1)o.push(`<g class="el or" data-k="q${c}">${or(`M${X(+c)} ${f(y0-2)}V${f(y0-pos[pile[c].at(-1)])}`)}</g>`);
- {const c=n.elan.base,x=X(c);if(pile[c]){const s=x<xE?-1:1,d=Math.abs(x-xE)<20?null:`M${f(xE+s*30)} ${f(yE)}C${f(x)} ${f(yE)} ${x} ${f(yE-14)} ${x} ${f(yB+5)}`;if(d)o.push(`<g class="el or" data-k="q${c}">${or(d)}</g>`)}}
- SIG_PETITS.forEach(k=>{if(!dep[k])return;const x=X(dep[k].c),y=dep[k].y,ft=n[k].valeur>9;
-  o.push(`<g class="el" data-k="${k}"><circle cx="${x}" cy="${f(y)}" r="12.5" fill="#241d15" stroke="${SIG_COUL[k]}" stroke-width="1.8" stroke-dasharray="2.6 1"/>${ft?`<circle cx="${x}" cy="${f(y)}" r="15.2" stroke="${SIG_COUL[k]}" stroke-width=".9"/>`:''}<text class="pn" x="${x}" y="${f(y+5)}" text-anchor="middle" fill="${SIG_COUL[k]}">${n[k].valeur}</text></g>`);pts.push([k,x,y])});
- tri.forEach(k=>{const x=X(dep[k].c),y=dep[k].y,r=17,l=q=>`M${x} ${f(y-q)}L${x+q} ${f(y)}L${x} ${f(y+q)}L${x-q} ${f(y)}Z`;
-  o.push(`<g class="el" data-k="${k}"><path d="${l(r)}" fill="#241d15" stroke="${SIG_COUL[k]}" stroke-width="2" stroke-dasharray="3.2 1"/>${fort(k)?`<path d="${l(r+3.6)}" stroke="${SIG_COUL[k]}" stroke-width="1"/>`:''}<text class="cn" x="${x}" y="${f(y+6)}" text-anchor="middle" fill="${SIG_COUL[k]}">${n[k].valeur}</text></g>`);pts.push([k,x,y])});
- let E='',gl='';const R=33;[[R,'cap'],[R-5.5,'voix'],[R-11,'foyer']].forEach(([r,k])=>E+=`<path d="M${xE} ${f(yE-r)}L${xE+r} ${f(yE)}L${xE} ${f(yE+r)}L${xE-r} ${f(yE)}Z" fill="#1d1813" stroke="${SIG_COUL[k]}" stroke-width="3.6" stroke-dasharray="3 .8"/>`);
- const yC=yE+R,yG=yC+30;
- for(let i=-8;i<=8;i++)gl+=`<path d="M${f(xE+i*.7)} ${f(yG+8)}Q${f(xE+i*1.5)} ${f(yG+22)} ${f(xE+i*1.75)} ${f(yG+44-(i*i)%5)}" stroke="${SIG_COUL[tri[(i+9)%3]]}" stroke-width="1.5"/>`;
- const tresse=tri.map((k,j)=>{let d='';for(let y=yC;y<=yG+3;y+=1.5)d+=(d?'L':'M')+f(xE+4*Math.sin((y-yC)/4.8+j*2.094))+' '+f(y);return `<path d="${d}" stroke="${SIG_COUL[k]}" stroke-width="2.8"/>`}).join('');
- (n.elan.heritages||[]).forEach((v,i)=>{const x=xE+64+i*26;o.push(fil(`M340 ${f(yE+16)}Q${f(x+20)} ${f(yE+18)} ${xE+20} ${f(yE)}`,VX,2.4,'el',`data-k="h${v}"`),noeud(x,yE+13,v));pts.push(['h'+v,x,yE+13])});
- o.push(`<g class="el" data-k="elan">${tresse}${gl}<path d="M${xE-6.5} ${f(yG+4)}h13M${xE-6.5} ${f(yG+7)}h13M${xE-6} ${f(yG+10)}h12" stroke="#e9dcb4" stroke-width="2.3"/>${E}<text class="en" x="${xE}" y="${f(yE+7.5)}" text-anchor="middle">${n.elan.valeur}</text></g>`);pts.push(['elan',xE,yE]);
- return{svg:o.join(''),pts,haut:yG+50,yT,yB};
-}
-
-/* Le signet dans la page : toucher un fil, un rond ou un motif montre ses liens.
-   `ouvrir(cle)` rend l'action de la flèche, ou rien si le nombre n'a pas de page. */
-const SIG_NOMS = { cap: 'le Cap', voix: 'la Voix', foyer: 'le Foyer', elan: "l'Élan", source: 'la Source', trace: 'la Trace', reflet: 'le Reflet', geste: 'le Geste' };
-const SIG_TIENS = { cap: 'ton Cap', voix: 'ta Voix', foyer: 'ton Foyer', source: 'ta Source', trace: 'ta Trace' };
-const SIG_LISTE = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' et ' + l.at(-1);
+const NB_TIENS = { cap: 'ton Cap', voix: 'ta Voix', foyer: 'ton Foyer', source: 'ta Source', trace: 'ta Trace' };
+const NB_LISTE = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' et ' + l.at(-1);
 /* Un héritage dit quel nombre le reçoit et d'où il vient. Celui du Cap naît souvent
    d'une autre addition de la date : on rappelle alors le vrai total (19 n'est pas 28). */
-const signetPorteurs = (n, v) => Object.keys(SIG_TIENS).filter(k => (n[k].heritages || []).includes(v));
-function signetHeritage(n, v) {
-  const l = signetPorteurs(n, v), date = l.some(k => k === 'cap' || k === 'foyer'), nom = l.some(k => k !== 'cap' && k !== 'foyer'), e = n.cap.etapes || [];
+const heritagePorteurs = (n, v) => Object.keys(NB_TIENS).filter(k => (n[k].heritages || []).includes(v));
+function heritageVenu(n, v) {
+  const l = heritagePorteurs(n, v), date = l.some(k => k === 'cap' || k === 'foyer'), nom = l.some(k => k !== 'cap' && k !== 'foyer'), e = n.cap.etapes || [];
   const mots = [...new Set(l.flatMap(k => (n[k].heritages_locaux || []).filter(x => x.valeur === v)
     .map(x => 'de ton ' + x.ou.replace(/^(\d)e /, (m, i) => ({ 2: 'deuxième ', 3: 'troisième ', 4: 'quatrième ' })[i] || m))))];
   const venu = l.includes('cap') && e.includes(v) ? `On le trouve dans le calcul de ta date, ${e.join('/')}.`
     : l.includes('cap') && e.length ? `On le trouve en additionnant ta date autrement. Le total de tous ses chiffres est ${e[0]}.`
     : date && nom ? 'Il vient de ta date de naissance et de ton nom.'
     : date ? 'Il vient du jour et du mois de ta naissance.'
-    : mots.length ? `Il vient ${SIG_LISTE(mots)}.` : 'Il vient des lettres de ton nom.';
-  return `Héritage ${v}, reçu par ${SIG_LISTE(l.map(k => SIG_TIENS[k]))}. ${venu}`;
+    : mots.length ? `Il vient ${NB_LISTE(mots)}.` : 'Il vient des lettres de ton nom.';
+  return `Héritage ${v}, reçu par ${NB_LISTE(l.map(k => NB_TIENS[k]))}. ${venu}`;
 }
-const signetDonnees = n => ({ nombres: { ...n, reflet: { valeur: n.reflet, base: n.reflet, heritages: [] }, geste: { valeur: n.geste, base: n.geste, heritages: [] } } });
-const signetFigure = nb => {
-  const n = signetDonnees(nb).nombres;
-  return `<figure class="signet"><svg role="img" aria-label="${TY(`Tes nombres, tissés en signet : ${Object.keys(SIG_NOMS).map(k => `${SIG_NOMS[k]}, ${n[k].valeur}`).join(' ; ')}.`)}"></svg>
-    <figcaption><button type="button" class="entree" aria-live="polite"><span class="rang"><b></b></span><span class="petit"></span></button></figcaption>
-    ${aideLivre('Comment lire ce signet ?', "Le tissu, c'est ton nom. Chaque motif brodé est une lettre, placée sous la qualité qu'elle nourrit, de 1 à 9. Les voyelles sont en rose et donnent ta Source. Les consonnes sont en bleu et donnent ta Trace.",
-      n.appuis.chantiers.length ? 'Les colonnes en pointillé sont tes chantiers : des places encore à broder.' : '',
-      'Les trois fils de couleur sont ton Cap, ta Voix et ton Foyer. Un nombre fort, comme 11, 22 ou 33, a un fil doublé.',
-      "Les trois fils traversent le tissu et se nouent en bas : ce nœud, c'est ton Élan.",
-      'Les petits ronds sont ta Source, ta Trace, ton Reflet et ton Geste. Quand plusieurs de tes nombres sont pareils, un fil pâle, à points espacés, les relie : ils se renforcent.',
-      ['cap', 'voix', 'foyer', 'elan', 'source', 'trace'].some(k => n[k].heritages?.length) ? "Un fil plus ancien qui arrive d'en haut ou du côté est un héritage : tu l'as reçu, tu ne l'as pas choisi." : '')}</figure>`;
-};
-function signetInstaller(fig, nb, titres, ouvrir) {
-  const P = signetDonnees(nb), n = P.nombres, s = fig.querySelector('svg'), leg = fig.querySelector('.entree'), r = signetTisse(P);
-  const NB = ['Aucune', 'Une', 'Deux', 'Trois', 'Quatre', 'Cinq', 'Six', 'Sept', 'Huit', 'Neuf', 'Dix', 'Onze', 'Douze'];
-  const liste = SIG_LISTE;
-  const pareils = c => Object.keys(SIG_NOMS).filter(k => n[k].base === c);
-  s.setAttribute('viewBox', '0 0 340 ' + r.haut); s.innerHTML = r.svg;
-  let choix = null;
-  const info = k => {
-    if (!k) return ['Tes nombres, tissés ensemble', `Cap ${nombreEcrit(n.cap)}, Voix ${n.voix.valeur}, Foyer ${n.foyer.valeur}, Élan ${n.elan.valeur}. Touche un fil ou un motif pour savoir de quoi il parle.`];
-    if (SIG_NOMS[k]) {
-      const a = pareils(n[k].base).filter(x => x !== k);
-      return [maj(titres[k] || SIG_NOMS[k]), `${maj(SIG_NOMS[k])}, ton ${nombreEcrit(n[k])}${k === 'elan' ? ' : le nœud de tes trois fils' : ''}`
-        + (a.length ? `. Un fil ${['voix', 'source', 'trace'].includes(k) ? 'la' : 'le'} relie ${liste(a.map(x => ('à ' + SIG_NOMS[x]).replace('à le ', 'au ')))}.` : '')];
-    }
-    if (k[0] === 'h') return [maj(titres[k] || 'Un héritage'), signetHeritage(n, +k.slice(1))];
-    const c = +k.slice(1), l = n.appuis.compte[c], m = pareils(c), nom = LEX.qualites?.[c]?.nom || String(c);
-    if (m.length > 1) return [nom, `Le ${c} revient ${m.length} fois : ${liste(m.map(x => SIG_NOMS[x]))}`];
-    return [nom, l ? `${NB[l] || l} lettre${l > 1 ? 's' : ''} de ton nom nourri${l > 1 ? 'ssen' : ''}t cette qualité` : 'Un chantier : une place encore à broder'];
+/* Tes trois fils (maquettes/portrait_trois_fils.html) : le Cap, la Voix et le Foyer se rejoignent dans l'Élan.
+   Chaque point se place selon son nombre, le 1 à gauche et le 9 à droite ; un nombre maître est entouré. */
+const NB_FILS = {
+  cap: ['Ton Cap', '#dcbc5f', "Ta direction : ce vers quoi tu tends sans l'avoir décidé."],
+  voix: ['Ta Voix', '#cd8259', 'Ce que tu exprimes : la façon dont tu te fais entendre.'],
+  foyer: ['Ton Foyer', '#92ad7b', 'Ton centre : ce vers quoi tu reviens quand personne ne regarde.'],
+  elan: ['Ton Élan', '#e9dcb4', 'Ce que tes trois fils donnent ensemble.'] };
+const NB_AUTRES = { source: ['Ta Source', 'Ce qui te nourrit'], trace: ['Ta Trace', 'Ce que tu cherches à accomplir'],
+  reflet: ['Ton Reflet', "L'image que tu renvoies"], geste: ['Ton Geste', "Ta manière d'agir"] };
+/* `mots` : le nom de chaque nombre ; `lisible(cle)` : ce nombre a-t-il une page ? */
+function troisFils(nb, mots, lisible, huit) {
+  const H = 70, HP = 74, X = n => 9 + (n - 1) * 8.75, cles = Object.keys(NB_FILS), autres = huit ? Object.keys(NB_AUTRES) : [];
+  const yE = H * 3.5, fin = yE + 44, haut = huit ? H * 4 + HP * 4 : fin, E = X(nb.elan.base), yP = i => H * 4 + HP * i + 24;
+  const val = k => typeof nb[k] === 'object' ? nb[k].valeur : nb[k], base = k => typeof nb[k] === 'object' ? nb[k].base : nb[k];
+  const passe = p => p.slice(1).reduce((s, [x, y], i) => { const [a, b] = p[i], m = (b + y) / 2; return `${s}C${a} ${m} ${x} ${m} ${x} ${y}`; }, `M${p[0][0]} ${p[0][1]}`);
+  const point = (k, x, y, r, grand) => `<g class="f" data-k="${k}">${val(k) > 9 ? `<circle class="maitre" cx="${x}" cy="${y}" r="${grand}" stroke="${NB_FILS[k][1]}"/>` : ''}<circle cx="${x}" cy="${y}" r="${r}" fill="${NB_FILS[k][1]}"/></g>`;
+  let fils = '', lueurs = '', points = '';
+  cles.slice(0, 3).forEach((k, i) => {
+    const o = (i - 1) * 3.2, x = X(base(k)), y = H * (i + .5), d = passe([[44 + o, -26], [x, y], [E + o, yE - 14], [E + o * .3, yE], ...(huit ? [] : [[E + o, fin]])]);
+    fils += `<path class="f" data-k="${k}" d="${d}" stroke="${NB_FILS[k][1]}"/>`;
+    lueurs += `<path class="passe" pathLength="1" style="animation-delay:${i * 4}s" d="${d}"/>`;
+    points += point(k, x, y, 4.5, 8);
+  });
+  if (huit) fils += `<path class="f" d="${passe([[E, yE], ...autres.map((k, i) => [X(base(k)), yP(i)])])}" stroke="#a39679" style="stroke-width:1.1"/>`;
+  points += autres.map((k, i) => `<circle class="f" cx="${X(base(k))}" cy="${yP(i)}" r="3.4" fill="#c9bfa8"/>`).join('') + point('elan', E, yE, 6, 10);
+  return `<div class="fils-nb${huit ? ' huit' : ''}"><svg viewBox="0 -26 88 ${haut + 26}" style="height:${haut + 26}px" aria-hidden="true">${fils}${lueurs}${points}</svg>
+    <ul>${cles.map(k => `<li><button type="button" data-lire="${k}"${lisible(k) ? '' : ' disabled'}><b>${NB_FILS[k][0]}<i style="color:${NB_FILS[k][1]}">${nombreEcrit(nb[k])}</i></b><span class="petit">${TY(maj(mots[k]))}</span></button></li>`).join('')}${
+      autres.map(k => `<li class="pt"><b>${NB_AUTRES[k][0]}<i style="color:#c9bfa8">${val(k)}</i></b><span class="petit">${TY(NB_AUTRES[k][1])}</span></li>`).join('')}</ul></div>`;
+}
+/* Deux nombres pareils tombent l'un sous l'autre : on le dit en toutes lettres. */
+function nombresPareils(nb) {
+  const g = {}, petit = x => x[0].toLowerCase() + x.slice(1);
+  Object.keys(NB_FILS).forEach(k => (g[nb[k].base] ??= []).push(NB_FILS[k][0]));
+  return Object.values(g).filter(l => l.length > 1).map((l, i) => maj(NB_LISTE(l.map(petit)))
+    + (i ? ' aussi.' : " sont l'un sous l'autre : ces nombres se ressemblent et se renforcent.")).join(' ');
+}
+function filsInstaller(zone, nb, mots, pages) {
+  let huit = false;
+  const dessiner = () => {
+    const pareils = nombresPareils(nb);
+    zone.innerHTML = troisFils(nb, mots, k => !!pages[k], huit) + (pareils ? `<p class="petit">${TY(pareils)}</p>` : '')
+      + `<button type="button" class="lien-page" id="nb-autres" aria-expanded="${huit}">${huit ? 'Revenir à tes trois fils' : 'Voir tes quatre autres nombres'}</button>`;
+    const t = zone.querySelector('.fils-nb'), vise = k => {
+      t.classList.toggle('vise', !!k);
+      t.querySelectorAll('svg [data-k]').forEach(e => e.classList.toggle('vu', k === 'elan' || k === e.dataset.k));
+    };
+    t.querySelectorAll('[data-lire]').forEach(b => {
+      b.onclick = () => { if (pages[b.dataset.lire]) ouvrirLecture(pages, b.dataset.lire, 'Le Portrait'); };
+      b.onpointerenter = e => { if (e.pointerType === 'mouse') vise(b.dataset.lire); };
+      b.onfocus = () => { if (b.matches(':focus-visible')) vise(b.dataset.lire); };
+      b.onpointerleave = b.onblur = () => vise(null);
+    });
+    zone.querySelector('#nb-autres').onclick = () => { huit = !huit; dessiner(); zone.querySelector('#nb-autres').focus({ preventScroll: true }); };
   };
-  const voir = k => {
-    choix = k;
-    const [a, b] = info(k), base = SIG_NOMS[k] ? n[k].base : 0;
-    leg.querySelector('b').innerHTML = TY(a); leg.querySelector('.petit').innerHTML = TY(b);
-    leg.disabled = !(k && ouvrir(k));
-    s.classList.toggle('vise', !!k);
-    const amis = new Set([k, ...(k === 'elan' ? ['cap', 'voix', 'foyer'] : []), ...(k?.[0] === 'q' ? pareils(+k.slice(1)) : []), ...(k?.[0] === 'h' ? signetPorteurs(n, +k.slice(1)) : []), ...(base ? pareils(base) : [])]);
-    s.querySelectorAll('.el').forEach(e => { const q = e.dataset.k; e.classList.toggle('vu', amis.has(q)
-      || (e.classList.contains('lettre') && (k === 'voix' || k === e.dataset.l || (k === 'geste' && q === 'q1')))
-      || (e.classList.contains('or') && base === +q.slice(1))); });
-  };
-  s.onclick = e => {
-    const b = s.getBoundingClientRect(), x = (e.clientX - b.left) / b.width * 340, y = (e.clientY - b.top) / b.height * r.haut;
-    let m = null, d = 20 / b.width * 340;
-    for (const [k, a, c] of r.pts) { const z = Math.hypot(a - x, c - y); if (z < d) { d = z; m = k; } }
-    if (!m && y > r.yT - 22 && y < r.yB + 6) { const c = Math.round((x - 30) / 35) + 1; if (c > 0 && c < 10) m = 'q' + c; }
-    if (!m) m = document.elementFromPoint(e.clientX, e.clientY)?.closest('.el')?.dataset.k || null;
-    voir(m === choix ? null : m);
-  };
-  leg.onclick = () => ouvrir(choix)?.();
-  voir(null);
+  dessiner();
 }
 
 /* Le nombre avec tout son calcul, « 28/10/1 ». Un maître venu d'une autre
@@ -5353,7 +5305,7 @@ async function chargerPortrait(donnees) {
   for (const c of CLES) {
     const n = p.nombres[c], k = terme(c), d = tx[c]?.detail, co = tx[c]?.court;
     if (!d && !co) continue;
-    page(c, `${k.nom}, ton ${nombreEcrit(n)}`, d?.en_un_mot || k.nom, chapeau(d?.resume)
+    page(c, `${k.nom}, ton ${nombreEcrit(n)}`, d?.en_un_mot || k.nom, `<p class="petit" style="margin-top:10px">${TY(NB_FILS[c][2])}</p>${p.accords?.[c]?.etat ? aideLivre(maj(nomEtat(p.accords[c].etat)), terme(p.accords[c].etat).quoi) : ''}` + chapeau(d?.resume)
       + (d ? sectionsLecture(d, ORDRE_DETAIL) : sectionsLecture(co, COURT)),
       (d?.si_tu_ne_te_reconnais_pas ? aideLivre("Et si tu ne t'y reconnais pas ?", d.si_tu_ne_te_reconnais_pas) : '')
       + (d && co ? `<details class="aide"><summary>Le même portrait, en plus court</summary>${COURT.filter(([x]) => co[x]).map(([x, nom]) => `<p><i>${TY(nom)}.</i> ${TY(co[x])}</p>`).join('')}</details>` : '')
@@ -5363,7 +5315,7 @@ async function chargerPortrait(donnees) {
     const ht = tx.heritages?.[h];
     if (ht) page('heritage-' + h, `Héritage ${h}`, ht.en_un_mot, chapeau(ht.resume) + sectionsLecture(ht, ORDRE_DETAIL),
       (ht.si_tu_ne_te_reconnais_pas ? aideLivre("Et si tu ne t'y reconnais pas ?", ht.si_tu_ne_te_reconnais_pas) : '')
-      + aideLivre('Un héritage, pas une dette', sansTiret(terme('heritages').pourquoi_ce_mot)));
+      + aideLivre("D'où vient cet héritage", heritageVenu(p.nombres, h)) + aideLivre('Un héritage, pas une dette', sansTiret(terme('heritages').pourquoi_ce_mot)));
   }
   if (per) page('periode', 'Ta période', per.nom, chapeau(per.essence) + `<div class="texte" style="margin-top:28px">${enParagraphes(per.texte)}</div>`,
     aideLivre("D'où vient cette lecture", "Le Soleil ne dit pas qu'un signe : sa position précise le place dans l'une des 48 sous-périodes du zodiaque, qui affine ton signe sans le remplacer. Ce n'est jamais un remplacement du portrait de ton signe, seulement un cran de plus."));
@@ -5390,10 +5342,6 @@ async function chargerPortrait(donnees) {
     ${an ? '<button type="button" class="lien-page" data-lire="carte">Lire la page de ta carte</button>' : ''}
     ${aideLivre("C'est quoi, « ta carte » ?", terme('carte_naissance').quoi, terme('carte_naissance').d_ou)}`);
 
-  chapitre('nombres', 'Tes nombres', table(CLES.map(c => rang(c, tx[c]?.detail?.en_un_mot || terme(c).nom, `${terme(c).nom}${p.nombres[c].etapes ? ', ' + nombreEcrit(p.nombres[c]) : ''}. ${sansTiret(terme(c).quoi)}`,
-      p.nombres[c].valeur, etatCiel(p.accords?.[c]?.etat, c))).join(''))
-    + aideLivre("C'est quoi, ces nombres ?", "Ils se calculent à partir de ta date de naissance et des lettres de ton nom. Chacun éclaire une facette : ta direction, ta façon de t'exprimer, ton centre, ton énergie d'ensemble."));
-
   if (heritages.length) chapitre('heritages', 'Les héritages', intro(String(terme('heritages').quoi || '').replace(' — de ta', ' de ta').replace(' — que', ', que'))
     + table(heritages.map(h => rang('heritage-' + h, tx.heritages?.[h]?.en_un_mot || `Héritage ${h}`, tx.heritages?.[h]?.resume || '', h)).join('')));
   if (per) chapitre('periode', 'Ta période', table(rang('periode', per.nom, per.essence)));
@@ -5410,7 +5358,12 @@ async function chargerPortrait(donnees) {
     ${(p.theme?.avis || []).map(av => `<div class="avis" style="margin-top:24px"><b>À trancher</b>\u00a0: ${T(av.message)}</div>`).join('')}
     ${p.complet === false ? `<p class="petit" style="margin-top:20px">Sans heure ni lieu de naissance, ce portrait s’en tient aux nombres et aux cartes.</p>
       <button type="button" class="lien-page petit ital" id="pf-completer">Ajouter l’heure et le lieu</button>` : ''}
-    ${signetFigure(p.nombres)}
+    <section class="trois-fils"><p class="petit intro" style="margin-top:10px">Tes trois fils se rejoignent dans ton Élan. Touche un nombre pour le lire.</p><div></div>
+      <details class="pli"><summary><span class="rang"><b>${TY('Comment lire ces fils ?')}</b></span></summary><div class="texte">${[
+        "Tes nombres se calculent à partir de ta date de naissance et des lettres de ton nom.",
+        "Chaque point se place selon son nombre : le 1 est tout à gauche, le 9 tout à droite. C'est pourquoi le dessin de chaque personne est différent.",
+        'Un point entouré est un nombre maître, comme 11, 22 ou 33.',
+        "Quand deux points sont l'un sous l'autre, c'est le même nombre qui revient, ou un nombre maître et le chiffre auquel il se ramène, comme 11 et 2."].map(x => `<p>${TY(x)}</p>`).join('')}</div></details></section>
     ${chapitres.map(([id, nom, corps], i) => `<div class="chapitre${i === chapitres.length - 1 ? ' dernier' : ''}" data-lu="${id}" style="margin-top:48px"><h2 class="titre-page">${nom}</h2>${corps}</div>`).join('')}`;
 
   if ($('#pf-completer')) $('#pf-completer').onclick = async () => {
@@ -5419,12 +5372,7 @@ async function chargerPortrait(donnees) {
   };
   vue.querySelectorAll('[data-lire]').forEach(el => el.onclick = () => { if (pages[el.dataset.lire]) ouvrirLecture(pages, el.dataset.lire, 'Le Portrait'); });
   ouvrirPagePortrait = (id, retour) => { if (pages[id]) ouvrirLecture(pages, id, retour || 'Le Portrait'); };
-  signetInstaller(vue.querySelector('.signet'), p.nombres,
-    { source: 'Ce qui te nourrit', trace: 'Ce que tu cherches à accomplir', reflet: "L'image que tu renvoies", geste: "Ta manière d'agir",
-      ...Object.fromEntries(CLES.map(c => [c, tx[c]?.detail?.en_un_mot || terme(c).nom])), ...Object.fromEntries(heritages.map(h => ['h' + h, tx.heritages?.[h]?.en_un_mot])) },
-    k => { const id = k[0] === 'h' ? 'heritage-' + k.slice(1) : k;
-      if (pages[id]) return () => ouvrirLecture(pages, id, 'Le Portrait');
-      if (k[0] === 'q' && ch.includes(+k.slice(1))) return () => vue.querySelector('[data-lu="chantiers"]').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  filsInstaller(vue.querySelector('.trois-fils>div'), p.nombres, Object.fromEntries(CLES.map(c => [c, tx[c]?.detail?.en_un_mot || terme(c).nom])), pages);
   carteEnGrand = () => ouvrirCartePleinDonnees({ src: urlCarte(na.numero), nom: T(na.nom),
     invitation: `Côté ciel · ${T(maj(nomCiel(na.correspondance[1])))}`, lecture: T(an?.lecture || '') });
   filInstaller('portrait');
