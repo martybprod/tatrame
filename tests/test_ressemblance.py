@@ -71,17 +71,19 @@ def test_l_autre_lecture_parle_clairement():
             assert not re.search(r"\bl'autre\b|—", x["resume"], re.I), cle
 
 
-def test_la_page_porte_les_douze_maisons():
+def test_la_page_se_lit_seule_et_l_atelier_s_ouvre_sur_demande():
+    """Martin (2026-12-30) : par défaut, rien d'envahissant. Une petite ligne, puis l'atelier à qui le veut."""
     page = (RACINE / "templates/index.html").read_text()
-    liste = re.search(r"const MAISON_EST = \[(.*?)\];", page, re.S)[1]
-    assert len(re.findall(r"'[^']* maison, celle", liste)) == 12
-    # Uranus, Neptune et Pluton parlent d'une génération : la question ne s'y pose pas.
+    # Uranus, Neptune et Pluton parlent d'une génération : la ligne ne s'y montre pas.
     assert "question: !!ts && !ts.generationnel" in page
-
-
-def test_l_usage_se_comprend_au_premier_regard():
-    """Demande de Martin : très clair. De vrais boutons, une consigne, et une page vide qui s'explique."""
-    page = (RACINE / "templates/index.html").read_text()
-    for x in ("bouton('oui', 'Oui, ça me ressemble')", "bouton('non', 'Pas vraiment')", "Touche une phrase qui te ressemble",
-              "Cette page se remplit avec toi.", "Commencer par mon Soleil", ".libre .ph{background-size:0 1px,6px 2px}"):
+    for x in ("let ouvert = false", "Affiner cette lecture", "Revoir ce que j’ai noté", "Touche ce qui te ressemble, ou dis-le à ta façon.",
+              "'Ça me ressemble peu'", "'Terminer'", "Cette page se remplit avec toi.", "Commencer par mon Soleil", ".libre .ph{background-size:0 1px,6px 2px}"):
         assert x in page, x
+    for x in ("Est-ce que ça te ressemble\\u00a0", "Pas vraiment", "MAISON_EST"):
+        assert x not in page, x
+
+
+def test_le_crayon_fait_son_geste_une_seconde_puis_se_repose():
+    page = (RACINE / "templates/index.html").read_text()
+    assert ".bouge .crayon{animation:unTrait 1s ease-in-out .7s 1}" in page
+    assert ".atelier.vient,.bouge .crayon{animation:none}" in page

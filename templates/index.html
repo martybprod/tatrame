@@ -676,20 +676,21 @@ details.geste-plie .geste{margin-top:10px}
 @keyframes lueur{0%{background-position:-30% 0;opacity:0}25%,60%{opacity:.8}85%,100%{background-position:130% 0;opacity:0}}
 @keyframes plume{0%,100%{transform:none}18%{transform:translate(3px,-2px) rotate(9deg)}36%{transform:translate(5px,0) rotate(-5deg)}54%{transform:translate(8px,-2px) rotate(8deg)}72%{transform:translate(10px,0) rotate(-3deg)}}
 @media (prefers-reduced-motion:reduce){.ligne-vide::after,.crayon{animation:none}}
-/* ═══ EST-CE QUE ÇA TE RESSEMBLE ? (2026-12-30, maquettes/ca_me_ressemble_v2.html) ═══ */
+/* ═══ AFFINER CETTE LECTURE (2026-12-30, maquettes/affiner_lecture.html) ═══ */
 .ph{border-radius:2px;padding-bottom:2px;background:linear-gradient(var(--accent),var(--accent)) no-repeat 0 100%/0 1px,radial-gradient(circle at 1px 1px,rgba(217,185,92,.55) .8px,transparent 1.1px) repeat-x 0 100%/0 2px;transition:background-size 1.3s cubic-bezier(.3,0,.2,1)}
 .libre .ph{cursor:pointer;-webkit-tap-highlight-color:transparent} .libre .ph{background-size:0 1px,6px 2px} .ph.a-moi,.libre .ph.a-moi{background-size:100% 1px,0 2px} .ph:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px}
-.reconnaitre{margin-top:26px;border-top:1px solid rgba(179,166,138,.16);padding-top:20px}
-.reconnaitre .q{font-size:20px;line-height:28px;color:var(--encre);text-wrap:pretty} .reconnaitre .q.toi{margin-top:26px}
-.reconnaitre .reponses{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:4px} .reconnaitre .aussi{margin-top:18px} .lecture .reconnaitre .aussi .chapeau{margin-top:6px}
-.libre .ph.exemple{animation:souligner 3.6s ease-in-out .5s 1 both} @keyframes souligner{0%,100%{background-size:0 1px,6px 2px}45%,60%{background-size:100% 1px,6px 2px}}
+.affiner{display:inline-flex;align-items:center;gap:10px;min-height:48px;margin-top:10px;padding:0;background:none;border:0;font:italic 16px/24px var(--serif);color:var(--encre2);cursor:pointer} .affiner svg{width:16px;height:16px;margin:0;color:var(--accent-doux);opacity:.8} .affiner:hover{color:var(--accent-doux)} .affiner:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px;border-radius:3px}
+.lecture .lu-astre .atelier{margin-top:28px} .lu-astre [role=status]:empty{display:none} .atelier.vient{animation:elanVient .8s ease} .atelier .dit{font-size:17px;line-height:26px;color:var(--encre2);text-wrap:pretty} .atelier .aussi{margin-top:18px} .lecture .lu-astre .aussi .chapeau{margin-top:4px}
+.atelier .bas{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 24px;margin-top:6px} .atelier .bas .lien-page{font-size:16px} .atelier .bas .lien-page:last-child{margin-left:auto}
+/* Ce crayon-là fait son geste une seconde, puis se repose (Martin, 2026-12-30). */
+.affiner .crayon,.atelier .crayon{animation:none} .bouge .crayon{animation:unTrait 1s ease-in-out .7s 1} @keyframes unTrait{0%,100%{transform:none}25%{transform:translate(2px,-1px) rotate(8deg)}50%{transform:translate(3px,0) rotate(-5deg)}75%{transform:translate(5px,-1px) rotate(6deg)}}
 .reponse-moi{min-height:48px;padding:10px 20px;border:1px solid rgba(217,185,92,.5);border-radius:24px;background:rgba(217,185,92,.06);font:18px/26px var(--serif);color:var(--accent-doux);cursor:pointer} .reponse-moi:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px}
-.reconnaitre .choix{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px} #ciel-ressemble .reponse-moi,.lecture .page-vide .reponse-moi{margin-top:16px} .page-vide p{font-size:18px;line-height:29px;margin-top:14px;text-wrap:pretty}
-.consigne{display:flex;gap:12px;align-items:flex-start;font-size:18px;line-height:27px;color:var(--encre)} .consigne[hidden]{display:none} .consigne svg{flex:none;width:20px;height:20px;margin-top:3px;color:var(--accent-doux)} .consigne .lien-page{display:block} .aussi~.consigne,.suite-miens+.consigne{margin-top:18px}
+#ciel-ressemble .reponse-moi,.lecture .page-vide .reponse-moi{margin-top:16px} .page-vide p{font-size:18px;line-height:29px;margin-top:14px;text-wrap:pretty}
+.consigne{display:flex;gap:12px;align-items:flex-start;font-size:18px;line-height:27px;color:var(--encre)} .consigne[hidden]{display:none} .consigne svg{flex:none;width:20px;height:20px;margin-top:3px;color:var(--accent-doux)} .consigne .lien-page{display:block}
 .ecrire-ici{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid rgba(179,166,138,.45);min-height:48px;margin-top:8px;padding:8px 0;font:italic 18px/28px var(--serif);color:var(--encre2);cursor:pointer} .ecrire-ici svg{width:18px;height:18px;margin-right:10px;vertical-align:-3px;color:var(--accent-doux)} .ecrire-ici:focus-visible{outline:1px solid var(--accent-doux);outline-offset:3px}
-.miens{margin-top:20px} .miens .carnet-but{margin:4px 0 0} .suite-miens{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:18px} .suite-miens:empty{display:none}
+.miens{margin-top:16px} .miens .carnet-but{margin:4px 0 0}
 .ressemble{margin-top:30px} .ressemble .lien-page{font-size:20px} .ressemble .soulignees{margin-top:4px;font-size:18px;line-height:30px} .ressemble .carnet-but{margin:6px 0 0}
-@media (prefers-reduced-motion:reduce){.ph{transition:none}.libre .ph.exemple{animation:none}}
+@media (prefers-reduced-motion:reduce){.ph{transition:none}.atelier.vient,.bouge .crayon{animation:none}}
 
 /* ═══ T'Y EXERCER UN PEU (2026-12-30, maquettes/sexercer.html, static/carnet.js) ═══ */
 .idee{font-size:19px;line-height:29px;margin:6px 0 24px;color:var(--encre)}
@@ -2356,7 +2357,7 @@ function enParagraphes(texte, dire = TY) {
   }).join('');
 }
 
-/* Le même texte, phrase par phrase, pour souligner celles qui ressemblent (voir reconnaitre).
+/* Le même texte, phrase par phrase, pour souligner celles qui ressemblent (voir affiner).
    Une citation reste d'un seul tenant. */
 const enPhrases = texte => {
   const compte = (x, c) => x.split(c).length, out = [];
@@ -5527,8 +5528,8 @@ async function chargerCiel(donnees) {
           ${question(tt.avec_toi, 'Avec toi', 'avec_toi')}${question(tt.avec_les_autres, 'Avec les autres', 'avec_les_autres')}${trace}` : '')
         + `<p class="petit degre">À ta naissance : ${a.degre}° ${String(a.minute).padStart(2, '0')}′ en ${T(a.signe)}${a.retrograde ? ', en recul apparent' : ''}</p>`,
       pret: e => {
-        reconnaitre(e.querySelector('.lu-astre'), { cle: a.textes.cle, astre: k, signe: a.signe, nom: titre(k), resume: ts?.resume,
-          autre: tm?.resume, maison: a.maison, plis, pli, question: !!ts && !ts.generationnel });
+        affiner(e.querySelector('.lu-astre'), { cle: a.textes.cle, astre: k, signe: a.signe, nom: titre(k), resume: ts?.resume,
+          autre: tm?.resume, plis, question: !!ts && !ts.generationnel });
         if (tt) questionsVersCarnet(e, vers => ({ origine: { astre: k, signe: a.signe, vers }, cle: `${k}-${vers}`,
         question: tt[vers], nom: titre(k), de: `${['lune', 'venus'].includes(k) ? 'ta' : 'ton'} ${titre(k)}` }), o => o.astre === k);
       },
@@ -5581,7 +5582,7 @@ async function chargerCiel(donnees) {
       return phrases.length || mots ? `<div class="ressemble"><button type="button" class="lien-page" data-lire="${k}">${TY(titre(k))}</button>${phrases.length
         ? `<p class="soulignees">${phrases.map(x => `<span class="ph a-moi">${TY(x)}</span>`).join('<br>')}</p>` : ''}${motsHTML(mots)}</div>` : '';
     }).join('');
-    return { sur: 'Au bout du Ciel', titre: 'Ce qui te ressemble', parent: resDepuis, corps: blocs
+    return { sur: 'Au bout du Ciel', titre: 'Ce qui te ressemble', corps: blocs
       ? `<p class="petit intro" style="margin-top:14px">Les phrases que tu as soulignées, et tes propres mots.</p>${blocs}`
       : `<p class="chapeau">Cette page se remplit avec toi.</p><div class="page-vide">${RES_VIDE}</div>` };
   };
@@ -5628,16 +5629,15 @@ async function chargerCiel(donnees) {
   resCharger();
 }
 
-/* ═══ EST-CE QUE ÇA TE RESSEMBLE ? ═══
-   Maquette approuvée : maquettes/ca_me_ressemble_v2.html. Sous la lecture d'un astre, la
-   personne répond si elle veut. « Oui » : elle souligne les phrases qui lui parlent.
-   « Pas vraiment » : son ciel lui offre une autre lecture (la maison de l'astre), puis elle
-   le dit à sa façon. À la visite suivante, ses mots viennent d'abord. Tout se retrouve au
-   bout du Ciel. Rien n'est compté ni interprété (moteur/ressemblance.py).
-   Clair au premier regard : les réponses sont des boutons, un pointillé dit ce qui se touche,
-   le geste se montre une seule fois, et la page vide explique comment elle se remplit. */
-let RESSEMBLE = null, resProfil = '', resFile = Promise.resolve(), resDepuis = null;   // resDepuis : la lecture qui a mené à la page
-const RES_VIDE = `<p>Quand une lecture du Ciel te ressemble, touche ses phrases. Elles viendront se poser ici, avec tes propres mots.</p>
+/* ═══ AFFINER CETTE LECTURE ═══
+   Maquette approuvée : maquettes/affiner_lecture.html (elle remplace « Est-ce que ça te
+   ressemble ? », jugé envahissant). La page se lit seule ; une petite ligne ouvre l'atelier
+   à qui le veut : souligner une phrase, le dire à sa façon, ou voir un autre trait de son
+   ciel (la maison de l'astre). « Terminer », et la page redevient calme. Ses mots viennent
+   en haut. Tout se retrouve au bout du Ciel. Rien n'est compté ni interprété
+   (moteur/ressemblance.py). */
+let RESSEMBLE = null, resProfil = '', resFile = Promise.resolve();
+const RES_VIDE = `<p>Sous chaque lecture du Ciel, touche « Affiner cette lecture ». Les phrases qui te ressemblent viendront se poser ici, avec tes propres mots.</p>
   <button type="button" class="reponse-moi" data-lire="soleil">Commencer par mon Soleil</button>`;
 const crayon = () => typeof CRAYON === 'string' ? CRAYON : '';   // static/carnet.js
 const resDe = cle => (resProfil === profilId && RESSEMBLE?.[cle]) || {};
@@ -5676,112 +5676,76 @@ function resAuBout() {
   zone.innerHTML = `<div class="chapitre" style="margin-top:48px"><h2 class="titre-page">Ce qui te ressemble</h2>${la
     ? '<p class="petit intro">Les phrases que tu as soulignées, et tes propres mots.</p><button type="button" class="reponse-moi">Relire cette page</button>'
     : `<div class="page-vide">${RES_VIDE}</div>`}</div>`;
-  zone.querySelector('button').onclick = () => { resDepuis = null; ouvrirPageCiel(la ? 'ressemble' : 'soleil'); };
+  zone.querySelector('button').onclick = () => ouvrirPageCiel(la ? 'ressemble' : 'soleil');
 }
 
-const MAISON_EST = ['', 'la première maison, celle de ta présence', 'la deuxième maison, celle des ressources', 'la troisième maison, celle des échanges',
-  'la quatrième maison, celle des racines', 'la cinquième maison, celle de la création et du jeu', 'la sixième maison, celle du quotidien',
-  'la septième maison, celle des relations à deux', 'la huitième maison, celle des transformations', 'la neuvième maison, celle des grands horizons',
-  'la dixième maison, celle de ta place dans le monde', 'la onzième maison, celle des amitiés', 'la douzième maison, celle du retrait'];
-
-function reconnaitre(zone, c) {
-  const pid = profilId, elle = ['lune', 'venus'].includes(c.astre), court = astreCourt(c.astre), ton = `${elle ? 'ta' : 'ton'} ${court}`;
+function affiner(zone, c) {
+  const pid = profilId, ton = `${['lune', 'venus'].includes(c.astre) ? 'ta' : 'ton'} ${astreCourt(c.astre)}`;
   const r = () => resDe(c.cle), pret = () => c.question && resProfil === pid && !!RESSEMBLE;
   const lien = (id, t) => `<button type="button" class="lien-page" data-res="${id}">${t}</button>`;
   const chapo = x => x ? `<p class="chapeau">${aSouligner(x)}</p>` : '';
-  const miens = () => r().mots ? `<div class="miens"><p class="petit ital">Dans tes mots</p>${motsHTML(r().mots)}</div>` : '';
-  const bouton = (id, t) => `<button type="button" class="reponse-moi" data-res="${id}">${t}</button>`;
-  const ecrireIci = `<button type="button" class="ecrire-ici" data-res="ecrire">${crayon()}Moi, j’ai plutôt tendance à…</button>`;
-  /* La consigne au crayon : le geste d'abord, puis où retrouver ses phrases. En revenant, elle se tait. */
-  let touche = false;
-  const indice = () => !r().reponse ? '' : touche && r().phrases?.length ? `C’est gardé dans ta page «\u00a0Ce qui te ressemble\u00a0». ${lien('voir', 'La voir')}`
-    : visite === 'premiere' || !r().phrases?.length ? 'Touche une phrase qui te ressemble\u00a0: elle se souligne.' : '';
-  const ligneIndice = () => `<div class="consigne" role="status" hidden>${crayon()}<span></span></div>`;
-  const dire = html => { const i = zone.querySelector('.consigne'); if (i) { i.hidden = !html; i.querySelector('span').innerHTML = html; } };
-  let visite = r().reponse ? 'suivante' : 'premiere';
+  const autreAMoi = () => !!c.autre && enPhrases(c.autre).some(x => r().phrases?.includes(x));
+  let ouvert = false, autre = false;
 
-  const question = () => {
-    if (!r().reponse) return `<div class="reconnaitre"><p class="q">Est-ce que ça te ressemble\u00a0?</p>
-      <div class="choix">${bouton('oui', 'Oui, ça me ressemble')}${bouton('non', 'Pas vraiment')}</div>${ligneIndice()}</div>`;
-    if (r().reponse === 'oui') return `<div class="reconnaitre">${ligneIndice()}<div class="reponses">${
-      r().mots ? '' : lien('ecrire', 'Ajouter mes mots')}${lien('changer', 'Changer ma réponse')}</div></div>`;
-    return `<div class="reconnaitre"><p class="q">${elle ? 'Une' : 'Un'} ${TY(c.nom)} se vit de plusieurs façons.</p>${c.autre ? `
-      <div class="aussi"><p class="petit ital">Voici ce que ton ciel dit aussi de toi</p>${chapo(c.autre)}</div>
-      ${aideLivre("D'où vient cette autre lecture ?", `À ta naissance, ${ton} se trouvait dans ${MAISON_EST[c.maison]}. ${c.astre === 'soleil'
-        ? "Le signe dit ta manière d'être. La maison dit dans quelle partie de ta vie elle se montre."
-        : `Le signe dit de quelle façon ${ton} s'exprime. La maison dit dans quelle partie de ta vie.`}`)}` : ''}${ligneIndice()}
-      ${r().mots ? '' : `<p class="q toi">Et toi, comment le <span style="white-space:nowrap">dirais-tu\u00a0?</span></p>${ecrireIci}`}
-      <div>${lien('changer', 'Changer ma réponse')}</div></div>`;
-  };
-  const dessiner = () => {
-    const autre = visite === 'suivante' && r().reponse === 'non' && c.autre;
-    const plis = (autre ? c.pli(`${maj(ton)}, ${elle ? 'vue' : 'vu'} par ton signe`, enParagraphes(c.resume, aSouligner)) : '') + c.plis;
-    const liste = plis ? `<div class="plis">${plis}</div>` : '';
-    zone.innerHTML = visite === 'suivante' && pret()
-      ? miens() + chapo(autre || c.resume) + liste + `<div class="suite-miens">${lien('ecrire', r().mots ? 'Changer mes mots' : autre ? 'L’écrire avec mes mots' : 'Ajouter mes mots')}${lien('changer', 'Changer ma réponse')}</div>${ligneIndice()}`
-      : chapo(c.resume) + (pret() ? question() : '') + (pret() ? miens() : '') + liste;
-    marquer();
+  const atelier = bouge => {
+    if (!ouvert) return `<button type="button" class="affiner${bouge ? ' bouge' : ''}" data-res="ouvrir">${crayon()}${
+      r().mots || r().phrases?.length ? 'Revoir ce que j’ai noté' : 'Affiner cette lecture'}</button>`;
+    return `<div class="atelier${bouge ? ' vient bouge' : ''}"><p class="dit">Touche ce qui te ressemble, ou dis-le à ta façon.</p>
+      ${autre ? `<div class="aussi"><p class="petit ital">Ton ciel dit aussi de toi</p>${chapo(c.autre)}</div>` : ''}
+      <button type="button" class="ecrire-ici" data-res="ecrire">${crayon()}${r().mots ? 'Changer mes mots' : 'Moi, j’ai plutôt tendance à…'}</button>
+      <div class="bas">${c.autre && !autre ? lien('autre', 'Ça me ressemble peu') : ''}${lien('fini', 'Terminer')}</div></div>`;
   };
   const marquer = () => {
-    const libre = pret() && !!r().reponse, siennes = pret() ? r().phrases || [] : [];
-    zone.classList.toggle('libre', libre);
+    const siennes = pret() ? r().phrases || [] : [];
+    zone.classList.toggle('libre', ouvert);
     zone.querySelectorAll('.ph').forEach(p => {
       const oui = siennes.includes(p.dataset.ph);
       p.classList.toggle('a-moi', oui);
-      if (libre) { p.setAttribute('role', 'button'); p.tabIndex = 0; p.setAttribute('aria-pressed', oui); }
+      if (ouvert) { p.setAttribute('role', 'button'); p.tabIndex = 0; p.setAttribute('aria-pressed', oui); }
     });
-    dire(indice());
   };
-  const RATE = "Ta réponse n'a pas pu être gardée. Réessaie dans un moment.";
-  /* Les pages déjà dépliées le restent quand la question change. */
-  const redessiner = () => {
-    const ouverts = new Set([...zone.querySelectorAll('.pli[open] b')].map(b => b.textContent));
-    dessiner();
-    zone.querySelectorAll('.pli').forEach(d => { d.open = ouverts.has(d.querySelector('b').textContent); });
+  /* Les pages déjà dépliées le restent quand l'atelier s'ouvre ou se ferme. */
+  const dessiner = bouge => {
+    const deplies = new Set([...zone.querySelectorAll('.pli[open] b')].map(b => b.textContent));
+    zone.innerHTML = (pret() && r().mots ? `<div class="miens"><p class="petit ital">Dans tes mots</p>${motsHTML(r().mots)}</div>` : '')
+      + chapo(c.resume) + (pret() ? (!ouvert && autreAMoi() ? chapo(c.autre) : '') + atelier(bouge) + '<p class="petit" role="status"></p>' : '')
+      + (c.plis ? `<div class="plis">${c.plis}</div>` : '');
+    zone.querySelectorAll('.pli').forEach(d => { d.open = deplies.has(d.querySelector('b').textContent); });
+    marquer();
   };
+  const viser = quoi => zone.querySelector(quoi)?.focus({ preventScroll: true });
 
-  const repondre = async reponse => {
-    const avant = r().reponse || null;
-    resNoter(c.cle, { reponse }); visite = 'premiere'; touche = false; redessiner();
-    // Le geste se montre une seule fois : tant que la personne n'a encore rien souligné, nulle part.
-    if (reponse === 'oui' && !Object.values(RESSEMBLE).some(x => x.phrases?.length)) zone.querySelectorAll('.chapeau .ph')[1]?.classList.add('exemple');
-    zone.querySelector('.reconnaitre button')?.focus({ preventScroll: true });
-    if (await resGarder(pid, c.cle, () => ({ reponse })) || !zone.isConnected || pid !== profilId) return;
-    resNoter(c.cle, { reponse: avant }); redessiner(); dire(RATE);
-  };
   const souligner = async p => {
-    touche = true;
-    zone.querySelector('.exemple')?.classList.remove('exemple');
     const x = p.dataset.ph, basculer = () => {
       const l = r().phrases || [];
       resNoter(c.cle, { phrases: l.includes(x) ? l.filter(y => y !== x) : [...l, x] });
       if (zone.isConnected) marquer();
     };
-    basculer();
+    const dire = t => { const e = zone.querySelector('[role="status"]'); if (e) e.textContent = t; };
+    basculer(); dire('');
     const l = r().phrases;
     if (await resGarder(pid, c.cle, () => ({ phrases: l })) || pid !== profilId) return;
-    basculer(); dire(RATE);
+    basculer(); dire("Ce passage n'a pas pu être gardé. Réessaie dans un moment.");
   };
   zone.onclick = ev => {
     const b = ev.target.closest('[data-res]'), p = ev.target.closest('.ph');
     if (b) {
       const quoi = b.dataset.res;
-      if (quoi === 'oui' || quoi === 'non') repondre(quoi);
-      else if (quoi === 'changer') repondre(null);
-      else if (quoi === 'voir') { pagesCiel[c.astre].haut = $('#lecture').scrollTop; resDepuis = { id: c.astre, nom: c.nom }; ouvrirPageCiel('ressemble'); }
-      else window.carnetRessemble?.({ pid, cle: c.cle, de: maj(`${ton} en ${c.signe}`), mots: r().mots || '', exemple: r().reponse === 'non' ? "Moi, j'ai plutôt tendance à…" : 'Chez moi, ça se voit quand…',
-        garde: page => { resNoter(c.cle, { mots: page.mots || '' }); if (zone.isConnected) redessiner(); } });
-    } else if (p && zone.classList.contains('libre') && !String(getSelection())) souligner(p);
+      if (quoi === 'ouvrir') { ouvert = true; autre = autreAMoi(); dessiner(true); viser('.ph'); }
+      else if (quoi === 'autre') { autre = true; dessiner(); viser('.aussi .ph'); }
+      else if (quoi === 'fini') { ouvert = false; dessiner(); viser('.affiner'); }
+      else window.carnetRessemble?.({ pid, cle: c.cle, de: maj(`${ton} en ${c.signe}`), mots: r().mots || '', exemple: "Moi, j'ai plutôt tendance à…",
+        garde: page => { resNoter(c.cle, { mots: page.mots || '' }); if (zone.isConnected) { ouvert = false; dessiner(); $('#lecture').scrollTop = 0; } } });
+    } else if (p && ouvert && !String(getSelection())) souligner(p);
   };
   zone.onkeydown = ev => {
-    if (!ev.target.matches('.libre .ph') || (ev.key !== 'Enter' && ev.key !== ' ')) return;
+    if (!ouvert || !ev.target.matches('.ph') || (ev.key !== 'Enter' && ev.key !== ' ')) return;
     ev.preventDefault(); souligner(ev.target);
   };
-  dessiner();
-  // Le Ciel ouvert avant la réponse du serveur : la question arrive si la lecture n'a pas commencé.
+  dessiner(true);
+  // Le Ciel ouvert avant la réponse du serveur : la petite ligne arrive si la lecture n'a pas commencé.
   if (c.question && !pret()) resCharger().then(ok => {
-    if (!ok || !zone.isConnected || zone.querySelector('details[open]') || $('#lecture').scrollTop > 60) return;
-    visite = r().reponse ? 'suivante' : 'premiere'; dessiner();
+    if (ok && zone.isConnected && !zone.querySelector('details[open]') && $('#lecture').scrollTop <= 60) dessiner(true);
   });
 }
 const NOM_ELAN = { mercure: 'En parler', venus: 'Y prendre goût', mars: "Passer à l'action" };
