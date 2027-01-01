@@ -1609,6 +1609,26 @@ button.jour-lune{cursor:pointer} button.jour-lune:hover{color:var(--accent-doux)
 .pli .rang::after{transform:rotate(90deg);transition:transform .2s} .pli[open] .rang::after{transform:rotate(-90deg)}
 .lecture .duo{display:block} .lecture .duo::after{content:'';display:block;clear:both} .lecture .duo img{float:left;margin:4px 18px 8px 0}
 
+/* Les vœux du Nouvel An et l'ouverture de chaque mois (maquettes/nouvel_an_nouveau_mois.html) */
+.ps{margin:26px 0 40px;text-align:center} .ps svg{display:block;margin:0 auto;max-width:100%;height:auto;fill:none;overflow:visible}
+.ps-fond{stroke:#b3a68a;stroke-width:.8;opacity:.3} .ps-fil{stroke:#dcbc5f;stroke-width:1.5;stroke-dasharray:1;stroke-dashoffset:1;animation:ps-tracer 3.2s .3s ease-in-out forwards}
+.ps-eclat{stroke:#fff3c9;stroke-width:2.6;stroke-linecap:round;stroke-dasharray:.03 1;opacity:0;animation:ps-courir 11s 3.6s linear infinite}
+.ps-point{fill:#dcbc5f;opacity:0;animation:ps-paraitre .9s ease forwards} .ps-ici{fill:#fbeec0}
+.ps-halo{fill:url(#ps-lueur);transform-box:fill-box;transform-origin:center;opacity:0;animation:ps-respirer 5s 3s ease-in-out infinite}
+.ps text{font-family:var(--serif);fill:#f1e6c6;font-variant-numeric:lining-nums} .ps .ps-nom{font-size:14px;font-style:italic} .ps .ps-cote{fill:#a39679}
+@keyframes ps-tracer{to{stroke-dashoffset:0}} @keyframes ps-paraitre{to{opacity:.85}}
+@keyframes ps-courir{0%{stroke-dashoffset:0;opacity:0}6%{opacity:.95}60%{opacity:.95}68%,100%{stroke-dashoffset:-1;opacity:0}}
+@keyframes ps-respirer{0%,100%{opacity:.35;transform:scale(.85)}50%{opacity:1;transform:scale(1.15)}}
+.ps h2{font-weight:400;font-size:31px;line-height:38px;margin:22px 0 0} .ps-voeu{font-size:20px;line-height:31px;margin:14px auto 0;max-width:23em;text-wrap:balance}
+.ps.du-mois h2{font-size:26px;line-height:32px;margin-top:14px} .du-mois .ps-voeu{font-size:18px;line-height:28px;margin-top:8px}
+.ps-ecrire{position:relative;overflow:hidden;display:inline-block;min-height:50px;margin-top:24px;padding:12px 26px;border:1px solid #d9b95c;border-radius:26px;background:#3a2e18;color:#fbeec0;font:19px/24px var(--serif);cursor:pointer;box-shadow:0 0 22px rgba(220,188,95,.16)}
+.ps-ecrire::after{content:'';position:absolute;top:0;bottom:0;left:0;width:45%;background:linear-gradient(100deg,transparent,rgba(255,243,201,.38),transparent);transform:translateX(-120%);animation:ps-reflet 7s 3.4s ease-in-out infinite}
+@keyframes ps-reflet{0%{transform:translateX(-120%)}28%,100%{transform:translateX(330%)}}
+.ps-mots{display:block;width:100%;margin-top:22px;padding:0;background:none;border:0;font:inherit;color:inherit;text-align:center;cursor:pointer} .ps-mots .petit{display:block} .ps-mots .carnet-main{display:block;line-height:40px;color:var(--accent-doux)}
+.ps .lien-page{display:block;margin:10px auto 0} .ps-ecrire:focus-visible,.ps-mots:focus-visible{outline:2px solid #fbeec0;outline-offset:3px;border-radius:26px}
+.ps-bonne{font-size:30px;line-height:38px;color:var(--accent-doux);margin:10px 0 14px}
+@media (prefers-reduced-motion:reduce){.ps *,.ps-ecrire::after{animation:none!important} .ps-fil{stroke-dashoffset:0} .ps-point,.ps-halo{opacity:.85} .ps-ecrire::after{display:none}}
+
 /* Le menu de la maquette : des mots, sans pictogramme ; un trait d'or sous la page ouverte. */
 #nav{gap:4px;padding:0 12px 0 20px;margin:0 -12px} #nav .ico{display:none}
 #nav button{min-height:48px;padding:0 10px;color:var(--encre2);letter-spacing:0;text-shadow:0 1px 6px #000} #nav button.actif{color:var(--encre)}
@@ -2384,6 +2404,7 @@ const sansTiret = x => String(x || '').replace(/ — ([^—]+?) — /g, ' ($1) '
 
 /* Une page de lecture. `pages` : {id: () => {sur, titre, corps, suite, ensuite, parent, pret}} ; la
    suite mène à une autre page du même groupe. Fermer ramène là où on était. */
+let moisDuJour = null;    // le mois à lire, pour l'ouverture du mois (static/carnet.js)
 let anneeDuJour = null;   // l'année à lire, pour l'invitation de janvier (static/carnet.js)
 let lectureOu = null, lectureId = '';
 function ouvrirLecture(pages, id, retour) {
@@ -4228,6 +4249,7 @@ async function chargerJour(donnees) {
      deux. Rien n'est calculé ici — tout vient déjà de /api/jour. */
   const enJanvier = d.getMonth() === 0;
   anneeDuJour = { profil: profilId, an: String(d.getFullYear()), valeur: j.jour?.annee_personnelle, detail: t.annee_perso?.detail, carte: j.carte_annee };
+  moisDuJour = { profil: profilId, mois: j.date.slice(0, 7), valeur: j.jour?.mois_personnel, detail: t.mois_perso?.detail };
   const cycleNouveau = (() => {
     const an = j.jour && j.jour.annee_personnelle;
     const mo = j.jour && j.jour.mois_personnel;
@@ -4235,8 +4257,8 @@ async function chargerJour(donnees) {
     const cle = 'tt_cycle_' + profilId;
     let lu = null;
     try { lu = JSON.parse(localStorage.getItem(cle) || 'null'); } catch (e) {}
-    // En janvier, « Ton année 2027 » (static/carnet.js) parle déjà des deux : une seule invitation.
-    if (!lu || enJanvier) {
+    // En janvier, puis la première semaine de chaque mois, static/carnet.js invite déjà : une seule invitation.
+    if (!lu || enJanvier || d.getDate() <= 7) {
       try { localStorage.setItem(cle, JSON.stringify({ annee: an, mois: mo })); } catch (e) {}
       return null;
     }
@@ -4581,7 +4603,7 @@ async function chargerJour(donnees) {
       carteAccueil.dataset.jour = j.date;
       carteAccueil.dataset.periode = 'soir';
       carteAccueil.innerHTML = `<div class="carte">
-        <p class="petit ital">${dateLongue(d)}, à méditer</p>
+        <p class="petit ital">${dateLongue(d)}, à méditer</p>${window.bonneAnnee?.(d) || ''}
         <p class="jour-message">${T(t.transit.pensee_soir)}</p>
         <button type="button" class="lien-page" onclick="fermerAccueilJour()">Retrouver ta journée</button>
       </div>`;
@@ -4595,7 +4617,7 @@ async function chargerJour(donnees) {
          conseil introuvable ensuite dans le Jour. Le plein écran, lui, ne la
          répète plus depuis le 2026-12-10.) */
       carteAccueil.innerHTML = `<div class="carte">
-        <p class="petit ital">${dateLongue(d)}</p>
+        <p class="petit ital">${dateLongue(d)}</p>${window.bonneAnnee?.(d) || ''}
         <p class="jour-message">${T(conseilAujourdhui(titre))}</p>
         ${titre.sous_titre ? `<p class="petit ital">${T(titre.sous_titre)}</p>` : ''}
         <button type="button" class="lien-page" onclick="fermerAccueilJour()">Ouvrir ta journée</button>

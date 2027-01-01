@@ -61,6 +61,6 @@ def test_objectif_ecrit_l_invitation_n_a_plus_lieu(client):
 
 
 def test_une_seule_invitation_en_janvier():
-    assert "if (!lu || enJanvier)" in PAGE, "la bannière du cycle se tait en janvier"
+    assert "if (!lu || enJanvier || d.getDate() <= 7)" in PAGE, "la bannière du cycle se tait quand le carnet invite"
     assert "ma === 'ecrire' && aVenir('annee')" in CARNET, "« Ouvrir ton année » s'arrête au 31 décembre"
     assert PAGE.count('id="invitation-annee"') == 1

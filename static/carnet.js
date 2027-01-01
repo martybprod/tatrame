@@ -122,7 +122,7 @@ function feuilleDuJour() {
   // Le mois ne s'annonce qu'à son début et à sa fin. Le reste du temps, son onglet suffit.
   const mm = pages.mois && momentAccueil('mois');
   const mois = mm === 'bilan' ? `Relire ton mois ${deMois(pages.mois.a_relire.objectif.periode)}`
-    : mm === 'ecrire' && !enChemin() ? `Ouvrir ton mois ${deMois(pages.mois.du)}` : '';
+    : mm === 'ecrire' && !enChemin() && !$('#invitation-annee .du-mois') ? `Ouvrir ton mois ${deMois(pages.mois.du)}` : '';
   // L'année non plus : à la fin de décembre, puis à la relecture. En janvier, invitationAnnee() s'en charge.
   const ma = pages.annee && momentAccueil('annee');
   const annee = ma === 'bilan' ? `Relire ton année ${an(pages.annee.a_relire.objectif.periode)}`
@@ -155,11 +155,55 @@ function anneeLue() {
 function noterAnnee(revenir = '') {
   try { localStorage.setItem(cleAnnee(), JSON.stringify({ annee: an(pages.date), revenir })); } catch (e) { /* mémoire fermée */ }
 }
+/* ─── Les vœux du Nouvel An et l'ouverture de chaque mois (2027-01-01) ───
+   Maquette approuvée : maquettes/nouvel_an_nouveau_mois.html. Du 1er au 7 : en janvier, des vœux ;
+   les autres mois, une ouverture plus légère. Ils restent là quand les mots sont écrits, et les montrent.
+   Le souhait et la phrase viennent du corpus (annees_detail.souhait, mois_detail.ouverture). */
+const prenom = () => ((profils.find(x => x.id === profilId) || {}).nom_affiche || '').trim().split(/\s+/)[0];
+const passageDu = d => d.getDate() > 7 ? '' : d.getMonth() ? 'mois' : 'annee';
+window.bonneAnnee = d => passageDu(d) === 'annee' ? `<p class="ps-bonne">Bonne année${prenom() ? `, ${T(prenom())}` : ''}</p>` : '';
+const LUEUR = '<defs><radialGradient id="ps-lueur"><stop offset="0" stop-color="#fbeec0" stop-opacity=".75"/><stop offset="1" stop-color="#dcbc5f" stop-opacity="0"/></radialGradient></defs>';
+function rondAnnee(annee) {
+  const c = 'M100 18A82 82 0 1 1 99.9 18', points = [...Array(12)].map((_, i) => {
+    const a = -Math.PI / 2 + i * Math.PI / 6, x = (100 + 82 * Math.cos(a)).toFixed(1), y = (100 + 82 * Math.sin(a)).toFixed(1);
+    return `${i ? '' : `<circle class="ps-halo" cx="${x}" cy="${y}" r="20"/>`}<circle class="ps-point${i ? '' : ' ps-ici'}" style="animation-delay:${(.3 + i * .26).toFixed(2)}s" cx="${x}" cy="${y}" r="${i ? 3 : 5.5}"/>`;
+  }).join('');
+  return `<svg viewBox="0 0 200 200" width="200" height="200" aria-hidden="true">${LUEUR}<path class="ps-fond" d="${c}"/><path class="ps-fil" pathLength="1" d="${c}"/>
+    <path class="ps-eclat" pathLength="1" d="${c}"/>${points}<text x="100" y="113" font-size="38" text-anchor="middle">${annee}</text></svg>`;
+}
+function arcMois(m) {
+  const d = 'M20 52Q80 19 140 19', nom = (i, x, y, cote) => `<text class="ps-nom${cote ? ' ps-cote' : ''}" x="${x}" y="${y}" text-anchor="middle">${MOIS[(i + 12) % 12]}</text>`;
+  return `<svg viewBox="0 0 280 84" width="280" height="84" aria-hidden="true">${LUEUR}<path class="ps-fond" d="M20 52Q140 -14 260 52"/><path class="ps-fil" style="animation-duration:2s" pathLength="1" d="${d}"/>
+    <path class="ps-eclat" pathLength="1" d="${d}"/><circle class="ps-point" cx="20" cy="52" r="3"/><circle class="ps-halo" cx="140" cy="19" r="20"/>
+    <circle class="ps-point ps-ici" style="animation-delay:1.8s" cx="140" cy="19" r="5.5"/><circle cx="260" cy="52" r="3" stroke="#b3a68a" opacity=".5"/>${nom(m - 1, 20, 76, 1)}${nom(m, 140, 48)}${nom(m + 1, 260, 76, 1)}</svg>`;
+}
+/* Vrai si les vœux ou l'ouverture du mois occupent la place de l'invitation. */
+function passage(zone) {
+  const d = new Date(), t = passageDu(d), enAnnee = t === 'annee', a = enAnnee ? anneeDuJour : moisDuJour;
+  if (!t || a?.profil !== profilId || (enAnnee ? a.an !== String(d.getFullYear()) : a.mois !== aujourdhui().slice(0, 7))) return false;
+  const dit = enAnnee ? a.detail?.souhait : a.detail?.ouverture, nom = enAnnee ? String(d.getFullYear()) : MOIS[d.getMonth()];
+  if (!dit) return false;
+  // Un carnet fermé à clé garde les vœux et la lecture, sans l'invitation à écrire.
+  const p = pages && pages.profil === profilId && pages[t], e = p && p.du.slice(0, 7) === aujourdhui().slice(0, 7) && p.entree;
+  const cle = [t, profilId, nom, a.valeur, !!p, e ? e.texte : ''].join('|');
+  if (zone.dataset.passage === cle && zone.innerHTML) return true;     // déjà là : le dessin ne recommence pas
+  zone.dataset.passage = cle;
+  zone.innerHTML = `<section class="ps ${enAnnee ? 'de-l-an' : 'du-mois'}">${enAnnee ? rondAnnee(nom) : arcMois(d.getMonth())}
+    <h2>${enAnnee ? `Bonne année${prenom() ? `, ${T(prenom())}` : ''}` : "Un nouveau mois s'ouvre"}</h2>
+    <p class="ps-voeu">${dire(enAnnee ? `Pour ${nom}, Ta Trame te souhaite ${dit}.` : dit)}</p>
+    ${e ? `<button type="button" class="ps-mots" id="passage-ecrire"><span class="petit ital">Pour ${nom}, tu as écrit</span><span class="carnet-main">${T(e.texte)}</span></button>`
+      : p ? `<button type="button" class="ps-ecrire" id="passage-ecrire">${enAnnee ? 'Écrire mes intentions' : 'Écrire mes objectifs'}</button>` : ''}
+    <button type="button" class="lien-page" id="passage-lire">Lire mon ${enAnnee ? 'année' : 'mois'} ${enAnnee ? nom : deMois(aujourdhui())}</button></section>`;
+  clic('passage-ecrire', () => ouvrir(t, 'ecrire'));
+  clic('passage-lire', enAnnee ? lireAnnee : lireMois);
+  return true;
+}
 const SPIRALE = () => signe(ICONES_JOUR.cycle);
 function invitationAnnee() {
   const zone = $('#invitation-annee');
-  if (!zone) return;
+  if (!zone || passage(zone)) return;
   zone.innerHTML = '';
+  delete zone.dataset.passage;
   const a = anneeDuJour, p = pages && pages.profil === profilId && pages.annee;
   // Une page du jour restée au 31 décembre porte encore l'ancienne année : on attend la neuve.
   if (!p || p.entree || a?.profil !== profilId || a.an !== an(p.du) || aVenir('annee') || anneeEnChemin()) return;
@@ -191,17 +235,31 @@ const carteAnnee = c => c ? `<img src="${miniUrl(urlCarte(c.numero))}" alt="La c
 const PLIS_ANNEE = [['de_quoi_il_s_agit', "De quoi il s'agit"], ['ce_qui_arrive_souvent', 'Ce qui arrive souvent'],
   ['ce_qui_aide', 'Ce qui aide'], ['ce_qui_nuit', 'Ce qui nuit'], ['la_place_dans_le_cycle', 'Ta place dans le cycle'],
   ['comment_savoir_que_c_est_reussi', 'Comment savoir que ça a marché']];
-function lireAnnee() {
-  const a = anneeDuJour, d = a.detail, c = a.carte;
-  const plis = PLIS_ANNEE.filter(([k]) => d[k]).map(([k, nom]) => `<details class="pli"><summary><span class="rang"><b>${TY(nom)}</b></span></summary>
+const PLIS_MOIS = [['ce_qui_arrive_souvent', 'Ce qui arrive souvent'], ['geste', 'Un geste à essayer'],
+  ['de_quoi_il_s_agit', "De quoi il s'agit"], ['la_place_dans_l_annee', "Sa place dans l'année"]];
+const plisDe = (plis, d) => plis.filter(([k]) => d[k]).map(([k, nom]) => `<details class="pli"><summary><span class="rang"><b>${TY(nom)}</b></span></summary>
     <div class="texte">${enParagraphes(d[k])}</div></details>`).join('');
+/* La fin d'une lecture : écrire, ou relire ce qui est écrit. Rien si le carnet est fermé à clé. */
+const finLecture = (t, invite) => !(pages && pages[t]) ? '' : (pages[t].entree ? '' : `<h3>Et toi\u00a0?</h3><div class="texte"><p>${invite}</p></div>`)
+  + `<button type="button" class="debut" id="lecture-vers-carnet">${pages[t].entree ? "Relire ce que j'ai écrit" : t === 'annee' ? 'Écrire mes intentions' : 'Écrire mes objectifs'}</button>`;
+const brancherFin = t => clic('lecture-vers-carnet', () => { fermerLecture(); ouvrir(t, 'ecrire'); });
+function lireMois() {
+  const { detail: d, valeur } = moisDuJour, nom = deMois(aujourdhui());
+  ouvrirLecture({ mois: () => ({
+    sur: `Un mois ${valeur} dans tes nombres`, titre: `Ton mois ${nom}`,
+    corps: `${chapeau(d.miroir)}<div class="plis">${plisDe(PLIS_MOIS, d)}</div>
+      ${finLecture('mois', 'Tu peux noter ce que tu aimerais voir grandir ce mois-ci. Quelques mots suffisent, et tu pourras les changer.')}`,
+    pret: () => brancherFin('mois'),
+  }) }, 'mois', 'Le Jour');
+}
+function lireAnnee() {
+  const a = anneeDuJour, d = a.detail, c = a.carte, plis = plisDe(PLIS_ANNEE, d);
   ouvrirLecture({ annee: () => ({
-    sur: `Une année ${a.valeur} dans tes nombres`, titre: `Ton année ${an(pages.annee.du)}`,
+    sur: `Une année ${a.valeur} dans tes nombres`, titre: `Ton année ${a.an}`,
     corps: `${chapeau(d.resume)}<div class="plis">${plis}</div>
       ${c?.message ? `<h3>Ta carte de l'année</h3><div class="duo">${carteAnnee(c)}<p>${TY(c.message)}</p></div>` : ''}
-      <h3>Et toi\u00a0?</h3><div class="texte"><p>Tu peux noter ce que tu aimerais vivre cette année. Quelques mots suffisent, et tu pourras les changer.</p></div>
-      <button type="button" class="debut" id="annee-vers-carnet">Écrire dans mon carnet</button>`,
-    pret: () => { $('#annee-vers-carnet').onclick = () => { fermerLecture(); ouvrir('annee', 'ecrire'); }; },
+      ${finLecture('annee', 'Tu peux noter ce que tu aimerais vivre cette année. Quelques mots suffisent, et tu pourras les changer.')}`,
+    pret: () => brancherFin('annee'),
   }) }, 'annee', 'Le Jour');
   noterAnnee();
   invitationAnnee();
@@ -220,7 +278,7 @@ window.carnetRafraichir = async function () {
     try {
       const ouvert = await charger();
       if (moi !== essai) return;
-      if (ouvert) feuilleDuJour(); else if ($('#carnet-jour')) $('#carnet-jour').innerHTML = '';
+      if (ouvert) feuilleDuJour(); else { $('#carnet-jour').innerHTML = ''; invitationAnnee(); }
       return;
     } catch (e) { /* on réessaie */ }
   }
@@ -320,7 +378,6 @@ function rappel() {
 const PAGES = {
   ecrire() {
     const p = page(), mots = MOTS[tome], but = rappel();
-    const prenom = ((profils.find(x => x.id === profilId) || {}).nom_affiche || '').trim().split(/\s+/)[0];
     const signes = { lune: ICONES_JOUR.phase, mois: TRAME, annee: SOLEIL, nombre: SOLEIL, carte: CARTE, jupiter: JUPITER };
     const raisons = p.inspirations.filter(i => i.pourquoi).map(i =>
       `<p>${i.source === 'nombre' ? T(i.pourquoi)
@@ -331,7 +388,7 @@ const PAGES = {
     const replier = tome === 'semaine' && but && ordre.length > 1;
     return feuille(nomPeriode(tome, p.du), `
       ${p.carte ? `<img class="carnet-carte" src="${miniUrl(urlCarte(p.carte.numero))}" alt="${T(p.carte.nom)}, ta carte de l'année" width="104" onerror="this.remove()">` : ''}
-      <h2 class="carnet-titre">${mots.titre(prenom ? `, ${T(prenom)}` : '')}</h2>
+      <h2 class="carnet-titre">${mots.titre(prenom() ? `, ${T(prenom())}` : '')}</h2>
       ${but}<p class="carnet-invite">${mots.accueil()}<br>Prends ce qui te parle.</p>
       <ul class="carnet-insp">${ordre.map((i, n) => `<li${replier && n ? ' hidden' : ''}>
         <span class="carnet-signe">${icono(signes[i.source] || '', 20)}</span>
