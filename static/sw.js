@@ -106,7 +106,8 @@ self.addEventListener("activate", (event) => {
 // v39 → v40 (pages) le 2026-12-31 : l'accord des trois voix parle de la personne ; l'explication du fil du jour retirée.
 // v40 → v41 (pages) le 2026-12-31 : le portrait en trois fils, à la place du signet.
 // v41 → v42 (pages) le 2027-01-01 : les vœux du Nouvel An, et l'ouverture de chaque mois (static/carnet.js).
-const CACHE_PAGES = "tatrame-pages-v42";     // la page elle-même (SWR)
+// v42 → v43 (pages) le 2027-01-02 : la carte de l'année s'ouvre en grand depuis la lecture de l'année.
+const CACHE_PAGES = "tatrame-pages-v43";     // la page elle-même (SWR)
 const CACHE_STATIQUE = "tatrame-statique-v4"; // ?v= — immuable, cache-d'abord
 const CACHE_JOUR = "tatrame-jour-v5";       // le bundle du jour (repli hors-ligne)
 

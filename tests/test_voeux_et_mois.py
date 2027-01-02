@@ -73,3 +73,11 @@ def test_carnet_ferme_et_autre_profil():
     vu, html, _ = _rendre("2027-01-01", carnet=False)
     assert vu and "passage-lire" in html and "passage-ecrire" not in html
     assert _rendre("2027-01-01", profil_du_jour="b")[0] is False      # le jour d'un autre profil : on attend
+
+
+def test_la_carte_de_l_annee_s_ouvre_en_grand():
+    """Dans la lecture de l'année comme dans l'invitation, la carte est un vrai bouton."""
+    bouton = CARNET[CARNET.index("const carteAnnee = c"):CARNET.index("const PLIS_ANNEE")]
+    assert '<button type="button" class="carte-an" aria-label=' in bouton
+    assert "closest?.('.carte-an')" in bouton and "ouvrirCartePleinDonnees(" in bouton and "lecture:" in bouton
+    assert CARNET.count("${carteAnnee(") == 2

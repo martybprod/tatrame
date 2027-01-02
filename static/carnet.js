@@ -230,7 +230,13 @@ function invitationAnnee() {
       ? "L'invitation reviendra dans une semaine." : "Tu retrouveras cette page dans ton carnet, à l'onglet Année."}</p>`;
   };
 }
-const carteAnnee = c => c ? `<img src="${miniUrl(urlCarte(c.numero))}" alt="La carte ${T(c.nom)}" onerror="this.remove()">` : '';
+const carteAnnee = c => c ? `<button type="button" class="carte-an" aria-label="Voir la carte ${T(c.nom)} en grand"><img src="${miniUrl(urlCarte(c.numero))}" alt="" onerror="this.parentNode.remove()"></button>` : '';
+/* Toucher la carte de l'année l'ouvre en grand, avec sa lecture : la même vue que partout ailleurs. */
+document.addEventListener('click', e => {
+  const c = e.target.closest?.('.carte-an') && anneeDuJour?.carte;
+  if (c) ouvrirCartePleinDonnees({ src: urlCarte(c.numero), nom: T(c.nom),
+    invitation: c.correspondance ? `Côté ciel · ${T(c.correspondance[1])}` : '', lecture: T(c.lecture || '') });
+});
 
 const PLIS_ANNEE = [['de_quoi_il_s_agit', "De quoi il s'agit"], ['ce_qui_arrive_souvent', 'Ce qui arrive souvent'],
   ['ce_qui_aide', 'Ce qui aide'], ['ce_qui_nuit', 'Ce qui nuit'], ['la_place_dans_le_cycle', 'Ta place dans le cycle'],
